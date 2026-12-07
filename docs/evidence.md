@@ -51,7 +51,7 @@ On the same personal-content corpus (E3), a vector index sharded by document typ
 
 Recall for the owner-sharded layout was at most 0.0017 below type-only on any of the four query kinds, multi-owner kinds included.
 
-*Corrected 2026-10-28 (E57).* The two score rows are **not observed 95th percentiles**. Each is an average of per-query-kind p95 values, weighted by assumed traffic shares; "latency" is the slowest leg's server execution time. They are scores for a decision rule, from **150 queries, one build per layout and one execution per search**. Two analysis choices were revised after the results were seen (with the operator's approval), and the source records that **under the original analysis the layout verdict reversed**. Both analyses are kept in the source project. Earlier versions of this entry and of the README called these figures p95 latency and cost.
+*Corrected 2026-10-28 (E57).* The two score rows are **not observed 95th percentiles**. Each is an average of per-query-kind p95 values, weighted by assumed traffic shares; "latency" is the slowest leg's server execution time. They are scores for a decision rule, from **150 queries, one build per layout and one execution per search**. Two analysis choices were revised after the results were seen (with the administrator's approval), and the source records that **under the original analysis the layout verdict reversed**. Both analyses are kept in the source project. Earlier versions of this entry and of the README called these figures p95 latency and cost.
 
 **This project shards on library alone, not type plus library. That is an inference** (Not proven, N2).
 
@@ -1477,7 +1477,7 @@ Preparation reproduced E17's observable failure signature: HTTP 500 converting
 `float16` in the stored vector policy, including an ordinary scoped metadata query.
 Stored policy readback still worked. Cause is not established. Two atomic creation
 attempts for the same replacement target failed with `Invalid capability
-EnableNoSQLVectorSearch`, including a retry after the operator removed a spending
+EnableNoSQLVectorSearch`, including a retry after the administrator removed a spending
 limit. Actual subscription state was `Enabled` / spending limit `Off`, and ARM
 template validation passed. A documented two-stage attempt created that same
 empty account, but its explicit vector enablement failed with the same error.

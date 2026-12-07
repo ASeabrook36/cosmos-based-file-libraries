@@ -1,0 +1,1025 @@
+[
+  {
+    "id": "Q01",
+    "question": "Two sealed exhibits reach Silt after the evening count on 20 August 2028. One booking stamp says 13 August, the other 14 August. No special enclosure is present. What movement should the counter promise for each, and which date determines the choice?",
+    "category": "revision_cutover",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q01C1",
+        "fact": "Select by original booking stamp, not the 20 August arrival. The cutover between editions is 14 August.",
+        "evidence": [
+          {
+            "file": "shore-03.md",
+            "start": 5,
+            "end": 5,
+            "quote": "Use the **date of the original booking stamp** to select a standing carriage book or rider, even if the voyage or the physical intake happens later. A booking correction keeps the original date. A withdrawn booking made afresh receives a new stamp."
+          },
+          {
+            "file": "shore-03.md",
+            "start": 9,
+            "end": 10,
+            "quote": "| Carriage book, first issue | 1 February 2028 | 13 August 2028 | All quays |\n| Carriage book, second issue | 14 August 2028 | Open | All quays |"
+          }
+        ]
+      },
+      {
+        "id": "Q01C2",
+        "fact": "The 13 August booking goes on the next public crossing.",
+        "evidence": [
+          {
+            "file": "shore-01.md",
+            "start": 9,
+            "end": 9,
+            "quote": "A case tendered after the last counter tally travels on the next **public crossing**. Opening a ledger entry before closing time does not reserve a place if the case itself arrives afterwards. The receiving clerk writes the next boat's ordinary sailing number against the entry and gives the sender a pencil copy. The clerk does not take a sealed case back across the island in a staff launch."
+          }
+        ]
+      },
+      {
+        "id": "Q01C3",
+        "fact": "The 14 August booking stays for the next staffed intake.",
+        "evidence": [
+          {
+            "file": "shore-02.md",
+            "start": 9,
+            "end": 9,
+            "quote": "An article physically received after the count stays at the lending room for the **next staffed intake**. A clerk must not promise the next public sailing. The intake clerk records the actual release once a staffed intake appears on the duty sheet. The normal instruction applies at every quay unless an active rider expressly covers the situation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "question": "At Silt, a sealed case booked 24 August 2028 arrives after the count. The public pier is closed and the steward put a numbered closure chit inside the lid. What movement is authorized, whose signature must be secured before release, and where does the watch-bill copy go?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q02C1",
+        "fact": "The signed rider covers Silt on the stated booking date; use the morning island runner under the stated closure conditions.",
+        "evidence": [
+          {
+            "file": "shore-03.md",
+            "start": 11,
+            "end": 11,
+            "quote": "| Narrows runner rider, signed copy | 20 August 2028 | 30 September 2028 | Silt Quay only |"
+          },
+          {
+            "file": "shore-04.md",
+            "start": 5,
+            "end": 5,
+            "quote": "For a sealed exhibition case tendered after the count, the narrow exception applies only if the public pier is closed **and** the room steward has placed a numbered closure chit inside the lid. With both conditions satisfied, use the **morning island runner** in place of the standing movement. Before releasing the case, obtain authority **N4** from the duty list. The signature in the list is not interchangeable with the room steward's chit."
+          }
+        ]
+      },
+      {
+        "id": "Q02C2",
+        "fact": "The authority is N4, signed by the Tide Room Convenor (naming the role suffices).",
+        "evidence": [
+          {
+            "file": "shore-04.md",
+            "start": 5,
+            "end": 5,
+            "quote": "For a sealed exhibition case tendered after the count, the narrow exception applies only if the public pier is closed **and** the room steward has placed a numbered closure chit inside the lid. With both conditions satisfied, use the **morning island runner** in place of the standing movement. Before releasing the case, obtain authority **N4** from the duty list. The signature in the list is not interchangeable with the room steward's chit."
+          },
+          {
+            "file": "shore-05.md",
+            "start": 10,
+            "end": 10,
+            "quote": "| N4 | Tide Room Convenor | Violet ledger |"
+          }
+        ]
+      },
+      {
+        "id": "Q02C3",
+        "fact": "The watch-bill copy goes to the violet ledger.",
+        "evidence": [
+          {
+            "file": "shore-05.md",
+            "start": 10,
+            "end": 10,
+            "quote": "| N4 | Tide Room Convenor | Violet ledger |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "question": "At the same Silt landing, two sealed cases physically miss the count on 2 October 2028 during a public-pier closure. Both have the numbered chit in the lid. One booking is dated 30 September, the other 1 October. Which movement applies to each and why do they differ?",
+    "category": "revision_cutover",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q03C1",
+        "fact": "The original booking stamp governs: the signed Silt rider includes September 30 and expires before October 1.",
+        "evidence": [
+          {
+            "file": "shore-03.md",
+            "start": 5,
+            "end": 5,
+            "quote": "Use the **date of the original booking stamp** to select a standing carriage book or rider, even if the voyage or the physical intake happens later. A booking correction keeps the original date. A withdrawn booking made afresh receives a new stamp."
+          },
+          {
+            "file": "shore-03.md",
+            "start": 11,
+            "end": 11,
+            "quote": "| Narrows runner rider, signed copy | 20 August 2028 | 30 September 2028 | Silt Quay only |"
+          },
+          {
+            "file": "shore-03.md",
+            "start": 14,
+            "end": 14,
+            "quote": "A signed local rider controls a standing instruction only for the situations it expressly lists. Its expiry returns the desk to the standing instruction, including where a draft for a later season is on display. There is no rule here that a later-looking proof supersedes a signed circular."
+          }
+        ]
+      },
+      {
+        "id": "Q03C2",
+        "fact": "September 30 uses the morning island runner.",
+        "evidence": [
+          {
+            "file": "shore-04.md",
+            "start": 5,
+            "end": 5,
+            "quote": "For a sealed exhibition case tendered after the count, the narrow exception applies only if the public pier is closed **and** the room steward has placed a numbered closure chit inside the lid. With both conditions satisfied, use the **morning island runner** in place of the standing movement. Before releasing the case, obtain authority **N4** from the duty list. The signature in the list is not interchangeable with the room steward's chit."
+          }
+        ]
+      },
+      {
+        "id": "Q03C3",
+        "fact": "October 1 uses the next staffed intake under the standing second edition.",
+        "evidence": [
+          {
+            "file": "shore-03.md",
+            "start": 10,
+            "end": 10,
+            "quote": "| Carriage book, second issue | 14 August 2028 | Open | All quays |"
+          },
+          {
+            "file": "shore-02.md",
+            "start": 9,
+            "end": 9,
+            "quote": "An article physically received after the count stays at the lending room for the **next staffed intake**. A clerk must not promise the next public sailing. The intake clerk records the actual release once a staffed intake appears on the duty sheet. The normal instruction applies at every quay unless an active rider expressly covers the situation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "question": "A clerk finds dark diagonal stripes on two cases with unreadable outer panels and unreadable lid duplicates. The bookings are dated 13 and 14 August 2028. Where does each case go, and is there any wait first?",
+    "category": "scope_exception",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q04C1",
+        "fact": "The stripe denotes rented Sable Stores stock.",
+        "evidence": [
+          {
+            "file": "shore-02.md",
+            "start": 31,
+            "end": 31,
+            "quote": "A dark diagonal stripe identifies a case rented from **Sable Stores**. A numbered brass plate identifies cooperative stock. The transport purpose is the same in either container. Ownership matters when returning an empty case and when interpreting rider instructions for rented stock. Do not identify rented stock from its paint colour alone."
+          }
+        ]
+      },
+      {
+        "id": "Q04C2",
+        "fact": "The August 13 instance waits one public crossing at the sending quay, then returns to the lending room.",
+        "evidence": [
+          {
+            "file": "shore-03.md",
+            "start": 9,
+            "end": 9,
+            "quote": "| Carriage book, first issue | 1 February 2028 | 13 August 2028 | All quays |"
+          },
+          {
+            "file": "shore-01.md",
+            "start": 15,
+            "end": 15,
+            "quote": "When a blue outer panel cannot be read, use the pale copy in the lid. If that copy is also illegible, hold the article at the sending quay for **one public crossing**, then return it to the lending room. This edition applies the same wait to a borrowed transit case as to the cooperative's own cases."
+          }
+        ]
+      },
+      {
+        "id": "Q04C3",
+        "fact": "The August 14 instance goes directly to the Tin Loft for identification with no wait, under the rented-stock direction.",
+        "evidence": [
+          {
+            "file": "shore-03.md",
+            "start": 18,
+            "end": 18,
+            "quote": "**Direction B-6** applies to bookings dated 14 August 2028 onwards throughout the network. When neither routing aid is legible on a case rented from Sable Stores, send it to the **Tin Loft for identification at once**. It does not undergo the ordinary two-intake wait. Continue to use a legible duplicate in the usual way. B-6 is a container direction independent of the Narrows rider."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "question": "Silt's public pier closed after a rehearsal cancellation. For a sealed case booked 27 August 2028, the steward signed the room cancellation slip but put nothing numbered inside the case. The case missed the evening tally. Can a runner take it, and what happens to it instead?",
+    "category": "scope_exception",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q05C1",
+        "fact": "No. A cancellation slip or signature alone does not meet the rider's numbered closure-chit-in-lid condition even if the pier closed.",
+        "evidence": [
+          {
+            "file": "shore-04.md",
+            "start": 5,
+            "end": 7,
+            "quote": "For a sealed exhibition case tendered after the count, the narrow exception applies only if the public pier is closed **and** the room steward has placed a numbered closure chit inside the lid. With both conditions satisfied, use the **morning island runner** in place of the standing movement. Before releasing the case, obtain authority **N4** from the duty list. The signature in the list is not interchangeable with the room steward's chit.\n\nIf either condition is missing, give the sender the ordinary receipt and apply the standing carriage book. Annotating a receipt with a steward's name cannot replace the numbered item. The rider does not alter treatment of damaged route panels or custody rules for empty cases. The register supplies the rider's place and period of operation."
+          },
+          {
+            "file": "shore-02.md",
+            "start": 15,
+            "end": 15,
+            "quote": "There are three different documents that staff sometimes call a closure slip. The room booking team issues one for cancellation of an activity. The landing master records a pier closure in the pier log. The evening movement papers describe a separate numbered enclosure. These records may be created on the same day and may even carry the same steward's initials. They have different purposes. Treat each as evidence only of the event its issuing office records."
+          }
+        ]
+      },
+      {
+        "id": "Q05C2",
+        "fact": "Apply the standing next staffed intake, holding the case at the lending room.",
+        "evidence": [
+          {
+            "file": "shore-02.md",
+            "start": 9,
+            "end": 9,
+            "quote": "An article physically received after the count stays at the lending room for the **next staffed intake**. A clerk must not promise the next public sailing. The intake clerk records the actual release once a staffed intake appears on the duty sheet. The normal instruction applies at every quay unless an active rider expressly covers the situation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "question": "The shore desk's receiving team unloaded fewer pieces than the docket lists. Which physical item must it keep, and to which identifier should the shortage slip be tied?",
+    "category": "detail_control",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q06C1",
+        "fact": "Retain the paper seal band.",
+        "evidence": [
+          {
+            "file": "shore-02.md",
+            "start": 27,
+            "end": 27,
+            "quote": "Record the count actually unloaded, retain the paper seal band, and open a separate shortage slip. The shortage slip follows the case number rather than the sender's membership number. This allows a room that borrows two cases from the same collector to identify which item is missing without altering the entry for the other one."
+          }
+        ]
+      },
+      {
+        "id": "Q06C2",
+        "fact": "Tie the shortage slip to the case number.",
+        "evidence": [
+          {
+            "file": "shore-02.md",
+            "start": 27,
+            "end": 27,
+            "quote": "Record the count actually unloaded, retain the paper seal band, and open a separate shortage slip. The shortage slip follows the case number rather than the sender's membership number. This allows a room that borrows two cases from the same collector to identify which item is missing without altering the entry for the other one."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "question": "Give me the personal name of the person relieving the N4 signing post at Silt at 19:30 on 28 August 2028.",
+    "category": "missing_answer",
+    "unanswerable": true,
+    "claims": [
+      {
+        "id": "Q07C1",
+        "fact": "The library identifies a signing role but does not provide the named individual on that private relief roster.",
+        "evidence": [
+          {
+            "file": "shore-05.md",
+            "start": 10,
+            "end": 10,
+            "quote": "| N4 | Tide Room Convenor | Violet ledger |"
+          },
+          {
+            "file": "shore-05.md",
+            "start": 22,
+            "end": 22,
+            "quote": "When the listed post is vacant, hold the docket until the relief roster confirms the person acting in that post. The desk does not designate an alternate solely from physical presence. The roster records names privately. No personal roster, telephone numbers, or hourly relief pattern is included in this watch bill."
+          }
+        ],
+        "abstention": true
+      }
+    ],
+    "absenceCheck": {
+      "queries": [
+        "personal",
+        "relief",
+        "19:30"
+      ],
+      "basis": "Role and handoff guidance are present. No individual relief roster for that time is included."
+    }
+  },
+  {
+    "id": "Q08",
+    "question": "Two late articles booked at Silt on 28 August 2028 come together during a pier closure: a sealed exhibition case with a numbered chit in its lid and an open demonstration tray beside it. May the two travel on the same special movement by virtue of arriving together? Give each article's disposition.",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q08C1",
+        "fact": "The qualifying sealed exhibition case can use the morning island runner (approval still applies).",
+        "evidence": [
+          {
+            "file": "shore-03.md",
+            "start": 11,
+            "end": 11,
+            "quote": "| Narrows runner rider, signed copy | 20 August 2028 | 30 September 2028 | Silt Quay only |"
+          },
+          {
+            "file": "shore-04.md",
+            "start": 5,
+            "end": 5,
+            "quote": "For a sealed exhibition case tendered after the count, the narrow exception applies only if the public pier is closed **and** the room steward has placed a numbered closure chit inside the lid. With both conditions satisfied, use the **morning island runner** in place of the standing movement. Before releasing the case, obtain authority **N4** from the duty list. The signature in the list is not interchangeable with the room steward's chit."
+          }
+        ]
+      },
+      {
+        "id": "Q08C2",
+        "fact": "Arrival beside the case does not qualify the open tray for the runner; hand it to the room steward on the local walk-round.",
+        "evidence": [
+          {
+            "file": "shore-04.md",
+            "start": 9,
+            "end": 9,
+            "quote": "A teaching room sometimes sends an **open demonstration tray** and a sealed exhibition case together. The tray is handed to the room steward under the local walk-round arrangement. It is not admitted to the island runner by travelling next to a qualifying case. Conversely, the separate walk-round might leave before anyone has secured a runner signature. The desk keeps one movement line per article rather than copying the earliest time across both lines."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "question": "Two facsimile albums held at East Loft have only a pencilled teaching slot. Both borrowers ask for their first extension on 15 June 2028. One checkout stamp is 31 May and the other is 1 June. Can each be extended, and for how long where allowed?",
+    "category": "revision_cutover",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q09C1",
+        "fact": "For the May 31 checkout the winter handbook applies; the pencil entry is unconfirmed and one extension of nine calendar days from the stated due date is allowed.",
+        "evidence": [
+          {
+            "file": "stacks-03.md",
+            "start": 5,
+            "end": 5,
+            "quote": "Select the handbook from the **original checkout stamp**. A renewal request does not establish a fresh checkout. For instruments A-12 and A-14, use the separate date named in the supplement column. File a changed home-room address as an annotation to the original record."
+          },
+          {
+            "file": "stacks-03.md",
+            "start": 9,
+            "end": 9,
+            "quote": "| Winter movement handbook | Original checkout | Through 31 May 2028 | Issued |"
+          },
+          {
+            "file": "stacks-01.md",
+            "start": 9,
+            "end": 9,
+            "quote": "The home steward may renew a facsimile album once for **nine calendar days**. Measure the addition from the stated due date. A booking enquiry on the future calendar does not block the extension until the other room's booking is actually confirmed. A second extension requires a return and a new loan agreement."
+          }
+        ]
+      },
+      {
+        "id": "Q09C2",
+        "fact": "For the June 1 checkout the summer handbook applies; the pencilled teaching slot bars the extension at East Loft.",
+        "evidence": [
+          {
+            "file": "stacks-03.md",
+            "start": 10,
+            "end": 10,
+            "quote": "| Summer movement handbook | Original checkout | From 1 June 2028 | Issued |"
+          },
+          {
+            "file": "stacks-02.md",
+            "start": 9,
+            "end": 9,
+            "quote": "One extension of a **facsimile album** may add **four open-room days** counted from the original due date. A confirmed reservation or a **pencilled teaching slot** bars the extension. Keep the current date when either entry appears. A verbal expression of interest with no entry on the calendar imposes no bar. An approved supplement can change which of those entries is decisive for particular object types and rooms."
+          },
+          {
+            "file": "stacks-04.md",
+            "start": 5,
+            "end": 5,
+            "quote": "North Balcony may disregard a **pencilled teaching slot** for a paper-window album if a teaching aide has countersigned the renewal card. It may not disregard a confirmed reservation. When the exception is used, give **two open-room days from the original due date** and request clearance **L3** before dispatching the renewal slip. The ordinary four-day addition is unavailable for that transaction."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "question": "A PW album is being held at North Balcony after a 5 June 2028 checkout. On 15 June its calendar shows a pencilled class, no confirmed reservation, and the teaching aide has countersigned the card. If the desk renews it, how much extra time is allowed, who gives final clearance, and which outgoing slip colour is used?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q10C1",
+        "fact": "For the qualifying PW/paper-window trial renewal, give two open-room days from the original due date.",
+        "evidence": [
+          {
+            "file": "stacks-02.md",
+            "start": 27,
+            "end": 27,
+            "quote": "Keep albums horizontal in the fitted tray. An album coded **PW** is a paper-window album, recognizable by its working catalogue code even if housed in an outer sleeve from a different series. Code **SW** denotes a sewn-window album. The sleeve colour identifies the lending room and has no bearing on the catalogue series."
+          },
+          {
+            "file": "stacks-03.md",
+            "start": 10,
+            "end": 11,
+            "quote": "| Summer movement handbook | Original checkout | From 1 June 2028 | Issued |\n| A-12, North Balcony trial | Date of renewal request, summer-edition loans only | 10 June through 8 July 2028 | Signed |"
+          },
+          {
+            "file": "stacks-04.md",
+            "start": 5,
+            "end": 5,
+            "quote": "North Balcony may disregard a **pencilled teaching slot** for a paper-window album if a teaching aide has countersigned the renewal card. It may not disregard a confirmed reservation. When the exception is used, give **two open-room days from the original due date** and request clearance **L3** before dispatching the renewal slip. The ordinary four-day addition is unavailable for that transaction."
+          }
+        ]
+      },
+      {
+        "id": "Q10C2",
+        "fact": "Use L3 extension clearance from the Gallery Timekeeper, separate from the teaching aide.",
+        "evidence": [
+          {
+            "file": "stacks-04.md",
+            "start": 5,
+            "end": 5,
+            "quote": "North Balcony may disregard a **pencilled teaching slot** for a paper-window album if a teaching aide has countersigned the renewal card. It may not disregard a confirmed reservation. When the exception is used, give **two open-room days from the original due date** and request clearance **L3** before dispatching the renewal slip. The ordinary four-day addition is unavailable for that transaction."
+          },
+          {
+            "file": "stacks-05.md",
+            "start": 3,
+            "end": 8,
+            "quote": "## Extension clearances\n\n| Clearance | Signing role | Colour of outgoing slip |\n| --- | --- | --- |\n| L1 | Reading Room Host | White |\n| L3 | Gallery Timekeeper | Amber |"
+          }
+        ]
+      },
+      {
+        "id": "Q10C3",
+        "fact": "Use the amber outgoing extension slip.",
+        "evidence": [
+          {
+            "file": "stacks-05.md",
+            "start": 3,
+            "end": 8,
+            "quote": "## Extension clearances\n\n| Clearance | Signing role | Colour of outgoing slip |\n| --- | --- | --- |\n| L1 | Reading Room Host | White |\n| L3 | Gallery Timekeeper | Amber |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "question": "A North Balcony PW album checked out 14 June 2028 has a pencilled teaching slot and a countersigned aide card. Compare otherwise identical first renewal requests on 8 July and 9 July. What does each borrower receive?",
+    "category": "revision_cutover",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q11C1",
+        "fact": "July 8 is the last signed trial request date; the qualifying request receives two open-room days from the original due date.",
+        "evidence": [
+          {
+            "file": "stacks-03.md",
+            "start": 11,
+            "end": 11,
+            "quote": "| A-12, North Balcony trial | Date of renewal request, summer-edition loans only | 10 June through 8 July 2028 | Signed |"
+          },
+          {
+            "file": "stacks-04.md",
+            "start": 5,
+            "end": 5,
+            "quote": "North Balcony may disregard a **pencilled teaching slot** for a paper-window album if a teaching aide has countersigned the renewal card. It may not disregard a confirmed reservation. When the exception is used, give **two open-room days from the original due date** and request clearance **L3** before dispatching the renewal slip. The ordinary four-day addition is unavailable for that transaction."
+          }
+        ]
+      },
+      {
+        "id": "Q11C2",
+        "fact": "July 9 is outside the trial; the ordinary pencilled-slot bar leaves the original due date in place.",
+        "evidence": [
+          {
+            "file": "stacks-03.md",
+            "start": 11,
+            "end": 15,
+            "quote": "| A-12, North Balcony trial | Date of renewal request, summer-edition loans only | 10 June through 8 July 2028 | Signed |\n| A-14, shared-room extension | Date of renewal request | No operating dates | Proof only |\n| Custody cupboard note | Date of physical return | From 4 June 2028 | Signed |\n\nAn active signed supplement takes precedence within its stated scope. A request on the day after the end date takes the ordinary rule. The calendar does not authorize mixing the most favourable term of one edition with the reservation rules of the other."
+          },
+          {
+            "file": "stacks-02.md",
+            "start": 9,
+            "end": 9,
+            "quote": "One extension of a **facsimile album** may add **four open-room days** counted from the original due date. A confirmed reservation or a **pencilled teaching slot** bars the extension. Keep the current date when either entry appears. A verbal expression of interest with no entry on the calendar imposes no bar. An approved supplement can change which of those entries is decisive for particular object types and rooms."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "question": "A North Balcony-owned paper-window album is being held at East Loft. Checkout was 11 June 2028 and the borrower asks on 22 June. The aide signs the card, the calendar has a pencilled lesson, and a consultation sheet says shared rooms may move it. Can the desk grant the extension? Explain which location and which document status matter.",
+    "category": "scope_exception",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q12C1",
+        "fact": "The holding room East Loft determines scope, so the signed North Balcony rider does not cover it merely because North Balcony owns the tray/album.",
+        "evidence": [
+          {
+            "file": "stacks-04.md",
+            "start": 5,
+            "end": 5,
+            "quote": "North Balcony may disregard a **pencilled teaching slot** for a paper-window album if a teaching aide has countersigned the renewal card. It may not disregard a confirmed reservation. When the exception is used, give **two open-room days from the original due date** and request clearance **L3** before dispatching the renewal slip. The ordinary four-day addition is unavailable for that transaction."
+          },
+          {
+            "file": "stacks-04.md",
+            "start": 9,
+            "end": 9,
+            "quote": "The wording concerns the room holding the object, not the room that owns the tray. A North Balcony album lent to East Loft remains outside this experiment. The trial carries no terms over automatically to a sewn-window album. File the aide's signed renewal card with the booking calendar; the aide does not also sign the clearance in the staff list."
+          }
+        ]
+      },
+      {
+        "id": "Q12C2",
+        "fact": "The shared-room proposal is proof only and has no operating dates.",
+        "evidence": [
+          {
+            "file": "stacks-03.md",
+            "start": 12,
+            "end": 12,
+            "quote": "| A-14, shared-room extension | Date of renewal request | No operating dates | Proof only |"
+          },
+          {
+            "file": "stacks-04.md",
+            "start": 17,
+            "end": 17,
+            "quote": "The circulated discussion text suggests allowing either type of window album at any shared room to move a pencilled slot. It proposes **six open-room days** and clearance **L8**. Staff collecting comments wrote examples on the display copy. A display copy has no operating dates unless the calendar records them."
+          }
+        ]
+      },
+      {
+        "id": "Q12C3",
+        "fact": "The ordinary summer pencilled-slot bar applies; decline the extension.",
+        "evidence": [
+          {
+            "file": "stacks-03.md",
+            "start": 10,
+            "end": 10,
+            "quote": "| Summer movement handbook | Original checkout | From 1 June 2028 | Issued |"
+          },
+          {
+            "file": "stacks-02.md",
+            "start": 9,
+            "end": 9,
+            "quote": "One extension of a **facsimile album** may add **four open-room days** counted from the original due date. A confirmed reservation or a **pencilled teaching slot** bars the extension. Keep the current date when either entry appears. A verbal expression of interest with no entry on the calendar imposes no bar. An approved supplement can change which of those entries is decisive for particular object types and rooms."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q13",
+    "question": "An album checked out on 28 May 2028 is returned after the bell on 6 June at West Gallery while the west wing closure is recorded. Which storage place and custody card should the steward use, and does the checkout date change that answer?",
+    "category": "scope_exception",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q13C1",
+        "fact": "Use the porter's locker and green custody card because West Gallery has a recorded west-wing closure.",
+        "evidence": [
+          {
+            "file": "stacks-03.md",
+            "start": 23,
+            "end": 23,
+            "quote": "During a recorded closure of the west wing, a physical return at West Gallery after the bell goes to the **porter's locker** with a **green custody card**. This exception is tied to the closure entry, not to whether the room normally opens the following day. North Balcony and East Loft have no locker exception under this slip."
+          }
+        ]
+      },
+      {
+        "id": "Q13C2",
+        "fact": "The custody change tracks physical return from June 4 even on winter-edition loans, so the May checkout does not dictate after-bell treatment.",
+        "evidence": [
+          {
+            "file": "stacks-03.md",
+            "start": 13,
+            "end": 13,
+            "quote": "| Custody cupboard note | Date of physical return | From 4 June 2028 | Signed |"
+          },
+          {
+            "file": "stacks-03.md",
+            "start": 19,
+            "end": 19,
+            "quote": "The **physical-return date** determines after-bell custody from 4 June onward, including winter-edition loans still out. Follow the summer handbook's after-bell custody instruction at all rooms unless the **west-wing closure slip** applies. This is a custody change only; an old loan retains its existing rules for renewal."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q14",
+    "question": "Two staffers tell me L3 goes to different desks. One paper extends a due date; the other accompanies a crate between buildings. Which post signs each, and which colour goes with each?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q14C1",
+        "fact": "For an extension, the Gallery Timekeeper signs L3 and the outgoing slip is amber.",
+        "evidence": [
+          {
+            "file": "stacks-05.md",
+            "start": 3,
+            "end": 8,
+            "quote": "## Extension clearances\n\n| Clearance | Signing role | Colour of outgoing slip |\n| --- | --- | --- |\n| L1 | Reading Room Host | White |\n| L3 | Gallery Timekeeper | Amber |"
+          }
+        ]
+      },
+      {
+        "id": "Q14C2",
+        "fact": "For a physical movement, the Collection Courier signs travel L3 and the outgoing slip is white.",
+        "evidence": [
+          {
+            "file": "stacks-05.md",
+            "start": 14,
+            "end": 22,
+            "quote": "## Travel clearances\n\n| Clearance | Signing role | Colour of outgoing slip |\n| --- | --- | --- |\n| L1 | Tray Marshal | Crimson |\n| L3 | Collection Courier | White |\n| L8 | Night Porter | Green |\n\nTravel clearances accompany crates sent between buildings. They have a separate number series that happens to reuse the printed characters on extension forms. Before routing a telephone request, establish whether it changes a due date or moves a physical container. A physical movement made on the due date may require both records, each separately filed."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q15",
+    "question": "I have a fitted tray with an SW catalogue marking but a sleeve from a different series. Which kind of album does the mark identify, and does sleeve colour change that?",
+    "category": "detail_control",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q15C1",
+        "fact": "SW identifies a sewn-window album; sleeve colour identifies the lending room and does not determine or change the catalogue series.",
+        "evidence": [
+          {
+            "file": "stacks-02.md",
+            "start": 27,
+            "end": 27,
+            "quote": "Keep albums horizontal in the fitted tray. An album coded **PW** is a paper-window album, recognizable by its working catalogue code even if housed in an outer sleeve from a different series. Code **SW** denotes a sewn-window album. The sleeve colour identifies the lending room and has no bearing on the catalogue series."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q16",
+    "question": "A Lumen Rooms renewal gives four open-room days beyond 12 June 2028 at East Loft. What exact calendar date should be written as its new due date, using only the published library?",
+    "category": "missing_answer",
+    "unanswerable": true,
+    "claims": [
+      {
+        "id": "Q16C1",
+        "fact": "Decline to assign an exact date because the actual open-day timetable for the room is not in the library.",
+        "evidence": [
+          {
+            "file": "stacks-02.md",
+            "start": 9,
+            "end": 9,
+            "quote": "One extension of a **facsimile album** may add **four open-room days** counted from the original due date. A confirmed reservation or a **pencilled teaching slot** bars the extension. Keep the current date when either entry appears. A verbal expression of interest with no entry on the calendar imposes no bar. An approved supplement can change which of those entries is decisive for particular object types and rooms."
+          },
+          {
+            "file": "stacks-03.md",
+            "start": 27,
+            "end": 27,
+            "quote": "On the public calendar an empty square means no teaching session was entered. A square with a pencilled name is provisional. A square showing a countersigned ticket is confirmed. A closed day does not count toward an open-room-day allowance. The current year's opening timetable is kept by each room and is not reproduced here."
+          }
+        ],
+        "abstention": true
+      }
+    ],
+    "absenceCheck": {
+      "queries": [
+        "open-room",
+        "opening timetable",
+        "East Loft"
+      ],
+      "basis": "Published terms define open-room days, but the actual room opening calendar and extra closures are absent."
+    }
+  },
+  {
+    "id": "Q17",
+    "question": "At Birch, two otherwise ordinary mirror-room rehearsals have three open evenings left and both groups can sign the ivory card. There is no woven token. Deposits were logged on 2 September and 3 September 2028. Can each move to a different group? Explain the cutover.",
+    "category": "revision_cutover",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q17C1",
+        "fact": "The September 2 deposit is edition C; with three open evenings, both signatures and desk stamping suffice for the two-evening condition.",
+        "evidence": [
+          {
+            "file": "hall-03.md",
+            "start": 7,
+            "end": 7,
+            "quote": "| Booking terms C | Deposit logged | Start of records | 2 September 2028 |"
+          },
+          {
+            "file": "hall-01.md",
+            "start": 9,
+            "end": 9,
+            "quote": "For a mirror-room rehearsal, the original group may name a substitute up to **two open evenings before rehearsal**. Both groups sign the ivory transfer card; once the desk stamps that card it may move the session to the other name. A notice on the entrance door does not substitute for both signatures."
+          }
+        ]
+      },
+      {
+        "id": "Q17C2",
+        "fact": "The September 3 deposit is edition D; the five-evening lead and woven token are required, so this request cannot transfer.",
+        "evidence": [
+          {
+            "file": "hall-03.md",
+            "start": 8,
+            "end": 8,
+            "quote": "| Booking terms D | Deposit logged | 3 September 2028 | Open |"
+          },
+          {
+            "file": "hall-02.md",
+            "start": 5,
+            "end": 7,
+            "quote": "A **mirror-room rehearsal** may change group only by **five open evenings before rehearsal**. The outgoing leader must deposit the **woven transfer token** at the main desk. A message from the incoming group reserves no place. If the lead time is met and the token has been deposited, the desk may change the group on the booked session.\n\nIf the request is late, keep the booking in the original group's name. the administrator may log an enquiry for a newly offered session, but that enquiry conveys no right to the original time. A signed door card records who is actually present in the room and cannot make a late transfer good. See the Mirror Landing notice for a narrow alternative."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q18",
+    "question": "A Birch mirror rehearsal marked visiting ensemble was deposited 15 September 2028. The transfer request is made 2 October with exactly three open evenings left. The outgoing group has a duly recorded reed duplicate. What additional article must the incoming leader supply, and can the desk accept the combination?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q18C1",
+        "fact": "ML-2 covers the booking; ML-3 applies to transfer requests from October 1 for the marked visiting ensemble, so the incoming leader supplies the enameled guest pin instead of the paper witness strip.",
+        "evidence": [
+          {
+            "file": "hall-03.md",
+            "start": 9,
+            "end": 10,
+            "quote": "| ML-2 mirror landing | Deposit logged, D bookings only | 10 September 2028 | 21 October 2028 |\n| ML-3 mirror landing addendum | Transfer request, within ML-2 bookings only | 1 October 2028 | Open |"
+          },
+          {
+            "file": "hall-04.md",
+            "start": 11,
+            "end": 11,
+            "quote": "For a rehearsal **designated as a visiting ensemble** on the Birch booking, replace the paper witness strip with an **enameled guest pin**. Do not demand both. All other conditions of the confirmed arrangement continue. The date and original booking limits for this change are in the notices ledger. An incoming leader's personal membership in a visiting ensemble does not establish the designation on a different booking."
+          }
+        ]
+      },
+      {
+        "id": "Q18C2",
+        "fact": "Yes. The recorded reed duplicate stands for the outgoing woven token and three open evenings meets the local lead time.",
+        "evidence": [
+          {
+            "file": "hall-04.md",
+            "start": 5,
+            "end": 5,
+            "quote": "At **Birch Room**, a mirror-room rehearsal can change group with **three open evenings** of notice if the outgoing leader deposits a woven token and the incoming leader supplies a matching **paper witness strip**. Attach both pieces to the moved booking. A request that fails the local terms can still use the ordinary D transfer if it independently satisfies those terms."
+          },
+          {
+            "file": "hall-05.md",
+            "start": 5,
+            "end": 5,
+            "quote": "When the original woven transfer token is lost, the box office may issue a **reed duplicate** after recording identification. For purposes of edition D and ML-2, a duly recorded reed duplicate stands in for the outgoing group's woven token. It does not replace an incoming group's paper strip or guest pin. The duty list calls this a token loss, even when the group eventually finds the original."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q19",
+    "question": "Compare two transfer requests for a Birch mirror rehearsal designated visiting ensemble, deposit 15 September 2028, with exactly three open evenings left in each example. The woven token is ready. What does the incoming leader provide on 30 September versus 1 October?",
+    "category": "revision_cutover",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q19C1",
+        "fact": "On September 30 the original ML-2 rule requires a matching original paper witness strip.",
+        "evidence": [
+          {
+            "file": "hall-03.md",
+            "start": 9,
+            "end": 10,
+            "quote": "| ML-2 mirror landing | Deposit logged, D bookings only | 10 September 2028 | 21 October 2028 |\n| ML-3 mirror landing addendum | Transfer request, within ML-2 bookings only | 1 October 2028 | Open |"
+          },
+          {
+            "file": "hall-04.md",
+            "start": 5,
+            "end": 7,
+            "quote": "At **Birch Room**, a mirror-room rehearsal can change group with **three open evenings** of notice if the outgoing leader deposits a woven token and the incoming leader supplies a matching **paper witness strip**. Attach both pieces to the moved booking. A request that fails the local terms can still use the ordinary D transfer if it independently satisfies those terms.\n\nThe witness strip carries the session number in blue pencil. A photocopy may be held in the group folder, but the desk needs the paper original for this arrangement. The guest-artist list for nearby Slate Room does not confer permission at Birch. Keep the outgoing and incoming group names legible on the same envelope."
+          }
+        ]
+      },
+      {
+        "id": "Q19C2",
+        "fact": "On October 1 the ML-3 change takes effect by request date and replaces that strip with an enameled guest pin.",
+        "evidence": [
+          {
+            "file": "hall-03.md",
+            "start": 10,
+            "end": 10,
+            "quote": "| ML-3 mirror landing addendum | Transfer request, within ML-2 bookings only | 1 October 2028 | Open |"
+          },
+          {
+            "file": "hall-04.md",
+            "start": 11,
+            "end": 11,
+            "quote": "For a rehearsal **designated as a visiting ensemble** on the Birch booking, replace the paper witness strip with an **enameled guest pin**. Do not demand both. All other conditions of the confirmed arrangement continue. The date and original booking limits for this change are in the notices ledger. An incoming leader's personal membership in a visiting ensemble does not establish the designation on a different booking."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q20",
+    "question": "A visiting musician offers a spectator gallery pass and a woven token for a Birch mirror rehearsal deposited 12 September 2028. The transfer request arrives on 4 October with three open evenings left. The rehearsal itself is not marked visiting ensemble. Which incoming item is needed and will the offered pass satisfy it?",
+    "category": "scope_exception",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q20C1",
+        "fact": "Without the rehearsal's visiting-ensemble designation, the ordinary ML-2 matching original paper witness strip is required; personal visitor status is insufficient.",
+        "evidence": [
+          {
+            "file": "hall-03.md",
+            "start": 9,
+            "end": 10,
+            "quote": "| ML-2 mirror landing | Deposit logged, D bookings only | 10 September 2028 | 21 October 2028 |\n| ML-3 mirror landing addendum | Transfer request, within ML-2 bookings only | 1 October 2028 | Open |"
+          },
+          {
+            "file": "hall-04.md",
+            "start": 5,
+            "end": 7,
+            "quote": "At **Birch Room**, a mirror-room rehearsal can change group with **three open evenings** of notice if the outgoing leader deposits a woven token and the incoming leader supplies a matching **paper witness strip**. Attach both pieces to the moved booking. A request that fails the local terms can still use the ordinary D transfer if it independently satisfies those terms.\n\nThe witness strip carries the session number in blue pencil. A photocopy may be held in the group folder, but the desk needs the paper original for this arrangement. The guest-artist list for nearby Slate Room does not confer permission at Birch. Keep the outgoing and incoming group names legible on the same envelope."
+          },
+          {
+            "file": "hall-04.md",
+            "start": 11,
+            "end": 11,
+            "quote": "For a rehearsal **designated as a visiting ensemble** on the Birch booking, replace the paper witness strip with an **enameled guest pin**. Do not demand both. All other conditions of the confirmed arrangement continue. The date and original booking limits for this change are in the notices ledger. An incoming leader's personal membership in a visiting ensemble does not establish the designation on a different booking."
+          }
+        ]
+      },
+      {
+        "id": "Q20C2",
+        "fact": "No. A spectator pass admits a spectator, and neither that pass nor its badge supplies the required strip.",
+        "evidence": [
+          {
+            "file": "hall-04.md",
+            "start": 17,
+            "end": 17,
+            "quote": "The programme secretary occasionally authorizes invitations for two visiting groups at the same event. Each group brings its own pin and the pin shows the relevant booking number. One pin on the register cannot cover a second session just because both groups' leaders are in the same lobby. A guest pass used for wardrobe or gallery entry supplies neither a witness strip nor evidence that a rehearsal is marked as a visiting-ensemble booking."
+          },
+          {
+            "file": "hall-04.md",
+            "start": 25,
+            "end": 25,
+            "quote": "A guest pass admits a spectator to the gallery during open rehearsals. Its enamel badge has a circular rim. A visitor wearing such a badge cannot use it as the ensemble's guest pin. Only programme-issued pins carrying the booking number belong with the session-change papers."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q21",
+    "question": "A live-amplified rehearsal had its deposit logged on 30 August 2028. It takes place in Slate Room on a recorded cataloguing evening on 7 October. Does the older booking buy an empty-room sound check, and how many minutes can the group use and when?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q21C1",
+        "fact": "The quiet schedule is selected by actual rehearsal date and includes October 7, even for edition C bookings.",
+        "evidence": [
+          {
+            "file": "hall-03.md",
+            "start": 7,
+            "end": 7,
+            "quote": "| Booking terms C | Deposit logged | Start of records | 2 September 2028 |"
+          },
+          {
+            "file": "hall-03.md",
+            "start": 11,
+            "end": 13,
+            "quote": "| Quiet gallery schedule | Actual rehearsal date | 7 October 2028 | 2 November 2028 |\n\nA pencilled hold that predates its deposit uses the deposit date. ML-3 changes a particular condition in ML-2; it has no free-standing effect. Continue to read the rest of ML-2 as printed. The quiet gallery schedule governs the actual use of the room even if the booking belongs to edition C. This calendar gives inclusive dates."
+          }
+        ]
+      },
+      {
+        "id": "Q21C2",
+        "fact": "Six minutes inside the booked session and no advance empty-room check at Slate during the recorded cataloguing evening.",
+        "evidence": [
+          {
+            "file": "hall-03.md",
+            "start": 17,
+            "end": 17,
+            "quote": "In **Slate Room** during a cataloguing evening, a live-amplified group gets **six minutes inside the booked session** and no empty-room check beforehand. The room needs both the Slate designation and the cataloguing entry. Other Slate evenings use the ordinary booking terms. A simultaneous cataloguing session at Birch Room does not extend this notice there."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q22",
+    "question": "A 10 September 2028 deposit covers a live-amplified rehearsal at Birch Room on 20 October; a cataloguing programme runs in Birch that evening. The previous group has cleared on time. How much of an advance sound check is available, and why doesn't the local schedule shorten it?",
+    "category": "scope_exception",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q22C1",
+        "fact": "The local quiet schedule is confined to Slate on a cataloguing evening and does not extend to Birch.",
+        "evidence": [
+          {
+            "file": "hall-03.md",
+            "start": 17,
+            "end": 17,
+            "quote": "In **Slate Room** during a cataloguing evening, a live-amplified group gets **six minutes inside the booked session** and no empty-room check beforehand. The room needs both the Slate designation and the cataloguing entry. Other Slate evenings use the ordinary booking terms. A simultaneous cataloguing session at Birch Room does not extend this notice there."
+          }
+        ]
+      },
+      {
+        "id": "Q22C2",
+        "fact": "The D booking gets twelve minutes in the empty room ending at the advertised session start.",
+        "evidence": [
+          {
+            "file": "hall-03.md",
+            "start": 8,
+            "end": 8,
+            "quote": "| Booking terms D | Deposit logged | 3 September 2028 | Open |"
+          },
+          {
+            "file": "hall-02.md",
+            "start": 19,
+            "end": 19,
+            "quote": "Allow a booked live-amplified rehearsal **twelve minutes** on the empty-room check, ending at the advertised start of its session. The check is a room booking, not a technical guarantee. A spoken-word rehearsal has no extra check period. If the preceding session has not cleared, do not shorten its booking in order to provide the twelve minutes."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q23",
+    "question": "Which incident slip does the central desk use for a stand key that cannot be returned, and where does a broken but present one go?",
+    "category": "detail_control",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "Q23C1",
+        "fact": "A missing stand key uses the sand-coloured incident slip; a broken but present one goes to the maintenance tin with a written description.",
+        "evidence": [
+          {
+            "file": "hall-05.md",
+            "start": 11,
+            "end": 11,
+            "quote": "If the instrument stand key cannot be returned, use the **sand-coloured incident slip**. A broken but present key goes to the maintenance tin with a written description. The central desk issues a temporary stand key on a separate envelope. These rules do not authorize the movement of a rehearsal booking to a different group."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Q24",
+    "question": "For a live-amplified Slate rehearsal on 18 October 2028, what check allowance will it actually receive? We have the date but no information about a cataloguing entry or earlier room occupancy.",
+    "category": "missing_answer",
+    "unanswerable": true,
+    "claims": [
+      {
+        "id": "Q24C1",
+        "fact": "An exact actual allowance cannot be determined from the date alone: the applicable local limit depends on a cataloguing entry whose date list is absent, and available advance time may also depend on clearance.",
+        "evidence": [
+          {
+            "file": "hall-03.md",
+            "start": 17,
+            "end": 19,
+            "quote": "In **Slate Room** during a cataloguing evening, a live-amplified group gets **six minutes inside the booked session** and no empty-room check beforehand. The room needs both the Slate designation and the cataloguing entry. Other Slate evenings use the ordinary booking terms. A simultaneous cataloguing session at Birch Room does not extend this notice there.\n\nThe cataloguing coordinator supplies the desk with the list of evenings on which fragile record transfers have been booked. Signing in a daytime cataloguing team does not by itself put a rehearsal on the list. The published instruments in this library give the conditions for a cataloguing evening but do not contain the list of dates."
+          },
+          {
+            "file": "hall-02.md",
+            "start": 19,
+            "end": 21,
+            "quote": "Allow a booked live-amplified rehearsal **twelve minutes** on the empty-room check, ending at the advertised start of its session. The check is a room booking, not a technical guarantee. A spoken-word rehearsal has no extra check period. If the preceding session has not cleared, do not shorten its booking in order to provide the twelve minutes.\n\nWhen the desk learns of a late clearance, log the actual time the room became empty. It may offer whatever portion of the check remains before the start. Time left unused does not extend the end of the booked session. A noise-related local instrument can replace the ordinary allowance for a specific room and occasion."
+          }
+        ],
+        "abstention": true
+      }
+    ],
+    "absenceCheck": {
+      "queries": [
+        "cataloguing",
+        "18 October",
+        "clearance"
+      ],
+      "basis": "The operating date window exists, but the schedule of designated cataloguing evenings and actual preceding occupancy are absent. Conditional answers are acceptable."
+    }
+  }
+]

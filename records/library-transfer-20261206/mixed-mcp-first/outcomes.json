@@ -1,0 +1,43 @@
+{
+  "replacedFirstOrdinary": 4,
+  "newCards": 4,
+  "supported": {
+    "luna/compact": 8,
+    "luna/detailed": 9,
+    "luna/nearby": 13,
+    "sol/compact": 12,
+    "sol/detailed": 12,
+    "sol/nearby": 13
+  },
+  "compactVsFirstNearby": {
+    "wins": 3,
+    "losses": 9,
+    "ties": 20,
+    "gainPP": -18.75,
+    "pairedClusterBootstrap95PP": [
+      -40.62,
+      0.0
+    ],
+    "familiesPP": {
+      "contract": -25.0,
+      "va": 0,
+      "privacy": -25.0,
+      "ssa": -25.0
+    },
+    "familyResample95PP": [
+      -25.0,
+      -6.25
+    ],
+    "leaveOneFamilyOutPP": {
+      "contract": -16.67,
+      "va": -25.0,
+      "privacy": -16.67,
+      "ssa": -16.67
+    },
+    "tiersPP": {
+      "luna": -31.25,
+      "sol": -6.25
+    },
+    "clusters": 16
+  }
+}

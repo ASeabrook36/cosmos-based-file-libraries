@@ -1,0 +1,2637 @@
+{
+  "all": {
+    "authoredParent": {
+      "n": 128,
+      "supported": 96,
+      "correct": 120,
+      "meanTokens": 17997.21875,
+      "medianSeconds": 17.461941270500002,
+      "comparisons": {
+        "direct5000": {
+          "n": 128,
+          "groups": 46,
+          "wins": 20,
+          "losses": 12,
+          "deltaPP": 6.25,
+          "interval95PP": [
+            -2.380952380952381,
+            14.84375
+          ]
+        },
+        "fixed500": {
+          "n": 128,
+          "groups": 46,
+          "wins": 9,
+          "losses": 14,
+          "deltaPP": -3.90625,
+          "interval95PP": [
+            -11.029411764705882,
+            3.2800546448087236
+          ]
+        },
+        "near190": {
+          "n": 128,
+          "groups": 46,
+          "wins": 11,
+          "losses": 17,
+          "deltaPP": -4.6875,
+          "interval95PP": [
+            -13.114754098360656,
+            3.8461538461538463
+          ]
+        },
+        "near500": {
+          "n": 128,
+          "groups": 46,
+          "wins": 11,
+          "losses": 16,
+          "deltaPP": -3.90625,
+          "interval95PP": [
+            -12.5,
+            4.285714285714286
+          ]
+        },
+        "neutralParent": {
+          "n": 128,
+          "groups": 46,
+          "wins": 11,
+          "losses": 13,
+          "deltaPP": -1.5625,
+          "interval95PP": [
+            -9.852272727272728,
+            6.252200704225321
+          ]
+        },
+        "wholeSection": {
+          "n": 128,
+          "groups": 46,
+          "wins": 15,
+          "losses": 13,
+          "deltaPP": 1.5625,
+          "interval95PP": [
+            -8.19672131147541,
+            10.714285714285714
+          ]
+        }
+      }
+    },
+    "direct5000": {
+      "n": 128,
+      "supported": 88,
+      "correct": 117,
+      "meanTokens": 18303.2890625,
+      "medianSeconds": 17.3521087505,
+      "comparisons": {
+        "authoredParent": {
+          "n": 128,
+          "groups": 46,
+          "wins": 12,
+          "losses": 20,
+          "deltaPP": -6.25,
+          "interval95PP": [
+            -14.84375,
+            2.380952380952381
+          ]
+        },
+        "fixed500": {
+          "n": 128,
+          "groups": 46,
+          "wins": 8,
+          "losses": 21,
+          "deltaPP": -10.15625,
+          "interval95PP": [
+            -16.93548387096774,
+            -3.1746031746031744
+          ]
+        },
+        "near190": {
+          "n": 128,
+          "groups": 46,
+          "wins": 7,
+          "losses": 21,
+          "deltaPP": -10.9375,
+          "interval95PP": [
+            -18.46232876712329,
+            -3.125
+          ]
+        },
+        "near500": {
+          "n": 128,
+          "groups": 46,
+          "wins": 12,
+          "losses": 25,
+          "deltaPP": -10.15625,
+          "interval95PP": [
+            -19.672131147540984,
+            -0.8061315924219197
+          ]
+        },
+        "neutralParent": {
+          "n": 128,
+          "groups": 46,
+          "wins": 10,
+          "losses": 20,
+          "deltaPP": -7.8125,
+          "interval95PP": [
+            -16.129032258064516,
+            0.7355684811237888
+          ]
+        },
+        "wholeSection": {
+          "n": 128,
+          "groups": 46,
+          "wins": 13,
+          "losses": 19,
+          "deltaPP": -4.6875,
+          "interval95PP": [
+            -13.282552083333336,
+            3.3907011841188632
+          ]
+        }
+      }
+    },
+    "fixed500": {
+      "n": 128,
+      "supported": 101,
+      "correct": 120,
+      "meanTokens": 17983.3046875,
+      "medianSeconds": 17.9756365625,
+      "comparisons": {
+        "authoredParent": {
+          "n": 128,
+          "groups": 46,
+          "wins": 14,
+          "losses": 9,
+          "deltaPP": 3.90625,
+          "interval95PP": [
+            -3.2800546448087435,
+            11.029411764705882
+          ]
+        },
+        "direct5000": {
+          "n": 128,
+          "groups": 46,
+          "wins": 21,
+          "losses": 8,
+          "deltaPP": 10.15625,
+          "interval95PP": [
+            3.1746031746031744,
+            16.93548387096774
+          ]
+        },
+        "near190": {
+          "n": 128,
+          "groups": 46,
+          "wins": 8,
+          "losses": 9,
+          "deltaPP": -0.78125,
+          "interval95PP": [
+            -7.6923076923076925,
+            5.647474881015302
+          ]
+        },
+        "near500": {
+          "n": 128,
+          "groups": 46,
+          "wins": 9,
+          "losses": 9,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -6.7164179104477615,
+            6.451612903225806
+          ]
+        },
+        "neutralParent": {
+          "n": 128,
+          "groups": 46,
+          "wins": 13,
+          "losses": 10,
+          "deltaPP": 2.34375,
+          "interval95PP": [
+            -5.0,
+            9.420289855072465
+          ]
+        },
+        "wholeSection": {
+          "n": 128,
+          "groups": 46,
+          "wins": 22,
+          "losses": 15,
+          "deltaPP": 5.46875,
+          "interval95PP": [
+            -4.617187500000001,
+            15.068493150684931
+          ]
+        }
+      }
+    },
+    "near190": {
+      "n": 128,
+      "supported": 102,
+      "correct": 110,
+      "meanTokens": 17986.859375,
+      "medianSeconds": 17.6409902085,
+      "comparisons": {
+        "authoredParent": {
+          "n": 128,
+          "groups": 46,
+          "wins": 17,
+          "losses": 11,
+          "deltaPP": 4.6875,
+          "interval95PP": [
+            -3.8461538461538463,
+            13.114754098360656
+          ]
+        },
+        "direct5000": {
+          "n": 128,
+          "groups": 46,
+          "wins": 21,
+          "losses": 7,
+          "deltaPP": 10.9375,
+          "interval95PP": [
+            3.125,
+            18.462328767123275
+          ]
+        },
+        "fixed500": {
+          "n": 128,
+          "groups": 46,
+          "wins": 9,
+          "losses": 8,
+          "deltaPP": 0.78125,
+          "interval95PP": [
+            -5.647474881015336,
+            7.6923076923076925
+          ]
+        },
+        "near500": {
+          "n": 128,
+          "groups": 46,
+          "wins": 11,
+          "losses": 10,
+          "deltaPP": 0.78125,
+          "interval95PP": [
+            -7.258064516129033,
+            8.620689655172415
+          ]
+        },
+        "neutralParent": {
+          "n": 128,
+          "groups": 46,
+          "wins": 14,
+          "losses": 10,
+          "deltaPP": 3.125,
+          "interval95PP": [
+            -4.918032786885246,
+            11.71875
+          ]
+        },
+        "wholeSection": {
+          "n": 128,
+          "groups": 46,
+          "wins": 20,
+          "losses": 12,
+          "deltaPP": 6.25,
+          "interval95PP": [
+            -3.0303030303030303,
+            15.079365079365079
+          ]
+        }
+      }
+    },
+    "near500": {
+      "n": 128,
+      "supported": 101,
+      "correct": 117,
+      "meanTokens": 17983.4609375,
+      "medianSeconds": 18.3286018535,
+      "comparisons": {
+        "authoredParent": {
+          "n": 128,
+          "groups": 46,
+          "wins": 16,
+          "losses": 11,
+          "deltaPP": 3.90625,
+          "interval95PP": [
+            -4.285714285714286,
+            12.5
+          ]
+        },
+        "direct5000": {
+          "n": 128,
+          "groups": 46,
+          "wins": 25,
+          "losses": 12,
+          "deltaPP": 10.15625,
+          "interval95PP": [
+            0.8061315924219149,
+            19.672131147540984
+          ]
+        },
+        "fixed500": {
+          "n": 128,
+          "groups": 46,
+          "wins": 9,
+          "losses": 9,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -6.451612903225806,
+            6.7164179104477615
+          ]
+        },
+        "near190": {
+          "n": 128,
+          "groups": 46,
+          "wins": 10,
+          "losses": 11,
+          "deltaPP": -0.78125,
+          "interval95PP": [
+            -8.620689655172415,
+            7.258064516129033
+          ]
+        },
+        "neutralParent": {
+          "n": 128,
+          "groups": 46,
+          "wins": 14,
+          "losses": 11,
+          "deltaPP": 2.34375,
+          "interval95PP": [
+            -5.932203389830509,
+            10.76923076923077
+          ]
+        },
+        "wholeSection": {
+          "n": 128,
+          "groups": 46,
+          "wins": 19,
+          "losses": 12,
+          "deltaPP": 5.46875,
+          "interval95PP": [
+            -3.968253968253968,
+            14.615384615384617
+          ]
+        }
+      }
+    },
+    "neutralParent": {
+      "n": 128,
+      "supported": 98,
+      "correct": 113,
+      "meanTokens": 17999.6953125,
+      "medianSeconds": 18.073529146,
+      "comparisons": {
+        "authoredParent": {
+          "n": 128,
+          "groups": 46,
+          "wins": 13,
+          "losses": 11,
+          "deltaPP": 1.5625,
+          "interval95PP": [
+            -6.252200704225352,
+            9.852272727272672
+          ]
+        },
+        "direct5000": {
+          "n": 128,
+          "groups": 46,
+          "wins": 20,
+          "losses": 10,
+          "deltaPP": 7.8125,
+          "interval95PP": [
+            -0.7355684811237929,
+            16.129032258064516
+          ]
+        },
+        "fixed500": {
+          "n": 128,
+          "groups": 46,
+          "wins": 10,
+          "losses": 13,
+          "deltaPP": -2.34375,
+          "interval95PP": [
+            -9.420289855072465,
+            5.0
+          ]
+        },
+        "near190": {
+          "n": 128,
+          "groups": 46,
+          "wins": 10,
+          "losses": 14,
+          "deltaPP": -3.125,
+          "interval95PP": [
+            -11.71875,
+            4.918032786885246
+          ]
+        },
+        "near500": {
+          "n": 128,
+          "groups": 46,
+          "wins": 11,
+          "losses": 14,
+          "deltaPP": -2.34375,
+          "interval95PP": [
+            -10.76923076923077,
+            5.932203389830509
+          ]
+        },
+        "wholeSection": {
+          "n": 128,
+          "groups": 46,
+          "wins": 18,
+          "losses": 14,
+          "deltaPP": 3.125,
+          "interval95PP": [
+            -7.142857142857142,
+            12.711864406779661
+          ]
+        }
+      }
+    },
+    "wholeSection": {
+      "n": 128,
+      "supported": 94,
+      "correct": 110,
+      "meanTokens": 18019,
+      "medianSeconds": 19.246910749500003,
+      "comparisons": {
+        "authoredParent": {
+          "n": 128,
+          "groups": 46,
+          "wins": 13,
+          "losses": 15,
+          "deltaPP": -1.5625,
+          "interval95PP": [
+            -10.714285714285714,
+            8.19672131147541
+          ]
+        },
+        "direct5000": {
+          "n": 128,
+          "groups": 46,
+          "wins": 19,
+          "losses": 13,
+          "deltaPP": 4.6875,
+          "interval95PP": [
+            -3.3907011841188766,
+            13.282552083333316
+          ]
+        },
+        "fixed500": {
+          "n": 128,
+          "groups": 46,
+          "wins": 15,
+          "losses": 22,
+          "deltaPP": -5.46875,
+          "interval95PP": [
+            -15.068493150684931,
+            4.617187499999973
+          ]
+        },
+        "near190": {
+          "n": 128,
+          "groups": 46,
+          "wins": 12,
+          "losses": 20,
+          "deltaPP": -6.25,
+          "interval95PP": [
+            -15.079365079365079,
+            3.0303030303030303
+          ]
+        },
+        "near500": {
+          "n": 128,
+          "groups": 46,
+          "wins": 12,
+          "losses": 19,
+          "deltaPP": -5.46875,
+          "interval95PP": [
+            -14.615384615384617,
+            3.968253968253968
+          ]
+        },
+        "neutralParent": {
+          "n": 128,
+          "groups": 46,
+          "wins": 14,
+          "losses": 18,
+          "deltaPP": -3.125,
+          "interval95PP": [
+            -12.711864406779661,
+            7.142857142857142
+          ]
+        }
+      }
+    }
+  },
+  "luna": {
+    "authoredParent": {
+      "n": 64,
+      "supported": 36,
+      "correct": 58,
+      "meanTokens": 16935.890625,
+      "medianSeconds": 17.038844292,
+      "comparisons": {
+        "direct5000": {
+          "n": 64,
+          "groups": 46,
+          "wins": 16,
+          "losses": 9,
+          "deltaPP": 10.9375,
+          "interval95PP": [
+            -4.918032786885246,
+            26.666666666666668
+          ]
+        },
+        "fixed500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 8,
+          "losses": 11,
+          "deltaPP": -4.6875,
+          "interval95PP": [
+            -18.0327868852459,
+            9.375
+          ]
+        },
+        "near190": {
+          "n": 64,
+          "groups": 46,
+          "wins": 9,
+          "losses": 13,
+          "deltaPP": -6.25,
+          "interval95PP": [
+            -20.3125,
+            8.823529411764707
+          ]
+        },
+        "near500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 10,
+          "losses": 13,
+          "deltaPP": -4.6875,
+          "interval95PP": [
+            -20.33898305084746,
+            10.606060606060606
+          ]
+        },
+        "neutralParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 8,
+          "losses": 11,
+          "deltaPP": -4.6875,
+          "interval95PP": [
+            -19.298245614035086,
+            9.230769230769232
+          ]
+        },
+        "wholeSection": {
+          "n": 64,
+          "groups": 46,
+          "wins": 13,
+          "losses": 9,
+          "deltaPP": 6.25,
+          "interval95PP": [
+            -10.0,
+            21.53846153846154
+          ]
+        }
+      }
+    },
+    "direct5000": {
+      "n": 64,
+      "supported": 29,
+      "correct": 54,
+      "meanTokens": 17491.09375,
+      "medianSeconds": 16.650032437500002,
+      "comparisons": {
+        "authoredParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 9,
+          "losses": 16,
+          "deltaPP": -10.9375,
+          "interval95PP": [
+            -26.666666666666668,
+            4.918032786885246
+          ]
+        },
+        "fixed500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 6,
+          "losses": 16,
+          "deltaPP": -15.625,
+          "interval95PP": [
+            -28.35820895522388,
+            -3.076923076923077
+          ]
+        },
+        "near190": {
+          "n": 64,
+          "groups": 46,
+          "wins": 5,
+          "losses": 16,
+          "deltaPP": -17.1875,
+          "interval95PP": [
+            -29.6875,
+            -4.6875
+          ]
+        },
+        "near500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 10,
+          "losses": 20,
+          "deltaPP": -15.625,
+          "interval95PP": [
+            -31.818181818181817,
+            0.0
+          ]
+        },
+        "neutralParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 5,
+          "losses": 15,
+          "deltaPP": -15.625,
+          "interval95PP": [
+            -29.03225806451613,
+            -2.9850746268656714
+          ]
+        },
+        "wholeSection": {
+          "n": 64,
+          "groups": 46,
+          "wins": 11,
+          "losses": 14,
+          "deltaPP": -4.6875,
+          "interval95PP": [
+            -19.047619047619047,
+            9.230769230769232
+          ]
+        }
+      }
+    },
+    "fixed500": {
+      "n": 64,
+      "supported": 39,
+      "correct": 57,
+      "meanTokens": 16937.421875,
+      "medianSeconds": 18.1552530415,
+      "comparisons": {
+        "authoredParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 11,
+          "losses": 8,
+          "deltaPP": 4.6875,
+          "interval95PP": [
+            -9.375,
+            18.0327868852459
+          ]
+        },
+        "direct5000": {
+          "n": 64,
+          "groups": 46,
+          "wins": 16,
+          "losses": 6,
+          "deltaPP": 15.625,
+          "interval95PP": [
+            3.076923076923077,
+            28.35820895522388
+          ]
+        },
+        "near190": {
+          "n": 64,
+          "groups": 46,
+          "wins": 7,
+          "losses": 8,
+          "deltaPP": -1.5625,
+          "interval95PP": [
+            -13.636363636363635,
+            10.172607178464562
+          ]
+        },
+        "near500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 8,
+          "losses": 8,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -12.698412698412698,
+            11.940298507462686
+          ]
+        },
+        "neutralParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 9,
+          "losses": 9,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -13.559322033898304,
+            12.5
+          ]
+        },
+        "wholeSection": {
+          "n": 64,
+          "groups": 46,
+          "wins": 20,
+          "losses": 13,
+          "deltaPP": 10.9375,
+          "interval95PP": [
+            -7.017543859649122,
+            27.86885245901639
+          ]
+        }
+      }
+    },
+    "near190": {
+      "n": 64,
+      "supported": 40,
+      "correct": 48,
+      "meanTokens": 16946.546875,
+      "medianSeconds": 16.564918290999998,
+      "comparisons": {
+        "authoredParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 13,
+          "losses": 9,
+          "deltaPP": 6.25,
+          "interval95PP": [
+            -8.823529411764707,
+            20.3125
+          ]
+        },
+        "direct5000": {
+          "n": 64,
+          "groups": 46,
+          "wins": 16,
+          "losses": 5,
+          "deltaPP": 17.1875,
+          "interval95PP": [
+            4.6875,
+            29.6875
+          ]
+        },
+        "fixed500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 8,
+          "losses": 7,
+          "deltaPP": 1.5625,
+          "interval95PP": [
+            -10.172607178464608,
+            13.636363636363635
+          ]
+        },
+        "near500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 9,
+          "losses": 8,
+          "deltaPP": 1.5625,
+          "interval95PP": [
+            -11.864406779661017,
+            15.0
+          ]
+        },
+        "neutralParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 10,
+          "losses": 9,
+          "deltaPP": 1.5625,
+          "interval95PP": [
+            -11.86630407285606,
+            14.705882352941178
+          ]
+        },
+        "wholeSection": {
+          "n": 64,
+          "groups": 46,
+          "wins": 18,
+          "losses": 10,
+          "deltaPP": 12.5,
+          "interval95PP": [
+            -3.225806451612903,
+            27.86885245901639
+          ]
+        }
+      }
+    },
+    "near500": {
+      "n": 64,
+      "supported": 39,
+      "correct": 54,
+      "meanTokens": 16938.671875,
+      "medianSeconds": 17.340858375,
+      "comparisons": {
+        "authoredParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 13,
+          "losses": 10,
+          "deltaPP": 4.6875,
+          "interval95PP": [
+            -10.606060606060606,
+            20.33898305084746
+          ]
+        },
+        "direct5000": {
+          "n": 64,
+          "groups": 46,
+          "wins": 20,
+          "losses": 10,
+          "deltaPP": 15.625,
+          "interval95PP": [
+            0.0,
+            31.818181818181817
+          ]
+        },
+        "fixed500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 8,
+          "losses": 8,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -11.940298507462686,
+            12.698412698412698
+          ]
+        },
+        "near190": {
+          "n": 64,
+          "groups": 46,
+          "wins": 8,
+          "losses": 9,
+          "deltaPP": -1.5625,
+          "interval95PP": [
+            -15.0,
+            11.864406779661017
+          ]
+        },
+        "neutralParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 10,
+          "losses": 10,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -14.705882352941178,
+            14.705882352941178
+          ]
+        },
+        "wholeSection": {
+          "n": 64,
+          "groups": 46,
+          "wins": 17,
+          "losses": 10,
+          "deltaPP": 10.9375,
+          "interval95PP": [
+            -5.002118644067798,
+            26.666666666666668
+          ]
+        }
+      }
+    },
+    "neutralParent": {
+      "n": 64,
+      "supported": 39,
+      "correct": 53,
+      "meanTokens": 16936.15625,
+      "medianSeconds": 16.3597979585,
+      "comparisons": {
+        "authoredParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 11,
+          "losses": 8,
+          "deltaPP": 4.6875,
+          "interval95PP": [
+            -9.230769230769232,
+            19.298245614035086
+          ]
+        },
+        "direct5000": {
+          "n": 64,
+          "groups": 46,
+          "wins": 15,
+          "losses": 5,
+          "deltaPP": 15.625,
+          "interval95PP": [
+            2.9850746268656714,
+            29.03225806451613
+          ]
+        },
+        "fixed500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 9,
+          "losses": 9,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -12.5,
+            13.559322033898304
+          ]
+        },
+        "near190": {
+          "n": 64,
+          "groups": 46,
+          "wins": 9,
+          "losses": 10,
+          "deltaPP": -1.5625,
+          "interval95PP": [
+            -14.705882352941178,
+            11.866304072856032
+          ]
+        },
+        "near500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 10,
+          "losses": 10,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -14.705882352941178,
+            14.705882352941178
+          ]
+        },
+        "wholeSection": {
+          "n": 64,
+          "groups": 46,
+          "wins": 16,
+          "losses": 9,
+          "deltaPP": 10.9375,
+          "interval95PP": [
+            -4.6875,
+            25.806451612903224
+          ]
+        }
+      }
+    },
+    "wholeSection": {
+      "n": 64,
+      "supported": 32,
+      "correct": 48,
+      "meanTokens": 16927.125,
+      "medianSeconds": 19.1949436035,
+      "comparisons": {
+        "authoredParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 9,
+          "losses": 13,
+          "deltaPP": -6.25,
+          "interval95PP": [
+            -21.53846153846154,
+            10.0
+          ]
+        },
+        "direct5000": {
+          "n": 64,
+          "groups": 46,
+          "wins": 14,
+          "losses": 11,
+          "deltaPP": 4.6875,
+          "interval95PP": [
+            -9.230769230769232,
+            19.047619047619047
+          ]
+        },
+        "fixed500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 13,
+          "losses": 20,
+          "deltaPP": -10.9375,
+          "interval95PP": [
+            -27.86885245901639,
+            7.017543859649122
+          ]
+        },
+        "near190": {
+          "n": 64,
+          "groups": 46,
+          "wins": 10,
+          "losses": 18,
+          "deltaPP": -12.5,
+          "interval95PP": [
+            -27.86885245901639,
+            3.225806451612903
+          ]
+        },
+        "near500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 10,
+          "losses": 17,
+          "deltaPP": -10.9375,
+          "interval95PP": [
+            -26.666666666666668,
+            5.0021186440677665
+          ]
+        },
+        "neutralParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 9,
+          "losses": 16,
+          "deltaPP": -10.9375,
+          "interval95PP": [
+            -25.806451612903224,
+            4.6875
+          ]
+        }
+      }
+    }
+  },
+  "sol": {
+    "authoredParent": {
+      "n": 64,
+      "supported": 60,
+      "correct": 62,
+      "meanTokens": 19058.546875,
+      "medianSeconds": 18.5032003125,
+      "comparisons": {
+        "direct5000": {
+          "n": 64,
+          "groups": 46,
+          "wins": 4,
+          "losses": 3,
+          "deltaPP": 1.5625,
+          "interval95PP": [
+            -5.084745762711865,
+            8.620689655172415
+          ]
+        },
+        "fixed500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 1,
+          "losses": 3,
+          "deltaPP": -3.125,
+          "interval95PP": [
+            -9.67741935483871,
+            2.9850746268656714
+          ]
+        },
+        "near190": {
+          "n": 64,
+          "groups": 46,
+          "wins": 2,
+          "losses": 4,
+          "deltaPP": -3.125,
+          "interval95PP": [
+            -10.9375,
+            4.477611940298507
+          ]
+        },
+        "near500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 1,
+          "losses": 3,
+          "deltaPP": -3.125,
+          "interval95PP": [
+            -9.523809523809524,
+            3.0303030303030303
+          ]
+        },
+        "neutralParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 3,
+          "losses": 2,
+          "deltaPP": 1.5625,
+          "interval95PP": [
+            -5.0,
+            8.450704225352112
+          ]
+        },
+        "wholeSection": {
+          "n": 64,
+          "groups": 46,
+          "wins": 2,
+          "losses": 4,
+          "deltaPP": -3.125,
+          "interval95PP": [
+            -10.9375,
+            4.545454545454546
+          ]
+        }
+      }
+    },
+    "direct5000": {
+      "n": 64,
+      "supported": 59,
+      "correct": 63,
+      "meanTokens": 19115.484375,
+      "medianSeconds": 18.809993542,
+      "comparisons": {
+        "authoredParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 3,
+          "losses": 4,
+          "deltaPP": -1.5625,
+          "interval95PP": [
+            -8.620689655172415,
+            5.084745762711865
+          ]
+        },
+        "fixed500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 2,
+          "losses": 5,
+          "deltaPP": -4.6875,
+          "interval95PP": [
+            -13.114754098360656,
+            3.125
+          ]
+        },
+        "near190": {
+          "n": 64,
+          "groups": 46,
+          "wins": 2,
+          "losses": 5,
+          "deltaPP": -4.6875,
+          "interval95PP": [
+            -12.903225806451612,
+            3.1746031746031744
+          ]
+        },
+        "near500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 2,
+          "losses": 5,
+          "deltaPP": -4.6875,
+          "interval95PP": [
+            -13.114754098360656,
+            3.1746031746031744
+          ]
+        },
+        "neutralParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 5,
+          "losses": 5,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -9.375,
+            10.0
+          ]
+        },
+        "wholeSection": {
+          "n": 64,
+          "groups": 46,
+          "wins": 2,
+          "losses": 5,
+          "deltaPP": -4.6875,
+          "interval95PP": [
+            -13.114754098360656,
+            3.1746031746031744
+          ]
+        }
+      }
+    },
+    "fixed500": {
+      "n": 64,
+      "supported": 62,
+      "correct": 63,
+      "meanTokens": 19029.1875,
+      "medianSeconds": 17.9264053335,
+      "comparisons": {
+        "authoredParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 3,
+          "losses": 1,
+          "deltaPP": 3.125,
+          "interval95PP": [
+            -2.9850746268656714,
+            9.67741935483871
+          ]
+        },
+        "direct5000": {
+          "n": 64,
+          "groups": 46,
+          "wins": 5,
+          "losses": 2,
+          "deltaPP": 4.6875,
+          "interval95PP": [
+            -3.125,
+            13.114754098360656
+          ]
+        },
+        "near190": {
+          "n": 64,
+          "groups": 46,
+          "wins": 1,
+          "losses": 1,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -4.615384615384616,
+            4.615384615384616
+          ]
+        },
+        "near500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 1,
+          "losses": 1,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -4.5472027972027975,
+            4.761904761904762
+          ]
+        },
+        "neutralParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 4,
+          "losses": 1,
+          "deltaPP": 4.6875,
+          "interval95PP": [
+            -1.639344262295082,
+            11.594202898550725
+          ]
+        },
+        "wholeSection": {
+          "n": 64,
+          "groups": 46,
+          "wins": 2,
+          "losses": 2,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -6.0606060606060606,
+            6.153846153846154
+          ]
+        }
+      }
+    },
+    "near190": {
+      "n": 64,
+      "supported": 62,
+      "correct": 62,
+      "meanTokens": 19027.171875,
+      "medianSeconds": 18.425499979,
+      "comparisons": {
+        "authoredParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 4,
+          "losses": 2,
+          "deltaPP": 3.125,
+          "interval95PP": [
+            -4.477611940298507,
+            10.9375
+          ]
+        },
+        "direct5000": {
+          "n": 64,
+          "groups": 46,
+          "wins": 5,
+          "losses": 2,
+          "deltaPP": 4.6875,
+          "interval95PP": [
+            -3.1746031746031744,
+            12.903225806451612
+          ]
+        },
+        "fixed500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 1,
+          "losses": 1,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -4.615384615384616,
+            4.615384615384616
+          ]
+        },
+        "near500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 2,
+          "losses": 2,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -6.0606060606060606,
+            6.349206349206349
+          ]
+        },
+        "neutralParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 4,
+          "losses": 1,
+          "deltaPP": 4.6875,
+          "interval95PP": [
+            -2.941176470588235,
+            13.559322033898304
+          ]
+        },
+        "wholeSection": {
+          "n": 64,
+          "groups": 46,
+          "wins": 2,
+          "losses": 2,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -6.153846153846154,
+            6.25
+          ]
+        }
+      }
+    },
+    "near500": {
+      "n": 64,
+      "supported": 62,
+      "correct": 63,
+      "meanTokens": 19028.25,
+      "medianSeconds": 18.758475687999997,
+      "comparisons": {
+        "authoredParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 3,
+          "losses": 1,
+          "deltaPP": 3.125,
+          "interval95PP": [
+            -3.0303030303030303,
+            9.523809523809524
+          ]
+        },
+        "direct5000": {
+          "n": 64,
+          "groups": 46,
+          "wins": 5,
+          "losses": 2,
+          "deltaPP": 4.6875,
+          "interval95PP": [
+            -3.1746031746031744,
+            13.114754098360656
+          ]
+        },
+        "fixed500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 1,
+          "losses": 1,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -4.761904761904762,
+            4.547202797202772
+          ]
+        },
+        "near190": {
+          "n": 64,
+          "groups": 46,
+          "wins": 2,
+          "losses": 2,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -6.349206349206349,
+            6.0606060606060606
+          ]
+        },
+        "neutralParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 4,
+          "losses": 1,
+          "deltaPP": 4.6875,
+          "interval95PP": [
+            -1.6129032258064515,
+            11.428571428571429
+          ]
+        },
+        "wholeSection": {
+          "n": 64,
+          "groups": 46,
+          "wins": 2,
+          "losses": 2,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -6.349206349206349,
+            6.25
+          ]
+        }
+      }
+    },
+    "neutralParent": {
+      "n": 64,
+      "supported": 59,
+      "correct": 60,
+      "meanTokens": 19063.234375,
+      "medianSeconds": 19.564658270499997,
+      "comparisons": {
+        "authoredParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 2,
+          "losses": 3,
+          "deltaPP": -1.5625,
+          "interval95PP": [
+            -8.450704225352112,
+            5.0
+          ]
+        },
+        "direct5000": {
+          "n": 64,
+          "groups": 46,
+          "wins": 5,
+          "losses": 5,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -10.0,
+            9.375
+          ]
+        },
+        "fixed500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 1,
+          "losses": 4,
+          "deltaPP": -4.6875,
+          "interval95PP": [
+            -11.594202898550725,
+            1.639344262295082
+          ]
+        },
+        "near190": {
+          "n": 64,
+          "groups": 46,
+          "wins": 1,
+          "losses": 4,
+          "deltaPP": -4.6875,
+          "interval95PP": [
+            -13.559322033898304,
+            2.941176470588235
+          ]
+        },
+        "near500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 1,
+          "losses": 4,
+          "deltaPP": -4.6875,
+          "interval95PP": [
+            -11.428571428571429,
+            1.6129032258064515
+          ]
+        },
+        "wholeSection": {
+          "n": 64,
+          "groups": 46,
+          "wins": 2,
+          "losses": 5,
+          "deltaPP": -4.6875,
+          "interval95PP": [
+            -14.285714285714285,
+            3.3333333333333335
+          ]
+        }
+      }
+    },
+    "wholeSection": {
+      "n": 64,
+      "supported": 62,
+      "correct": 62,
+      "meanTokens": 19110.875,
+      "medianSeconds": 19.317718145500002,
+      "comparisons": {
+        "authoredParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 4,
+          "losses": 2,
+          "deltaPP": 3.125,
+          "interval95PP": [
+            -4.545454545454546,
+            10.9375
+          ]
+        },
+        "direct5000": {
+          "n": 64,
+          "groups": 46,
+          "wins": 5,
+          "losses": 2,
+          "deltaPP": 4.6875,
+          "interval95PP": [
+            -3.1746031746031744,
+            13.114754098360656
+          ]
+        },
+        "fixed500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 2,
+          "losses": 2,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -6.153846153846154,
+            6.0606060606060606
+          ]
+        },
+        "near190": {
+          "n": 64,
+          "groups": 46,
+          "wins": 2,
+          "losses": 2,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -6.25,
+            6.153846153846154
+          ]
+        },
+        "near500": {
+          "n": 64,
+          "groups": 46,
+          "wins": 2,
+          "losses": 2,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -6.25,
+            6.349206349206349
+          ]
+        },
+        "neutralParent": {
+          "n": 64,
+          "groups": 46,
+          "wins": 5,
+          "losses": 2,
+          "deltaPP": 4.6875,
+          "interval95PP": [
+            -3.3333333333333335,
+            14.285714285714285
+          ]
+        }
+      }
+    }
+  },
+  "U1": {
+    "authoredParent": {
+      "n": 58,
+      "supported": 44,
+      "correct": 54,
+      "meanTokens": 18001.120689655174,
+      "medianSeconds": 16.594817104,
+      "comparisons": {
+        "direct5000": {
+          "n": 58,
+          "groups": 21,
+          "wins": 11,
+          "losses": 6,
+          "deltaPP": 8.620689655172415,
+          "interval95PP": [
+            -3.8461538461538463,
+            20.3125
+          ]
+        },
+        "fixed500": {
+          "n": 58,
+          "groups": 21,
+          "wins": 3,
+          "losses": 7,
+          "deltaPP": -6.896551724137931,
+          "interval95PP": [
+            -17.24137931034483,
+            3.7037037037037033
+          ]
+        },
+        "near190": {
+          "n": 58,
+          "groups": 21,
+          "wins": 7,
+          "losses": 9,
+          "deltaPP": -3.4482758620689653,
+          "interval95PP": [
+            -18.333333333333332,
+            10.0
+          ]
+        },
+        "near500": {
+          "n": 58,
+          "groups": 21,
+          "wins": 4,
+          "losses": 11,
+          "deltaPP": -12.068965517241379,
+          "interval95PP": [
+            -25.925925925925924,
+            1.7241379310344827
+          ]
+        },
+        "neutralParent": {
+          "n": 58,
+          "groups": 21,
+          "wins": 4,
+          "losses": 8,
+          "deltaPP": -6.896551724137931,
+          "interval95PP": [
+            -20.833333333333336,
+            4.838709677419355
+          ]
+        },
+        "wholeSection": {
+          "n": 58,
+          "groups": 21,
+          "wins": 8,
+          "losses": 7,
+          "deltaPP": 1.7241379310344827,
+          "interval95PP": [
+            -13.793103448275861,
+            17.741935483870968
+          ]
+        }
+      }
+    },
+    "direct5000": {
+      "n": 58,
+      "supported": 39,
+      "correct": 52,
+      "meanTokens": 18350.01724137931,
+      "medianSeconds": 16.930300583,
+      "comparisons": {
+        "authoredParent": {
+          "n": 58,
+          "groups": 21,
+          "wins": 6,
+          "losses": 11,
+          "deltaPP": -8.620689655172415,
+          "interval95PP": [
+            -20.3125,
+            3.8461538461538463
+          ]
+        },
+        "fixed500": {
+          "n": 58,
+          "groups": 21,
+          "wins": 4,
+          "losses": 13,
+          "deltaPP": -15.517241379310345,
+          "interval95PP": [
+            -26.5625,
+            -3.4482758620689653
+          ]
+        },
+        "near190": {
+          "n": 58,
+          "groups": 21,
+          "wins": 3,
+          "losses": 10,
+          "deltaPP": -12.068965517241379,
+          "interval95PP": [
+            -23.214285714285715,
+            1.5625
+          ]
+        },
+        "near500": {
+          "n": 58,
+          "groups": 21,
+          "wins": 3,
+          "losses": 15,
+          "deltaPP": -20.689655172413794,
+          "interval95PP": [
+            -34.37769396551724,
+            -6.896551724137931
+          ]
+        },
+        "neutralParent": {
+          "n": 58,
+          "groups": 21,
+          "wins": 3,
+          "losses": 12,
+          "deltaPP": -15.517241379310345,
+          "interval95PP": [
+            -28.00652173913044,
+            -3.0303030303030303
+          ]
+        },
+        "wholeSection": {
+          "n": 58,
+          "groups": 21,
+          "wins": 5,
+          "losses": 9,
+          "deltaPP": -6.896551724137931,
+          "interval95PP": [
+            -17.24137931034483,
+            3.571428571428571
+          ]
+        }
+      }
+    },
+    "fixed500": {
+      "n": 58,
+      "supported": 48,
+      "correct": 55,
+      "meanTokens": 17995.637931034482,
+      "medianSeconds": 18.2358033545,
+      "comparisons": {
+        "authoredParent": {
+          "n": 58,
+          "groups": 21,
+          "wins": 7,
+          "losses": 3,
+          "deltaPP": 6.896551724137931,
+          "interval95PP": [
+            -3.7037037037037033,
+            17.24137931034483
+          ]
+        },
+        "direct5000": {
+          "n": 58,
+          "groups": 21,
+          "wins": 13,
+          "losses": 4,
+          "deltaPP": 15.517241379310345,
+          "interval95PP": [
+            3.4482758620689653,
+            26.5625
+          ]
+        },
+        "near190": {
+          "n": 58,
+          "groups": 21,
+          "wins": 5,
+          "losses": 3,
+          "deltaPP": 3.4482758620689653,
+          "interval95PP": [
+            -6.0,
+            12.068965517241379
+          ]
+        },
+        "near500": {
+          "n": 58,
+          "groups": 21,
+          "wins": 2,
+          "losses": 5,
+          "deltaPP": -5.172413793103448,
+          "interval95PP": [
+            -14.583333333333334,
+            3.336206896551682
+          ]
+        },
+        "neutralParent": {
+          "n": 58,
+          "groups": 21,
+          "wins": 5,
+          "losses": 5,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -12.5,
+            11.11111111111111
+          ]
+        },
+        "wholeSection": {
+          "n": 58,
+          "groups": 21,
+          "wins": 10,
+          "losses": 5,
+          "deltaPP": 8.620689655172415,
+          "interval95PP": [
+            -5.769230769230769,
+            22.732007575757507
+          ]
+        }
+      }
+    },
+    "near190": {
+      "n": 58,
+      "supported": 46,
+      "correct": 49,
+      "meanTokens": 17998.41379310345,
+      "medianSeconds": 16.847242896,
+      "comparisons": {
+        "authoredParent": {
+          "n": 58,
+          "groups": 21,
+          "wins": 9,
+          "losses": 7,
+          "deltaPP": 3.4482758620689653,
+          "interval95PP": [
+            -10.0,
+            18.333333333333332
+          ]
+        },
+        "direct5000": {
+          "n": 58,
+          "groups": 21,
+          "wins": 10,
+          "losses": 3,
+          "deltaPP": 12.068965517241379,
+          "interval95PP": [
+            -1.5625,
+            23.214285714285715
+          ]
+        },
+        "fixed500": {
+          "n": 58,
+          "groups": 21,
+          "wins": 3,
+          "losses": 5,
+          "deltaPP": -3.4482758620689653,
+          "interval95PP": [
+            -12.068965517241379,
+            6.0
+          ]
+        },
+        "near500": {
+          "n": 58,
+          "groups": 21,
+          "wins": 1,
+          "losses": 6,
+          "deltaPP": -8.620689655172415,
+          "interval95PP": [
+            -17.857142857142858,
+            0.0
+          ]
+        },
+        "neutralParent": {
+          "n": 58,
+          "groups": 21,
+          "wins": 3,
+          "losses": 5,
+          "deltaPP": -3.4482758620689653,
+          "interval95PP": [
+            -13.461538461538462,
+            6.0606060606060606
+          ]
+        },
+        "wholeSection": {
+          "n": 58,
+          "groups": 21,
+          "wins": 9,
+          "losses": 6,
+          "deltaPP": 5.172413793103448,
+          "interval95PP": [
+            -9.095117845117846,
+            20.689655172413794
+          ]
+        }
+      }
+    },
+    "near500": {
+      "n": 58,
+      "supported": 51,
+      "correct": 54,
+      "meanTokens": 17985.706896551725,
+      "medianSeconds": 17.6978267705,
+      "comparisons": {
+        "authoredParent": {
+          "n": 58,
+          "groups": 21,
+          "wins": 11,
+          "losses": 4,
+          "deltaPP": 12.068965517241379,
+          "interval95PP": [
+            -1.7241379310344827,
+            25.925925925925924
+          ]
+        },
+        "direct5000": {
+          "n": 58,
+          "groups": 21,
+          "wins": 15,
+          "losses": 3,
+          "deltaPP": 20.689655172413794,
+          "interval95PP": [
+            6.896551724137931,
+            34.3776939655172
+          ]
+        },
+        "fixed500": {
+          "n": 58,
+          "groups": 21,
+          "wins": 5,
+          "losses": 2,
+          "deltaPP": 5.172413793103448,
+          "interval95PP": [
+            -3.336206896551724,
+            14.583333333333334
+          ]
+        },
+        "near190": {
+          "n": 58,
+          "groups": 21,
+          "wins": 6,
+          "losses": 1,
+          "deltaPP": 8.620689655172415,
+          "interval95PP": [
+            0.0,
+            17.857142857142858
+          ]
+        },
+        "neutralParent": {
+          "n": 58,
+          "groups": 21,
+          "wins": 7,
+          "losses": 4,
+          "deltaPP": 5.172413793103448,
+          "interval95PP": [
+            -8.0,
+            18.96551724137931
+          ]
+        },
+        "wholeSection": {
+          "n": 58,
+          "groups": 21,
+          "wins": 12,
+          "losses": 4,
+          "deltaPP": 13.793103448275861,
+          "interval95PP": [
+            0.0,
+            28.57142857142857
+          ]
+        }
+      }
+    },
+    "neutralParent": {
+      "n": 58,
+      "supported": 48,
+      "correct": 52,
+      "meanTokens": 18004.568965517243,
+      "medianSeconds": 16.0710786045,
+      "comparisons": {
+        "authoredParent": {
+          "n": 58,
+          "groups": 21,
+          "wins": 8,
+          "losses": 4,
+          "deltaPP": 6.896551724137931,
+          "interval95PP": [
+            -4.838709677419355,
+            20.833333333333336
+          ]
+        },
+        "direct5000": {
+          "n": 58,
+          "groups": 21,
+          "wins": 12,
+          "losses": 3,
+          "deltaPP": 15.517241379310345,
+          "interval95PP": [
+            3.0303030303030303,
+            28.006521739130342
+          ]
+        },
+        "fixed500": {
+          "n": 58,
+          "groups": 21,
+          "wins": 5,
+          "losses": 5,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -11.11111111111111,
+            12.5
+          ]
+        },
+        "near190": {
+          "n": 58,
+          "groups": 21,
+          "wins": 5,
+          "losses": 3,
+          "deltaPP": 3.4482758620689653,
+          "interval95PP": [
+            -6.0606060606060606,
+            13.461538461538462
+          ]
+        },
+        "near500": {
+          "n": 58,
+          "groups": 21,
+          "wins": 4,
+          "losses": 7,
+          "deltaPP": -5.172413793103448,
+          "interval95PP": [
+            -18.96551724137931,
+            8.0
+          ]
+        },
+        "wholeSection": {
+          "n": 58,
+          "groups": 21,
+          "wins": 10,
+          "losses": 5,
+          "deltaPP": 8.620689655172415,
+          "interval95PP": [
+            -5.172413793103448,
+            23.4375
+          ]
+        }
+      }
+    },
+    "wholeSection": {
+      "n": 58,
+      "supported": 43,
+      "correct": 47,
+      "meanTokens": 18035.241379310344,
+      "medianSeconds": 19.550120958,
+      "comparisons": {
+        "authoredParent": {
+          "n": 58,
+          "groups": 21,
+          "wins": 7,
+          "losses": 8,
+          "deltaPP": -1.7241379310344827,
+          "interval95PP": [
+            -17.741935483870968,
+            13.793103448275861
+          ]
+        },
+        "direct5000": {
+          "n": 58,
+          "groups": 21,
+          "wins": 9,
+          "losses": 5,
+          "deltaPP": 6.896551724137931,
+          "interval95PP": [
+            -3.571428571428571,
+            17.24137931034483
+          ]
+        },
+        "fixed500": {
+          "n": 58,
+          "groups": 21,
+          "wins": 5,
+          "losses": 10,
+          "deltaPP": -8.620689655172415,
+          "interval95PP": [
+            -22.732007575757578,
+            5.769230769230769
+          ]
+        },
+        "near190": {
+          "n": 58,
+          "groups": 21,
+          "wins": 6,
+          "losses": 9,
+          "deltaPP": -5.172413793103448,
+          "interval95PP": [
+            -20.689655172413794,
+            9.095117845117784
+          ]
+        },
+        "near500": {
+          "n": 58,
+          "groups": 21,
+          "wins": 4,
+          "losses": 12,
+          "deltaPP": -13.793103448275861,
+          "interval95PP": [
+            -28.57142857142857,
+            0.0
+          ]
+        },
+        "neutralParent": {
+          "n": 58,
+          "groups": 21,
+          "wins": 5,
+          "losses": 10,
+          "deltaPP": -8.620689655172415,
+          "interval95PP": [
+            -23.4375,
+            5.172413793103448
+          ]
+        }
+      }
+    }
+  },
+  "U2": {
+    "authoredParent": {
+      "n": 70,
+      "supported": 52,
+      "correct": 66,
+      "meanTokens": 17993.985714285714,
+      "medianSeconds": 17.797255917,
+      "comparisons": {
+        "direct5000": {
+          "n": 70,
+          "groups": 25,
+          "wins": 9,
+          "losses": 6,
+          "deltaPP": 4.285714285714286,
+          "interval95PP": [
+            -7.8125,
+            16.666666666666664
+          ]
+        },
+        "fixed500": {
+          "n": 70,
+          "groups": 25,
+          "wins": 6,
+          "losses": 7,
+          "deltaPP": -1.4285714285714286,
+          "interval95PP": [
+            -11.428571428571429,
+            8.823529411764707
+          ]
+        },
+        "near190": {
+          "n": 70,
+          "groups": 25,
+          "wins": 4,
+          "losses": 8,
+          "deltaPP": -5.714285714285714,
+          "interval95PP": [
+            -15.625,
+            3.0303030303030303
+          ]
+        },
+        "near500": {
+          "n": 70,
+          "groups": 25,
+          "wins": 7,
+          "losses": 5,
+          "deltaPP": 2.857142857142857,
+          "interval95PP": [
+            -6.944444444444445,
+            12.162162162162163
+          ]
+        },
+        "neutralParent": {
+          "n": 70,
+          "groups": 25,
+          "wins": 7,
+          "losses": 5,
+          "deltaPP": 2.857142857142857,
+          "interval95PP": [
+            -7.575757575757576,
+            13.23529411764706
+          ]
+        },
+        "wholeSection": {
+          "n": 70,
+          "groups": 25,
+          "wins": 7,
+          "losses": 6,
+          "deltaPP": 1.4285714285714286,
+          "interval95PP": [
+            -10.606060606060606,
+            12.5
+          ]
+        }
+      }
+    },
+    "direct5000": {
+      "n": 70,
+      "supported": 49,
+      "correct": 65,
+      "meanTokens": 18264.571428571428,
+      "medianSeconds": 17.969674937500002,
+      "comparisons": {
+        "authoredParent": {
+          "n": 70,
+          "groups": 25,
+          "wins": 6,
+          "losses": 9,
+          "deltaPP": -4.285714285714286,
+          "interval95PP": [
+            -16.666666666666664,
+            7.8125
+          ]
+        },
+        "fixed500": {
+          "n": 70,
+          "groups": 25,
+          "wins": 4,
+          "losses": 8,
+          "deltaPP": -5.714285714285714,
+          "interval95PP": [
+            -13.636363636363635,
+            1.5151515151515151
+          ]
+        },
+        "near190": {
+          "n": 70,
+          "groups": 25,
+          "wins": 4,
+          "losses": 11,
+          "deltaPP": -10.0,
+          "interval95PP": [
+            -19.35483870967742,
+            0.0
+          ]
+        },
+        "near500": {
+          "n": 70,
+          "groups": 25,
+          "wins": 9,
+          "losses": 10,
+          "deltaPP": -1.4285714285714286,
+          "interval95PP": [
+            -12.857142857142856,
+            10.256410256410255
+          ]
+        },
+        "neutralParent": {
+          "n": 70,
+          "groups": 25,
+          "wins": 7,
+          "losses": 8,
+          "deltaPP": -1.4285714285714286,
+          "interval95PP": [
+            -12.122235872235873,
+            9.45945945945946
+          ]
+        },
+        "wholeSection": {
+          "n": 70,
+          "groups": 25,
+          "wins": 8,
+          "losses": 10,
+          "deltaPP": -2.857142857142857,
+          "interval95PP": [
+            -16.130218216318784,
+            9.210526315789473
+          ]
+        }
+      }
+    },
+    "fixed500": {
+      "n": 70,
+      "supported": 53,
+      "correct": 65,
+      "meanTokens": 17973.085714285713,
+      "medianSeconds": 17.884710604,
+      "comparisons": {
+        "authoredParent": {
+          "n": 70,
+          "groups": 25,
+          "wins": 7,
+          "losses": 6,
+          "deltaPP": 1.4285714285714286,
+          "interval95PP": [
+            -8.823529411764707,
+            11.428571428571429
+          ]
+        },
+        "direct5000": {
+          "n": 70,
+          "groups": 25,
+          "wins": 8,
+          "losses": 4,
+          "deltaPP": 5.714285714285714,
+          "interval95PP": [
+            -1.5151515151515151,
+            13.636363636363635
+          ]
+        },
+        "near190": {
+          "n": 70,
+          "groups": 25,
+          "wins": 3,
+          "losses": 6,
+          "deltaPP": -4.285714285714286,
+          "interval95PP": [
+            -13.516584766584769,
+            4.545454545454546
+          ]
+        },
+        "near500": {
+          "n": 70,
+          "groups": 25,
+          "wins": 7,
+          "losses": 4,
+          "deltaPP": 4.285714285714286,
+          "interval95PP": [
+            -4.838709677419355,
+            13.636363636363635
+          ]
+        },
+        "neutralParent": {
+          "n": 70,
+          "groups": 25,
+          "wins": 8,
+          "losses": 5,
+          "deltaPP": 4.285714285714286,
+          "interval95PP": [
+            -4.6875,
+            13.636363636363635
+          ]
+        },
+        "wholeSection": {
+          "n": 70,
+          "groups": 25,
+          "wins": 12,
+          "losses": 10,
+          "deltaPP": 2.857142857142857,
+          "interval95PP": [
+            -11.43452380952381,
+            16.216216216216218
+          ]
+        }
+      }
+    },
+    "near190": {
+      "n": 70,
+      "supported": 56,
+      "correct": 61,
+      "meanTokens": 17977.285714285714,
+      "medianSeconds": 17.851444708,
+      "comparisons": {
+        "authoredParent": {
+          "n": 70,
+          "groups": 25,
+          "wins": 8,
+          "losses": 4,
+          "deltaPP": 5.714285714285714,
+          "interval95PP": [
+            -3.0303030303030303,
+            15.625
+          ]
+        },
+        "direct5000": {
+          "n": 70,
+          "groups": 25,
+          "wins": 11,
+          "losses": 4,
+          "deltaPP": 10.0,
+          "interval95PP": [
+            0.0,
+            19.35483870967742
+          ]
+        },
+        "fixed500": {
+          "n": 70,
+          "groups": 25,
+          "wins": 6,
+          "losses": 3,
+          "deltaPP": 4.285714285714286,
+          "interval95PP": [
+            -4.545454545454546,
+            13.516584766584721
+          ]
+        },
+        "near500": {
+          "n": 70,
+          "groups": 25,
+          "wins": 10,
+          "losses": 4,
+          "deltaPP": 8.571428571428571,
+          "interval95PP": [
+            -2.941176470588235,
+            20.0
+          ]
+        },
+        "neutralParent": {
+          "n": 70,
+          "groups": 25,
+          "wins": 11,
+          "losses": 5,
+          "deltaPP": 8.571428571428571,
+          "interval95PP": [
+            -3.9473684210526314,
+            21.666666666666668
+          ]
+        },
+        "wholeSection": {
+          "n": 70,
+          "groups": 25,
+          "wins": 11,
+          "losses": 6,
+          "deltaPP": 7.142857142857143,
+          "interval95PP": [
+            -4.545454545454546,
+            18.91891891891892
+          ]
+        }
+      }
+    },
+    "near500": {
+      "n": 70,
+      "supported": 50,
+      "correct": 63,
+      "meanTokens": 17981.6,
+      "medianSeconds": 19.285151208500004,
+      "comparisons": {
+        "authoredParent": {
+          "n": 70,
+          "groups": 25,
+          "wins": 5,
+          "losses": 7,
+          "deltaPP": -2.857142857142857,
+          "interval95PP": [
+            -12.162162162162163,
+            6.944444444444445
+          ]
+        },
+        "direct5000": {
+          "n": 70,
+          "groups": 25,
+          "wins": 10,
+          "losses": 9,
+          "deltaPP": 1.4285714285714286,
+          "interval95PP": [
+            -10.256410256410255,
+            12.857142857142856
+          ]
+        },
+        "fixed500": {
+          "n": 70,
+          "groups": 25,
+          "wins": 4,
+          "losses": 7,
+          "deltaPP": -4.285714285714286,
+          "interval95PP": [
+            -13.636363636363635,
+            4.838709677419355
+          ]
+        },
+        "near190": {
+          "n": 70,
+          "groups": 25,
+          "wins": 4,
+          "losses": 10,
+          "deltaPP": -8.571428571428571,
+          "interval95PP": [
+            -20.0,
+            2.941176470588235
+          ]
+        },
+        "neutralParent": {
+          "n": 70,
+          "groups": 25,
+          "wins": 7,
+          "losses": 7,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -10.0,
+            9.375
+          ]
+        },
+        "wholeSection": {
+          "n": 70,
+          "groups": 25,
+          "wins": 7,
+          "losses": 8,
+          "deltaPP": -1.4285714285714286,
+          "interval95PP": [
+            -13.636363636363635,
+            9.722222222222223
+          ]
+        }
+      }
+    },
+    "neutralParent": {
+      "n": 70,
+      "supported": 50,
+      "correct": 61,
+      "meanTokens": 17995.657142857144,
+      "medianSeconds": 19.1400716665,
+      "comparisons": {
+        "authoredParent": {
+          "n": 70,
+          "groups": 25,
+          "wins": 5,
+          "losses": 7,
+          "deltaPP": -2.857142857142857,
+          "interval95PP": [
+            -13.23529411764706,
+            7.575757575757576
+          ]
+        },
+        "direct5000": {
+          "n": 70,
+          "groups": 25,
+          "wins": 8,
+          "losses": 7,
+          "deltaPP": 1.4285714285714286,
+          "interval95PP": [
+            -9.45945945945946,
+            12.122235872235859
+          ]
+        },
+        "fixed500": {
+          "n": 70,
+          "groups": 25,
+          "wins": 5,
+          "losses": 8,
+          "deltaPP": -4.285714285714286,
+          "interval95PP": [
+            -13.636363636363635,
+            4.6875
+          ]
+        },
+        "near190": {
+          "n": 70,
+          "groups": 25,
+          "wins": 5,
+          "losses": 11,
+          "deltaPP": -8.571428571428571,
+          "interval95PP": [
+            -21.666666666666668,
+            3.9473684210526314
+          ]
+        },
+        "near500": {
+          "n": 70,
+          "groups": 25,
+          "wins": 7,
+          "losses": 7,
+          "deltaPP": 0.0,
+          "interval95PP": [
+            -9.375,
+            10.0
+          ]
+        },
+        "wholeSection": {
+          "n": 70,
+          "groups": 25,
+          "wins": 8,
+          "losses": 9,
+          "deltaPP": -1.4285714285714286,
+          "interval95PP": [
+            -16.176470588235293,
+            11.76470588235294
+          ]
+        }
+      }
+    },
+    "wholeSection": {
+      "n": 70,
+      "supported": 51,
+      "correct": 63,
+      "meanTokens": 18005.542857142857,
+      "medianSeconds": 18.628191749499997,
+      "comparisons": {
+        "authoredParent": {
+          "n": 70,
+          "groups": 25,
+          "wins": 6,
+          "losses": 7,
+          "deltaPP": -1.4285714285714286,
+          "interval95PP": [
+            -12.5,
+            10.606060606060606
+          ]
+        },
+        "direct5000": {
+          "n": 70,
+          "groups": 25,
+          "wins": 10,
+          "losses": 8,
+          "deltaPP": 2.857142857142857,
+          "interval95PP": [
+            -9.210526315789473,
+            16.130218216318767
+          ]
+        },
+        "fixed500": {
+          "n": 70,
+          "groups": 25,
+          "wins": 10,
+          "losses": 12,
+          "deltaPP": -2.857142857142857,
+          "interval95PP": [
+            -16.216216216216218,
+            11.434523809523721
+          ]
+        },
+        "near190": {
+          "n": 70,
+          "groups": 25,
+          "wins": 6,
+          "losses": 11,
+          "deltaPP": -7.142857142857143,
+          "interval95PP": [
+            -18.91891891891892,
+            4.545454545454546
+          ]
+        },
+        "near500": {
+          "n": 70,
+          "groups": 25,
+          "wins": 8,
+          "losses": 7,
+          "deltaPP": 1.4285714285714286,
+          "interval95PP": [
+            -9.722222222222223,
+            13.636363636363635
+          ]
+        },
+        "neutralParent": {
+          "n": 70,
+          "groups": 25,
+          "wins": 9,
+          "losses": 8,
+          "deltaPP": 1.4285714285714286,
+          "interval95PP": [
+            -11.76470588235294,
+            16.176470588235293
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "cases": [
+    [
+      "routine",
+      "In the 2024 annual resident-population estimates (POP) table, what was Vermont's population on July 1, 2022?",
+      [
+        [
+          2024,
+          "pop",
+          "Vermont",
+          "jul2022"
+        ]
+      ]
+    ],
+    [
+      "base_vs_july",
+      "I'm using the Vintage 2025 POP workbook for Nebraska. What does it give for the April 1, 2020 estimates base and for the July 1, 2020 estimate, separately?",
+      [
+        [
+          2025,
+          "pop",
+          "Nebraska",
+          "base"
+        ],
+        [
+          2025,
+          "pop",
+          "Nebraska",
+          "jul2020"
+        ]
+      ]
+    ],
+    [
+      "annual_vs_cumulative",
+      "According to the 2025 change-and-rankings workbook (CHG), how many people did South Dakota gain from July 2024 to July 2025? How many did it gain over the entire interval from the April 2020 base to July 2025?",
+      [
+        [
+          2025,
+          "chg",
+          "South Dakota",
+          "annual_n"
+        ],
+        [
+          2025,
+          "chg",
+          "South Dakota",
+          "cumulative_n"
+        ]
+      ]
+    ],
+    [
+      "number_vs_percent",
+      "In the 2024 CHG workbook, how did Alabama's population change over the year ending July 1, 2024, in people and in percent? Give the percentage to one decimal place.",
+      [
+        [
+          2024,
+          "chg",
+          "Alabama",
+          "annual_n"
+        ],
+        [
+          2024,
+          "chg",
+          "Alabama",
+          "annual_pct"
+        ]
+      ]
+    ],
+    [
+      "level_vs_rank",
+      "Using the 2025 CHG workbook, give both Washington state's July 2024 resident population and its national population rank for that same July.",
+      [
+        [
+          2025,
+          "chg",
+          "Washington",
+          "jul2024"
+        ],
+        [
+          2025,
+          "chg",
+          "Washington",
+          "rank_jul2024"
+        ]
+      ]
+    ],
+    [
+      "number_vs_percent",
+      "What national ranks does the Vintage 2024 CHG workbook assign Indiana for July 2023–July 2024 growth, first by the number of people gained and then by percentage growth?",
+      [
+        [
+          2024,
+          "chg",
+          "Indiana",
+          "rank_annual_n"
+        ],
+        [
+          2024,
+          "chg",
+          "Indiana",
+          "rank_annual_pct"
+        ]
+      ]
+    ],
+    [
+      "vintage",
+      "What July 1, 2024 population did the Bureau report for Arkansas in its 2024 POP workbook, and what value did it publish for that same day in the 2025 POP workbook?",
+      [
+        [
+          2024,
+          "pop",
+          "Arkansas",
+          "jul2024"
+        ],
+        [
+          2025,
+          "pop",
+          "Arkansas",
+          "jul2024"
+        ]
+      ]
+    ],
+    [
+      "vintage",
+      "I'm reconciling the two change-and-rankings workbooks for Arizona. What July 1, 2023 population is printed in the 2024 CHG edition and what is printed for that date in the 2025 CHG edition?",
+      [
+        [
+          2024,
+          "chg",
+          "Arizona",
+          "jul2023"
+        ],
+        [
+          2025,
+          "chg",
+          "Arizona",
+          "jul2023"
+        ]
+      ]
+    ],
+    [
+      "annual_vs_cumulative",
+      "Did New York gain or lose population in each of the two change periods in Vintage 2024 CHG? Give the signed percent for July 2023 to July 2024 and for the April 2020 base to July 2024, rounded to one decimal place.",
+      [
+        [
+          2024,
+          "chg",
+          "New York",
+          "annual_pct"
+        ],
+        [
+          2024,
+          "chg",
+          "New York",
+          "cumulative_pct"
+        ]
+      ]
+    ],
+    [
+      "release_vs_estimate",
+      "For Massachusetts, what July 2025 population does the Vintage 2025 POP table give, and in what month and year did the Bureau release that table?",
+      [
+        [
+          2025,
+          "pop",
+          "Massachusetts",
+          "jul2025"
+        ],
+        [
+          2025,
+          "pop",
+          "Massachusetts",
+          "release"
+        ]
+      ]
+    ],
+    [
+      "annual_vs_cumulative",
+      "In the 2025 CHG estimates, what were Iowa's national ranks by percentage change for the year from July 2024 to July 2025 and for the period from the April 2020 base through July 2025?",
+      [
+        [
+          2025,
+          "chg",
+          "Iowa",
+          "rank_annual_pct"
+        ],
+        [
+          2025,
+          "chg",
+          "Iowa",
+          "rank_cumulative_pct"
+        ]
+      ]
+    ],
+    [
+      "vintage",
+      "What April 1, 2020 estimates base for the District of Columbia appears in each POP workbook? Label the Vintage 2024 and Vintage 2025 values.",
+      [
+        [
+          2024,
+          "pop",
+          "District of Columbia",
+          "base"
+        ],
+        [
+          2025,
+          "pop",
+          "District of Columbia",
+          "base"
+        ]
+      ]
+    ],
+    [
+      "missing_answer",
+      "Using these workbooks, how many New Mexico residents were age 65 or older on July 1, 2025?",
+      []
+    ],
+    [
+      "missing_answer",
+      "What July 1, 2024 population do these four workbooks give for Lancaster County, Nebraska?",
+      []
+    ],
+    [
+      "missing_answer",
+      "How many people lived in Rhode Island on July 1, 2026, according to these vintage workbooks?",
+      []
+    ],
+    [
+      "scope_exception",
+      "In the Vintage 2025 CHG table, does Puerto Rico have a reported national rank by number of people gained from July 2024 to July 2025? What does the table say its rank cell means?",
+      [
+        [
+          2025,
+          "chg",
+          "Puerto Rico",
+          "rank_na"
+        ]
+      ]
+    ]
+  ],
+  "absent": {
+    "13": "The four workbooks give all-age population totals and changes. They do not provide a 65-or-older count for New Mexico.",
+    "14": "The tables cover the United States, regions, states, the District of Columbia and Puerto Rico. They do not report a value for Lancaster County.",
+    "15": "The latest reference date in these workbooks is July 1, 2025. They cannot establish a population estimate for July 1, 2026."
+  }
+}

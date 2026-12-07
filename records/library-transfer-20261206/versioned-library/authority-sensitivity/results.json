@@ -1,0 +1,315 @@
+{
+  "arms": {
+    "all": {
+      "flat": {
+        "wins": 33,
+        "losses": 3,
+        "ties": 60,
+        "gainPP": 31.25,
+        "pairedClusterBootstrap95PP": [
+          17.86,
+          50.0
+        ],
+        "familiesPP": {
+          "Legal": 27.08,
+          "Software": 35.42
+        },
+        "familyResample95PP": [
+          27.08,
+          35.42
+        ],
+        "leaveOneFamilyOutPP": {
+          "Legal": 35.42,
+          "Software": 27.08
+        },
+        "tiersPP": {
+          "luna": 33.33,
+          "sol": 29.17
+        },
+        "clusters": 19
+      },
+      "near": {
+        "wins": 24,
+        "losses": 0,
+        "ties": 72,
+        "gainPP": 25.0,
+        "pairedClusterBootstrap95PP": [
+          12.0,
+          41.67
+        ],
+        "familiesPP": {
+          "Legal": 18.75,
+          "Software": 31.25
+        },
+        "familyResample95PP": [
+          18.75,
+          31.25
+        ],
+        "leaveOneFamilyOutPP": {
+          "Legal": 31.25,
+          "Software": 18.75
+        },
+        "tiersPP": {
+          "luna": 22.92,
+          "sol": 27.08
+        },
+        "clusters": 19
+      },
+      "filtered": {
+        "wins": 13,
+        "losses": 0,
+        "ties": 83,
+        "gainPP": 13.54,
+        "pairedClusterBootstrap95PP": [
+          5.68,
+          22.92
+        ],
+        "familiesPP": {
+          "Legal": 8.33,
+          "Software": 18.75
+        },
+        "familyResample95PP": [
+          8.33,
+          18.75
+        ],
+        "leaveOneFamilyOutPP": {
+          "Legal": 18.75,
+          "Software": 8.33
+        },
+        "tiersPP": {
+          "luna": 10.42,
+          "sol": 16.67
+        },
+        "clusters": 19
+      },
+      "inventory": {
+        "wins": 2,
+        "losses": 0,
+        "ties": 94,
+        "gainPP": 2.08,
+        "pairedClusterBootstrap95PP": [
+          0.0,
+          6.38
+        ],
+        "familiesPP": {
+          "Legal": 0,
+          "Software": 4.17
+        },
+        "familyResample95PP": [
+          0.0,
+          4.17
+        ],
+        "leaveOneFamilyOutPP": {
+          "Legal": 4.17,
+          "Software": 0
+        },
+        "tiersPP": {
+          "luna": 0,
+          "sol": 4.17
+        },
+        "clusters": 19
+      }
+    },
+    "Legal": {
+      "flat": {
+        "wins": 16,
+        "losses": 3,
+        "ties": 29,
+        "gainPP": 27.08,
+        "pairedClusterBootstrap95PP": [
+          9.38,
+          62.5
+        ],
+        "familiesPP": {
+          "Legal": 27.08
+        },
+        "familyResample95PP": [
+          27.08,
+          27.08
+        ],
+        "tiersPP": {
+          "luna": 33.33,
+          "sol": 20.83
+        },
+        "clusters": 5
+      },
+      "near": {
+        "wins": 9,
+        "losses": 0,
+        "ties": 39,
+        "gainPP": 18.75,
+        "pairedClusterBootstrap95PP": [
+          3.85,
+          44.12
+        ],
+        "familiesPP": {
+          "Legal": 18.75
+        },
+        "familyResample95PP": [
+          18.75,
+          18.75
+        ],
+        "tiersPP": {
+          "luna": 20.83,
+          "sol": 16.67
+        },
+        "clusters": 5
+      },
+      "filtered": {
+        "wins": 4,
+        "losses": 0,
+        "ties": 44,
+        "gainPP": 8.33,
+        "pairedClusterBootstrap95PP": [
+          0.0,
+          19.05
+        ],
+        "familiesPP": {
+          "Legal": 8.33
+        },
+        "familyResample95PP": [
+          8.33,
+          8.33
+        ],
+        "tiersPP": {
+          "luna": 8.33,
+          "sol": 8.33
+        },
+        "clusters": 5
+      },
+      "inventory": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 48,
+        "gainPP": 0.0,
+        "pairedClusterBootstrap95PP": [
+          0.0,
+          0.0
+        ],
+        "familiesPP": {
+          "Legal": 0
+        },
+        "familyResample95PP": [
+          0.0,
+          0.0
+        ],
+        "tiersPP": {
+          "luna": 0,
+          "sol": 0
+        },
+        "clusters": 5
+      }
+    },
+    "Software": {
+      "flat": {
+        "wins": 17,
+        "losses": 0,
+        "ties": 31,
+        "gainPP": 35.42,
+        "pairedClusterBootstrap95PP": [
+          20.0,
+          55.56
+        ],
+        "familiesPP": {
+          "Software": 35.42
+        },
+        "familyResample95PP": [
+          35.42,
+          35.42
+        ],
+        "tiersPP": {
+          "luna": 33.33,
+          "sol": 37.5
+        },
+        "clusters": 14
+      },
+      "near": {
+        "wins": 15,
+        "losses": 0,
+        "ties": 33,
+        "gainPP": 31.25,
+        "pairedClusterBootstrap95PP": [
+          12.0,
+          56.01
+        ],
+        "familiesPP": {
+          "Software": 31.25
+        },
+        "familyResample95PP": [
+          31.25,
+          31.25
+        ],
+        "tiersPP": {
+          "luna": 25.0,
+          "sol": 37.5
+        },
+        "clusters": 14
+      },
+      "filtered": {
+        "wins": 9,
+        "losses": 0,
+        "ties": 39,
+        "gainPP": 18.75,
+        "pairedClusterBootstrap95PP": [
+          6.0,
+          34.38
+        ],
+        "familiesPP": {
+          "Software": 18.75
+        },
+        "familyResample95PP": [
+          18.75,
+          18.75
+        ],
+        "tiersPP": {
+          "luna": 12.5,
+          "sol": 25.0
+        },
+        "clusters": 14
+      },
+      "inventory": {
+        "wins": 2,
+        "losses": 0,
+        "ties": 46,
+        "gainPP": 4.17,
+        "pairedClusterBootstrap95PP": [
+          0.0,
+          11.11
+        ],
+        "familiesPP": {
+          "Software": 4.17
+        },
+        "familyResample95PP": [
+          4.17,
+          4.17
+        ],
+        "tiersPP": {
+          "luna": 0,
+          "sol": 8.33
+        },
+        "clusters": 14
+      }
+    }
+  },
+  "sourceCounts": {
+    "Legal/Income Tax (Earnings and Pensions) Act": 9,
+    "Legal/Finance Act 2003": 6,
+    "Legal/Equality Act": 4,
+    "Legal/Localism Act": 2,
+    "Legal/Data Protection Act": 3,
+    "Software/Java JDK": 2,
+    "Software/MySQL": 1,
+    "Software/TensorRT-LLM": 4,
+    "Software/Kubernetes": 3,
+    "Software/ROS 2": 1,
+    "Software/pandas": 1,
+    "Software/Node.js": 3,
+    "Software/PyTorch": 2,
+    "Software/Wireshark": 1,
+    "Software/TensorFlow": 1,
+    "Software/Docker Engine": 2,
+    "Software/Python": 1,
+    "Software/PostgreSQL": 1,
+    "Software/Go": 1
+  }
+}

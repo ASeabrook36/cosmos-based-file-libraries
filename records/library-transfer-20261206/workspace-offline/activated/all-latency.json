@@ -1,0 +1,133 @@
+{
+  "byGroup": {
+    "any/any/flat190": {
+      "n": 14,
+      "meanTotalSeconds": 7.605376666810896,
+      "medianTotalSeconds": 8.103776499861851,
+      "p95TotalSeconds": 12.685104199685156,
+      "meanAnswerSeconds": 7.592341464412,
+      "meanRetrievalMS": 13.035202398896217
+    },
+    "any/any/near190": {
+      "n": 14,
+      "meanTotalSeconds": 7.92396131550361,
+      "medianTotalSeconds": 8.499901709146798,
+      "p95TotalSeconds": 12.847412156150675,
+      "meanAnswerSeconds": 7.895905553429786,
+      "meanRetrievalMS": 28.055762073823384
+    },
+    "any/any/agent": {
+      "n": 14,
+      "meanTotalSeconds": 7.481344419631308,
+      "medianTotalSeconds": 8.270550083369017,
+      "p95TotalSeconds": 12.623725738748908,
+      "meanAnswerSeconds": 7.458961753074878,
+      "meanRetrievalMS": 22.382666556430713
+    },
+    "backend_developer/large/flat190": {
+      "n": 1,
+      "meanTotalSeconds": 10.55419766716659,
+      "medianTotalSeconds": 10.55419766716659,
+      "p95TotalSeconds": 10.55419766716659,
+      "meanAnswerSeconds": 10.539795625023544,
+      "meanRetrievalMS": 14.402042143046856
+    },
+    "backend_developer/large/near190": {
+      "n": 1,
+      "meanTotalSeconds": 11.641948292497545,
+      "medianTotalSeconds": 11.641948292497545,
+      "p95TotalSeconds": 11.641948292497545,
+      "meanAnswerSeconds": 11.613116207998246,
+      "meanRetrievalMS": 28.832084499299526
+    },
+    "backend_developer/large/agent": {
+      "n": 1,
+      "meanTotalSeconds": 9.967485000379384,
+      "medianTotalSeconds": 9.967485000379384,
+      "p95TotalSeconds": 9.967485000379384,
+      "meanAnswerSeconds": 9.943035250063986,
+      "meanRetrievalMS": 24.449750315397978
+    },
+    "backend_developer/small/flat190": {
+      "n": 1,
+      "meanTotalSeconds": 2.183100708760321,
+      "medianTotalSeconds": 2.183100708760321,
+      "p95TotalSeconds": 2.183100708760321,
+      "meanAnswerSeconds": 2.1686986666172743,
+      "meanRetrievalMS": 14.402042143046856
+    },
+    "backend_developer/small/near190": {
+      "n": 1,
+      "meanTotalSeconds": 6.205102167092264,
+      "medianTotalSeconds": 6.205102167092264,
+      "p95TotalSeconds": 6.205102167092264,
+      "meanAnswerSeconds": 6.176270082592964,
+      "meanRetrievalMS": 28.832084499299526
+    },
+    "backend_developer/small/agent": {
+      "n": 1,
+      "meanTotalSeconds": 2.2811155831441283,
+      "medianTotalSeconds": 2.2811155831441283,
+      "p95TotalSeconds": 2.2811155831441283,
+      "meanAnswerSeconds": 2.2566658328287303,
+      "meanRetrievalMS": 24.449750315397978
+    },
+    "product_manager/large/flat190": {
+      "n": 6,
+      "meanTotalSeconds": 11.787550986201191,
+      "medianTotalSeconds": 11.63321510469541,
+      "p95TotalSeconds": 13.493391000665724,
+      "meanAnswerSeconds": 11.77474359042632,
+      "meanRetrievalMS": 12.807395774871111
+    },
+    "product_manager/large/near190": {
+      "n": 6,
+      "meanTotalSeconds": 11.9872885067792,
+      "medianTotalSeconds": 12.000906728440896,
+      "p95TotalSeconds": 13.662355240085162,
+      "meanAnswerSeconds": 11.959362131776288,
+      "meanRetrievalMS": 27.926375002910692
+    },
+    "product_manager/large/agent": {
+      "n": 6,
+      "meanTotalSeconds": 11.691270624908308,
+      "medianTotalSeconds": 11.754054042510688,
+      "p95TotalSeconds": 13.288879489526153,
+      "meanAnswerSeconds": 11.669232472311705,
+      "meanRetrievalMS": 22.03815259660284
+    },
+    "product_manager/small/flat190": {
+      "n": 6,
+      "meanTotalSeconds": 3.835444840369746,
+      "medianTotalSeconds": 3.4291636664420366,
+      "p95TotalSeconds": 5.556675802567042,
+      "meanAnswerSeconds": 3.822637444594875,
+      "meanRetrievalMS": 12.807395774871111
+    },
+    "product_manager/small/near190": {
+      "n": 6,
+      "meanTotalSeconds": 3.5274461527975896,
+      "medianTotalSeconds": 3.174509562784806,
+      "p95TotalSeconds": 4.866934177582152,
+      "meanAnswerSeconds": 3.499519777794679,
+      "meanRetrievalMS": 27.926375002910692
+    },
+    "product_manager/small/agent": {
+      "n": 6,
+      "meanTotalSeconds": 3.7237662569774934,
+      "medianTotalSeconds": 3.285343332681805,
+      "p95TotalSeconds": 5.973035312956199,
+      "meanAnswerSeconds": 3.7017281043808907,
+      "meanRetrievalMS": 22.03815259660284
+    }
+  },
+  "pairedSeconds": {
+    "difference": -0.1240322471795876,
+    "percentile95": [
+      -0.9231646534521136,
+      0.5298487889683905
+    ],
+    "againstFlat": -0.1240322471795876,
+    "againstNear": -0.4426168958723018
+  }
+}

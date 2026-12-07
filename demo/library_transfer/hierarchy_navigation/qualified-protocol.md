@@ -1,0 +1,5 @@
+# Source parsing correction before the native trial
+
+The initial packet build is preserved under `hierarchy-navigation-independent`. An inspection of eight seeded, source-only menu titles found that two ordinary sentences containing numbers had been treated as section headings. No agent answers or judgments from this new cohort existed. The correction keeps the selected original files, questions, ranking, openings, price matching, tools, budgets and grading unchanged.
+
+The corrected parser rejects spaced display lettering, heading-like text ending in a comma or dangling function word, section citations followed by a comma or lower-case sentence continuation, and numerical candidates introducing ordinary sentence syntax. Explicit Markdown and LaTeX heading markers retain their original levels. The corrected native stage is `hierarchy-navigation-qualified`. Inspect the resulting options and separately report the proportion of boundary labels verified as genuine by original source context. Keep imperfect labels and all source documents in the primary denominator.

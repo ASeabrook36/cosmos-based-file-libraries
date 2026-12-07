@@ -1,0 +1,186 @@
+{
+  "source": {
+    "ranked_with_notes": {
+      "complete": 17,
+      "keyed": 28,
+      "missingKeys": 1
+    },
+    "same_ranges_source_index": {
+      "complete": 15,
+      "keyed": 28,
+      "missingKeys": 1
+    },
+    "multiscale_at_ranked_tokens": {
+      "complete": 15,
+      "keyed": 28,
+      "missingKeys": 1
+    },
+    "flat_at_ranked_tokens": {
+      "complete": 15,
+      "keyed": 28,
+      "missingKeys": 1
+    },
+    "nearby_at_ranked_tokens": {
+      "complete": 16,
+      "keyed": 28,
+      "missingKeys": 1
+    },
+    "wide_at_ranked_tokens": {
+      "complete": 15,
+      "keyed": 28,
+      "missingKeys": 1
+    }
+  },
+  "paired": {
+    "same_ranges_source_index": {
+      "wins": 2,
+      "losses": 0,
+      "ties": 26,
+      "gainPP": 7.14,
+      "pairedClusterBootstrap95PP": [
+        0.0,
+        17.86
+      ],
+      "familiesPP": {
+        "encyclopedia": 9.09,
+        "studentaid": 0,
+        "finance": 0,
+        "fiction": 9.09
+      },
+      "familyResample95PP": [
+        0.0,
+        9.09
+      ],
+      "leaveOneFamilyOutPP": {
+        "encyclopedia": 5.88,
+        "studentaid": 8.7,
+        "finance": 7.41,
+        "fiction": 5.88
+      },
+      "tiersPP": {
+        "source": 7.14
+      },
+      "clusters": 28
+    },
+    "multiscale_at_ranked_tokens": {
+      "wins": 4,
+      "losses": 2,
+      "ties": 22,
+      "gainPP": 7.14,
+      "pairedClusterBootstrap95PP": [
+        -10.71,
+        25.0
+      ],
+      "familiesPP": {
+        "encyclopedia": 9.09,
+        "studentaid": 0,
+        "finance": 0,
+        "fiction": 9.09
+      },
+      "familyResample95PP": [
+        0.0,
+        9.09
+      ],
+      "leaveOneFamilyOutPP": {
+        "encyclopedia": 5.88,
+        "studentaid": 8.7,
+        "finance": 7.41,
+        "fiction": 5.88
+      },
+      "tiersPP": {
+        "source": 7.14
+      },
+      "clusters": 28
+    },
+    "flat_at_ranked_tokens": {
+      "wins": 3,
+      "losses": 1,
+      "ties": 24,
+      "gainPP": 7.14,
+      "pairedClusterBootstrap95PP": [
+        -7.14,
+        21.43
+      ],
+      "familiesPP": {
+        "encyclopedia": 9.09,
+        "studentaid": 0,
+        "finance": 0,
+        "fiction": 9.09
+      },
+      "familyResample95PP": [
+        0.0,
+        9.09
+      ],
+      "leaveOneFamilyOutPP": {
+        "encyclopedia": 5.88,
+        "studentaid": 8.7,
+        "finance": 7.41,
+        "fiction": 5.88
+      },
+      "tiersPP": {
+        "source": 7.14
+      },
+      "clusters": 28
+    },
+    "nearby_at_ranked_tokens": {
+      "wins": 4,
+      "losses": 3,
+      "ties": 21,
+      "gainPP": 3.57,
+      "pairedClusterBootstrap95PP": [
+        -14.29,
+        21.43
+      ],
+      "familiesPP": {
+        "encyclopedia": 9.09,
+        "studentaid": 0,
+        "finance": 0,
+        "fiction": 0
+      },
+      "familyResample95PP": [
+        0.0,
+        8.33
+      ],
+      "leaveOneFamilyOutPP": {
+        "encyclopedia": 0,
+        "studentaid": 4.35,
+        "finance": 3.7,
+        "fiction": 5.88
+      },
+      "tiersPP": {
+        "source": 3.57
+      },
+      "clusters": 28
+    },
+    "wide_at_ranked_tokens": {
+      "wins": 5,
+      "losses": 3,
+      "ties": 20,
+      "gainPP": 7.14,
+      "pairedClusterBootstrap95PP": [
+        -10.71,
+        25.0
+      ],
+      "familiesPP": {
+        "encyclopedia": 9.09,
+        "studentaid": 0,
+        "finance": 0,
+        "fiction": 9.09
+      },
+      "familyResample95PP": [
+        0.0,
+        9.09
+      ],
+      "leaveOneFamilyOutPP": {
+        "encyclopedia": 5.88,
+        "studentaid": 8.7,
+        "finance": 7.41,
+        "fiction": 5.88
+      },
+      "tiersPP": {
+        "source": 7.14
+      },
+      "clusters": 28
+    }
+  }
+}

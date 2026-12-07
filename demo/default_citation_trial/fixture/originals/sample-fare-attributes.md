@@ -1,0 +1,6 @@
+# Example GTFS Feed — fare_attributes.txt
+
+| fare_id | price | currency_type | payment_method | transfers | transfer_duration |
+| --- | --- | --- | --- | --- | --- |
+| p | 1.25 | USD | 0 | 0 |  |
+| a | 5.25 | USD | 0 | 0 |  |

@@ -1,0 +1,520 @@
+{
+  "nativeSHA256": {
+    "census24-chg.xlsx": "ee046efe75e618605340fd3600172c99dce90c492bea750cd9ae59114294334d",
+    "census24-pop.xlsx": "4a98cd464d3f9e122e74b47b38f1584e78e9077f4b36be1cabf7a79ab5942852",
+    "census25-chg.xlsx": "bbeaab5395322d753da35b907fb36d7fc6ecc42dbfa968fa72d23d16e7d46c07",
+    "census25-pop.xlsx": "20a556d397a46b484dcc78785482a16d06dbf9159e67971fa69b1244b09c7559"
+  },
+  "ALLDATA": {
+    "2024": {
+      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/state/totals/NST-EST2024-ALLDATA.csv",
+      "sha256": "b8b50bd345d8a5f33d5c8a28c95aeaa0a50971356f000d9b48276a65fd9022a7"
+    },
+    "2025": {
+      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/totals/NST-EST2025-ALLDATA.csv",
+      "sha256": "92188e29cb0a67dcf95afa7d6c47359409782f086478b70ea4128eb70e223ca9"
+    }
+  },
+  "observations": [
+    {
+      "id": "C01C1",
+      "source": "census24-pop.xlsx",
+      "sheet": "NST-EST2024-POP",
+      "cell": "E55",
+      "raw": "648142",
+      "edition": "A2",
+      "rowHeader": "A55",
+      "columnHeaders": {
+        "C3": "Population Estimate (as of July 1)",
+        "E4": "2022"
+      },
+      "csvRecord": {
+        "STATE": "50",
+        "SUMLEV": "040",
+        "NAME": "Vermont",
+        "POPESTIMATE2022": "648142"
+      },
+      "csvComputed": "648142"
+    },
+    {
+      "id": "C02C1",
+      "source": "census25-pop.xlsx",
+      "sheet": "NST-EST2025-POP",
+      "cell": "B37",
+      "raw": "1961980",
+      "edition": "A2",
+      "rowHeader": "A37",
+      "columnHeaders": {
+        "B3": "April 1, 2020 Estimates Base"
+      },
+      "csvRecord": {
+        "STATE": "31",
+        "SUMLEV": "040",
+        "NAME": "Nebraska",
+        "ESTIMATESBASE2020": "1961980"
+      },
+      "csvComputed": "1961980"
+    },
+    {
+      "id": "C02C2",
+      "source": "census25-pop.xlsx",
+      "sheet": "NST-EST2025-POP",
+      "cell": "C37",
+      "raw": "1963318",
+      "edition": "A2",
+      "rowHeader": "A37",
+      "columnHeaders": {
+        "C3": "Population Estimate (as of July 1)",
+        "C4": "2020"
+      },
+      "csvRecord": {
+        "STATE": "31",
+        "SUMLEV": "040",
+        "NAME": "Nebraska",
+        "POPESTIMATE2020": "1963318"
+      },
+      "csvComputed": "1963318"
+    },
+    {
+      "id": "C03C1",
+      "source": "census25-chg.xlsx",
+      "sheet": "NST-EST2025-CHG",
+      "cell": "P52",
+      "raw": "7984",
+      "edition": "A2",
+      "rowHeader": "A52",
+      "columnHeaders": {
+        "P3": "Change, July 1, 2024 to July 1,2025",
+        "P5": "Number"
+      },
+      "csvRecord": {
+        "STATE": "46",
+        "SUMLEV": "040",
+        "NAME": "South Dakota",
+        "POPESTIMATE2025": "935094",
+        "POPESTIMATE2024": "927110",
+        "NPOPCHG_2025": "7984"
+      },
+      "csvComputed": "7984"
+    },
+    {
+      "id": "C03C2",
+      "source": "census25-chg.xlsx",
+      "sheet": "NST-EST2025-CHG",
+      "cell": "R52",
+      "raw": "48438",
+      "edition": "A2",
+      "rowHeader": "A52",
+      "columnHeaders": {
+        "R3": "Change, April 1, 2020 to July 1,2025",
+        "R5": "Number"
+      },
+      "csvRecord": {
+        "STATE": "46",
+        "SUMLEV": "040",
+        "NAME": "South Dakota",
+        "POPESTIMATE2025": "935094",
+        "ESTIMATESBASE2020": "886656"
+      },
+      "csvComputed": "48438"
+    },
+    {
+      "id": "C04C1",
+      "source": "census24-chg.xlsx",
+      "sheet": "NST-EST2024-CHG",
+      "cell": "N11",
+      "raw": "40026",
+      "edition": "A2",
+      "rowHeader": "A11",
+      "columnHeaders": {
+        "N3": "Change, July 1, 2023 to July 1,2024",
+        "N5": "Number"
+      },
+      "csvRecord": {
+        "STATE": "01",
+        "SUMLEV": "040",
+        "NAME": "Alabama",
+        "POPESTIMATE2024": "5157699",
+        "POPESTIMATE2023": "5117673",
+        "NPOPCHG_2024": "40026"
+      },
+      "csvComputed": "40026"
+    },
+    {
+      "id": "C04C2",
+      "source": "census24-chg.xlsx",
+      "sheet": "NST-EST2024-CHG",
+      "cell": "O11",
+      "raw": "0.78211327687407928",
+      "edition": "A2",
+      "rowHeader": "A11",
+      "columnHeaders": {
+        "N3": "Change, July 1, 2023 to July 1,2024",
+        "O5": "Percent"
+      },
+      "csvRecord": {
+        "STATE": "01",
+        "SUMLEV": "040",
+        "NAME": "Alabama",
+        "POPESTIMATE2024": "5157699",
+        "POPESTIMATE2023": "5117673",
+        "NPOPCHG_2024": "40026"
+      },
+      "csvComputed": "0.7821132768740792934601331504",
+      "equivalentDecimalRendering": {
+        "O11": "0.7821132768740793"
+      }
+    },
+    {
+      "id": "C05C1",
+      "source": "census25-chg.xlsx",
+      "sheet": "NST-EST2025-CHG",
+      "cell": "G58",
+      "raw": "7927958",
+      "edition": "A2",
+      "rowHeader": "A58",
+      "columnHeaders": {
+        "C3": "Population Estimate \n(as of July 1)",
+        "G5": "2024"
+      },
+      "csvRecord": {
+        "STATE": "53",
+        "SUMLEV": "040",
+        "NAME": "Washington",
+        "POPESTIMATE2024": "7927958"
+      },
+      "csvComputed": "7927958"
+    },
+    {
+      "id": "C05C2",
+      "source": "census25-chg.xlsx",
+      "sheet": "NST-EST2025-CHG",
+      "cell": "N58",
+      "raw": "13",
+      "edition": "A2",
+      "rowHeader": "A58",
+      "columnHeaders": {
+        "I3": "National Ranking of Regions and States",
+        "J4": "Population Estimate \n(as of July 1)",
+        "N5": "2024"
+      },
+      "rankPopulation": "50 states and DC, descending, rank=1+count(greater)",
+      "csvRecord": {
+        "STATE": "53",
+        "SUMLEV": "040",
+        "NAME": "Washington",
+        "POPESTIMATE2024": "7927958"
+      },
+      "csvComputed": "13"
+    },
+    {
+      "id": "C06C1",
+      "source": "census24-chg.xlsx",
+      "sheet": "NST-EST2024-CHG",
+      "cell": "R25",
+      "raw": "22",
+      "edition": "A2",
+      "rowHeader": "A25",
+      "columnHeaders": {
+        "R3": "National Ranking of Regions and States",
+        "R4": "Change, July 1, 2023 to July 1,2024",
+        "R5": "Number"
+      },
+      "rankPopulation": "50 states and DC, descending, rank=1+count(greater)",
+      "csvRecord": {
+        "STATE": "18",
+        "SUMLEV": "040",
+        "NAME": "Indiana",
+        "POPESTIMATE2024": "6924275",
+        "POPESTIMATE2023": "6880131",
+        "NPOPCHG_2024": "44144"
+      },
+      "csvComputed": "22"
+    },
+    {
+      "id": "C06C2",
+      "source": "census24-chg.xlsx",
+      "sheet": "NST-EST2024-CHG",
+      "cell": "S25",
+      "raw": "31",
+      "edition": "A2",
+      "rowHeader": "A25",
+      "columnHeaders": {
+        "R3": "National Ranking of Regions and States",
+        "R4": "Change, July 1, 2023 to July 1,2024",
+        "S5": "Percent"
+      },
+      "rankPopulation": "50 states and DC, descending, rank=1+count(greater)",
+      "csvRecord": {
+        "STATE": "18",
+        "SUMLEV": "040",
+        "NAME": "Indiana",
+        "POPESTIMATE2024": "6924275",
+        "POPESTIMATE2023": "6880131",
+        "NPOPCHG_2024": "44144"
+      },
+      "csvComputed": "31"
+    },
+    {
+      "id": "C07C1",
+      "source": "census24-pop.xlsx",
+      "sheet": "NST-EST2024-POP",
+      "cell": "G13",
+      "raw": "3088354",
+      "edition": "A2",
+      "rowHeader": "A13",
+      "columnHeaders": {
+        "C3": "Population Estimate (as of July 1)",
+        "G4": "2024"
+      },
+      "csvRecord": {
+        "STATE": "05",
+        "SUMLEV": "040",
+        "NAME": "Arkansas",
+        "POPESTIMATE2024": "3088354"
+      },
+      "csvComputed": "3088354"
+    },
+    {
+      "id": "C07C2",
+      "source": "census25-pop.xlsx",
+      "sheet": "NST-EST2025-POP",
+      "cell": "G13",
+      "raw": "3096080",
+      "edition": "A2",
+      "rowHeader": "A13",
+      "columnHeaders": {
+        "C3": "Population Estimate (as of July 1)",
+        "G4": "2024"
+      },
+      "csvRecord": {
+        "STATE": "05",
+        "SUMLEV": "040",
+        "NAME": "Arkansas",
+        "POPESTIMATE2024": "3096080"
+      },
+      "csvComputed": "3096080"
+    },
+    {
+      "id": "C08C1",
+      "source": "census24-chg.xlsx",
+      "sheet": "NST-EST2024-CHG",
+      "cell": "F13",
+      "raw": "7473027",
+      "edition": "A2",
+      "rowHeader": "A13",
+      "columnHeaders": {
+        "C3": "Population Estimate \n(as of July 1)",
+        "F5": "2023"
+      },
+      "csvRecord": {
+        "STATE": "04",
+        "SUMLEV": "040",
+        "NAME": "Arizona",
+        "POPESTIMATE2023": "7473027"
+      },
+      "csvComputed": "7473027"
+    },
+    {
+      "id": "C08C2",
+      "source": "census25-chg.xlsx",
+      "sheet": "NST-EST2025-CHG",
+      "cell": "F13",
+      "raw": "7452073",
+      "edition": "A2",
+      "rowHeader": "A13",
+      "columnHeaders": {
+        "C3": "Population Estimate \n(as of July 1)",
+        "F5": "2023"
+      },
+      "csvRecord": {
+        "STATE": "04",
+        "SUMLEV": "040",
+        "NAME": "Arizona",
+        "POPESTIMATE2023": "7452073"
+      },
+      "csvComputed": "7452073"
+    },
+    {
+      "id": "C09C1",
+      "source": "census24-chg.xlsx",
+      "sheet": "NST-EST2024-CHG",
+      "cell": "O43",
+      "raw": "0.65804623281312036",
+      "edition": "A2",
+      "rowHeader": "A43",
+      "columnHeaders": {
+        "N3": "Change, July 1, 2023 to July 1,2024",
+        "O5": "Percent"
+      },
+      "csvRecord": {
+        "STATE": "36",
+        "SUMLEV": "040",
+        "NAME": "New York",
+        "POPESTIMATE2024": "19867248",
+        "POPESTIMATE2023": "19737367",
+        "NPOPCHG_2024": "129881"
+      },
+      "csvComputed": "0.6580462328131204126669985921",
+      "equivalentDecimalRendering": {
+        "O43": "0.6580462328131204"
+      }
+    },
+    {
+      "id": "C09C2",
+      "source": "census24-chg.xlsx",
+      "sheet": "NST-EST2024-CHG",
+      "cell": "Q43",
+      "raw": "-1.6656493648809736",
+      "edition": "A2",
+      "rowHeader": "A43",
+      "columnHeaders": {
+        "P3": "Change, April 1, 2020 to July 1,2024",
+        "Q5": "Percent"
+      },
+      "csvRecord": {
+        "STATE": "36",
+        "SUMLEV": "040",
+        "NAME": "New York",
+        "POPESTIMATE2024": "19867248",
+        "ESTIMATESBASE2020": "20203772"
+      },
+      "csvComputed": "-1.665649364880973711245603049"
+    },
+    {
+      "id": "C10C1",
+      "source": "census25-pop.xlsx",
+      "sheet": "NST-EST2025-POP",
+      "cell": "H31",
+      "raw": "7154084",
+      "edition": "A2",
+      "rowHeader": "A31",
+      "columnHeaders": {
+        "C3": "Population Estimate (as of July 1)",
+        "H4": "2025"
+      },
+      "csvRecord": {
+        "STATE": "25",
+        "SUMLEV": "040",
+        "NAME": "Massachusetts",
+        "POPESTIMATE2025": "7154084"
+      },
+      "csvComputed": "7154084"
+    },
+    {
+      "id": "C10C2",
+      "source": "census25-pop.xlsx",
+      "sheet": "NST-EST2025-POP",
+      "cell": "A68",
+      "raw": "Release Date: January 2026",
+      "edition": "A2",
+      "independentCheck": "Publisher release page identifies January 2026."
+    },
+    {
+      "id": "C11C1",
+      "source": "census25-chg.xlsx",
+      "sheet": "NST-EST2025-CHG",
+      "cell": "U26",
+      "raw": "38",
+      "edition": "A2",
+      "rowHeader": "A26",
+      "columnHeaders": {
+        "T3": "National Ranking of Regions and States",
+        "T4": "Change, July 1, 2024 to July 1,2025",
+        "U5": "Percent"
+      },
+      "rankPopulation": "50 states and DC, descending, rank=1+count(greater)",
+      "csvRecord": {
+        "STATE": "19",
+        "SUMLEV": "040",
+        "NAME": "Iowa",
+        "POPESTIMATE2025": "3238387",
+        "POPESTIMATE2024": "3230454",
+        "NPOPCHG_2025": "7933"
+      },
+      "csvComputed": "38"
+    },
+    {
+      "id": "C11C2",
+      "source": "census25-chg.xlsx",
+      "sheet": "NST-EST2025-CHG",
+      "cell": "W26",
+      "raw": "33",
+      "edition": "A2",
+      "rowHeader": "A26",
+      "columnHeaders": {
+        "T3": "National Ranking of Regions and States",
+        "V4": "Change, April 1, 2020 to July 1,2025",
+        "W5": "Percent"
+      },
+      "rankPopulation": "50 states and DC, descending, rank=1+count(greater)",
+      "csvRecord": {
+        "STATE": "19",
+        "SUMLEV": "040",
+        "NAME": "Iowa",
+        "POPESTIMATE2025": "3238387",
+        "ESTIMATESBASE2020": "3190582"
+      },
+      "csvComputed": "33"
+    },
+    {
+      "id": "C12C1",
+      "source": "census24-pop.xlsx",
+      "sheet": "NST-EST2024-POP",
+      "cell": "B18",
+      "raw": "689545",
+      "edition": "A2",
+      "rowHeader": "A18",
+      "columnHeaders": {
+        "B3": "April 1, 2020 Estimates Base"
+      },
+      "csvRecord": {
+        "STATE": "11",
+        "SUMLEV": "040",
+        "NAME": "District of Columbia",
+        "ESTIMATESBASE2020": "689545"
+      },
+      "csvComputed": "689545"
+    },
+    {
+      "id": "C12C2",
+      "source": "census25-pop.xlsx",
+      "sheet": "NST-EST2025-POP",
+      "cell": "B18",
+      "raw": "689544",
+      "edition": "A2",
+      "rowHeader": "A18",
+      "columnHeaders": {
+        "B3": "April 1, 2020 Estimates Base"
+      },
+      "csvRecord": {
+        "STATE": "11",
+        "SUMLEV": "040",
+        "NAME": "District of Columbia",
+        "ESTIMATESBASE2020": "689544"
+      },
+      "csvComputed": "689544"
+    },
+    {
+      "id": "C16C1",
+      "source": "census25-chg.xlsx",
+      "sheet": "NST-EST2025-CHG",
+      "cell": "T63",
+      "raw": "(X)",
+      "edition": "A2",
+      "rowHeader": "A63",
+      "columnHeaders": {
+        "T3": "National Ranking of Regions and States",
+        "T4": "Change, July 1, 2024 to July 1,2025",
+        "T5": "Number"
+      },
+      "legend": "A65"
+    }
+  ],
+  "negatives": {
+    "C13": "All four native title/header rows describe whole resident populations, with no age group dimension.",
+    "C14": "County is absent from all native geographic scopes and there is no corresponding county row.",
+    "C15": "Both native POP and CHG tables end on July 1 of their vintage."
+  },
+  "method": "Values and coordinates from independently parsed original OOXML and native merges. ALLDATA series verify every numeric fact, including percentages and 51-geography ranks. Official release page or original worksheet legend verifies the two nonnumeric facts."
+}

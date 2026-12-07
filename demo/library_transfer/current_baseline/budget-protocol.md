@@ -1,0 +1,3 @@
+# Sensitivity to how much original evidence the agent receives
+
+The 425/50 and 500/50 adjacent-chunk arms were selected for comparison at 900 tokens. Reuse precisely the same persisted rankings, native chunk strings and source scopes, and vary only the common packet cap to 450, 650, 900, 1,200 or 1,800 tokens. This is an exploratory exposure study after observing the 900-token comparison. It tests whether the effect depends on that particular budget. Use every question from all six source panels and score all complete known proofs using the same formatting-sensitive and formatting-tolerant source rules. Retain unscorable questions. At 900 tokens verify every text and source coordinate byte-for-byte against the original locked opening. Do not submit new model answers.

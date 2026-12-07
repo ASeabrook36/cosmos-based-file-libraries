@@ -1,0 +1,9 @@
+# Wider passage controls
+
+Three ordinary passage methods were frozen in demo/library_transfer/raw_controls at 4404dccd0904e014b2f007b236009465abc8322677da4791dd27db4438da585e. The first 36-question mixed panel and published A informed the stress test. Neither the independent mixed library nor published B had been opened by the raw-controls developer before that freeze.
+
+Run one independent four-arm answer study per library. Compare the full frozen structural ranking with the 425-token raw passage, its better-scoring full neighbor, and raw short/long-window fusion at the same 900-token cap. Reuse existing answer and blind-grade receipts only for identical full input or blind card hashes. The 34-question unscoped library also has a pre-existing adaptive arm that can be joined by its sealed question, answer and grade. The additional tests report these paired results and the earlier ordinary passage arms separately.
+
+Known-file questions on published B go through the same confirmed title resolver used by its parent study. The search terms omit the confirmed title and the rank and corpus statistics are local to the selected original file. The global studies use the complete library and the original question. Re-rendering the structural comparator must reproduce both the sealed text and every source record before model work starts.
+
+The common native answer prompt, two answering tiers, independent blind reviews, adjudication, metering and offline verification are unchanged. Report complete correct answers with visible source support as the principal outcome. Source-coordinate exposure and input/output tokens are separate measures. New comparisons are exploratory on the first mixed library and prospective for the raw-control implementation on the two independent libraries. The independent panels already had their own tests of the structural reader in progress when this additional control was frozen.

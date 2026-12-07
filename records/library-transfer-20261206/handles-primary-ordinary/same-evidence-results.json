@@ -1,0 +1,354 @@
+{
+  "results": {
+    "all": {
+      "arms": {
+        "flat": {
+          "n": 72,
+          "supported": 44,
+          "correct": 48,
+          "actualHandles": 0,
+          "fallback": 0,
+          "meanEvidence": 888.4444444444445,
+          "meanInput": 13282.972222222223,
+          "meanOutput": 125.95833333333333,
+          "medianSeconds": 8.0110802915
+        },
+        "nearby": {
+          "n": 72,
+          "supported": 31,
+          "correct": 49,
+          "actualHandles": 0,
+          "fallback": 0,
+          "meanEvidence": 888,
+          "meanInput": 13283.222222222223,
+          "meanOutput": 125.29166666666667,
+          "medianSeconds": 7.338075375
+        },
+        "flatHandle": {
+          "n": 72,
+          "supported": 46,
+          "correct": 46,
+          "actualHandles": 72,
+          "fallback": 0,
+          "meanEvidence": 849.3888888888889,
+          "meanInput": 13255.305555555555,
+          "meanOutput": 102.76388888888889,
+          "medianSeconds": 22.2126626665
+        },
+        "nearHandle": {
+          "n": 72,
+          "supported": 47,
+          "correct": 49,
+          "actualHandles": 72,
+          "fallback": 0,
+          "meanEvidence": 872.0833333333334,
+          "meanInput": 13278.166666666666,
+          "meanOutput": 96.125,
+          "medianSeconds": 22.011457917
+        }
+      },
+      "flatToHandle": {
+        "wins": 4,
+        "losses": 2,
+        "ties": 66,
+        "gainPP": 2.78,
+        "pairedClusterBootstrap95PP": [
+          -2.86,
+          8.82
+        ],
+        "familiesPP": {
+          "policy": 0,
+          "application": 0,
+          "fiction": 0,
+          "incident": 0,
+          "economics": 0,
+          "guide": 16.67
+        },
+        "familyResample95PP": [
+          0.0,
+          8.33
+        ],
+        "leaveOneFamilyOutPP": {
+          "policy": 3.33,
+          "application": 3.33,
+          "fiction": 3.33,
+          "incident": 3.33,
+          "economics": 3.33,
+          "guide": 0
+        },
+        "tiersPP": {
+          "sol": 0,
+          "luna": 5.56
+        },
+        "clusters": 18
+      },
+      "nearbyToHandle": {
+        "wins": 17,
+        "losses": 1,
+        "ties": 54,
+        "gainPP": 22.22,
+        "pairedClusterBootstrap95PP": [
+          12.5,
+          32.43
+        ],
+        "familiesPP": {
+          "policy": 25.0,
+          "application": 25.0,
+          "fiction": 16.67,
+          "incident": 25.0,
+          "economics": 16.67,
+          "guide": 25.0
+        },
+        "familyResample95PP": [
+          19.44,
+          25.0
+        ],
+        "leaveOneFamilyOutPP": {
+          "policy": 21.67,
+          "application": 21.67,
+          "fiction": 23.33,
+          "incident": 21.67,
+          "economics": 23.33,
+          "guide": 21.67
+        },
+        "tiersPP": {
+          "sol": 16.67,
+          "luna": 27.78
+        },
+        "clusters": 18
+      }
+    },
+    "luna": {
+      "arms": {
+        "flat": {
+          "n": 36,
+          "supported": 19,
+          "correct": 23,
+          "actualHandles": 0,
+          "fallback": 0,
+          "meanEvidence": 888.4444444444445,
+          "meanInput": 12257.972222222223,
+          "meanOutput": 110.27777777777777,
+          "medianSeconds": 7.3842523335
+        },
+        "nearby": {
+          "n": 36,
+          "supported": 12,
+          "correct": 24,
+          "actualHandles": 0,
+          "fallback": 0,
+          "meanEvidence": 888,
+          "meanInput": 12258.222222222223,
+          "meanOutput": 105.80555555555556,
+          "medianSeconds": 6.689523812499999
+        },
+        "flatHandle": {
+          "n": 36,
+          "supported": 21,
+          "correct": 21,
+          "actualHandles": 36,
+          "fallback": 0,
+          "meanEvidence": 849.3888888888889,
+          "meanInput": 12230.305555555555,
+          "meanOutput": 91.83333333333333,
+          "medianSeconds": 21.250078041499997
+        },
+        "nearHandle": {
+          "n": 36,
+          "supported": 22,
+          "correct": 24,
+          "actualHandles": 36,
+          "fallback": 0,
+          "meanEvidence": 872.0833333333334,
+          "meanInput": 12253.166666666666,
+          "meanOutput": 86.52777777777777,
+          "medianSeconds": 15.148357125
+        }
+      },
+      "flatToHandle": {
+        "wins": 4,
+        "losses": 2,
+        "ties": 30,
+        "gainPP": 5.56,
+        "pairedClusterBootstrap95PP": [
+          -5.88,
+          17.65
+        ],
+        "familiesPP": {
+          "application": 0,
+          "fiction": 0,
+          "incident": 0,
+          "guide": 33.33,
+          "economics": 0,
+          "policy": 0
+        },
+        "familyResample95PP": [
+          0.0,
+          16.67
+        ],
+        "leaveOneFamilyOutPP": {
+          "application": 6.67,
+          "fiction": 6.67,
+          "incident": 6.67,
+          "guide": 0,
+          "economics": 6.67,
+          "policy": 6.67
+        },
+        "tiersPP": {
+          "luna": 5.56
+        },
+        "clusters": 18
+      },
+      "nearbyToHandle": {
+        "wins": 11,
+        "losses": 1,
+        "ties": 24,
+        "gainPP": 27.78,
+        "pairedClusterBootstrap95PP": [
+          14.29,
+          40.62
+        ],
+        "familiesPP": {
+          "application": 33.33,
+          "fiction": 33.33,
+          "incident": 16.67,
+          "guide": 50.0,
+          "economics": 0,
+          "policy": 33.33
+        },
+        "familyResample95PP": [
+          13.89,
+          38.89
+        ],
+        "leaveOneFamilyOutPP": {
+          "application": 26.67,
+          "fiction": 26.67,
+          "incident": 30.0,
+          "guide": 23.33,
+          "economics": 33.33,
+          "policy": 26.67
+        },
+        "tiersPP": {
+          "luna": 27.78
+        },
+        "clusters": 18
+      }
+    },
+    "sol": {
+      "arms": {
+        "flat": {
+          "n": 36,
+          "supported": 25,
+          "correct": 25,
+          "actualHandles": 0,
+          "fallback": 0,
+          "meanEvidence": 888.4444444444445,
+          "meanInput": 14307.972222222223,
+          "meanOutput": 141.63888888888889,
+          "medianSeconds": 8.3961455625
+        },
+        "nearby": {
+          "n": 36,
+          "supported": 19,
+          "correct": 25,
+          "actualHandles": 0,
+          "fallback": 0,
+          "meanEvidence": 888,
+          "meanInput": 14308.222222222223,
+          "meanOutput": 144.77777777777777,
+          "medianSeconds": 8.148475957999999
+        },
+        "flatHandle": {
+          "n": 36,
+          "supported": 25,
+          "correct": 25,
+          "actualHandles": 36,
+          "fallback": 0,
+          "meanEvidence": 849.3888888888889,
+          "meanInput": 14280.305555555555,
+          "meanOutput": 113.69444444444444,
+          "medianSeconds": 22.400116687500002
+        },
+        "nearHandle": {
+          "n": 36,
+          "supported": 25,
+          "correct": 25,
+          "actualHandles": 36,
+          "fallback": 0,
+          "meanEvidence": 872.0833333333334,
+          "meanInput": 14303.166666666666,
+          "meanOutput": 105.72222222222223,
+          "medianSeconds": 24.077075354
+        }
+      },
+      "flatToHandle": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 36,
+        "gainPP": 0.0,
+        "pairedClusterBootstrap95PP": [
+          0.0,
+          0.0
+        ],
+        "familiesPP": {
+          "policy": 0,
+          "incident": 0,
+          "economics": 0,
+          "fiction": 0,
+          "application": 0,
+          "guide": 0
+        },
+        "familyResample95PP": [
+          0.0,
+          0.0
+        ],
+        "leaveOneFamilyOutPP": {
+          "policy": 0,
+          "incident": 0,
+          "economics": 0,
+          "fiction": 0,
+          "application": 0,
+          "guide": 0
+        },
+        "tiersPP": {
+          "sol": 0
+        },
+        "clusters": 18
+      },
+      "nearbyToHandle": {
+        "wins": 6,
+        "losses": 0,
+        "ties": 30,
+        "gainPP": 16.67,
+        "pairedClusterBootstrap95PP": [
+          5.88,
+          28.57
+        ],
+        "familiesPP": {
+          "policy": 16.67,
+          "incident": 33.33,
+          "economics": 33.33,
+          "fiction": 0,
+          "application": 16.67,
+          "guide": 0
+        },
+        "familyResample95PP": [
+          5.56,
+          27.78
+        ],
+        "leaveOneFamilyOutPP": {
+          "policy": 16.67,
+          "incident": 13.33,
+          "economics": 13.33,
+          "fiction": 20.0,
+          "application": 16.67,
+          "guide": 20.0
+        },
+        "tiersPP": {
+          "sol": 16.67
+        },
+        "clusters": 18
+      }
+    }
+  }
+}

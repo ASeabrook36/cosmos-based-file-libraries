@@ -1,0 +1,1165 @@
+{
+  "width": 190,
+  "primaryWidth": true,
+  "groups": {
+    "900": {
+      "all": {
+        "n": 150,
+        "methods": {
+          "flat": {
+            "meanOfficialPhraseRecall": 0.055031364308883515,
+            "allPages": 0.12,
+            "pageRecall": 0.12,
+            "allExactOfficialText": 0.013333333333333334,
+            "tokens": 892.5866666666667,
+            "renderMS": 569.4570330965022,
+            "allPagesCount": 18,
+            "allExactCount": 2,
+            "wholeCount": 0,
+            "medianRenderMS": 42.288041673600674
+          },
+          "near": {
+            "meanOfficialPhraseRecall": 0.06602590526227584,
+            "allPages": 0.09333333333333334,
+            "pageRecall": 0.09333333333333334,
+            "allExactOfficialText": 0.013333333333333334,
+            "tokens": 899.1733333333333,
+            "renderMS": 95.39713562466204,
+            "allPagesCount": 14,
+            "allExactCount": 2,
+            "wholeCount": 0,
+            "medianRenderMS": 7.026041857898235
+          },
+          "whole": {
+            "meanOfficialPhraseRecall": 0.0638459645781026,
+            "allPages": 0.08,
+            "pageRecall": 0.08,
+            "allExactOfficialText": 0.013333333333333334,
+            "tokens": 898.7933333333333,
+            "renderMS": 167.74899524947008,
+            "allPagesCount": 12,
+            "allExactCount": 2,
+            "wholeCount": 82,
+            "medianRenderMS": 4.5995216351002455
+          }
+        },
+        "vsReselectedBest": {
+          "meanOfficialPhraseRecall": {
+            "n": 150,
+            "distinctSourceClusters": 84,
+            "deltaPP": -0.21799406841732372,
+            "cluster95PP": [
+              -1.6853141617304823,
+              0.3037084398976979
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 8,
+                "losses": 7,
+                "ties": 135
+              },
+              "near": {
+                "gains": 2,
+                "losses": 2,
+                "ties": 146
+              }
+            }
+          },
+          "allPages": {
+            "n": 150,
+            "distinctSourceClusters": 84,
+            "deltaPP": -3.9999999999999996,
+            "cluster95PP": [
+              -7.383171762366394,
+              -1.2499999999999998
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 0,
+                "losses": 6,
+                "ties": 144
+              },
+              "near": {
+                "gains": 0,
+                "losses": 2,
+                "ties": 148
+              }
+            }
+          },
+          "pageRecall": {
+            "n": 150,
+            "distinctSourceClusters": 84,
+            "deltaPP": -3.9999999999999996,
+            "cluster95PP": [
+              -7.383171762366394,
+              -1.2499999999999998
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 0,
+                "losses": 6,
+                "ties": 144
+              },
+              "near": {
+                "gains": 0,
+                "losses": 2,
+                "ties": 148
+              }
+            }
+          },
+          "allExactOfficialText": {
+            "n": 150,
+            "distinctSourceClusters": 84,
+            "deltaPP": 0.0,
+            "cluster95PP": [
+              -1.9111342479176876,
+              0.0
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 1,
+                "losses": 1,
+                "ties": 148
+              },
+              "near": {
+                "gains": 0,
+                "losses": 0,
+                "ties": 150
+              }
+            }
+          }
+        },
+        "meetsWithinCorpusGate": false
+      },
+      "A": {
+        "n": 76,
+        "methods": {
+          "flat": {
+            "meanOfficialPhraseRecall": 0.057184526701931894,
+            "allPages": 0.13157894736842105,
+            "pageRecall": 0.13157894736842105,
+            "allExactOfficialText": 0.013157894736842105,
+            "tokens": 891.25,
+            "renderMS": 691.2312818642117,
+            "allPagesCount": 10,
+            "allExactCount": 1,
+            "wholeCount": 0,
+            "medianRenderMS": 798.7738340161741
+          },
+          "near": {
+            "meanOfficialPhraseRecall": 0.08448489972492877,
+            "allPages": 0.10526315789473684,
+            "pageRecall": 0.10526315789473684,
+            "allExactOfficialText": 0.02631578947368421,
+            "tokens": 899.1842105263158,
+            "renderMS": 101.00569037450968,
+            "allPagesCount": 8,
+            "allExactCount": 2,
+            "wholeCount": 0,
+            "medianRenderMS": 7.158896187320352
+          },
+          "whole": {
+            "meanOfficialPhraseRecall": 0.08307644902070341,
+            "allPages": 0.10526315789473684,
+            "pageRecall": 0.10526315789473684,
+            "allExactOfficialText": 0.02631578947368421,
+            "tokens": 898.9342105263158,
+            "renderMS": 121.0545306706703,
+            "allPagesCount": 8,
+            "allExactCount": 2,
+            "wholeCount": 39,
+            "medianRenderMS": 4.5995216351002455
+          }
+        },
+        "vsReselectedBest": {
+          "meanOfficialPhraseRecall": {
+            "n": 76,
+            "distinctSourceClusters": 46,
+            "deltaPP": -0.1408450704225364,
+            "cluster95PP": [
+              -0.49219561400231754,
+              0.0
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 5,
+                "losses": 3,
+                "ties": 68
+              },
+              "near": {
+                "gains": 1,
+                "losses": 1,
+                "ties": 74
+              }
+            }
+          },
+          "allPages": {
+            "n": 76,
+            "distinctSourceClusters": 46,
+            "deltaPP": -2.631578947368421,
+            "cluster95PP": [
+              -6.756756756756757,
+              0.0
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 0,
+                "losses": 2,
+                "ties": 74
+              },
+              "near": {
+                "gains": 0,
+                "losses": 0,
+                "ties": 76
+              }
+            }
+          },
+          "pageRecall": {
+            "n": 76,
+            "distinctSourceClusters": 46,
+            "deltaPP": -2.631578947368421,
+            "cluster95PP": [
+              -6.756756756756757,
+              0.0
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 0,
+                "losses": 2,
+                "ties": 74
+              },
+              "near": {
+                "gains": 0,
+                "losses": 0,
+                "ties": 76
+              }
+            }
+          },
+          "allExactOfficialText": {
+            "n": 76,
+            "distinctSourceClusters": 46,
+            "deltaPP": 0.0,
+            "cluster95PP": [
+              0.0,
+              0.0
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 1,
+                "losses": 0,
+                "ties": 75
+              },
+              "near": {
+                "gains": 0,
+                "losses": 0,
+                "ties": 76
+              }
+            }
+          }
+        },
+        "meetsWithinCorpusGate": false
+      },
+      "B": {
+        "n": 74,
+        "methods": {
+          "flat": {
+            "meanOfficialPhraseRecall": 0.05282000833764464,
+            "allPages": 0.10810810810810811,
+            "pageRecall": 0.10810810810810811,
+            "allExactOfficialText": 0.013513513513513514,
+            "tokens": 893.9594594594595,
+            "renderMS": 444.3915884161519,
+            "allPagesCount": 8,
+            "allExactCount": 1,
+            "wholeCount": 0,
+            "medianRenderMS": 30.63112497329712
+          },
+          "near": {
+            "meanOfficialPhraseRecall": 0.04706801905738905,
+            "allPages": 0.08108108108108109,
+            "pageRecall": 0.08108108108108109,
+            "allExactOfficialText": 0,
+            "tokens": 899.1621621621622,
+            "renderMS": 89.63699831400771,
+            "allPagesCount": 6,
+            "allExactCount": 0,
+            "wholeCount": 0,
+            "medianRenderMS": 6.527791498228908
+          },
+          "whole": {
+            "meanOfficialPhraseRecall": 0.04409573731272878,
+            "allPages": 0.05405405405405406,
+            "pageRecall": 0.05405405405405406,
+            "allExactOfficialText": 0,
+            "tokens": 898.6486486486486,
+            "renderMS": 215.70547238445363,
+            "allPagesCount": 4,
+            "allExactCount": 0,
+            "wholeCount": 43,
+            "medianRenderMS": 4.602791741490364
+          }
+        },
+        "vsReselectedBest": {
+          "meanOfficialPhraseRecall": {
+            "n": 74,
+            "distinctSourceClusters": 38,
+            "deltaPP": -0.8724271024915853,
+            "cluster95PP": [
+              -4.972166064211685,
+              0.6661991584852728
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 3,
+                "losses": 4,
+                "ties": 67
+              },
+              "near": {
+                "gains": 1,
+                "losses": 1,
+                "ties": 72
+              }
+            }
+          },
+          "allPages": {
+            "n": 74,
+            "distinctSourceClusters": 38,
+            "deltaPP": -5.405405405405405,
+            "cluster95PP": [
+              -11.475409836065573,
+              -1.1764705882352942
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 0,
+                "losses": 4,
+                "ties": 70
+              },
+              "near": {
+                "gains": 0,
+                "losses": 2,
+                "ties": 72
+              }
+            }
+          },
+          "pageRecall": {
+            "n": 74,
+            "distinctSourceClusters": 38,
+            "deltaPP": -5.405405405405405,
+            "cluster95PP": [
+              -11.475409836065573,
+              -1.1764705882352942
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 0,
+                "losses": 4,
+                "ties": 70
+              },
+              "near": {
+                "gains": 0,
+                "losses": 2,
+                "ties": 72
+              }
+            }
+          },
+          "allExactOfficialText": {
+            "n": 74,
+            "distinctSourceClusters": 38,
+            "deltaPP": -1.3513513513513513,
+            "cluster95PP": [
+              -4.285714285714286,
+              0.0
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 0,
+                "losses": 1,
+                "ties": 73
+              },
+              "near": {
+                "gains": 0,
+                "losses": 0,
+                "ties": 74
+              }
+            }
+          }
+        },
+        "meetsWithinCorpusGate": false
+      }
+    },
+    "1900": {
+      "all": {
+        "n": 150,
+        "methods": {
+          "flat": {
+            "meanOfficialPhraseRecall": 0.07665038681916997,
+            "allPages": 0.14666666666666667,
+            "pageRecall": 0.15,
+            "allExactOfficialText": 0.02666666666666667,
+            "tokens": 1898.2333333333333,
+            "renderMS": 252.11792720792195,
+            "allPagesCount": 22,
+            "allExactCount": 4,
+            "wholeCount": 0,
+            "medianRenderMS": 25.308103766292334
+          },
+          "near": {
+            "meanOfficialPhraseRecall": 0.10222505250082282,
+            "allPages": 0.13333333333333333,
+            "pageRecall": 0.13333333333333333,
+            "allExactOfficialText": 0.03333333333333333,
+            "tokens": 1897.28,
+            "renderMS": 598.3145305731645,
+            "allPagesCount": 20,
+            "allExactCount": 5,
+            "wholeCount": 0,
+            "medianRenderMS": 16.945999348536134
+          },
+          "whole": {
+            "meanOfficialPhraseRecall": 0.10402623634290556,
+            "allPages": 0.13333333333333333,
+            "pageRecall": 0.13333333333333333,
+            "allExactOfficialText": 0.04666666666666667,
+            "tokens": 1898.5266666666666,
+            "renderMS": 343.95489807240665,
+            "allPagesCount": 20,
+            "allExactCount": 7,
+            "wholeCount": 150,
+            "medianRenderMS": 16.25672890804708
+          }
+        },
+        "vsReselectedBest": {
+          "meanOfficialPhraseRecall": {
+            "n": 150,
+            "distinctSourceClusters": 84,
+            "deltaPP": 0.1801183842082721,
+            "cluster95PP": [
+              -1.6609492871923102,
+              1.695410262472817
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 12,
+                "losses": 5,
+                "ties": 133
+              },
+              "near": {
+                "gains": 6,
+                "losses": 3,
+                "ties": 141
+              }
+            }
+          },
+          "allPages": {
+            "n": 150,
+            "distinctSourceClusters": 84,
+            "deltaPP": -1.3333333333333335,
+            "cluster95PP": [
+              -3.1645569620253164,
+              0.0
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 0,
+                "losses": 2,
+                "ties": 148
+              },
+              "near": {
+                "gains": 0,
+                "losses": 0,
+                "ties": 150
+              }
+            }
+          },
+          "pageRecall": {
+            "n": 150,
+            "distinctSourceClusters": 84,
+            "deltaPP": -1.6666666666666663,
+            "cluster95PP": [
+              -3.6111947791164662,
+              0.0
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 0,
+                "losses": 3,
+                "ties": 147
+              },
+              "near": {
+                "gains": 0,
+                "losses": 0,
+                "ties": 150
+              }
+            }
+          },
+          "allExactOfficialText": {
+            "n": 150,
+            "distinctSourceClusters": 84,
+            "deltaPP": 1.3333333333333335,
+            "cluster95PP": [
+              -1.4814814814814816,
+              4.545454545454546
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 4,
+                "losses": 1,
+                "ties": 145
+              },
+              "near": {
+                "gains": 3,
+                "losses": 1,
+                "ties": 146
+              }
+            }
+          }
+        },
+        "meetsWithinCorpusGate": false
+      },
+      "A": {
+        "n": 76,
+        "methods": {
+          "flat": {
+            "meanOfficialPhraseRecall": 0.06475383730237667,
+            "allPages": 0.15789473684210525,
+            "pageRecall": 0.15789473684210525,
+            "allExactOfficialText": 0.013157894736842105,
+            "tokens": 1897.7105263157894,
+            "renderMS": 328.67967705609965,
+            "allPagesCount": 12,
+            "allExactCount": 1,
+            "wholeCount": 0,
+            "medianRenderMS": 24.705250281840563
+          },
+          "near": {
+            "meanOfficialPhraseRecall": 0.11599942591258501,
+            "allPages": 0.14473684210526316,
+            "pageRecall": 0.14473684210526316,
+            "allExactOfficialText": 0.039473684210526314,
+            "tokens": 1897.842105263158,
+            "renderMS": 592.755876628584,
+            "allPagesCount": 11,
+            "allExactCount": 3,
+            "wholeCount": 0,
+            "medianRenderMS": 15.142666408792138
+          },
+          "whole": {
+            "meanOfficialPhraseRecall": 0.11141057796863163,
+            "allPages": 0.14473684210526316,
+            "pageRecall": 0.14473684210526316,
+            "allExactOfficialText": 0.05263157894736842,
+            "tokens": 1899.0131578947369,
+            "renderMS": 239.42004723817502,
+            "allPagesCount": 11,
+            "allExactCount": 4,
+            "wholeCount": 76,
+            "medianRenderMS": 15.507958130910993
+          }
+        },
+        "vsReselectedBest": {
+          "meanOfficialPhraseRecall": {
+            "n": 76,
+            "distinctSourceClusters": 46,
+            "deltaPP": -0.4588847943953381,
+            "cluster95PP": [
+              -3.9473684210526314,
+              2.2131402754901925
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 7,
+                "losses": 3,
+                "ties": 66
+              },
+              "near": {
+                "gains": 4,
+                "losses": 2,
+                "ties": 70
+              }
+            }
+          },
+          "allPages": {
+            "n": 76,
+            "distinctSourceClusters": 46,
+            "deltaPP": -1.315789473684209,
+            "cluster95PP": [
+              -3.9473684210526327,
+              0.0
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 0,
+                "losses": 1,
+                "ties": 75
+              },
+              "near": {
+                "gains": 0,
+                "losses": 0,
+                "ties": 76
+              }
+            }
+          },
+          "pageRecall": {
+            "n": 76,
+            "distinctSourceClusters": 46,
+            "deltaPP": -1.315789473684209,
+            "cluster95PP": [
+              -3.9473684210526327,
+              0.0
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 0,
+                "losses": 1,
+                "ties": 75
+              },
+              "near": {
+                "gains": 0,
+                "losses": 0,
+                "ties": 76
+              }
+            }
+          },
+          "allExactOfficialText": {
+            "n": 76,
+            "distinctSourceClusters": 46,
+            "deltaPP": 1.3157894736842104,
+            "cluster95PP": [
+              -3.749999999999999,
+              8.065605928509138
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 3,
+                "losses": 0,
+                "ties": 73
+              },
+              "near": {
+                "gains": 2,
+                "losses": 1,
+                "ties": 73
+              }
+            }
+          }
+        },
+        "meetsWithinCorpusGate": false
+      },
+      "B": {
+        "n": 74,
+        "methods": {
+          "flat": {
+            "meanOfficialPhraseRecall": 0.088868464701282,
+            "allPages": 0.13513513513513514,
+            "pageRecall": 0.14189189189189189,
+            "allExactOfficialText": 0.04054054054054054,
+            "tokens": 1898.7702702702702,
+            "renderMS": 173.48694087736106,
+            "allPagesCount": 10,
+            "allExactCount": 3,
+            "wholeCount": 0,
+            "medianRenderMS": 25.308103766292334
+          },
+          "near": {
+            "meanOfficialPhraseRecall": 0.08807839872658058,
+            "allPages": 0.12162162162162163,
+            "pageRecall": 0.12162162162162163,
+            "allExactOfficialText": 0.02702702702702703,
+            "tokens": 1896.7027027027027,
+            "renderMS": 604.0234184081389,
+            "allPagesCount": 9,
+            "allExactCount": 2,
+            "wholeCount": 0,
+            "medianRenderMS": 19.51979147270322
+          },
+          "whole": {
+            "meanOfficialPhraseRecall": 0.09644231791648418,
+            "allPages": 0.12162162162162163,
+            "pageRecall": 0.12162162162162163,
+            "allExactOfficialText": 0.04054054054054054,
+            "tokens": 1898.027027027027,
+            "renderMS": 451.3150151454013,
+            "allPagesCount": 9,
+            "allExactCount": 3,
+            "wholeCount": 74,
+            "medianRenderMS": 16.731082927435637
+          }
+        },
+        "vsReselectedBest": {
+          "meanOfficialPhraseRecall": {
+            "n": 74,
+            "distinctSourceClusters": 38,
+            "deltaPP": 0.7573853215202166,
+            "cluster95PP": [
+              -2.879173769319939,
+              2.1271154689482605
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 5,
+                "losses": 2,
+                "ties": 67
+              },
+              "near": {
+                "gains": 2,
+                "losses": 1,
+                "ties": 71
+              }
+            }
+          },
+          "allPages": {
+            "n": 74,
+            "distinctSourceClusters": 38,
+            "deltaPP": -1.3513513513513513,
+            "cluster95PP": [
+              -3.8961038961038947,
+              0.0
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 0,
+                "losses": 1,
+                "ties": 73
+              },
+              "near": {
+                "gains": 0,
+                "losses": 0,
+                "ties": 74
+              }
+            }
+          },
+          "pageRecall": {
+            "n": 74,
+            "distinctSourceClusters": 38,
+            "deltaPP": -2.027027027027026,
+            "cluster95PP": [
+              -4.861534552845531,
+              0.0
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 0,
+                "losses": 2,
+                "ties": 72
+              },
+              "near": {
+                "gains": 0,
+                "losses": 0,
+                "ties": 74
+              }
+            }
+          },
+          "allExactOfficialText": {
+            "n": 74,
+            "distinctSourceClusters": 38,
+            "deltaPP": 0.0,
+            "cluster95PP": [
+              -3.4090909090909087,
+              4.0
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 1,
+                "losses": 1,
+                "ties": 72
+              },
+              "near": {
+                "gains": 1,
+                "losses": 0,
+                "ties": 73
+              }
+            }
+          }
+        },
+        "meetsWithinCorpusGate": false
+      }
+    },
+    "5000": {
+      "all": {
+        "n": 150,
+        "methods": {
+          "flat": {
+            "meanOfficialPhraseRecall": 0.10292796441820833,
+            "allPages": 0.22,
+            "pageRecall": 0.22666666666666666,
+            "allExactOfficialText": 0.02666666666666667,
+            "tokens": 4998.32,
+            "renderMS": 638.5573269954572,
+            "allPagesCount": 33,
+            "allExactCount": 4,
+            "wholeCount": 0,
+            "medianRenderMS": 82.9240835737437
+          },
+          "near": {
+            "meanOfficialPhraseRecall": 0.12025883187803184,
+            "allPages": 0.17333333333333334,
+            "pageRecall": 0.17666666666666667,
+            "allExactOfficialText": 0.04,
+            "tokens": 4997.533333333334,
+            "renderMS": 1271.1753369371097,
+            "allPagesCount": 26,
+            "allExactCount": 6,
+            "wholeCount": 0,
+            "medianRenderMS": 70.39768761023879
+          },
+          "whole": {
+            "meanOfficialPhraseRecall": 0.12736637271020748,
+            "allPages": 0.15333333333333332,
+            "pageRecall": 0.15666666666666668,
+            "allExactOfficialText": 0.06,
+            "tokens": 4998.033333333334,
+            "renderMS": 900.1456822454929,
+            "allPagesCount": 23,
+            "allExactCount": 9,
+            "wholeCount": 150,
+            "medianRenderMS": 68.43702076002955
+          }
+        },
+        "vsReselectedBest": {
+          "meanOfficialPhraseRecall": {
+            "n": 150,
+            "distinctSourceClusters": 84,
+            "deltaPP": 0.7107540832175643,
+            "cluster95PP": [
+              -0.8421848913150556,
+              1.8650823336195843
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 11,
+                "losses": 11,
+                "ties": 128
+              },
+              "near": {
+                "gains": 6,
+                "losses": 3,
+                "ties": 141
+              }
+            }
+          },
+          "allPages": {
+            "n": 150,
+            "distinctSourceClusters": 84,
+            "deltaPP": -6.666666666666668,
+            "cluster95PP": [
+              -10.559115562942875,
+              -3.0483185513673385
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 0,
+                "losses": 10,
+                "ties": 140
+              },
+              "near": {
+                "gains": 0,
+                "losses": 3,
+                "ties": 147
+              }
+            }
+          },
+          "pageRecall": {
+            "n": 150,
+            "distinctSourceClusters": 84,
+            "deltaPP": -6.999999999999998,
+            "cluster95PP": [
+              -10.927411009933776,
+              -3.521126760563381
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 0,
+                "losses": 12,
+                "ties": 138
+              },
+              "near": {
+                "gains": 0,
+                "losses": 3,
+                "ties": 147
+              }
+            }
+          },
+          "allExactOfficialText": {
+            "n": 150,
+            "distinctSourceClusters": 84,
+            "deltaPP": 1.9999999999999998,
+            "cluster95PP": [
+              0.0,
+              5.263157894736842
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 5,
+                "losses": 0,
+                "ties": 145
+              },
+              "near": {
+                "gains": 3,
+                "losses": 0,
+                "ties": 147
+              }
+            }
+          }
+        },
+        "meetsWithinCorpusGate": false
+      },
+      "A": {
+        "n": 76,
+        "methods": {
+          "flat": {
+            "meanOfficialPhraseRecall": 0.09590590824688226,
+            "allPages": 0.19736842105263158,
+            "pageRecall": 0.20394736842105263,
+            "allExactOfficialText": 0.013157894736842105,
+            "tokens": 4997.578947368421,
+            "renderMS": 753.4825943630973,
+            "allPagesCount": 15,
+            "allExactCount": 1,
+            "wholeCount": 0,
+            "medianRenderMS": 91.64556255564094
+          },
+          "near": {
+            "meanOfficialPhraseRecall": 0.12199503994767273,
+            "allPages": 0.17105263157894737,
+            "pageRecall": 0.17105263157894737,
+            "allExactOfficialText": 0.039473684210526314,
+            "tokens": 4998.25,
+            "renderMS": 1191.7679846213248,
+            "allPagesCount": 13,
+            "allExactCount": 3,
+            "wholeCount": 0,
+            "medianRenderMS": 71.61866640672088
+          },
+          "whole": {
+            "meanOfficialPhraseRecall": 0.1306922681094767,
+            "allPages": 0.15789473684210525,
+            "pageRecall": 0.15789473684210525,
+            "allExactOfficialText": 0.06578947368421052,
+            "tokens": 4998.105263157895,
+            "renderMS": 827.2203958813885,
+            "allPagesCount": 12,
+            "allExactCount": 5,
+            "wholeCount": 76,
+            "medianRenderMS": 69.83418762683868
+          }
+        },
+        "vsReselectedBest": {
+          "meanOfficialPhraseRecall": {
+            "n": 76,
+            "distinctSourceClusters": 46,
+            "deltaPP": 0.8697228161803974,
+            "cluster95PP": [
+              -2.0408202302258016,
+              2.8150919395668494
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 7,
+                "losses": 4,
+                "ties": 65
+              },
+              "near": {
+                "gains": 4,
+                "losses": 1,
+                "ties": 71
+              }
+            }
+          },
+          "allPages": {
+            "n": 76,
+            "distinctSourceClusters": 46,
+            "deltaPP": -3.9473684210526327,
+            "cluster95PP": [
+              -8.643317230273752,
+              0.0
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 0,
+                "losses": 3,
+                "ties": 73
+              },
+              "near": {
+                "gains": 0,
+                "losses": 1,
+                "ties": 75
+              }
+            }
+          },
+          "pageRecall": {
+            "n": 76,
+            "distinctSourceClusters": 46,
+            "deltaPP": -4.605263157894737,
+            "cluster95PP": [
+              -9.322316384180791,
+              -0.7246376811594207
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 0,
+                "losses": 4,
+                "ties": 72
+              },
+              "near": {
+                "gains": 0,
+                "losses": 1,
+                "ties": 75
+              }
+            }
+          },
+          "allExactOfficialText": {
+            "n": 76,
+            "distinctSourceClusters": 46,
+            "deltaPP": 2.631578947368421,
+            "cluster95PP": [
+              0.0,
+              8.823529411764705
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 4,
+                "losses": 0,
+                "ties": 72
+              },
+              "near": {
+                "gains": 2,
+                "losses": 0,
+                "ties": 74
+              }
+            }
+          }
+        },
+        "meetsWithinCorpusGate": false
+      },
+      "B": {
+        "n": 74,
+        "methods": {
+          "flat": {
+            "meanOfficialPhraseRecall": 0.11013980589146212,
+            "allPages": 0.24324324324324326,
+            "pageRecall": 0.25,
+            "allExactOfficialText": 0.04054054054054054,
+            "tokens": 4999.081081081081,
+            "renderMS": 520.5259713205836,
+            "allPagesCount": 18,
+            "allExactCount": 3,
+            "wholeCount": 0,
+            "medianRenderMS": 75.01756260171533
+          },
+          "near": {
+            "meanOfficialPhraseRecall": 0.11847569926596822,
+            "allPages": 0.17567567567567569,
+            "pageRecall": 0.18243243243243243,
+            "allExactOfficialText": 0.04054054054054054,
+            "tokens": 4996.7972972972975,
+            "renderMS": 1352.7288339100778,
+            "allPagesCount": 13,
+            "allExactCount": 3,
+            "wholeCount": 0,
+            "medianRenderMS": 68.22381215170026
+          },
+          "whole": {
+            "meanOfficialPhraseRecall": 0.12395058824609313,
+            "allPages": 0.14864864864864866,
+            "pageRecall": 0.1554054054054054,
+            "allExactOfficialText": 0.05405405405405406,
+            "tokens": 4997.959459459459,
+            "renderMS": 975.0419222951136,
+            "allPagesCount": 11,
+            "allExactCount": 4,
+            "wholeCount": 74,
+            "medianRenderMS": 68.43702076002955
+          }
+        },
+        "vsReselectedBest": {
+          "meanOfficialPhraseRecall": {
+            "n": 74,
+            "distinctSourceClusters": 38,
+            "deltaPP": 0.5474888980124895,
+            "cluster95PP": [
+              -1.2297804844636613,
+              1.9828024198471683
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 4,
+                "losses": 7,
+                "ties": 63
+              },
+              "near": {
+                "gains": 2,
+                "losses": 2,
+                "ties": 70
+              }
+            }
+          },
+          "allPages": {
+            "n": 74,
+            "distinctSourceClusters": 38,
+            "deltaPP": -9.45945945945946,
+            "cluster95PP": [
+              -16.666666666666668,
+              -3.7500000000000004
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 0,
+                "losses": 7,
+                "ties": 67
+              },
+              "near": {
+                "gains": 0,
+                "losses": 2,
+                "ties": 72
+              }
+            }
+          },
+          "pageRecall": {
+            "n": 74,
+            "distinctSourceClusters": 38,
+            "deltaPP": -9.45945945945946,
+            "cluster95PP": [
+              -16.393442622950815,
+              -3.90625
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 0,
+                "losses": 8,
+                "ties": 66
+              },
+              "near": {
+                "gains": 0,
+                "losses": 2,
+                "ties": 72
+              }
+            }
+          },
+          "allExactOfficialText": {
+            "n": 74,
+            "distinctSourceClusters": 38,
+            "deltaPP": 1.3513513513513513,
+            "cluster95PP": [
+              0.0,
+              4.2857142857142865
+            ],
+            "pairedCounts": {
+              "flat": {
+                "gains": 1,
+                "losses": 0,
+                "ties": 73
+              },
+              "near": {
+                "gains": 1,
+                "losses": 0,
+                "ties": 73
+              }
+            }
+          }
+        },
+        "meetsWithinCorpusGate": false
+      }
+    }
+  },
+  "comparator900Mismatches": 0
+}

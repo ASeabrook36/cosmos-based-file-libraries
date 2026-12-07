@@ -1,0 +1,55 @@
+{
+  "publisher": "Internet Assigned Numbers Authority (IANA), Time Zone Database",
+  "sourcePage": "https://www.iana.org/time-zones",
+  "retrieved": "2026-12-03",
+  "selection": "Two adjacent named release dates; canonical Region and Rule inventories, aliases and place records for a prespecified purposive set of named zones plus comparison neighbours. Original edition-specific timestamp notices and compiler field definitions retained.",
+  "releaseArchives": {
+    "tzcode2026f.tar.gz": {
+      "url": "https://data.iana.org/time-zones/releases/tzcode2026f.tar.gz",
+      "sha256": "5a18da01393679ef2559214dc687563f7f3d05691f6f58b7fbc0166f3e796cd6",
+      "bytes": 329832
+    },
+    "tzdata2026e.tar.gz": {
+      "url": "https://data.iana.org/time-zones/releases/tzdata2026e.tar.gz",
+      "sha256": "b26882805f26aac59d5b222978e6580484b834ccdc98be89df2f05a6dc53a652",
+      "bytes": 481989
+    },
+    "tzdata2026f.tar.gz": {
+      "url": "https://data.iana.org/time-zones/releases/tzdata2026f.tar.gz",
+      "sha256": "01b4a91cec5167ed48c11e8ab78f2048cead78ce94b0cafcad0ae8c5a3044d3d",
+      "bytes": 483310
+    }
+  },
+  "membersSHA256": {
+    "2026e/northamerica": "c0c5da0dc337444d80709cf9f8d8011719b789df160ce107a5c38c90e73dc54c",
+    "2026e/southamerica": "13be56a242da3c1a4a6d12050e5fd48b1753c8c1dc237cbc2edb40eac636be7f",
+    "2026e/australasia": "846ba455578e3e0f9eb850f05be3cc06d02ff51bbe4b726f755be9dc765f16c9",
+    "2026e/backward": "b8296b9ef1ece72d813878132c0f17e2c52b26af6004eeb9c37d049b64cd9401",
+    "2026e/zone1970.tab": "5f23781702bf51408ff1581daa109ab3b9257fb433b1554e579d92172892c0cf",
+    "2026e/NEWS": "b1aecd6fe12b04ca145395ff52b9550e5315a1126da49b35f3637a2fe915501c",
+    "2026f/northamerica": "da7366f6e0862ed15cb787dd056dca3a255df2ec50d19ff0a9f54eeb1562083a",
+    "2026f/southamerica": "df4f2ae71a6980a76038f51bfc4cdaaca9af5ba8799df0b5bc73283db68c8cd6",
+    "2026f/australasia": "846ba455578e3e0f9eb850f05be3cc06d02ff51bbe4b726f755be9dc765f16c9",
+    "2026f/backward": "b8296b9ef1ece72d813878132c0f17e2c52b26af6004eeb9c37d049b64cd9401",
+    "2026f/zone1970.tab": "5f23781702bf51408ff1581daa109ab3b9257fb433b1554e579d92172892c0cf",
+    "2026f/NEWS": "1b22446d6ac1690fec6fde2ad8283b40ca20ea2ed9607da386a1ecfeb3c13a1d",
+    "2026f/zic.8.txt": "4bc28551b04189b5fba3f1ac19d55c164ebe9adffac205ae40e9f6cc1f1f7e2a"
+  },
+  "selectedZones": [
+    "America/Argentina/Buenos_Aires",
+    "America/Chicago",
+    "America/Coyhaique",
+    "America/Havana",
+    "America/Punta_Arenas",
+    "America/Santiago",
+    "America/Sao_Paulo",
+    "America/Winnipeg",
+    "Australia/Brisbane",
+    "Australia/Lord_Howe",
+    "Australia/Sydney",
+    "Pacific/Auckland",
+    "Pacific/Chatham"
+  ],
+  "license": "Public domain per the two release LICENSE files. No exceptions identified for these data and documentation members.",
+  "projection": "H1 encodes archive release/member. Group headings carry the native Zone/Rule name. Display tables split native fields, retain original order and leave Zone continuation names empty; each data/header line maps to the upstream line. No translations, computed offsets or editorial answers appear in the corpus."
+}

@@ -1,0 +1,152 @@
+{
+  "source": "Internal independent source-projection audit. Frozen inputs and gold were read only. The supplementary recoveries do not alter the original coordinate metric.",
+  "sourceMapSHA256": "84e8b5149c551c675eaba05a99026b72d22eb1973ed0765d06eb20c6e6057919",
+  "goldSHA256": "e0d4be0f6ebb35127ada150ca9c83af7411f66401b1348ddba0fc92b14be71ac",
+  "originalFiles": 14,
+  "customReaderDocuments": 12,
+  "customReadingCopyWords": 39461,
+  "genericReadingCopyWords": 40910,
+  "totals": {
+    "emittedLines": 1876,
+    "facts": 52,
+    "nativeKeyedFacts": 50,
+    "exactXPathWitnessOccurrences": 74,
+    "exactXPathAndNormalizedText": 73,
+    "ancestorRowRetainsExactQuote": 2,
+    "exactXPathChangedText": 1
+  },
+  "files": {
+    "copyright-prereg.html.md": {
+      "lines": 78,
+      "words": 1545,
+      "declaredOrInferredEncoding": "UTF-8",
+      "tailTextAddresses": 1
+    },
+    "copyright-register.html.md": {
+      "lines": 72,
+      "words": 1764,
+      "declaredOrInferredEncoding": "UTF-8",
+      "tailTextAddresses": 0
+    },
+    "emma-1.xhtml.md": {
+      "lines": 49,
+      "words": 3268,
+      "declaredOrInferredEncoding": "UTF-8",
+      "tailTextAddresses": 0
+    },
+    "emma-2.xhtml.md": {
+      "lines": 16,
+      "words": 1751,
+      "declaredOrInferredEncoding": "UTF-8",
+      "tailTextAddresses": 0
+    },
+    "ons-feb.html.md": {
+      "lines": 318,
+      "words": 6887,
+      "declaredOrInferredEncoding": "utf-8",
+      "tailTextAddresses": 0
+    },
+    "ons-jan.html.md": {
+      "lines": 330,
+      "words": 6900,
+      "declaredOrInferredEncoding": "utf-8",
+      "tailTextAddresses": 0
+    },
+    "packages.html.md": {
+      "lines": 215,
+      "words": 2704,
+      "declaredOrInferredEncoding": "utf-8",
+      "tailTextAddresses": 0
+    },
+    "persuasion-1.xhtml.md": {
+      "lines": 25,
+      "words": 2611,
+      "declaredOrInferredEncoding": "UTF-8",
+      "tailTextAddresses": 0
+    },
+    "persuasion-2.xhtml.md": {
+      "lines": 19,
+      "words": 1974,
+      "declaredOrInferredEncoding": "UTF-8",
+      "tailTextAddresses": 0
+    },
+    "pol-annual.html.md": {
+      "lines": 95,
+      "words": 2778,
+      "declaredOrInferredEncoding": "utf-8",
+      "tailTextAddresses": 1
+    },
+    "pol-travel.html.md": {
+      "lines": 52,
+      "words": 820,
+      "declaredOrInferredEncoding": "utf-8",
+      "tailTextAddresses": 0
+    },
+    "storm-btv.html.md": {
+      "lines": 235,
+      "words": 4889,
+      "declaredOrInferredEncoding": "ISO-8859-1",
+      "tailTextAddresses": 26
+    },
+    "storm-iowa.html.md": {
+      "lines": 346,
+      "words": 2681,
+      "declaredOrInferredEncoding": "ISO-8859-1",
+      "tailTextAddresses": 6
+    },
+    "testpypi.html.md": {
+      "lines": 26,
+      "words": 338,
+      "declaredOrInferredEncoding": "utf-8",
+      "tailTextAddresses": 0
+    }
+  },
+  "sixFamilySample": {
+    "selection": "Smallest SHA-256 of native-audit/ plus question ID within each family; checked projected passages and raw HTML/XHTML element structure.",
+    "A03": "Preregistration line 42 retains the 2,000-character limit, approximate word count, public-record treatment and confidentiality qualifier.",
+    "E04": "January ONS line 119 preserves both negative air-fare changes and the interpretation of their year-over-year contribution.",
+    "F05": "Emma chapter 2 lines 4, 6 and 9 preserve the family relationship, transfer of care and later adoption of the surname.",
+    "G05": "Packaging tutorial line 20 preserves the empty __init__.py explanation for regular packages.",
+    "I03": "Iowa lines 123/128/129 and 134/139/140 preserve the names, path lengths and widths of the two different tornadoes.",
+    "P02": "Annual leave rows 20–21 preserve the service-duration headings and both pay periods for a full-time employee."
+  },
+  "recoveredWitnesses": [
+    {
+      "question": "I01",
+      "factIndex": 0,
+      "witness": {
+        "document": "storm-iowa.html.md",
+        "start_line": 113,
+        "end_line": 113,
+        "quote": "Multiple rounds of thunderstorms brought torrential rainfall, damaging winds, hail and destructive tornadoes to the state. These thunderstorms were the result of a low pressure system which lifted north into the area on the night of May 20th, 2024, producing slow moving storms that dropped 2 to 4 inches of rainfall. This resulted in flash flooding over portions of northern and central Iowa through the morning of May 21st, 2024."
+      },
+      "sourceStartCharacter": 2,
+      "sourceEndCharacter": 433,
+      "priorXPath": "/html/body/div[3]/div[2]/div[2]/div/div[2]/div[3]/div/div/table[1]/tbody/tr/td[1]/p[1]",
+      "emittedAncestorXPath": "/html/body/div[3]/div[2]/div[2]/div/div[2]/div[3]/div/div/table[1]/tbody/tr"
+    },
+    {
+      "question": "I06",
+      "factIndex": 0,
+      "witness": {
+        "document": "storm-iowa.html.md",
+        "start_line": 113,
+        "end_line": 113,
+        "quote": "Following the heavy rainfall through the morning, skies cleared out ahead of an approaching cold front. By the afternoon hours of May 21st, 2024, this cold front produced a line of strong thunderstorms which produced multiple strong tornadoes throughout the state, including one which led to significant damage in the town of Greenfield, IA, among other locations. This line of storms also produced damaging winds, leading to widespread tree damage and power outages throughout the forecast area."
+      },
+      "sourceStartCharacter": 434,
+      "sourceEndCharacter": 930,
+      "priorXPath": "/html/body/div[3]/div[2]/div[2]/div/div[2]/div[3]/div/div/table[1]/tbody/tr/td[1]/p[2]",
+      "emittedAncestorXPath": "/html/body/div[3]/div[2]/div[2]/div/div[2]/div[3]/div/div/table[1]/tbody/tr"
+    }
+  ],
+  "limitations": [
+    "Both missing exact-XPath claims are physically present in Iowa line 113. Its 1,504 characters combine multiple paragraphs and a neighboring layout cell. Requiring the whole merged line can penalize a reader that returns the necessary source sentence. The two supplemental exact quote receipts preserve the original granularity.",
+    "Rows preserve cell order but drop colspan and rowspan relationships. The February ONS two-tier header at lines 67–68 has original colspan=2 on both measure labels. In the projected Markdown, line 67 has three cells and line 68 has five. The communication values on line 78 remain correct, but the layout metadata is needed to bind each value to both axes reliably.",
+    "The NWS pages omit a machine-readable charset in their captured HTML. The parser inferred ISO-8859-1. In the Burlington paragraph shared with I05 (native line 164) 20Â°F in the custom UTF-8 reading copy becomes 20Ã\\x82Â°F. Its numeric values survive but the output is not Unicode-equivalent. Both projected copies have some degree-symbol artifacts.",
+    "Preserving each original separately produces 14 files rather than 12 reading copies. The two first chapters both have the metadata title I and the two second chapters II, so a title-only search cannot distinguish these novels. Filename or collection metadata can restore the host book identity.",
+    "The NWS pages fall back to body extraction. The Iowa page emits the article Overview only at line 112 after navigation and has two content-free ## headings (318 and 319). PyPA header permalink symbols are retained. Preformatted lines are stripped of indentation, so code meaning or file-tree alignment can change. XPath and original HTML line alone can identify a multiline pre node but not the specific code line within it.",
+    "The generic fallback can also improve retention. The Copyright Office preregistration eligibility list retains the linked class requirement and its following text as native lines 9–11, whereas the custom projection has only “the work must” at the corresponding point.",
+    "All 1,876 address mappings are resolvable and the archived node source line matches. This proves provenance within the captured inputs, not completeness or extraction fidelity on other websites, dynamic content, PDFs or native office files."
+  ]
+}

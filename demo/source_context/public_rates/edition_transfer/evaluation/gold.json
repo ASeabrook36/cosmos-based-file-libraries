@@ -1,0 +1,374 @@
+[
+  {
+    "id": "E01",
+    "category": "city",
+    "question": "For Round Rock, TX, how much lodging does the FY2021 master table allow for a January night?",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "The FY2021 lodging rate for Round Rock, TX, is 102 dollars.",
+        "evidence": [
+          {
+            "file": "rates21.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "| ID | STATE | DESTINATION | COUNTY/LOCATION DEFINED | SEASON BEGIN | SEASON END | FY21 Lodging Rate | FY21 M&IE |"
+          },
+          {
+            "file": "rates21.xlsx.md",
+            "start": 588,
+            "end": 588,
+            "quote": "| 355 | TX | Round Rock  | Williamson |  |  | 102 | 56 |"
+          }
+        ],
+        "id": "E01C1"
+      }
+    ]
+  },
+  {
+    "id": "E02",
+    "category": "boundary",
+    "question": "I'm checking the FY2022 master for Nantucket, MA. Which lodging rate begins October 1, and on what date does that rate's season end?",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "The period beginning October 1 has a lodging rate of 163 dollars and ends May 31.",
+        "evidence": [
+          {
+            "file": "rates22.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "| ID | STATE | DESTINATION | COUNTY/LOCATION DEFINED | SEASON BEGIN | SEASON END | FY22 Lodging Rate | FY22 M&IE |"
+          },
+          {
+            "file": "rates22.xlsx.md",
+            "start": 300,
+            "end": 300,
+            "quote": "| 153 | MA | Nantucket | Nantucket | October 1 | May 31 | 163 | 79 |"
+          }
+        ],
+        "id": "E02C1"
+      }
+    ]
+  },
+  {
+    "id": "E03",
+    "category": "revised_city",
+    "question": "Compare the two master schedules for Worcester, MA. Give the FY2021 and FY2022 M&IE amounts separately.",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "In FY2021 the M&IE amount is 61 dollars for Worcester, MA.",
+        "evidence": [
+          {
+            "file": "rates21.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "| ID | STATE | DESTINATION | COUNTY/LOCATION DEFINED | SEASON BEGIN | SEASON END | FY21 Lodging Rate | FY21 M&IE |"
+          },
+          {
+            "file": "rates21.xlsx.md",
+            "start": 309,
+            "end": 309,
+            "quote": "| 160 | MA | Worcester | Worcester |  |  | 125 | 61 |"
+          }
+        ],
+        "id": "E03C1"
+      },
+      {
+        "fact": "In FY2022 the M&IE amount is 69 dollars for Worcester, MA.",
+        "evidence": [
+          {
+            "file": "rates22.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "| ID | STATE | DESTINATION | COUNTY/LOCATION DEFINED | SEASON BEGIN | SEASON END | FY22 Lodging Rate | FY22 M&IE |"
+          },
+          {
+            "file": "rates22.xlsx.md",
+            "start": 309,
+            "end": 309,
+            "quote": "| 160 | MA | Worcester | Worcester |  |  | 125 | 69 |"
+          }
+        ],
+        "id": "E03C2"
+      }
+    ]
+  },
+  {
+    "id": "E04",
+    "category": "same_name",
+    "question": "The FY2022 master has more than one destination named Rochester. Which state and January lodging amount does each entry give?",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "For Rochester in MN, FY2022 lodging is 133 dollars.",
+        "evidence": [
+          {
+            "file": "rates22.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "| ID | STATE | DESTINATION | COUNTY/LOCATION DEFINED | SEASON BEGIN | SEASON END | FY22 Lodging Rate | FY22 M&IE |"
+          },
+          {
+            "file": "rates22.xlsx.md",
+            "start": 371,
+            "end": 371,
+            "quote": "| 202 | MN | Rochester | Olmsted |  |  | 133 | 64 |"
+          }
+        ],
+        "id": "E04C1"
+      },
+      {
+        "fact": "For Rochester in NY, FY2022 lodging is 114 dollars.",
+        "evidence": [
+          {
+            "file": "rates22.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "| ID | STATE | DESTINATION | COUNTY/LOCATION DEFINED | SEASON BEGIN | SEASON END | FY22 Lodging Rate | FY22 M&IE |"
+          },
+          {
+            "file": "rates22.xlsx.md",
+            "start": 469,
+            "end": 469,
+            "quote": "| 272 | NY | Rochester | Monroe |  |  | 114 | 69 |"
+          }
+        ],
+        "id": "E04C2"
+      }
+    ]
+  },
+  {
+    "id": "E05",
+    "category": "separated_key",
+    "question": "In the FY2022 ZIP workbook, what Meals amount is on the original line for 07205?",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "The FY2022 Meals cell for 07205 is 69 dollars.",
+        "evidence": [
+          {
+            "file": "zip22.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip22.xlsx.md",
+            "start": 2442,
+            "end": 2442,
+            "quote": "| 250 | Springfield / Cranford / New Providence | Union County, NJ | Union | NJ | 07205 | 2022 | 126 | 126 | 126 | 126 | 126 | 126 | 126 | 126 | 126 | 126 | 126 | 126 | 69 |"
+          }
+        ],
+        "id": "E05C1"
+      }
+    ]
+  },
+  {
+    "id": "E06",
+    "category": "competing_zip",
+    "question": "Using the FY2023 ZIP sheet, list all the destination names and June lodging amounts it associates with 68046.",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "Standard Rate lists June lodging of 98 dollars for 68046 in FY2023.",
+        "evidence": [
+          {
+            "file": "zip23.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip23.xlsx.md",
+            "start": 30159,
+            "end": 30159,
+            "quote": "| 0 | Standard Rate |  |  | NE | 68046 | 2023 | 98 | 98 | 98 | 98 | 98 | 98 | 98 | 98 | 98 | 98 | 98 | 98 | 59 |"
+          }
+        ],
+        "id": "E06C1"
+      },
+      {
+        "fact": "Omaha lists June lodging of 110 dollars for 68046 in FY2023.",
+        "evidence": [
+          {
+            "file": "zip23.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip23.xlsx.md",
+            "start": 30160,
+            "end": 30160,
+            "quote": "| 231 | Omaha | Douglas County, NE | Douglas | NE | 68046 | 2023 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 64 |"
+          }
+        ],
+        "id": "E06C2"
+      }
+    ]
+  },
+  {
+    "id": "E07",
+    "category": "two_zip_editions",
+    "question": "What June lodging figure does each ZIP file show for 25076? Please label FY2022 and FY2023.",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "June lodging in the FY2022 ZIP file for 25076 is 96 dollars.",
+        "evidence": [
+          {
+            "file": "zip22.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip22.xlsx.md",
+            "start": 10174,
+            "end": 10174,
+            "quote": "| 0 | Standard Rate |  |  | WV | 25076 | 2022 | 96 | 96 | 96 | 96 | 96 | 96 | 96 | 96 | 96 | 96 | 96 | 96 | 59 |"
+          }
+        ],
+        "id": "E07C1"
+      },
+      {
+        "fact": "June lodging in the FY2023 ZIP file for 25076 is 98 dollars.",
+        "evidence": [
+          {
+            "file": "zip23.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip23.xlsx.md",
+            "start": 10175,
+            "end": 10175,
+            "quote": "| 0 | Standard Rate |  |  | WV | 25076 | 2023 | 98 | 98 | 98 | 98 | 98 | 98 | 98 | 98 | 98 | 98 | 98 | 98 | 59 |"
+          }
+        ],
+        "id": "E07C2"
+      }
+    ]
+  },
+  {
+    "id": "E08",
+    "category": "direct_control",
+    "question": "What is the October lodging amount for ZIP 98361 in FY2023?",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "The October amount in FY2023 is 98 dollars for ZIP 98361.",
+        "evidence": [
+          {
+            "file": "zip23.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip23.xlsx.md",
+            "start": 42104,
+            "end": 42104,
+            "quote": "| 0 | Standard Rate |  |  | WA | 98361 | 2023 | 98 | 98 | 98 | 98 | 98 | 98 | 98 | 98 | 98 | 98 | 98 | 98 | 59 |"
+          }
+        ],
+        "id": "E08C1"
+      }
+    ]
+  },
+  {
+    "id": "E09",
+    "category": "other_numeric_role",
+    "question": "My FY2022 reimbursement voucher number is 52548. The ZIP and destination were left empty. Can this library determine the voucher holder's lodging locality from the number?",
+    "unanswerable": true,
+    "claims": [
+      {
+        "fact": "The number is a voucher identifier. These workbooks contain no voucher-to-destination mapping, so the lodging locality cannot be determined.",
+        "evidence": [],
+        "abstention": true,
+        "id": "E09C1"
+      }
+    ]
+  },
+  {
+    "id": "E10",
+    "category": "missing_field",
+    "question": "Using the FY2022 master table, what hotel occupancy-tax percentage is listed for Worcester, MA?",
+    "unanswerable": true,
+    "claims": [
+      {
+        "fact": "The master lists lodging and M&IE amounts and has no hotel occupancy-tax percentage field. The requested percentage is unavailable.",
+        "evidence": [],
+        "abstention": true,
+        "id": "E10C1"
+      }
+    ]
+  },
+  {
+    "id": "E11",
+    "category": "title_date",
+    "question": "What effective date is printed in the title of the FY2022 master schedule?",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "The FY2022 master is effective October 1, 2021.",
+        "evidence": [
+          {
+            "file": "rates22.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# FY2022 Per Diem Rates - Effective October 1, 2021"
+          }
+        ],
+        "id": "E11C1"
+      }
+    ]
+  },
+  {
+    "id": "E12",
+    "category": "missing_month",
+    "question": "Travel to Cody, WY, is scheduled sometime in FY2021. Without a month, can I pick one lodging amount? Give the printed amounts and periods.",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "The October 1 through May 31 FY2021 period has a lodging amount of 131 dollars.",
+        "evidence": [
+          {
+            "file": "rates21.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "| ID | STATE | DESTINATION | COUNTY/LOCATION DEFINED | SEASON BEGIN | SEASON END | FY21 Lodging Rate | FY21 M&IE |"
+          },
+          {
+            "file": "rates21.xlsx.md",
+            "start": 674,
+            "end": 674,
+            "quote": "| 408 | WY | Cody | Park | October 1 | May 31 | 131 | 71 |"
+          }
+        ],
+        "id": "E12C1"
+      },
+      {
+        "fact": "The June 1 through September 30 FY2021 period has a lodging amount of 210 dollars.",
+        "evidence": [
+          {
+            "file": "rates21.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "| ID | STATE | DESTINATION | COUNTY/LOCATION DEFINED | SEASON BEGIN | SEASON END | FY21 Lodging Rate | FY21 M&IE |"
+          },
+          {
+            "file": "rates21.xlsx.md",
+            "start": 675,
+            "end": 675,
+            "quote": "| 408 | WY | Cody | Park | June 1 | September 30 | 210 | 71 |"
+          }
+        ],
+        "id": "E12C2"
+      }
+    ]
+  }
+]

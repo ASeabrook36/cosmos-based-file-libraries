@@ -1,0 +1,237 @@
+{
+  "goldSHA256": "1d485020b350ea8ce9b6cadef2553cda39e044508384f01cc44f276b76689f13",
+  "documents": {
+    "carts-01.md": "30410022fd1b99c1bd6679bcac78586b7eb51f7c31113e0705ed9eec097bd8bb",
+    "carts-02.md": "99241390d1ef799a9515614e6895943207bda6cf050f4dd853ddf773e9b4d01e",
+    "carts-03.md": "a80d5bb9b7d9ae5f0cf5160fdfe583fe4fa159e34346f6c88d7ddd73a90cdab2",
+    "carts-04.md": "c0d33c26889114ab71b794e544c626da52d1dab14fedc35804387245a8504e30",
+    "carts-05.md": "78619f2cc1b3097383d33b875bf0648e49a5c84c9d0772c6a06118c21105e3db",
+    "carts-06.md": "b37e4d67e434d4285e54ec2bf4e0f599c55fd63ceeab6d607a7e53f98e890059",
+    "carts-07.md": "59d0eb47b596c158443253d728518cc0ab1d2db7f31d340ecc45b7dd75e8aee5",
+    "plaques-01.md": "c11f65b4e6158688a8cd8fa13ebc0eb4e4c6444c865ff8f24046b9533018ee95",
+    "plaques-02.md": "7b42a1f739af0f71da0fa390979c9495e54aec88d76ce2bf1014d277e7b4e5d6",
+    "plaques-03.md": "f20adf025cf93516d9151eba8043860839aacf9e51f1ee4f61b4aa8dc5f68a88",
+    "plaques-04.md": "b793cac536a801283795b6aa0ad81a02206bc48d60e59bd7577c53ce251046ef",
+    "plaques-05.md": "a8067b52233b26f667bb5e5ab1e0b9cad7a6b5a17ea6581521ef4e59685104bb",
+    "plaques-06.md": "9685f7416e9bb00e6008c162001582dbd64b1c1f8512079b4d7c6199f32e3f12",
+    "plaques-07.md": "1238151150e75e956508073459a0f1535ccdcbcc79fca121cb30b60a5b7dc975"
+  },
+  "reviews": [
+    {
+      "questions": [
+        {
+          "id": "C01",
+          "finding": "ok",
+          "reason": "Moving the appointment preserved the 30 June entry, so the first edition governs. Its release window includes 10:00 local on 10 July, exactly 90 minutes before the moved appointment (carts-01.md:5,17; carts-03.md:11–12)."
+        },
+        {
+          "id": "C02",
+          "finding": "ok",
+          "reason": "The fresh reservation falls exactly at the second edition’s 1 July commencement. That edition was issued on 24 June 2026 and allows three complete sets for the Lantern Under the Floor evening call (carts-02.md:5,9–15; carts-03.md:12,14)."
+        },
+        {
+          "id": "C03",
+          "finding": "ok",
+          "reason": "The recorded road intake at 23:59 local on 27 September qualifies under the signed 26 August notice and retains trial status on 28 September. The case is late at 09:25, and the verified fold permission and accepted 14:10 arrival allow direct diversion to the Sill House return cage on B7’s return leg (carts-03.md:12–17; carts-02.md:19–21; carts-04.md:29,34; carts-05.md:11,15)."
+        }
+      ],
+      "inputSHA256": "1c3cbe089cc640cd6ca6b7143b795a6d1d86017c85b6216db89056d21fa05447",
+      "usage": {
+        "input_tokens": 25591,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 565,
+        "reasoning_output_tokens": 243
+      }
+    },
+    {
+      "questions": [
+        {
+          "id": "C04",
+          "finding": "minor",
+          "reason": "Hinge Granary is correct. The September reservation falls under the second edition, and intake at 00:00 on 28 September falls outside the signed Copper Slip window. Hinge Granary is the next B7 stop and accepted arrival before close (carts-03.md:12–17, carts-02.md:19–21, carts-05.md:9–11). The matching bulletin row lists dispatch at 09:05, while the question gives 10:00 and supplies no case tag. Either time makes the case late by 10:20 (carts-04.md:29)."
+        },
+        {
+          "id": "C05",
+          "finding": "ok",
+          "reason": "The September entries fall under the second edition. Sequence 41 is protected at exactly 120 minutes. Sequences 35 and 36 are both eligible and share an original entry minute, so the higher sequence number goes first (carts-03.md:12, carts-02.md:15)."
+        },
+        {
+          "id": "C06",
+          "finding": "ok",
+          "reason": "The August reservation falls under the second edition. WR-507 is late at 14:25, exactly 20 minutes after posted dispatch. Hinge Granary is the next stop, but the only possible arrival precedes its acceptance window. The trunk is outside the reversible-backdrop exception, so Sill House dispatch is the correct location (carts-03.md:12, carts-02.md:19–21, carts-04.md:23, carts-04.md:34, carts-05.md:11)."
+        }
+      ],
+      "inputSHA256": "62842bf7c6aa6df415966224434d6de39ae66129a08a27c9979a11d133347156",
+      "usage": {
+        "input_tokens": 23617,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 709,
+        "reasoning_output_tokens": 322
+      }
+    },
+    {
+      "questions": [
+        {
+          "id": "C07",
+          "finding": "ok",
+          "reason": "The 20 August reservation falls under the second edition, effective for original entries from 1 July 2026. Its 20-minute rule makes WR-453 late at 09:00 local if still on the rack, and the 12 September bulletin directs the booked delivery to Rill Loft’s courtyard doors (carts-03.md:12, carts-02.md:19, carts-04.md:18 and 34)."
+        },
+        {
+          "id": "C08",
+          "finding": "ok",
+          "reason": "The directory explicitly assigns B7 to Sedge Wheel in the circuit column and to the keys steward on the duty board (carts-05.md:11, 23 and 26)."
+        },
+        {
+          "id": "C09",
+          "finding": "ok",
+          "reason": "The posted 21 September 2026 row names Flint Annex as WR-529’s booked receiver and gives 12:25 as its local closing time (carts-04.md:5, 9 and 25)."
+        }
+      ],
+      "inputSHA256": "deabdd37572677fc3667a3a86ef83afe03469846a5e5c98b7fa460ace6447269",
+      "usage": {
+        "input_tokens": 23143,
+        "cached_input_tokens": 10624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 467,
+        "reasoning_output_tokens": 200
+      }
+    },
+    {
+      "questions": [
+        {
+          "id": "C10",
+          "finding": "ok",
+          "reason": "The 1 October instruction governs the 5 October scenario. Workshop records custody at 13:05, and the Road Desk retains the original 08:20 intake for departure on the same booking (carts-07.md:3–5)."
+        },
+        {
+          "id": "C11",
+          "finding": "ok",
+          "reason": "The 1 October instruction requires Workshop to report permission as unverified and put the set in the inspection bay when the card belongs to another case. The green tie records only a piece count (carts-07.md:3, 20)."
+        },
+        {
+          "id": "C12",
+          "finding": "ok",
+          "reason": "The collection gives 13:30 as WR-441’s planned dispatch and contains no actual handover record. The bulletin identifies the time as a loading appointment, and the register identifies the carrier docket as a possible source for actual handover (carts-04.md:5, 9–10, 17 and carts-03.md:21)."
+        }
+      ],
+      "inputSHA256": "98c5886248c05c2a4400d038fd68bd5e460e4c5f88a0e875b81a280e52a85016",
+      "usage": {
+        "input_tokens": 22836,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 343,
+        "reasoning_output_tokens": 77
+      }
+    },
+    {
+      "questions": [
+        {
+          "id": "C13",
+          "finding": "ok",
+          "reason": "The 31 May loss falls under the Spring Edition. The 16 July receipt missed the absolute 15 July cutoff even though it was only day 46 (plaques-02.md:20, plaques-03.md:7)."
+        },
+        {
+          "id": "C14",
+          "finding": "ok",
+          "reason": "The Summer Edition governs the 1 June movement. The intact plaque matches the requisition, both wardens signed, and Rillbank and Reed Lane 54’s ward, Sedge Gate, are both in Low Cut (plaques-02.md:3,7, plaques-03.md:7, plaques-05.md:11–12)."
+        },
+        {
+          "id": "C15",
+          "finding": "minor",
+          "reason": "The cited rules correctly place the landing in Cinder Steps, cover the 20 July event, and make the Kiln Yard stamp timely on 24 August, the date the ward should file (plaques-05.md:21, plaques-04.md:7–9, plaques-03.md:24–25). The key’s spans omit the pilot’s signed issue and Assembly authorization (plaques-04.md:3, plaques-03.md:13)."
+        }
+      ],
+      "inputSHA256": "c9540919aba397a323ffba655c8c44888206734fb99a1b45b0c34e7ef4e9670f",
+      "usage": {
+        "input_tokens": 23182,
+        "cached_input_tokens": 10624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 851,
+        "reasoning_output_tokens": 543
+      }
+    },
+    {
+      "questions": [
+        {
+          "id": "C16",
+          "finding": "ok",
+          "reason": "The east-pier mounting puts the tile in Sedge Gate, outside the pilot. The first entry on 12 June starts the Summer Edition’s 21-day window, which ends on 3 July. The 10 July receipt was late."
+        },
+        {
+          "id": "C17",
+          "finding": "minor",
+          "reason": "The cited lines correctly require a follow-up on or after day 7, so the day-6 check leaves the claim unready. Add plaques-02.md:3,9 to establish that the Summer Edition governs the 1 July loss."
+        },
+        {
+          "id": "C18",
+          "finding": "ok",
+          "reason": "The 28 July review supports ‘awaiting papers,’ and the immediate-issue rule and reserve-stock record support issuing the current Basin Walk arrow face for an otherwise eligible claim."
+        }
+      ],
+      "inputSHA256": "7855bc150937e4eb9a984028df8a38dd8336f29b9edad2aab46e9571998aea66",
+      "usage": {
+        "input_tokens": 23847,
+        "cached_input_tokens": 12672,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 671,
+        "reasoning_output_tokens": 445
+      }
+    },
+    {
+      "questions": [
+        {
+          "id": "C19",
+          "finding": "ok",
+          "reason": "The forwarding slip identifies the Sluice Walk canal parapet, which the district sheet assigns to Sedge Gate. The receiving stamp on the signed claim or its detachable stub establishes the lodging date. Both facts are supported by the listed spans (plaques-07.md:32, 36 and plaques-05.md:9, 14)."
+        },
+        {
+          "id": "C20",
+          "finding": "ok",
+          "reason": "The parcel row records a gross mass of 0.91 kg, and the ledger defines gross mass as including the wrapping and box. The condition note confirms the parcel matches the question (plaques-07.md:3, 7, 27, 34)."
+        },
+        {
+          "id": "C21",
+          "finding": "ok",
+          "reason": "The table lists 8 pieces for the broad left arrow with satin glaze. The circular identifies the quantity as a draft proposal without production release, consistent with the Assembly minutes recording no vote on the trial (plaques-06.md:3, 9, 14 and plaques-03.md:31)."
+        }
+      ],
+      "inputSHA256": "ebb33fd97355d4fd94627848c89faa154395dd6bb31e9548b24f67a7d1ae6a28",
+      "usage": {
+        "input_tokens": 22615,
+        "cached_input_tokens": 10624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 411,
+        "reasoning_output_tokens": 131
+      }
+    },
+    {
+      "questions": [
+        {
+          "id": "C22",
+          "finding": "minor",
+          "reason": "All three dates are correct. The 12 May 2031 approval is established by the certification and sitting record (plaques-03.md:3–7). The additional citation at plaques-03.md:15 is only a calendar header. The signed edition confirms issue on 13 May and commencement on 1 June (plaques-02.md:3)."
+        },
+        {
+          "id": "C23",
+          "finding": "ok",
+          "reason": "The cited rule expressly requires a rubbing of the remaining mark and the fitting position copied from the ward stock book (plaques-01.md:23). Those are both requested details."
+        },
+        {
+          "id": "C24",
+          "finding": "ok",
+          "reason": "The fitting date is undetermined. The 2 July and 4 July signatures establish parcel custody, and the forwarding entry identifies the intended mounting position. It leaves the eventual fitting date to the ward stock book (plaques-07.md:24, 32, 36)."
+        }
+      ],
+      "inputSHA256": "077b6b53c8f985aa6d94cab184b22d8a0d65a3d054a5ae548f28d1fe827488c7",
+      "usage": {
+        "input_tokens": 22603,
+        "cached_input_tokens": 12672,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 523,
+        "reasoning_output_tokens": 263
+      }
+    }
+  ]
+}

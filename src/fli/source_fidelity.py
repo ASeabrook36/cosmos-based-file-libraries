@@ -14,7 +14,7 @@ import re
 import unicodedata
 
 from docx import Document
-from docx.oxml.ns import qn
+from docx.oxml.ns import nsmap, qn
 from docx.text.paragraph import Paragraph
 from lxml import etree
 
@@ -27,7 +27,8 @@ LIMITATIONS = [
     "Original structure covers DOCX main-body paragraphs and tables only, not complete original-document structure.",
     "Headers/footers/page numbers are separately labelled provider-only evidence without original-region mapping.",
     "Numbering definitions are preserved; printed ordinal markers and semantic qualifier scope are not inferred.",
-    "Footnotes, endnotes, revisions, text boxes, nested tables and visuals are unsupported.",
+    "Drawing text boxes retain anchored Word text in XML order. Visual layout and symbol-font glyphs are unresolved.",
+    "Footnotes, endnotes, revisions and nested tables are unsupported.",
     "Fields retain their cached visible text and field properties; no field evaluation is performed.",
     "Existing passage vectors and locations are unchanged; expand search through outline section selectors.",
 ]
@@ -88,18 +89,19 @@ def numbering(paragraph, document):
     abstracts = [n for n in root if n.tag == qn("w:abstractNum") and n.get(qn("w:abstractNumId")) == abstract_id]
     require(len(abstracts) == 1, "abstract numbering definition missing or ambiguous")
     if "ilvl" not in properties:
-        # Style numPr.ilvl is ignored by Word. The abstract level's pStyle link
-        # selects the level instead; conflicting style ilvl cannot override it.
-        style_ids = [origin.removeprefix("style:") for origin, _ in levels if origin.startswith("style:")]
-        matches = [
-            level
-            for style_id in style_ids
-            for level in abstracts[0].findall(qn("w:lvl"))
-            if (link := level.find(qn("w:pStyle"))) is not None and link.get(qn("w:val")) == style_id
-        ]
-        require(len(matches) <= 1, "ambiguous style-linked numbering level")
-        if matches:
-            properties["ilvl"] = int(matches[0].get(qn("w:ilvl")))
+        # ISO/IEC 29500 links the applied paragraph style to an abstract level
+        # by pStyle. An ancestor can supply numId but have its own, different link.
+        by_style = {}
+        for level in abstracts[0].findall(qn("w:lvl")):
+            link = level.find(qn("w:pStyle"))
+            if link is not None and (style_id := link.get(qn("w:val"))) in seen:
+                require(style_id not in by_style, "ambiguous style-linked numbering level")
+                by_style[style_id] = level
+        applied = paragraph._p.style
+        require(applied in by_style or len(by_style) <= 1, "ambiguous style-linked numbering level")
+        if by_style:
+            selected = by_style[applied] if applied in by_style else next(iter(by_style.values()))
+            properties["ilvl"] = int(selected.get(qn("w:ilvl")))
             origins["ilvl"] = "abstract-pStyle"
         elif origins["numId"] == "paragraph":
             properties["ilvl"], origins["ilvl"] = 0, "word-default"
@@ -116,35 +118,141 @@ def numbering(paragraph, document):
     }
 
 
+MC = "{http://schemas.openxmlformats.org/markup-compatibility/2006}"
+SHAPE_NS = "http://schemas.microsoft.com/office/word/2010/wordprocessingShape"
+GROUP_NS = "http://schemas.microsoft.com/office/word/2010/wordprocessingGroup"
+DRAWING_CHOICE_NAMESPACES = {nsmap["w"], SHAPE_NS, GROUP_NS}
+BOX_PARENTS = {"{" + SHAPE_NS + "}txbx", "{urn:schemas-microsoft-com:vml}textbox"}
+UNSUPPORTED = {
+    qn("w:" + name)
+    for name in ("del", "ins", "moveFrom", "moveTo", "footnoteReference", "endnoteReference", "altChunk")
+}
+
+
+def prepare_word_drawings(document):
+    """Resolve run-level drawing alternatives before traversing Word paragraphs."""
+    selected_branches, discarded = [], set()
+    for alternate in document.element.body.iter(MC + "AlternateContent"):
+        if any(ancestor in discarded or ancestor.tag == qn("w:rPr") for ancestor in alternate.iterancestors()):
+            continue  # Run formatting and discarded branches do not contribute displayed source.
+        parent = alternate.getparent()
+        require(parent.tag == qn("w:r"), "unsupported alternate content outside a run")
+        choices = alternate.findall(MC + "Choice")
+        fallbacks = alternate.findall(MC + "Fallback")
+        require(
+            choices and len(fallbacks) <= 1 and list(alternate) == choices + fallbacks, "malformed alternate content"
+        )
+        selected = None
+        for choice in choices:
+            needs = choice.get("Requires", "").split()
+            require(needs and all(prefix in choice.nsmap for prefix in needs), "invalid alternate requirements")
+            if selected is None and all(choice.nsmap[prefix] in DRAWING_CHOICE_NAMESPACES for prefix in needs):
+                selected = choice
+        if selected is None:
+            require(fallbacks, "no supported alternate representation")
+            selected = fallbacks[0]
+        require(
+            len(selected) and all(ch.tag in {qn("w:drawing"), qn("w:pict")} for ch in selected),
+            "unsupported alternate run content",
+        )
+        discarded.update(branch for branch in alternate if branch is not selected)
+        selected_branches.append((alternate, selected))
+    # Requires contains lexical prefixes. Resolve every nested choice in its
+    # original namespace scope before moving its enclosing drawing.
+    for alternate, selected in reversed(selected_branches):
+        for child in list(selected):
+            alternate.addprevious(child)
+        alternate.getparent().remove(alternate)
+
+
+def main_paragraphs(document):
+    # Embedded box paragraphs are addressed within their host. Duplicate
+    # fallback branches and box interiors never consume main-story coordinates.
+    return (p for p in document.element.body.iter(qn("w:p")) if next(p.iterancestors(qn("w:p")), None) is None)
+
+
+def box_text(paragraphs):
+    return "\n" + "\n".join(p["text"] for p in paragraphs) + "\n"
+
+
+def inline_objects(paragraph):
+    objects = paragraph.get("inlineObjects", [])
+    require(isinstance(objects, list) and all(isinstance(obj, dict) for obj in objects), "invalid inline object list")
+    return objects
+
+
+def box_paragraphs(obj):
+    children = obj.get("paragraphs")
+    require(
+        isinstance(children, list)
+        and children
+        and all(isinstance(p, dict) for p in children)
+        and all(type(p.get("ordinal")) is int and p["ordinal"] == i for i, p in enumerate(children, 1)),
+        "invalid text box paragraphs",
+    )
+    return children
+
+
+def paragraphs_with_boxes(paragraphs):
+    for paragraph in paragraphs:
+        yield paragraph
+        for obj in inline_objects(paragraph):
+            if obj.get("kind") == "textBox":
+                for child in box_paragraphs(obj):
+                    require(
+                        all(o.get("kind") == "symbol" for o in inline_objects(child)), "nested text box unsupported"
+                    )
+                    yield child
+
+
 def paragraph_data(element, document, ordinal):
-    unsupported = {
-        "del",
-        "ins",
-        "moveFrom",
-        "moveTo",
-        "txbxContent",
-        "footnoteReference",
-        "endnoteReference",
-        "altChunk",
-    }
-    require(not any(local(x.tag) in unsupported for x in element.iter()), "unsupported paragraph construct")
-    runs, fields, field_stack = [], [], []
+    require(not any(x.tag in UNSUPPORTED for x in element.iter()), "unsupported paragraph construct")
+    boxes = list(element.iter(qn("w:txbxContent")))
+    require(
+        all(
+            box.getparent().tag in BOX_PARENTS and next(box.iterancestors(qn("w:txbxContent")), None) is None
+            for box in boxes
+        ),
+        "unsupported paragraph construct: text box",
+    )
+    runs, fields, field_stack, objects = [], [], [], []
+    offset = 0
+    consumed_boxes = []
     for run in element.iter(qn("w:r")):
-        pieces = []
+        if next(run.iterancestors(qn("w:p")), None) is not element:
+            continue
+        pieces = io.StringIO()
         for node in run:
             kind = local(node.tag)
             require(node.tag == qn("w:" + kind), "unsupported run namespace")
             if kind == "t":
-                pieces.append(node.text or "")
+                pieces.write(node.text or "")
             elif kind == "tab":
-                pieces.append("\t")
+                pieces.write("\t")
+            elif kind == "br" and node.get(qn("w:type")) == "page":
+                # Form feed cannot occur in literal Word XML text. Keep the break
+                # in its original run, distinct from an ordinary line break.
+                pieces.write("\f")
             elif kind in {"br", "cr"}:
                 require(node.get(qn("w:type"), "textWrapping") == "textWrapping", "non-text run break")
-                pieces.append("\n")
+                pieces.write("\n")
             elif kind == "noBreakHyphen":
-                pieces.append("\u2011")
+                pieces.write("\u2011")
             elif kind == "softHyphen":
-                pieces.append("\u00ad")
+                pieces.write("\u00ad")
+            elif kind == "sym":
+                font, code = node.get(qn("w:font")), node.get(qn("w:char"))
+                require(font and code and re.fullmatch(r"[0-9a-fA-F]{4}", code), "invalid font symbol")
+                objects.append({"kind": "symbol", "offset": offset + pieces.tell(), "font": font, "char": code})
+                pieces.write("\ufffc")  # Text projection of an object with a font-dependent glyph.
+            elif kind in {"drawing", "pict"}:
+                for box in node.iter(qn("w:txbxContent")):
+                    children = list(body_children(box))
+                    require(children and all(p.tag == qn("w:p") for p in children), "unsupported text box contents")
+                    paragraphs = [paragraph_data(p, document, i) for i, p in enumerate(children, 1)]
+                    objects.append({"kind": "textBox", "offset": offset + pieces.tell(), "paragraphs": paragraphs})
+                    pieces.write(box_text(paragraphs))
+                    consumed_boxes.append(box)
             elif kind == "fldChar":
                 field_kind = node.get(qn("w:fldCharType"))
                 fields.append(xml_value(node))
@@ -161,38 +269,50 @@ def paragraph_data(element, document, ordinal):
             elif kind == "instrText":
                 require(field_stack and not field_stack[-1], "unbound field instruction")
                 fields.append(xml_value(node))
-            elif kind not in {"rPr", "lastRenderedPageBreak", "drawing", "pict"}:
+            elif kind not in {"rPr", "lastRenderedPageBreak"}:
                 require(False, "unsupported run element")
-        runs.append("".join(pieces))
+        runs.append(pieces.getvalue())
+        offset += len(runs[-1])
+    require(boxes == consumed_boxes, "unbound text box")
     require(not field_stack, "field crosses paragraph boundary")
-    fields.extend(xml_value(node) for node in element.iter(qn("w:fldSimple")))
+    fields.extend(
+        xml_value(node)
+        for node in element.iter(qn("w:fldSimple"))
+        if next(node.iterancestors(qn("w:p")), None) is element
+    )
     return {
         "ordinal": ordinal,
         "text": "".join(runs),
         "runs": runs,
+        **({"inlineObjects": objects} if objects else {}),
         "numbering": numbering(Paragraph(element, document), document),
         **({"fields": fields, "fieldStatus": "cached-display-only"} if fields else {}),
     }
 
 
-def body_children(element):
+def content_children(element, kinds, properties):
+    """Unwrap content controls without descending past a body, table, row or cell boundary."""
     for child in element:
         if child.tag == qn("w:sdt"):
             contents = child.findall(qn("w:sdtContent"))
             require(len(contents) == 1, "content control has no unique content")
-            yield from body_children(contents[0])
-        elif child.tag in {qn("w:p"), qn("w:tbl")}:
+            yield from content_children(contents[0], kinds, properties)
+        elif child.tag in kinds:
             yield child
         else:
             require(
-                child.tag
-                in {qn("w:" + name) for name in ("sectPr", "tcPr", "bookmarkStart", "bookmarkEnd", "proofErr")},
+                child.tag in properties or child.tag in {qn("w:bookmarkStart"), qn("w:bookmarkEnd"), qn("w:proofErr")},
                 "unsupported body/cell structure",
             )
 
 
+def body_children(element):
+    return content_children(element, {qn("w:p"), qn("w:tbl")}, {qn("w:sectPr"), qn("w:tcPr")})
+
+
 def original_blocks(source):
     document = Document(io.BytesIO(source))
+    prepare_word_drawings(document)
     defaults = document.styles.element.find(qn("w:docDefaults"))
     require(defaults is None or not list(defaults.iter(qn("w:numPr"))), "default-style numbering unsupported")
     require(
@@ -203,7 +323,7 @@ def original_blocks(source):
         "table-style numbering unsupported",
     )
     require(not document.element.body.findall(".//" + qn("w:tbl") + "/.//" + qn("w:tbl")), "nested tables unsupported")
-    ordinals = {p: i for i, p in enumerate(document.element.body.iter(qn("w:p")), 1)}
+    ordinals = {p: i for i, p in enumerate(main_paragraphs(document), 1)}
     blocks, tables = [], []
     for child in body_children(document.element.body):
         if child.tag == qn("w:p"):
@@ -215,7 +335,7 @@ def original_blocks(source):
             )
             continue
         table_id = len(tables)
-        rows = child.findall(qn("w:tr"))
+        rows = list(content_children(child, {qn("w:tr")}, {qn("w:tblPr"), qn("w:tblGrid")}))
         grid = child.find(qn("w:tblGrid"))
         require(grid is not None and len(grid) > 0, "table grid unavailable")
         width, cells, active = len(grid), [], {}
@@ -233,7 +353,7 @@ def original_blocks(source):
             )
             header = header_prop is not None and header_prop.get(qn("w:val"), "1") not in {"0", "false", "off"}
             column, next_active = 0, {}
-            for tc in row.findall(qn("w:tc")):
+            for tc in content_children(row, {qn("w:tc")}, {qn("w:trPr"), qn("w:tblPrEx")}):
                 pr = tc.find(qn("w:tcPr"))
                 span = pr.find(qn("w:gridSpan")) if pr is not None else None
                 count = int(span.get(qn("w:val"))) if span is not None else 1
@@ -430,21 +550,56 @@ def bind_paragraphs(native, provider, assigned, units):
             original["mappingStatus"] = "original_blank_paragraph"
 
 
-def render(block):
-    rendered = []
-    for paragraph in block["paragraphs"]:
-        num = paragraph["numbering"]
-        text = html.escape(paragraph["text"], quote=False)
-        if num and num["status"] != "suppressed":
-            props = num["properties"]
-            rendered.append(
-                f'<list-item numId="{props["numId"]}" level="{props["ilvl"]}" marker="unresolved">'
-                + text
-                + "</list-item>"
+def paragraph_body(paragraph, *, markup):
+    """Project objects in authored run order; escape source before emitting markup."""
+    text = paragraph["text"]
+
+    def literal(value):
+        return html.escape(value, quote=False).replace("\f", "<page-break/>") if markup else value
+
+    parts, position = [], 0
+    for obj in inline_objects(paragraph):
+        start = obj.get("offset")
+        require(type(start) is int and position <= start < len(text), "invalid inline object position")
+        parts.append(literal(text[position:start]))
+        if obj.get("kind") == "symbol":
+            font, code = obj.get("font"), obj.get("char")
+            require(
+                isinstance(font, str) and font and isinstance(code, str) and re.fullmatch(r"[0-9a-fA-F]{4}", code),
+                "invalid font symbol",
             )
+            require(text[start] == "\ufffc", "symbol position differs")
+            parts.append(
+                f'<symbol font="{html.escape(font, quote=True)}" char="{code}"/>'
+                if markup
+                else f"[Word symbol {font} 0x{code}]"
+            )
+            position = start + 1
         else:
-            rendered.append("<p>" + text + "</p>")
-    body = "\n".join(rendered)
+            require(obj.get("kind") == "textBox", "unknown inline object")
+            children = box_paragraphs(obj)
+            original = box_text(children)
+            require(text.startswith(original, start), "text box content differs")
+            if markup:
+                parts.append("<text-box>" + "\n".join(render_paragraph(p) for p in children) + "</text-box>")
+            else:
+                parts.append("\n" + "\n".join(paragraph_body(p, markup=False) for p in children) + "\n")
+            position = start + len(original)
+    parts.append(literal(text[position:]))
+    return "".join(parts)
+
+
+def render_paragraph(paragraph):
+    num = paragraph["numbering"]
+    text = paragraph_body(paragraph, markup=True)
+    if num and num["status"] != "suppressed":
+        props = num["properties"]
+        return f'<list-item numId="{props["numId"]}" level="{props["ilvl"]}" marker="unresolved">{text}</list-item>'
+    return "<p>" + text + "</p>"
+
+
+def render(block):
+    body = "\n".join(render_paragraph(p) for p in block["paragraphs"])
     location = block["coordinate"]
     if location["kind"] == "tableCell":
         body = (
@@ -474,7 +629,7 @@ def source_sections(source, analysis, work):
     definitions = {}
     for block in blocks:
         all_paragraphs = block["paragraphs"] + [p for c in block.get("mergeContinuations", []) for p in c["paragraphs"]]
-        for paragraph in all_paragraphs:
+        for paragraph in paragraphs_with_boxes(all_paragraphs):
             number = paragraph["numbering"]
             if number and number["status"] != "suppressed":
                 definition = {
@@ -588,8 +743,11 @@ def validate_sections(sections, document):
         hashes.add(content_hash)
         if value.get("scope") == "original-main-body":
             require(section["text"] == render(value), "rendered source differs from original blocks")
-            require(all("".join(p["runs"]) == p["text"] for p in value["paragraphs"]), "original runs differ")
-            for p in value["paragraphs"] + [p for c in value.get("mergeContinuations", []) for p in c["paragraphs"]]:
+            all_paragraphs = value["paragraphs"] + [
+                p for c in value.get("mergeContinuations", []) for p in c["paragraphs"]
+            ]
+            for p in paragraphs_with_boxes(all_paragraphs):
+                require("".join(p["runs"]) == p["text"], "original runs differ")
                 number = p["numbering"]
                 if number and number["status"] != "suppressed":
                     reference = number.get("definitionSha256")
@@ -620,9 +778,10 @@ def evidence_structure(value):
     # coordinates remain in section.location. Do not repeat them for each cell.
     public = {k: value[k] for k in ("scope", "role", "originalMapping") if k in value}
     if "paragraphs" in value:
-        if any(p["numbering"] and p["numbering"]["status"] != "suppressed" for p in value["paragraphs"]):
+        paragraphs = list(paragraphs_with_boxes(value["paragraphs"]))
+        if any(p["numbering"] and p["numbering"]["status"] != "suppressed" for p in paragraphs):
             public["numberingMarkers"] = "unresolved_preserved_properties"
-        if any("fields" in p for p in value["paragraphs"]):
+        if any("fields" in p for p in paragraphs):
             public["fields"] = "cached-display-only"
         if "mergeContinuations" in value:
             public["mergeContinuations"] = [

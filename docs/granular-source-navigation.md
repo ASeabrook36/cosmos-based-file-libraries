@@ -4,10 +4,72 @@ Opt-in `custom-granular-v1` connects preserved source paragraphs, table cells an
 lists to authored headings through the existing demo, ingestion worker, API and
 agent tools. It does not change the default provider or retrieval policy.
 
-Current qualification status: the [outline contract follow-up](granular-outline-contract.md)
-repairs inspection guidance and demonstrates actual outline delivery, but its
-single model turn stops before the required focused source answer. Integration
-sign-off remains on hold; earlier cell, identifier and lifecycle results are preserved.
+The [navigation qualification](granular-navigation-refinement.md) passed in November.
+The December follow-up below covers an explicit section read from a passage hit.
+
+## Opening an authored section from a search hit
+
+Search returns ranked passages and the requested nearby context. For a granular
+hit with a recorded source atom and an authored owner, copy its
+`authoredSectionSelector` into the document read endpoint. In the navigation
+presentation, pass the hit's `actions.readSection` value to the read tool as
+`reference`. This is an explicit choice. Mentioning a heading in the query
+never triggers expansion.
+
+The selected read returns the immediate heading and its own source content in
+document order, including tables and list items. It stops before nested headings
+and siblings. A caller who also needs the nested headings can use the returned
+paragraph's `containingSectionSelector` (`actions.section` in navigation).
+Citations identify the original source paragraphs or Markdown spans.
+
+The action carries the passage ID, generation and content revision. Each invocation
+checks the original atom and coordinates before using the stored hierarchy.
+Existing granular generations with those mappings can use the action immediately.
+Words in a title never supply an identity. Unheaded passages provide atom and
+outline reads. An oversized selection receives the ordinary all-or-nothing budget
+response. The [normal agent regression](../tests/test_navigation_agent.py) exercises
+search, own-section read and subtree expansion on a Word file with nested and
+sibling headings.
+
+The November 21 comparison ran 12 new questions twice across three presentations.
+Automatic title matching used 42% fewer model tokens than nearby passages on the
+four clear matches and 56% more on the four misleading matches. The four ordinary
+lookups received identical first requests. This supports keeping nearby passages
+as the initial response. The study measured automatic packaging. [Held-out scorecard](../records/luna-heldout-routing-20261121.json)
+
+The December 3 test offered the direct section read on nine fresh questions.
+GPT-5 mini chose it zero times in 27 opportunities. With the larger response
+allowance, it answered directly on five of nine opportunities, used search or
+numbered reads before answering three, and ended one attempt without a final
+answer. The contract notice case demonstrates where one section read would have
+supplied two missing facts. [Choices, answer grades and source replay](section-choice-pilot-20261203.md)
+
+The subsequent [three-way indexing and presentation test](local-structure-comparison-20261203.md)
+compared the ordinary and granular profiles directly and exercised heading navigation on a new Word checklist.
+After the Word parser repair, all four files were searchable. Across twelve
+questions with navigation available, the assistant answered eight from the
+initial passages, used further searches or a passage read on two, and opened
+a whole section on two. [Repaired replay and answer grades](local-structure-parser-replay-20261203.md)
+
+### Original Word contract check, December 3, 2026
+
+The local worker processed the original 76,838-byte Schedule 30 into 371 source
+paragraphs and 333 searchable passages under `custom-granular-v1`. Its SHA-256
+was `138d52f79edbdc0d5230175c99fc2fb08766899f0a9b711f3ba79823174ce677`.
+The template links both an applied list style and its parent to distinct
+numbering levels. The reader now recognizes the unique link for the applied
+style and preserves the original numbering definitions. Three explicit page
+breaks survive in their original runs and render as `<page-break/>`.
+All 1,412 retained runs matched the source in order. [Public Schedule 30 DOCX](https://assets.publishing.service.gov.uk/media/69381b836a12691d48491c5f/Mid-Tier_Schedule_30__Exit_Management__Word_v1.3A_2025.DOCX)
+
+A deterministic search result at Word paragraph 53 supplied the selector for
+**Exit Plan**. The ordinary REST read delivered exactly paragraphs **52–81** with
+their original text and citations. **Termination Assistance** begins at 82.
+The earlier experiment numbered its filtered paragraphs 38–67 for the same
+clause. The real clause has no subheadings. The nested-heading regression above
+checks that distinction separately. This run used in-memory stores and the local
+worker and API. It verifies the source and selector contract. Live model choice,
+ranking quality and service latency need separate measurements.
 
 ## Baseline and attribution
 
@@ -39,10 +101,14 @@ stays a separate sibling. Printed ordinals and semantic qualifier scope are not 
 
 Effective authored outline levels, including style inheritance and explicit
 suppression, establish sections/subsections. Bold appearance is not a heading
-rule; cell headings do not open document sections. Unsupported revisions,
-footnotes/endnotes, text boxes and nested tables fail explicitly. Rendered DOCX
-pages and visuals remain unavailable. `complete` means the complete versioned
-text representation, not every original Office feature.
+rule; cell headings do not open document sections. A drawing text box with
+supported Word paragraphs is retained at its anchor. The parser selects one
+compatible drawing representation, so a duplicate fallback adds no second copy
+of the text. Source reads preserve the box boundary and the font and character
+code of Word symbols. Table cells wrapped in content controls keep their grid
+coordinates. Visual placement and font-specific glyph meanings remain unresolved.
+The parser rejects unsupported revisions, footnotes/endnotes, nested tables and
+unsupported text-box content. A complete read covers the versioned text representation.
 
 Markdown retains the lossless UTF-8/ATX parser, fenced code, Unicode and decoded
 character spans. Its leaves are source blocks. Chapter nodes require an explicit

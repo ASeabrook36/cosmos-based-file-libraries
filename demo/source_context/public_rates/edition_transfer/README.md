@@ -1,0 +1,20 @@
+# Localities, identifier wording and competing editions
+
+This transfer uses four complete, previously untested native workbooks from the U.S. General Services Administration. They are the FY2021 and FY2022 master schedules, and the FY2022 and FY2023 ZIP workbooks. The FY2023 master had been used in an earlier challenge. Its ZIP workbook is a separate publication. The four original source fingerprints and direct HTTPS download links are in the [source inventory](provenance/originals.json). [GSA download page](https://www.gsa.gov/travel/per-diem-rates/per-diem-rate-files)
+
+The reader developer had seen two failures from the later FY2026–FY2027 files. One question asked about a destination and state in ordinary prose. Another mentioned the ZIP workbook several words before the literal identifier. The developer worked from those known examples, separate synthetic fixtures and the earlier sources. The new document editions, locations, questions and answer keys were withheld from that implementation task.
+
+Select targets by the smallest salted SHA-256 of the qualifying native keys in each predetermined category. These include seasonal and unqualified months, the same city name in two states, a revised amount, multiple ZIP matches, a leading zero, two ZIP editions, an effective date and negative controls. Two absences test a voucher whose number is also a real ZIP and a tax percentage absent from the workbook. Every question and target is retained. A separate XML reader checks the actual cell values, column and workbook scope, all matching ZIP rows, both states for the ambiguous name, both seasons for the missing month, the effective title and the absent fields.
+
+Before any reader ran, an independent workbook review found that the effective date is fully established by the title cell alone. The original case manifest was `fa33ff05f99ee46e3d56b7753ba7182b035c5295f059881046e0bb29e2b6a434`. The final rubric removes the unrelated table-header requirement for E11 and identifies its cell as the workbook title. The master schedules also print their fiscal year directly in the lodging and M&IE column headers, so the rubric accepts the value row plus that header for those claims. Questions and expected answers stayed identical.
+
+Compare one verbatim user-question search with three retrieval modes. Use literal passages, the earlier automatic exact-identifier/worksheet search, and the new native flat-table row lookup. The fixed-packet reader sees the same instructions and an identical search tool schema. The adapter returns every original source record in its original order for each condition. It omits optional navigation metadata uniformly, so the comparison isolates the evidence text and its printed labels. One search and two fresh answer attempts per question per method on each model isolate the initial evidence change. Blind claim reviews, paired by question and repeat, assess correctness and source support. Reconstruct the exact first packet and grade all attempts. Report the baseline and every method, including unrelated questions with identical evidence. Full-session timing on persisted search and on the earlier four-call agent design is reported separately.
+
+The study directory contains the frozen questions, answer key, verification program and native proof. To reproduce, place the four pinned original XLSX files in one directory using the filenames from the source inventory. The original public download page also lists the intended fiscal years. Run these commands from the repository root, with a new output directory.
+
+~~~sh
+.venv/bin/python -m fli_demo.file_library_import /path/to/originals /path/to/library
+.venv/bin/python -m fli_demo.file_library_import /path/to/originals /path/to/library --verify
+.venv/bin/python demo/source_context/public_rates/edition_transfer/build_study.py --verify --originals /path/to/originals --library /path/to/library
+.venv/bin/python demo/source_context/public_rates/edition_transfer/verify_native.py --originals /path/to/originals --library /path/to/library
+~~~

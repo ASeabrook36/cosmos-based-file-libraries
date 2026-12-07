@@ -1,0 +1,113 @@
+{
+  "goldSHA256": "6c2d3c2479e63771817293b9a416db961903293bd70b6eb76252794a96ec25e1",
+  "documents": {
+    "zip26.xlsx.md": "21594ed939bb34876963d3d346cdcecfe2b1055e474d11ae4e16537d0d6f0835",
+    "zip27.xlsx.md": "67070722052639070b33f756925378b539b6d970401c307b8e51e028e5bf9bd2"
+  },
+  "reviews": [
+    {
+      "questions": [
+        {
+          "id": "K01",
+          "finding": "ok",
+          "reason": "The quoted FY2026 header and lines 4–5 confirm that ZIP 02554 has two distinct Meals amounts, $92 for Nantucket and $80 for Plymouth / Taunton / New Bedford, so the ZIP alone does not determine one amount."
+        },
+        {
+          "id": "K02",
+          "finding": "ok",
+          "reason": "The quoted FY2027 header and lines 47–48 cover both rows for ZIP 37721 and show April lodging of $113 for Standard Rate and $129 for Knoxville."
+        },
+        {
+          "id": "K03",
+          "finding": "ok",
+          "reason": "The quoted FY2026 header and lines 30–32 cover all three rows for ZIP 27572 and show September lodging of $110 for Standard Rate, $140 for Chapel Hill, and $121 for Durham."
+        },
+        {
+          "id": "K04",
+          "finding": "ok",
+          "reason": "The quoted FY2027 header and line 53 establish August lodging of $135 for ZIP 38401 and Williamson County, TN. The only competing row has a blank County field."
+        },
+        {
+          "id": "K05",
+          "finding": "ok",
+          "reason": "The quoted FY2026 header and line 15 establish February lodging of $138 for Pittsburgh at ZIP 15003. The only competing row is named Standard Rate."
+        },
+        {
+          "id": "K06",
+          "finding": "ok",
+          "reason": "The quoted FY2027 header and line 98 establish Meals of $80 for the ZIP 95620 row with LocationDefined printed as Yolo. The only competing row has a blank LocationDefined field."
+        },
+        {
+          "id": "K07",
+          "finding": "ok",
+          "reason": "The quoted FY2026 header and line 101 establish November lodging of $132 for ZIP 97219 and Washington County, OR. The other two rows list Clackamas County and Multnomah County."
+        },
+        {
+          "id": "K08",
+          "finding": "ok",
+          "reason": "The quoted FY2027 header and lines 26–27 cover both rows for ZIP 24538, and both Standard Rate and Lynchburg list Meals of $68."
+        }
+      ],
+      "inputSHA256": "58fe12e506ed3e12515c431bcad21a7a78f00d4689dd9d1edbad4bd26b4b00c5",
+      "usage": {
+        "input_tokens": 28687,
+        "cached_input_tokens": 10624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 566,
+        "reasoning_output_tokens": 34
+      }
+    },
+    {
+      "questions": [
+        {
+          "id": "K09",
+          "finding": "ok",
+          "reason": "The quoted FY2026 header and lines 60–61 show that both rows for ZIP 47264 list $110 in March."
+        },
+        {
+          "id": "K10",
+          "finding": "ok",
+          "reason": "The quoted FY2027 header and lines 21–22 show that both destinations for ZIP 19041 list $129 in July, so the single figure answers the question."
+        },
+        {
+          "id": "K11",
+          "finding": "ok",
+          "reason": "The quoted FY2026 header and lines 85–87 support all three December pairs for ZIP 83716: Standard Rate $110, Sun Valley / Ketchum $300, and Boise $167."
+        },
+        {
+          "id": "K12",
+          "finding": "minor",
+          "reason": "The FY2027 quotes support both June pairs for ZIP 28787, Standard Rate $113 and Asheville $125. The line 40 quote removes one padding space after Asheville, a difference with no grading effect."
+        },
+        {
+          "id": "K13",
+          "finding": "ok",
+          "reason": "The quoted headers and line 36 in each edition show May lodging of $124 in FY2026 and $129 in FY2027 for ZIP 28382. The competing Standard Rate row has a blank County field, so the printed Cumberland County, NC qualifier uniquely selects line 36."
+        },
+        {
+          "id": "K14",
+          "finding": "ok",
+          "reason": "The quoted headers and lines 93–94 cover both rows for ZIP 93618 in each edition. October has two distinct amounts in FY2026, $129 and $131, and one in FY2027, $136."
+        },
+        {
+          "id": "K15",
+          "finding": "ok",
+          "reason": "The quoted FY2026 header and line 90 establish $122 in January for the sole row with ZIP 87574."
+        },
+        {
+          "id": "K16",
+          "finding": "ok",
+          "reason": "The quoted FY2027 header and line 77 establish $80 in the Meals column for the sole row with ZIP 73118."
+        }
+      ],
+      "inputSHA256": "3388ff28ab75353e8b14fcc67ff92b39b1033c1d98bdb4de5a711a65ea9f8d7a",
+      "usage": {
+        "input_tokens": 29428,
+        "cached_input_tokens": 10624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 655,
+        "reasoning_output_tokens": 138
+      }
+    }
+  ]
+}

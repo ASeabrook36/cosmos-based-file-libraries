@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Section discovery · Trial replay</title>
+<style>
+:root { --ink:#182e31; --muted:#496168; --line:#cbdbd7; --green:#086658; --soft:#e3f0eb; --paper:#fafbf7; --warm:#91451e; --cream:#fbecdd; font:15px/1.5 "Inter", "Helvetica Neue", Arial, sans-serif; color:var(--ink); background:var(--paper); }
+* { box-sizing:border-box; }
+body { margin:0; }
+main, header, footer { max-width:1392px; margin:auto; padding:0 clamp(18px,4.8vw,76px); }
+header { min-height:67px; display:flex; justify-content:space-between; align-items:center; gap:14px; border-bottom:1px solid var(--line); }
+.brand { font-size:14px; font-weight:700; letter-spacing:.015em; }
+nav { display:flex; gap:23px; font-size:14px; }
+a, .link { color:var(--green); text-underline-offset:3px; }
+button, select { font:inherit; color:inherit; }
+button, summary, select { cursor:pointer; }
+button:focus-visible, a:focus-visible, summary:focus-visible, select:focus-visible { outline:3px solid #378dca; outline-offset:3px; }
+h1,h2,h3,p { margin:0; }
+h1,h2,.question { font-family: "Baskerville", Georgia, serif; font-weight: 500; letter-spacing:-.026em; }
+h1 { font-size:clamp(38px,4.5vw,68px); line-height:1.01; margin:32px 0 12px; }
+h2 { font-size:clamp(27px,3vw,39px); line-height:1.12; }
+.lede { color:var(--muted); font-size:clamp(16px,1.22vw,19px); max-width:82ch; }
+.results { margin-top:25px; }
+.scroll { overflow-x:auto; }
+table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums; }
+th,td { padding:9px 13px; border-bottom:1px solid var(--line); text-align:right; }
+th:first-child,td:first-child { text-align:left; padding-left:0; }
+thead th { font-size:12px; color:var(--muted); font-weight:600; letter-spacing:.015em; vertical-align:bottom; }
+tbody th { font-size:15px; }
+table.results-table { min-width:596px; }
+.case-links { display:flex; gap:14px; flex-wrap:wrap; margin:4px 0 6px; }
+.case-links button { background:none; padding:0; border:0; color:var(--green); font-size:13px; text-decoration:underline; text-underline-offset:3px; }
+.results-table tbody td:nth-child(2) { font-weight:700; color:var(--green); }
+.note,.meta,footer { color:var(--muted); font-size:13px; }
+.paired { margin-top:10px; max-width:105ch; font-size:14px; }
+.paired details, .protocol { margin-top:4px; }
+.paired summary, .protocol summary { color:var(--green); text-decoration:underline; text-underline-offset:3px; }
+.paired table { max-width:690px; min-width:450px; margin-top:7px; }
+#compare { margin-top:27px; border-top:2px solid var(--ink); padding-top:23px; }
+.controls { display:flex; align-items:end; justify-content:space-between; gap:22px; margin:18px 0 14px; }
+.qcontrol { flex:1; min-width:0; max-width:820px; }
+.controls label, .control-label { display:block; font-size:12px; color:var(--muted); font-weight:700; margin-bottom:5px; }
+select, .toggle button { border:1px solid #97afa7; background:white; border-radius:5px; min-height:39px; padding:7px 12px; }
+select { width:100%; text-overflow:ellipsis; }
+.toggle { display:inline-flex; }
+.toggle button { min-width:42px; border-radius:0; }
+.toggle button:first-child { border-radius:5px 0 0 5px; }
+.toggle button:last-child { border-left:0; border-radius:0 5px 5px 0; }
+.toggle button[aria-pressed="true"] { background:var(--ink); color:white; }
+.question { font-size:clamp(21px,2vw,30px); line-height:1.26; margin:4px 0 18px; max-width:1040px; }
+.diagnostic {margin-top:16px;font-size:14px;}
+.diagnostic > summary {color:var(--green);font-weight:650;}
+.diagnostic p {margin:.5em 0;}
+.diag-row {max-width:1000px;padding:8px 0;border-bottom:1px solid var(--line);}
+.cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); align-items:start; gap:14px; }
+@media(min-width:881px){.cards:has(> :nth-child(4)) {grid-template-columns:repeat(2,minmax(0,1fr));}}
+.card { border:1px solid var(--line); border-top:3px solid var(--green); border-radius:5px; background:white; padding:16px; min-width:0; }
+.card h3 { font-size:18px; }
+.toprow { display:flex; align-items:center; gap:10px; flex-wrap:wrap; justify-content:space-between; }
+.verdict { border-radius:3px; font-size:12px; line-height:1.5; font-weight:700; padding:2px 7px; color:var(--green); background:var(--soft); }
+.verdict.miss { color:var(--warm); background:var(--cream); }
+.answer { line-height:1.54; font-size:14px; white-space:pre-line; margin:14px 0 16px; overflow-wrap:anywhere; }
+code { font: .91em/1.45 "SFMono-Regular", Consolas, monospace; background:#f1f3ef; border-radius:3px; padding:1px 3px; }
+.answer button, .cite { display:inline; border:0; background:none; color:var(--green); text-decoration:underline; text-underline-offset:2px; padding:0; font: .92em/1.35 "SFMono-Regular", Consolas, monospace; text-align:left; overflow-wrap:anywhere; }
+.invalid { color:var(--warm); }
+.card details { border-top:1px solid var(--line); padding:8px 0 0; margin-top:8px; font-size:13px; }
+.card details > summary { font-weight:650; color:var(--green); }
+.card details > p { margin:7px 0; }
+.list { list-style:none; padding:0; margin:8px 0; }
+.list li { padding:6px 0; }
+.fact { display:block; }
+.result-label { font-size:12px; font-weight:700; color:var(--green); display:block; }
+.result-label.miss { color:var(--warm); }
+.reason { color:var(--muted); }
+.step { border-left:2px solid var(--line); padding:0 0 7px 10px; margin:10px 0; }
+.step-title { font-weight:700; }
+.step :is(p,ul) { margin:3px 0; }
+.step ul { padding-left:15px; }
+.step li { margin:3px 0; overflow-wrap:anywhere; }
+.path { font-weight:600; }
+.cardmeta { font-size:12px; color:var(--muted); }
+footer { padding-top:24px; padding-bottom:32px; }
+footer p { margin-bottom:4px; }
+dialog { color:var(--ink); background:white; border:1px solid var(--line); border-radius:8px; padding:0; max-width:850px; width: min(900px,94vw); max-height:85vh; overflow:auto; }
+dialog::backdrop { background:rgba(19,40,42,.55); }
+.dhead { position:sticky; top:0; background:white; padding:16px 19px 12px; border-bottom:1px solid var(--line); z-index:1; display:flex; justify-content:space-between; gap:15px; align-items:start; }
+.dhead h3 { font-size:18px; overflow-wrap:anywhere; }
+.close { border:1px solid var(--line); background:white; border-radius:4px; padding:4px 12px; }
+.lines { padding:8px 14px 18px 0; }
+.line { display:grid; grid-template-columns:52px minmax(0,1fr); gap:12px; font:13px/1.5 "SFMono-Regular",Consolas,monospace; padding:3px 0; }
+.num { color:#64756b; text-align:right; user-select:none; }
+.original { white-space:pre-wrap; overflow-wrap:anywhere; }
+.license { white-space:pre-wrap; overflow-wrap:anywhere; padding:18px; font-size:12px; }
+@media(max-width:880px){.cards {grid-template-columns:1fr;}header{min-height:52px}.card{padding:15px}.answer{margin-bottom:12px}}
+@media(max-width:520px){nav{gap:12px;font-size:12px}.controls{gap:10px}.brand{font-size:13px}th,td{padding:6px 8px}.card h3{font-size:17px}.line{grid-template-columns:34px minmax(0,1fr);gap:7px}}
+@media(max-width:620px){
+.results-table {display:block;}
+table.results-table {min-width:0;}
+.results-table thead {position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;}
+.results-table tbody {display:block;}
+.results-table tr {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 12px;border-top:1px solid var(--line);padding:7px 0;}
+.results-table tr:last-child {border-bottom:1px solid var(--line);}
+.results-table tbody th,.results-table tbody td {border:0;text-align:left;padding:1px 0;}
+.results-table tbody th {grid-column:1 / -1;}
+.results-table td {display:flex;align-items:baseline;justify-content:space-between;gap:4px;font-size:13px;}
+.results-table td::before {content:attr(data-label);font-size:11px;font-weight:400;color:var(--muted);}
+}
+</style></head>
+<body>
+<header><span class="brand">Cosmos file libraries</span><nav aria-label="On this page"><a href="#results">Results</a><a href="#compare">Compare answers</a></nav></header>
+<main>
+<section id="results" aria-labelledby="page-title">
+<h1 id="page-title">Finding the right section</h1>
+<p class="lede">Can an assistant find a rule when the question leaves out the file name? In this local MCP pilot, three retrieval setups answered the same 24 questions about 12 Git manuals twice.</p>
+<div class="results scroll"><table class="results-table"><thead><tr><th scope="col">Retrieval setup</th><th scope="col">Fully supported answers</th><th scope="col">Passed both runs</th><th scope="col">Median time</th><th scope="col">95th percentile</th><th scope="col">Input tokens per answer¹</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p class="note">¹ Mean reported model input across the 48 answers in each setup. Times include model calls and local retrieval under concurrent load.</p>
+<div class="paired"><p id="contrast"></p><p id="adoption"></p><div class="case-links" id="case-links"></div><details><summary>All paired comparisons</summary><p class="note">Each question contributes one comparison using its two runs. A win means more fully supported answers for that setup.</p><div class="scroll"><table><thead><tr><th scope="col">First / second setup</th><th scope="col">First wins</th><th scope="col">Second wins</th><th scope="col">Ties</th></tr></thead><tbody id="pairs"></tbody></table></div></details></div>
+</section>
+<section id="compare" aria-labelledby="compare-title">
+<h2 id="compare-title">Compare the answers</h2>
+<div class="controls"><div class="qcontrol"><label for="question">Question</label><select id="question"></select></div><div><span class="control-label">Independent run</span><div class="toggle" role="group" aria-label="Independent run"><button type="button" data-repeat="1" aria-pressed="true">1</button><button type="button" data-repeat="2" aria-pressed="false">2</button></div></div></div>
+<p class="meta" id="category"></p><h3 class="question" id="qtext"></h3>
+<div class="cards" id="answers"></div><div id="diagnostic"></div>
+</section>
+</main>
+<footer><details class="protocol"><summary>Study method and source license</summary><p>The initial search returned identical passage results in all six runs of a question. The headings and descriptions setups also received up to three candidate sections. Each assistant had up to three further library calls. Opening evidence and later searches returned original lines. Both blinded grades and any adjudication used the same source-bound rubric.</p><p>All required facts had to be correct and supported by cited evidence. A material unsupported addition also failed the answer. On a missing-answer question, an appropriately limited abstention could satisfy the rubric. The pilot used Codex quota and local SQLite full-text search. Azure spend was $0.</p><p id="build"></p><button type="button" id="license" class="cite">Git source license and attribution</button></details></footer>
+<dialog id="reader" aria-labelledby="reader-title"><div class="dhead"><div><h3 id="reader-title"></h3><p class="note" id="reader-note"></p></div><button type="button" class="close" id="close" autofocus>Close</button></div><div id="reader-body"></div></dialog>
+<script type="application/json" id="record">__PILOT_DATA_JSON__</script>
+<script>
+"use strict";
+const data = JSON.parse(document.querySelector("#record").textContent);
+const arms = Object.keys(data.byArm);
+const names = {passages:"Passages", headings:"Passages + headings", descriptions:"Passages + descriptions",
+  global_evidence:"Headings + global passages", linked_evidence:"Headings + linked passages",
+  anchored_evidence:"Headings + selective link", passage_only:"Passage search only"};
+if(data.study)names.passages=data.study.literalPassages?"Passage search only":"Passages + optional section read";
+const openingCount=arm=>["passages","passage_only"].includes(arm)?1:2;
+const [candidate,baseline] = data.study?.compared || ["descriptions","passages"];
+const families = {unnamed_discovery:"Unnamed source discovery", cross_document:"Cross-document comparison", detail_control:"Detail lookup", missing_answer:"Missing answer"};
+const number = new Intl.NumberFormat("en-US");
+const byKey = new Map(data.trials.map(row => [[row.id, row.arm, row.repeat].join("/"), row]));
+const getTrial = (id, arm, repeat) => byKey.get([id, arm, repeat].join("/"));
+const el = (name, text, type) => {
+  const n = document.createElement(name);
+  if (text !== undefined) n.textContent = text;
+  if (type) n.className = type;
+  return n;
+};
+const lookup = id => document.getElementById(id);
+if(data.study){
+  document.title=data.study.title;
+  lookup("page-title").textContent=data.study.title;
+  document.querySelector(".lede").textContent=data.study.description;
+  document.querySelector(".protocol summary").textContent="Study method and corpus";
+  document.querySelector(".protocol p").textContent=data.study.method;
+  lookup("license").hidden=true;
+  document.querySelector("#results .note").textContent="¹ Mean model input across all runs in each setup. Elapsed times include local retrieval and Codex under concurrent load.";
+}
+const sourceRegex = /([\w.-]+\.md):L(\d+)(?:[-–]L?(\d+))?/g;
+const bounds = ref => {
+  const match = [...ref.matchAll(sourceRegex)][0];
+  return match && {file:match[1], start:+match[2], end:+(match[3] || match[2])};
+};
+function cellRow(values, rowHeader=false) {
+  const row = el("tr");
+  values.forEach((value, idx) => {
+    const cell = el(idx===0 && rowHeader ? "th" : "td", value);
+    if (idx===0 && rowHeader) cell.scope = "row";
+    row.append(cell);
+  });
+  return row;
+}
+function pair(first, second) {
+  const counts = [0,0,0];
+  for (const q of data.questions) {
+    const passes = arm => [1,2].reduce((n,r) => n + Number(getTrial(q.id, arm, r).pass), 0);
+    const diff = passes(first) - passes(second);
+    counts[diff>0 ? 0 : diff<0 ? 1 : 2]++;
+  }
+  return counts;
+}
+for (const arm of arms) {
+  const info = data.byArm[arm];
+  const row = cellRow([names[arm], info.strictPasses+" / "+info.trials, info.passesBothRepeats+" / "+data.questions.length,
+    info.medianSeconds.toFixed(1)+" s", info.p95Seconds.toFixed(1)+" s", number.format(Math.round(info.answeringUsage.input_tokens/info.trials))], true);
+  ["","Full passes","Both runs","Median time","95th percentile","Avg. input tokens"].forEach((label,i)=>row.children[i].dataset.label=label);
+  lookup("scores").append(row);
+}
+for (const [i,a] of arms.entries()) {
+  for(const b of arms.slice(i+1))lookup("pairs").append(cellRow([names[a]+" / "+names[b], ...pair(a,b)], true));
+}
+const [wins,losses,ties] = pair(candidate,baseline);
+lookup("contrast").textContent = names[candidate]+" scored higher than "+names[baseline]+" on "+wins+" questions, lower on "+losses+", and the same on "+ties+", across the two runs.";
+const sourceLabel=data.study?"Frozen fictional operating documents":"Git "+data.version+" manuals";
+lookup("build").textContent = sourceLabel+" · "+data.model+" · "+data.date+". Two runs of a question share the same case.";
+if(arms.every(arm=>data.byArm[arm].strictPasses===data.byArm[arm].trials)) {
+  lookup("contrast").textContent="Every setup reached the maximum score on every run.";
+}
+lookup("adoption").textContent=arms.map(a=>names[a]+" answered from the opening results "+data.byArm[a].answeredAtOpening+" times").join(". ")+".";
+const dialog = lookup("reader");
+function showDialog(title, note, body) {
+  lookup("reader-title").textContent = title;
+  lookup("reader-note").textContent = note;
+  lookup("reader-body").replaceChildren(body);
+  if (!dialog.open) dialog.showModal();
+  dialog.scrollTop = 0;
+}
+lookup("close").addEventListener("click", () => dialog.close());
+dialog.addEventListener("click", e => {if(e.target===dialog) {
+  const r=dialog.getBoundingClientRect();
+  if(e.clientX<r.left || e.clientX>r.right || e.clientY<r.top || e.clientY>r.bottom) dialog.close();
+}});
+lookup("license").addEventListener("click", () => showDialog("Git documentation", "Git "+data.version+" · Markdown transcriptions from the Git manual. Line numbers refer to the frozen Markdown snapshot.", el("pre",data.license,"license")));
+function openSource(loc) {
+  const doc = data.documents[loc.file];
+  if (!doc || loc.start<1 || loc.end<loc.start || loc.end>doc.length) return;
+  const inner = el("div",undefined,"lines");
+  for(let i=loc.start;i<=loc.end;i++){
+    const line = el("div",undefined,"line");
+    line.dataset.line = i;
+    line.append(el("span",i,"num"),el("span",doc[i-1],"original"));
+    inner.append(line);
+  }
+  showDialog(loc.file, "Original lines "+loc.start+"–"+loc.end+" · "+sourceLabel+" · Delivered to this assistant", inner);
+}
+function citation(ref, trial) {
+  const loc = bounds(ref);
+  const received = loc && trial.actions.some(a => a.sources.some(s => {
+    const row = bounds(s.citation);
+    return row && loc.file===row.file && row.start<=loc.start && loc.start<=loc.end && loc.end<=row.end;
+  }));
+  if (!received) {
+    const invalid = el("span", ref+" (outside delivered source)", "invalid");
+    return invalid;
+  }
+  const button = el("button",ref,"cite");
+  button.type = "button";
+  button.setAttribute("aria-label","Open original source "+ref);
+  button.addEventListener("click", () => openSource(loc));
+  return button;
+}
+function inline(parent, input, trial, format=true) {
+  // All corpus, answer and model text is inserted as text nodes.
+  const pattern = format ? /([\w.-]+\.md:L\d+(?:[-–]L?\d+)?|\x60[^\x60\n]+\x60|\*\*[^*\n]+\*\*)/g : /([\w.-]+\.md:L\d+(?:[-–]L?\d+)?)/g;
+  let start = 0;
+  for (const m of input.matchAll(pattern)) {
+    parent.append(document.createTextNode(input.slice(start,m.index)));
+    const val = m[0];
+    if (val[0]==="*") {
+      const strong = el("strong");
+      inline(strong,val.slice(2,-2),trial,false);
+      parent.append(strong);
+    } else if (val.charCodeAt(0)===96) {
+      const code = el("code");
+      inline(code,val.slice(1,-1),trial,false);
+      parent.append(code);
+    } else parent.append(citation(val,trial));
+    start = m.index + val.length;
+  }
+  parent.append(document.createTextNode(input.slice(start)));
+}
+function details(title) {
+  const d = el("details"); d.append(el("summary",title)); return d;
+}
+function gradePanel(trial) {
+  const panel = details("Grade and required facts");
+  const claims = el("ul",undefined,"list");
+  for(const c of trial.claims) {
+    const ok=c.correct && c.supported;
+    const li=el("li");
+    li.append(el("span",ok?"Supported":c.correct?"Support missing":"Incomplete or incorrect","result-label"+(ok?"":" miss")));
+    li.append(el("span",data.facts[c.id],"fact"));
+    if(c.reason) { const reason=el("span",undefined,"reason"); inline(reason,c.reason,trial); li.append(reason); }
+    claims.append(li);
+  }
+  panel.append(claims);
+  if(trial.materialExtra) panel.append(el("p","Material unsupported or incorrect addition.","result-label miss"));
+  if(trial.gradeReason){ const reason=el("p");inline(reason,trial.gradeReason,trial);panel.append(reason); }
+  panel.append(el("p",trial.adjudicated?"Two blind reviews followed by independent adjudication.":"Two independent blind reviews.","note"));
+  return panel;
+}
+function tracePanel(trial) {
+  const panel = details("Retrieval trace · "+trial.actions.length+" calls");
+  const opening = openingCount(trial.arm);
+  trial.actions.forEach((action,i)=>{
+    const step=el("div",undefined,"step");
+    const label={search_passages:"Passage search",find_sections:"Section discovery",read_source:"Original source read"}[action.name] || action.name;
+    step.append(el("p",(i+1)+". "+label,"step-title"));
+    step.append(el("p",i<opening?"Automatic opening request":"Chosen by the assistant","note"));
+    if(action.name==="read_source" && action.sources.length){
+      step.append(el("p",action.complete_section?"Returned the whole authored section":"Returned part of the section","result-label"));
+    }
+    if(action.arguments.query) step.append(el("p",action.arguments.query));
+    if(action.error) step.append(el("p",action.error,"invalid"));
+    if(action.sections.length){
+      step.append(el("p","Discovery hints","result-label"));
+      const ul=el("ul");
+      for(const card of action.sections) {
+        const li=el("li");
+        li.append(el("span",card.heading_path.join(" / "),"path"));
+        if(card.description) li.append(el("p",card.description));
+        ul.append(li);
+      }
+      step.append(ul);
+    }
+    if(action.sources.length){
+      step.append(el("p","Original evidence","result-label"));
+      const ul=el("ul");
+      for(const s of action.sources){ const li=el("li");li.append(citation(s.citation,trial));ul.append(li); }
+      step.append(ul);
+    }
+    if(!action.sources.length && !action.sections.length && !action.error)step.append(el("p","No matches returned.","note"));
+    if(action.next_start_line)step.append(el("p","More original lines available from line "+action.next_start_line+".","note"));
+    panel.append(step);
+  });
+  return panel;
+}
+function diagnostic(q) {
+  const rows=data.diagnostics.filter(r=>r.id===q.id);
+  const holder=lookup("diagnostic");holder.replaceChildren();
+  if(!rows.length)return;
+  const panel=details("What happened when the exact source was supplied?");
+  panel.className="diagnostic";
+  panel.append(el("p","In two additional sessions, the assistant received the rubric’s source lines directly. These sessions are excluded from the retrieval scores.","note"));
+  for(const row of rows) {
+    const section=el("div",undefined,"diag-row");
+    section.append(el("b","Run "+row.repeat+" · "+(row.pass?"Full pass":"Missed")));
+    const body=el("p",undefined,"answer");
+    const context={actions:[{sources:row.citationsSupplied.map(c=>({citation:c}))}]};
+    inline(body,row.answer,context);section.append(body);panel.append(section);
+  }
+  holder.append(panel);
+  const added=data.contextDiagnostic?.added[q.id];
+  if(!added)return;
+  const item=data.contextDiagnostic.cases.find(r=>r.id===q.id && r.repeat===repeat);
+  const comparison=details("Compare isolated excerpts with their source context");
+  comparison.id="context-comparison";comparison.className="diagnostic";
+  comparison.append(el("p","These questions and extra original lines were selected after the initial failures. Each version received two fresh answering attempts. The comparison below uses the selected run.","note"));
+  for(const [title,answerText,refs,passed] of [
+    ["Original excerpts",item.originalAnswer,item.originalCitations,item.originalPass],
+    ["Excerpts with headings and governing rows",item.answer,item.contextCitations,item.pass]
+  ]){
+    const part=el("section",undefined,"diag-row");
+    part.append(el("b",title+" · "+(passed?"Full pass":"Missed")));
+    const body=el("p",undefined,"answer");
+    inline(body,answerText,{actions:[{sources:refs.map(citation=>({citation}))}]});
+    part.append(body);comparison.append(part);
+  }
+  const list=el("ul");
+  for(const row of added){
+    const li=el("li");
+    const ref=row.file+":L"+row.start+"-L"+row.end;
+    li.append(citation(ref,{actions:[{sources:item.contextCitations.map(citation=>({citation}))}]}),document.createTextNode(" "+row.reason));
+    list.append(li);
+  }
+  comparison.append(el("b","Original lines added"),list);
+  holder.prepend(comparison);
+}
+function makeCard(t) {
+  const card=el("article",undefined,"card");
+  card.dataset.arm=t.arm;
+  const head=el("div",undefined,"toprow");
+  head.append(el("h3",names[t.arm]),el("span",t.pass?"Full pass":"Missed","verdict"+(t.pass?"":" miss")));
+  const answer=el("div",undefined,"answer");inline(answer,t.answer || "(No final answer)",t);
+  const reads=t.actions.filter(a=>a.name==="read_source" && a.sources.length);
+  const whole=reads.filter(a=>a.complete_section).length;
+  const choice=whole?"Opened "+whole+" whole section"+(whole===1?"":"s"):reads.length?"Read part of a section":
+    t.actions.length===openingCount(t.arm)?"Answered from the opening results":"Searched further and answered from passages";
+  card.append(head,el("p",choice,"note"),answer,el("div",t.wallSeconds.toFixed(1)+" s · "+number.format(t.usage.input_tokens)+" input tokens","cardmeta"));
+  card.append(gradePanel(t),tracePanel(t));
+  return card;
+}
+let repeat=1;
+const select=lookup("question");
+for(const q of data.questions) {
+  const option=el("option",q.id+" · "+q.question);option.value=q.id;select.append(option);
+}
+const hash=new URLSearchParams(location.hash.slice(1));
+if(data.questions.some(q=>q.id===hash.get("q")))select.value=hash.get("q");
+if(hash.get("run")==="2")repeat=2;
+function draw() {
+  const q=data.questions.find(item=>item.id===select.value);
+  lookup("category").textContent=q.id+" · "+(families[q.category] || q.category.replaceAll("_"," "));
+  lookup("qtext").textContent=q.question;
+  lookup("answers").replaceChildren(...arms.map(a=>makeCard(getTrial(q.id,a,repeat))));
+  diagnostic(q);
+  document.querySelectorAll("[data-repeat]").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.repeat)===repeat)));
+}
+for(const [direction,label] of [[1,"Inspect a gain"],[-1,"Inspect a loss"]]) {
+  const gap=q=>direction*[1,2].reduce((s,r)=>s+Number(getTrial(q.id,candidate,r).pass)-Number(getTrial(q.id,baseline,r).pass),0);
+  const changed=data.questions.slice().sort((a,b)=>gap(b)-gap(a)).find(q=>gap(q)>0);
+  if(!changed)continue;
+  const run=[1,2].find(r=>direction * (Number(getTrial(changed.id,candidate,r).pass)-Number(getTrial(changed.id,baseline,r).pass))>0);
+  const btn=el("button",label+" · "+changed.id);
+  btn.type="button";
+  btn.addEventListener("click",()=>{select.value=changed.id;repeat=run;draw();lookup("compare").scrollIntoView();select.focus({preventScroll:true});});
+  lookup("case-links").append(btn);
+}
+if(!wins && !losses) {
+  for(const [direction,label] of [[1,names[candidate]+" used fewer calls"],[-1,names[candidate]+" used more calls"]]){
+    const cases=data.questions.flatMap(q=>[1,2].map(run=>({q,run,n:direction*(getTrial(q.id,baseline,run).actions.length-getTrial(q.id,candidate,run).actions.length)})));
+    const example=cases.sort((a,b)=>b.n-a.n)[0];
+    if(example.n<=0) continue;
+    const btn=el("button",label+" · "+example.q.id);
+    btn.type="button";
+    btn.addEventListener("click",()=>{select.value=example.q.id;repeat=example.run;draw();lookup("compare").scrollIntoView();select.focus({preventScroll:true});});
+    lookup("case-links").append(btn);
+  }
+}
+select.addEventListener("change",draw);
+document.querySelectorAll("[data-repeat]").forEach(b=>b.addEventListener("click",()=>{repeat=Number(b.dataset.repeat);draw();}));
+draw();
+if(data.contextDiagnostic){
+  const focusExample=()=>{
+    const panel=lookup("context-comparison");
+    if(panel){panel.open=true;panel.scrollIntoView();}
+  };
+  if(hash.get("context")==="1")focusExample();
+  const btn=el("button","See the source-context repair");
+  btn.type="button";btn.addEventListener("click",()=>{
+    select.value=data.contextDiagnostic.cases[0].id;repeat=1;draw();focusExample();
+  });
+  lookup("case-links").append(btn);
+}
+</script></body></html>

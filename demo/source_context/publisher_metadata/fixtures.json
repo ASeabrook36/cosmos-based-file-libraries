@@ -1,0 +1,146 @@
+[
+  {
+    "kind": "YAML version between metadata fields",
+    "document": "---\ntitle: Wrenlamp Pottery Studio Guide\nversion: \"2.4\"\npublisher: Wrenlamp Arts Circle\n---\n\nSet finished pieces on the drying shelf and leave a name slip beside them.",
+    "expectedLine": 3,
+    "expectedValue": "2.4"
+  },
+  {
+    "kind": "Unclosed TOML front matter",
+    "document": "+++\ntitle = \"Hollow Acorn Basket Class Guide\"\nversion = \"2.4\"\n\nKeep the prepared reeds wrapped in a damp towel until the instructor demonstrates the first weave.",
+    "expectedLine": 0,
+    "expectedValue": ""
+  },
+  {
+    "kind": "Publication date only",
+    "document": "# Silver Kettle Tea Room Guide\n\nPublished: 18 May 2025\n\nThe side entrance has a level threshold and opens directly into the seating area.",
+    "expectedLine": 0,
+    "expectedValue": ""
+  },
+  {
+    "kind": "Standalone non-ASCII edition under H1",
+    "document": "# Willowstep Garden Trail Notes\nEdition: Édition Azur\n\nThe lower path stays shaded until noon, and benches are spaced along the pond.",
+    "expectedLine": 2,
+    "expectedValue": "Édition Azur"
+  },
+  {
+    "kind": "Contradictory front versions",
+    "document": "# Marsh Mallow Boardwalk Guide\n\nVersion: 2.4\nVersion: 2.5\n\nThe first viewing platform is wide enough for visitors to pass each other comfortably.",
+    "expectedLine": 0,
+    "expectedValue": ""
+  },
+  {
+    "kind": "Similar field name with extra suffix",
+    "document": "---\ntitle: Tansy Porch Music Room Guide\nversion_note: '2.4'\n---\n\nCoil the music stand straps and put the stands back in the tall cupboard after rehearsal.",
+    "expectedLine": 0,
+    "expectedValue": ""
+  },
+  {
+    "kind": "Version inside fenced code",
+    "document": "# Meadow Spool Catalog Workshop\n\n```text\nVersion: 2.4\n```\n\nThe sample card above gives participants a line to practice copying into the catalog.",
+    "expectedLine": 0,
+    "expectedValue": ""
+  },
+  {
+    "kind": "Edition key with no value",
+    "document": "# Mothlight Gallery Hanging Guide\n\nEdition:\n\nSet each framed piece on the padded bench while you measure the wall spacing.",
+    "expectedLine": 0,
+    "expectedValue": ""
+  },
+  {
+    "kind": "Unrelated front matter field",
+    "document": "---\ntitle: Pearglass Craft Fair Map\nlayout: compact\n---\n\nAisle signs point visitors toward the indoor stalls and the courtyard tables.",
+    "expectedLine": 0,
+    "expectedValue": ""
+  },
+  {
+    "kind": "TOML version after neighboring metadata",
+    "document": "+++\ntitle = \"Rainlily Reading Circle Notes\"\npublisher = \"Rainlily Library Friends\"\n\nversion = \"2.4\"\n+++\n\nMembers can pick up the next book from the display beside the return desk.",
+    "expectedLine": 5,
+    "expectedValue": "2.4"
+  },
+  {
+    "kind": "Unclosed XML-style version",
+    "document": "# Paper Heron Bookbinding Notes\n\n<version>2.4\n\nLet the covered boards dry flat before trimming the paper at the corners.",
+    "expectedLine": 0,
+    "expectedValue": ""
+  },
+  {
+    "kind": "TOML revision before neighboring metadata",
+    "document": "+++\nrevision = 'R3'\npublisher = 'Morning Thimble Workshop'\ntitle = 'Morning Thimble Sewing Room Guide'\n+++\n\nReturn fabric shears to the lower drawer and leave spare bobbins in the labeled tray.",
+    "expectedLine": 2,
+    "expectedValue": "R3"
+  },
+  {
+    "kind": "Complete XML-style edition",
+    "document": "# Blue Sedge Seed Swap Guide\n\n<edition>Édition Azur</edition>\n\nBring dry seeds in paper envelopes and mark each envelope with the plant name.",
+    "expectedLine": 3,
+    "expectedValue": "Édition Azur"
+  },
+  {
+    "kind": "Quoted standalone revision under H1",
+    "document": "# Copper Finch Library Room Guide\n\nRevision: \"R3\"\n\nGroups can return the room key at the circulation desk before closing.",
+    "expectedLine": 3,
+    "expectedValue": "R3"
+  },
+  {
+    "kind": "Complete XML-style version",
+    "document": "# Juniper Fold Market Stall Guide\n<version>2.4</version>\n\nVendors can collect their table numbers at the west entrance before unloading.",
+    "expectedLine": 2,
+    "expectedValue": "2.4"
+  },
+  {
+    "kind": "Version inside HTML script",
+    "document": "<script type='text/x-template'>\nVersion: 2.4\n</script>\n\n# Dovetail Lane Flower Show Guide\n\nBring cut flowers to the check-in table in a container that will stand upright.",
+    "expectedLine": 0,
+    "expectedValue": ""
+  },
+  {
+    "kind": "Opening-only edition with matching label",
+    "document": "# Orchard Bell Museum Visitor Notes\n\n<edition>Edition: Édition Azur\n\nVisitors can leave umbrellas in the rack beside the admissions desk.",
+    "expectedLine": 3,
+    "expectedValue": "Édition Azur"
+  },
+  {
+    "kind": "HTML version meta field",
+    "document": "<meta name='version' content='2.4'>\n\n# Alder Post Walking Map\n\nThe riverside loop starts at the wooden footbridge and returns through the orchard.",
+    "expectedLine": 1,
+    "expectedValue": "2.4"
+  },
+  {
+    "kind": "Version after substantive body text",
+    "document": "# Pebble Apron Recipe Exchange\n\nLeave one copy of your recipe on the welcome table. Include the number of servings and any substitutions you tried.\n\nVersion: 2.4\n\nThe host will collect the recipe cards at the end of the afternoon.",
+    "expectedLine": 0,
+    "expectedValue": ""
+  },
+  {
+    "kind": "Version scoped to nested example",
+    "document": "---\ntitle: Birch Ribbon Print Shop Notes\nexample:\n  version: '2.4'\n---\n\nThe sample order card shows customers where to write their preferred paper size.",
+    "expectedLine": 0,
+    "expectedValue": ""
+  },
+  {
+    "kind": "Opening-only version with matching label",
+    "document": "# Sunpatch Community Kitchen Handbook\n<version>Version: 2.4\n\nVolunteers record the contents and date on each container before putting it in the refrigerator.",
+    "expectedLine": 2,
+    "expectedValue": "2.4"
+  },
+  {
+    "kind": "Standalone version under H1",
+    "document": "# Lantern Quay Ferry Guide\n\nVersion: 2.4\n\nPassengers with bicycles can use the ramp beside the ticket window.",
+    "expectedLine": 3,
+    "expectedValue": "2.4"
+  },
+  {
+    "kind": "YAML edition after reordered metadata",
+    "document": "---\npublisher: Clover Lantern Parks Circle\ntitle: Clover Lantern Picnic Site Guide\n\nedition: 'Édition Azur'\n---\n\nThe nearby water fountain is beside the path to the bus stop.",
+    "expectedLine": 5,
+    "expectedValue": "Édition Azur"
+  },
+  {
+    "kind": "Version inside HTML comment",
+    "document": "# Figwheel Repair Café Handbook\n\n<!--\nVersion: 2.4\n-->\n\nVisitors can register small household items at the table near the entrance.",
+    "expectedLine": 0,
+    "expectedValue": ""
+  }
+]

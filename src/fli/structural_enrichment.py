@@ -31,23 +31,24 @@ def markdown_structure(data: bytes, document_id: str, file_name: str) -> tuple[l
 
 
 def docx_structure(data: bytes, document_id: str, file_name: str) -> tuple[list[Section], dict]:
-    """Native main-body paragraphs/tables with authored Heading 1..9 ancestry.
+    """Native main-body paragraphs/tables with authored Word outline ancestry.
 
     Unicode spans address the canonical body extraction, not ZIP/XML byte offsets.
     Headers, footnotes, comments, text boxes and revisions are outside this adapter.
     Existing native figure extraction/enrichment stays separate.
     """
     import io
-    import re
 
     from docx import Document
     from docx.oxml.ns import qn
     from docx.table import Table
     from docx.text.paragraph import Paragraph
 
+    from fli.docx_outline import DocxOutline
     from fli.structure_lab import digest
 
     document = Document(io.BytesIO(data))
+    outline = DocxOutline(document)
     root = {"id": "n0", "parentId": None, "title": file_name, "level": "document", "role": "unknown", "blockIds": []}
     nodes, blocks, sections = [root], [], []
     stack, owner = [(0, root)], root
@@ -55,14 +56,14 @@ def docx_structure(data: bytes, document_id: str, file_name: str) -> tuple[list[
     offset = 0
     for child in document.element.body.iterchildren():
         text, start, end = None, None, None
+        is_heading = False
         if child.tag == qn("w:p"):
             paragraph = Paragraph(child, document)
             text = paragraph.text + "\n"
             start = end = paragraphs[child]
-            style = paragraph.style.name if paragraph.style is not None else ""
-            heading = re.fullmatch(r"Heading ([1-9])", style or "")
-            if heading and paragraph.text.strip():
-                depth = int(heading[1])
+            depth = outline.level(paragraph)
+            if depth is not None and paragraph.text.strip():
+                is_heading = True
                 while stack[-1][0] >= depth:
                     stack.pop()
                 owner = {
@@ -100,7 +101,7 @@ def docx_structure(data: bytes, document_id: str, file_name: str) -> tuple[list[
         }
         if start is not None:
             location.update(paragraph=start, paragraphEnd=end)
-        sections.append(Section(owner["title"] if owner["parentId"] else None, text, location))
+        sections.append(Section(owner["title"] if owner["parentId"] else None, text, location, is_heading))
         offset += len(text)
     if not any(section.text.strip() for section in sections):
         raise ValueError("empty native body")
@@ -110,7 +111,7 @@ def docx_structure(data: bytes, document_id: str, file_name: str) -> tuple[list[
         "genre": "unknown",
         "genreOrigin": "unknown",
         "sourceDigest": digest("".join(block["text"] for block in blocks)),
-        "adapter": "docx-heading-body-v1",
+        "adapter": "docx-heading-body-v2",
         "nodes": nodes,
         "blocks": blocks,
         "limitations": ["Main body only; no authored hierarchy inferred from visual formatting."],

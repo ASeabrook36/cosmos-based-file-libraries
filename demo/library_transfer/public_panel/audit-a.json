@@ -1,0 +1,335 @@
+{
+  "panel": "A",
+  "keySHA256": "7e6725c42ccaba807b50fafd5e5a3435335d43bd2db2afadc81ab0b4e057c9e0",
+  "scope": "All 16 DMV and student-aid questions in published panel A. Independent review of questions, frozen public-service articles, references and official coordinate lists. No access to scores, model answers, arm assignments, panels B or C during review.",
+  "classificationRules": {
+    "invalid_source_key": "The reference makes a material unsupported or overbroad claim, fails to answer the requested action, or is a placeholder. Factual answer validity is assessed against the whole named document. An incomplete official coordinate list alone does not invalidate a question.",
+    "underspecified": "The keyed response is supported but the request supplies no basis for choosing its topic from materially different reasonable answer types.",
+    "valid": "The named source supports a responsive reference for a reasonably determinate interpreted request. Mark duplicate/easy questions and unnecessary or incomplete official coordinates separately."
+  },
+  "sensitivity": "Report the unchanged 16-question scoring first. For a conditional sensitivity use the IDs marked valid; use answer support anywhere in the visible named source. For the entire 48-question panel, the other 32 are outside this complete audit and must not be described as formally validated. Account for repeated questions in the same source document.",
+  "counts": {
+    "all": {
+      "valid": 8,
+      "underspecified": 1,
+      "invalid_source_key": 7
+    },
+    "dmv": {
+      "valid": 4,
+      "underspecified": 0,
+      "invalid_source_key": 4
+    },
+    "studentaid": {
+      "valid": 4,
+      "underspecified": 1,
+      "invalid_source_key": 3
+    }
+  },
+  "rows": [
+    {
+      "id": "dmv-c4b7e0b7c475",
+      "domain": "dmv",
+      "document": "dmv-00f670e644.md",
+      "classification": "invalid_source_key",
+      "rationale": "The response tells the driver to read a manual issued with the permit. The referenced lines say to obey driving restrictions. Other mentions concern an instructor manual and a following-distance rule. They do not say a manual is issued with a permit.",
+      "publishedLines": [
+        3,
+        4,
+        5
+      ],
+      "reviewedLines": [
+        3,
+        4,
+        5,
+        19,
+        67
+      ],
+      "coordinateNote": "Official coordinates do not support the keyed answer."
+    },
+    {
+      "id": "dmv-cfd80f7606e9",
+      "domain": "dmv",
+      "document": "dmv-00f670e644.md",
+      "classification": "invalid_source_key",
+      "rationale": "The answer generalizes a one-year limit to everything required for the road test. Validity depends on the certificate. The student certificate is valid for two years.",
+      "publishedLines": [
+        30,
+        31
+      ],
+      "reviewedLines": [
+        24,
+        25,
+        26,
+        30,
+        31
+      ],
+      "coordinateNote": "Official citations themselves show the missing distinction."
+    },
+    {
+      "id": "dmv-204af985af55",
+      "domain": "dmv",
+      "document": "dmv-0147d3dd0e.md",
+      "classification": "valid",
+      "rationale": "The source defines this specific term and gives the DHS documentation condition.",
+      "publishedLines": [
+        16,
+        17
+      ],
+      "reviewedLines": [
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "dmv-26b85667a080",
+      "domain": "dmv",
+      "document": "dmv-0147d3dd0e.md",
+      "classification": "valid",
+      "rationale": "The source defines the requested term and describes the documentation. This is a paraphrase of the other temporary-visitor question.",
+      "publishedLines": [
+        16,
+        17
+      ],
+      "reviewedLines": [
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "dmv-222d6f67a635",
+      "domain": "dmv",
+      "document": "dmv-1c3e25cc0e.md",
+      "classification": "invalid_source_key",
+      "rationale": "The customer asks what to do about a lapsed-insurance letter. The response only explains what the letter means. The source gives different actions for those who have insurance and those who do not.",
+      "publishedLines": [
+        25
+      ],
+      "reviewedLines": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "coordinateNote": "Line 25 supports the explanation, not the requested action."
+    },
+    {
+      "id": "dmv-2c3131294c42",
+      "domain": "dmv",
+      "document": "dmv-1c3e25cc0e.md",
+      "classification": "valid",
+      "rationale": "The general help request matches a heading about insurance letters. The official initial actions apply without knowing which specific letter the person received.",
+      "publishedLines": [
+        3
+      ],
+      "reviewedLines": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "dmv-4d4fda850d6a",
+      "domain": "dmv",
+      "document": "dmv-2cfc955fc9.md",
+      "classification": "valid",
+      "rationale": "The document lists a debit card with the name preprinted, paperless bills and divorce papers as possible ways to establish identity. The response gives examples of those options.",
+      "publishedLines": [
+        7,
+        8,
+        9
+      ],
+      "reviewedLines": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        19
+      ],
+      "coordinateNote": "The published references stop at the introduction. The response examples require later lines 10, 12 and 16. Eligibility of particular documents can depend on details."
+    },
+    {
+      "id": "dmv-80034c160f76",
+      "domain": "dmv",
+      "document": "dmv-2cfc955fc9.md",
+      "classification": "invalid_source_key",
+      "rationale": "The response asserts that most people already have more documents than they think. The source says the applicant may already have more or may obtain more. It gives no population claim. The response also omits the available steps.",
+      "publishedLines": [
+        7,
+        8,
+        9
+      ],
+      "reviewedLines": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        16
+      ],
+      "coordinateNote": "The quantifier in the answer is unsupported."
+    },
+    {
+      "id": "studentaid-208afd5624a8",
+      "domain": "studentaid",
+      "document": "studentaid-05ea83710a.md",
+      "classification": "valid",
+      "rationale": "The question literally asks whether pros and cons exist. The cited text establishes that they do. A yes/no reference provides little discrimination between readers.",
+      "publishedLines": [
+        3
+      ],
+      "reviewedLines": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "studentaid-3a2aa84be3b9",
+      "domain": "studentaid",
+      "document": "studentaid-05ea83710a.md",
+      "classification": "valid",
+      "rationale": "The question asks whether there are pros and cons, which the cited introduction confirms. It repeats the other loan-consolidation item.",
+      "publishedLines": [
+        3
+      ],
+      "reviewedLines": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "studentaid-99fcedc3a5e7",
+      "domain": "studentaid",
+      "document": "studentaid-18ba1263f6.md",
+      "classification": "underspecified",
+      "rationale": "The speaker wants information about forbearance without saying what aspect. Two types are correctly named in the reference. A definition, consequences or application steps would also satisfy this request.",
+      "publishedLines": [
+        47
+      ],
+      "reviewedLines": [
+        3,
+        40,
+        41,
+        46,
+        47
+      ]
+    },
+    {
+      "id": "studentaid-de912ec521b9",
+      "domain": "studentaid",
+      "document": "studentaid-18ba1263f6.md",
+      "classification": "invalid_source_key",
+      "rationale": "The title makes sense of the unusual term indulgence. The response requires eligibility documentation unconditionally, while the source requires it only for some types of forbearance.",
+      "publishedLines": [
+        41,
+        44,
+        45
+      ],
+      "reviewedLines": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "coordinateNote": "The official span list omits line 43, the scope restriction on the obligation in line 44."
+    },
+    {
+      "id": "studentaid-441ba80d298f",
+      "domain": "studentaid",
+      "document": "studentaid-254ede5300.md",
+      "classification": "invalid_source_key",
+      "rationale": "The official answer is the literal string Null. Its only evidence says share link. Neither provides the requested eligibility or next step.",
+      "publishedLines": [
+        27
+      ],
+      "reviewedLines": [
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "id": "studentaid-498155ee54dd",
+      "domain": "studentaid",
+      "document": "studentaid-254ede5300.md",
+      "classification": "invalid_source_key",
+      "rationale": "The official answer promises to share a link. Its evidence says share link. Neither resolves eligibility or even supplies a link to the user.",
+      "publishedLines": [
+        31
+      ],
+      "reviewedLines": [
+        30,
+        31,
+        32
+      ]
+    },
+    {
+      "id": "studentaid-4ee99150845d",
+      "domain": "studentaid",
+      "document": "studentaid-2a28a14eec.md",
+      "classification": "valid",
+      "rationale": "The source enumerates the functions directly: complaints, concerns and suspicious activities, positive feedback, and reviewing a prior case.",
+      "publishedLines": [
+        3,
+        4
+      ],
+      "reviewedLines": [
+        3,
+        4
+      ],
+      "coordinateNote": "Line 4 suffices. Line 3 is courtesy text."
+    },
+    {
+      "id": "studentaid-684f6faf525e",
+      "domain": "studentaid",
+      "document": "studentaid-2a28a14eec.md",
+      "classification": "valid",
+      "rationale": "The source lists those functions. This repeats the other Feedback Center question.",
+      "publishedLines": [
+        3,
+        4
+      ],
+      "reviewedLines": [
+        3,
+        4
+      ],
+      "coordinateNote": "Line 4 suffices. Line 3 is courtesy text."
+    }
+  ],
+  "independentSpotCheck": {
+    "selection": "First two question IDs per domain in ascending SHA-256 order of audit/A/ plus the ID. Source input checksums verified; all 24 projected titles unique. This small spot check is distinct from the full Doc2Dial review.",
+    "ids": [
+      "dmv-2c3131294c42",
+      "dmv-204af985af55",
+      "encyclopedia-009853fe6a62",
+      "encyclopedia-008d33c96612",
+      "fiction-179398fc7b61",
+      "fiction-468f1d94dff5",
+      "finance-1788b2dcdb46",
+      "finance-0cffd7308bbe",
+      "research-1f720f10d1da",
+      "research-1f43870b6de6",
+      "studentaid-4ee99150845d",
+      "studentaid-684f6faf525e"
+    ],
+    "findings": [
+      "Both finance calculations were reproducible from the preserved table: the unit-bearing value was 2,330 thousand and the mean of 7,496,012 and 3,766,160 was 5,631,086. Finance rows must be read with date and unit headers; the public key has no coordinate support.",
+      "Both encyclopedia answers occur in the indicated paragraph. The sampled papers preserve the passages for the Chinese fan-group topic and the versioned 16-language treebank list.",
+      "The two story projections preserve the relevant scenes; both official multiple-choice selections match their writer labels. These options supply answer content, so choosing a correct option alone is weak evidence of retrieval. Gold spellings can differ from the story, e.g. Gaivir versus Gavir.",
+      "Four of the eight DMV/student-aid document pairs share identical official coordinates for their two questions. The road-test pair asks similar things but has different invalid keys. This precludes treating all 16 as independent observations.",
+      "Every question is prefixed with an exact unique source title; the four financial titles are otherwise meaningless synthetic IDs. Scope the result to named-file reading."
+    ]
+  }
+}

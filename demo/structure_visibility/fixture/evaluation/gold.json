@@ -1,0 +1,642 @@
+[
+  {
+    "id": "V01",
+    "question": "A visitor turns a blue leaf card face up at the listening desk. For how long, and from what moment, is that desk kept for them?",
+    "kind": "single",
+    "claims": [
+      {
+        "id": "V01C1",
+        "fact": "The desk remains reserved for twelve minutes from when the card is turned face up.",
+        "alternatives": [
+          [
+            {
+              "document": "quiet-room.md",
+              "start_line": 25,
+              "end_line": 25,
+              "quote": "A guest may use a blue leaf card to request a pause. Leave the desk reserved for twelve minutes from the moment the card is turned face up."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V02",
+    "question": "At the case counter, where should the clerk find the identifying number for the hardware, and which book receives it?",
+    "kind": "single",
+    "claims": [
+      {
+        "id": "V02C1",
+        "fact": "The case number is under the left catch and is entered in the counter book.",
+        "alternatives": [
+          [
+            {
+              "document": "carrier-manual.md",
+              "start_line": 7,
+              "end_line": 7,
+              "quote": "Find the case number under the left catch and enter it in the counter book. The number painted on the shoulder pad belongs to the pad and can change after cleaning."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V03",
+    "question": "In the Harvest field issue, what does a pencilled triangle on a ticket establish about the reference copy, and does it give public-listening clearance?",
+    "kind": "single",
+    "claims": [
+      {
+        "id": "V03C1",
+        "fact": "It marks the reference copy ready and gives no clearance for public listening.",
+        "alternatives": [
+          [
+            {
+              "document": "harvest-desk.md",
+              "start_line": 21,
+              "end_line": 21,
+              "quote": "A Harvest ticket gets a pencilled triangle when the reference copy is ready. The triangle concerns the reference copy and does not release anything for public listening."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V04",
+    "question": "A convenor is repeating the same closed teaching class on two different dates. Will one signed teaching voucher cover both, or how many vouchers are needed?",
+    "kind": "single",
+    "claims": [
+      {
+        "id": "V04C1",
+        "fact": "A separate voucher is needed for each class date, so the two dates require two vouchers.",
+        "alternatives": [
+          [
+            {
+              "document": "permissions.md",
+              "start_line": 13,
+              "end_line": 13,
+              "quote": "A request to send an extract to a closed teaching group needs the programme convenor's signature. A signed teaching voucher covers a single scheduled class."
+            }
+          ],
+          [
+            {
+              "document": "permissions.md",
+              "start_line": 25,
+              "end_line": 25,
+              "quote": "For a closed teaching voucher that names a repeat class, open a fresh voucher for each date. The convenor can send a signed copy electronically if the date and class name are visible."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V05",
+    "question": "Two Rains field envelopes arrive with split seams. One is ordinary and the other has a double-notch stamp. Give the storage place and the type or colour of paperwork for each.",
+    "kind": "separated sections",
+    "claims": [
+      {
+        "id": "V05C1",
+        "fact": "The ordinary envelope goes in the slate drawer with a white repair slip.",
+        "alternatives": [
+          [
+            {
+              "document": "rains-desk.md",
+              "start_line": 9,
+              "end_line": 9,
+              "quote": "Under Rains, a field envelope with a split seam goes to the slate drawer. Copy the ticket number onto a white repair slip and attach the slip to the envelope with a paper band."
+            }
+          ]
+        ]
+      },
+      {
+        "id": "V05C2",
+        "fact": "The double-notch envelope stays on the witness shelf with a buff joint-check ticket.",
+        "alternatives": [
+          [
+            {
+              "document": "rains-desk.md",
+              "start_line": 19,
+              "end_line": 19,
+              "quote": "An envelope bearing the double-notch stamp is an exception to the split-seam procedure. Keep it on the witness shelf and prepare a buff joint-check ticket in place of the ordinary repair slip."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V06",
+    "question": "A host cancels and a spare host can attend. Give the route code and timing for an ordinary listening-room booking, and the disposition of a booking specifically made as a paired demonstration.",
+    "kind": "separated sections",
+    "claims": [
+      {
+        "id": "V06C1",
+        "fact": "For an ordinary booking, send the substitute request by room host-change route M2 and keep the original time during review.",
+        "alternatives": [
+          [
+            {
+              "document": "quiet-room.md",
+              "start_line": 13,
+              "end_line": 13,
+              "quote": "A booking can name either one host or a pair. If a named host cancels and a replacement is proposed, send the request by route M2 in the room host-change list. Keep the original booking time while the receiving desk considers it."
+            }
+          ]
+        ]
+      },
+      {
+        "id": "V06C2",
+        "fact": "For a paired demonstration, a spare cannot substitute. Move the booking to the return list until both original hosts can attend.",
+        "alternatives": [
+          [
+            {
+              "document": "quiet-room.md",
+              "start_line": 31,
+              "end_line": 31,
+              "quote": "For a session booked as a paired demonstration, a spare host cannot replace a cancelling host. Move the booking to the return list until both original hosts can attend."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V07",
+    "question": "A school publicly invites people to an evening screening of a twin-voice deposit. How is the audience classified, whose signatures go on which document, and what must happen to that document before the extract is released?",
+    "kind": "separated sections",
+    "claims": [
+      {
+        "id": "V07C1",
+        "fact": "A publicly invited audience counts as public even at a school.",
+        "alternatives": [
+          [
+            {
+              "document": "permissions.md",
+              "start_line": 15,
+              "end_line": 15,
+              "quote": "A school may run a public evening event in the same building as its classes. Treat an audience admitted from a public invitation as a public audience even if the venue is a school."
+            }
+          ]
+        ]
+      },
+      {
+        "id": "V07C2",
+        "fact": "Both named deposit holders must sign the public-use sheet.",
+        "alternatives": [
+          [
+            {
+              "document": "permissions.md",
+              "start_line": 21,
+              "end_line": 21,
+              "quote": "For a deposit marked twin voice, both named deposit holders must sign that public-use sheet. One holder's signature alone leaves the request pending."
+            }
+          ]
+        ]
+      },
+      {
+        "id": "V07C3",
+        "fact": "The signed sheet is filed with the recording before release.",
+        "alternatives": [
+          [
+            {
+              "document": "permissions.md",
+              "start_line": 19,
+              "end_line": 19,
+              "quote": "A public screening needs the deposit holder's signature on a public-use sheet. File the signed sheet with the recording before releasing the extract."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V08",
+    "question": "The service directory has two M2 entries. Identify the receiving desk and transfer book for field correspondence and for listening-room host changes.",
+    "kind": "separated sections",
+    "claims": [
+      {
+        "id": "V08C1",
+        "fact": "Field correspondence M2 goes to the Fen Copyist and uses the linen book.",
+        "alternatives": [
+          [
+            {
+              "document": "service-directory.md",
+              "start_line": 9,
+              "end_line": 9,
+              "quote": "M2 directs field correspondence to the Fen Copyist. Make the transfer in the linen book."
+            }
+          ]
+        ]
+      },
+      {
+        "id": "V08C2",
+        "fact": "Room host-change M2 goes to the Bay Scheduler and uses the plum book.",
+        "alternatives": [
+          [
+            {
+              "document": "service-directory.md",
+              "start_line": 17,
+              "end_line": 17,
+              "quote": "M2 directs a room host change to the Bay Scheduler. Make the transfer in the plum book."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V09",
+    "question": "An ordinary split-seam field envelope was outward-stamped March 17, 2026 and returned March 20 without reticketing. Explain which date controls, identify the issue, and give the drawer and repair-slip colour.",
+    "kind": "revision and cross-document",
+    "claims": [
+      {
+        "id": "V09C1",
+        "fact": "The outward stamp controls regardless of the return date; the March 17 outward stamp puts the envelope in Harvest.",
+        "alternatives": [
+          [
+            {
+              "document": "change-book.md",
+              "start_line": 7,
+              "end_line": 7,
+              "quote": "For field consignments, the governing issue is fixed when the outward ticket is stamped, regardless of the day the field team returns. Reticketing requires an explicit entry naming the replacement issue."
+            },
+            {
+              "document": "change-book.md",
+              "start_line": 13,
+              "end_line": 13,
+              "quote": "The Rains field issue took effect at the start of March 18, 2026. Field tickets stamped through March 17, 2026 belong to Harvest."
+            }
+          ],
+          [
+            {
+              "document": "change-book.md",
+              "start_line": 13,
+              "end_line": 13,
+              "quote": "The Rains field issue took effect at the start of March 18, 2026. Field tickets stamped through March 17, 2026 belong to Harvest."
+            },
+            {
+              "document": "harvest-desk.md",
+              "start_line": 3,
+              "end_line": 3,
+              "quote": "This booklet is the Harvest issue of the field intake instructions for recordings brought back by the walking teams. The change book determines which issue travels with a consignment. A new arrival can still carry a Harvest ticket."
+            }
+          ]
+        ]
+      },
+      {
+        "id": "V09C2",
+        "fact": "The Harvest split-seam procedure requires the flax drawer and a peach repair slip.",
+        "alternatives": [
+          [
+            {
+              "document": "harvest-desk.md",
+              "start_line": 13,
+              "end_line": 13,
+              "quote": "Under Harvest, a field envelope with a split seam goes to the flax drawer. Copy its existing ticket number onto a peach repair slip and tuck the slip under the drawer clip."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V10",
+    "question": "River Glass and River Path both had March 15, 2026 outward stamps. On April 3 both have an ordinary envelope with a split seam. Did the April entries give both the same issue? Give the resulting issue and drawer for each.",
+    "kind": "revision and cross-document",
+    "claims": [
+      {
+        "id": "V10C1",
+        "fact": "River Glass was reticketed to Rains effective April 2 and its ordinary split-seam envelope goes in the slate drawer.",
+        "alternatives": [
+          [
+            {
+              "document": "change-book.md",
+              "start_line": 23,
+              "end_line": 23,
+              "quote": "The River Glass consignment originally outward-stamped March 15, 2026 was reticketed to Rains at the intake manager's request. The replacement issue applies to that consignment from April 2, 2026."
+            },
+            {
+              "document": "rains-desk.md",
+              "start_line": 9,
+              "end_line": 9,
+              "quote": "Under Rains, a field envelope with a split seam goes to the slate drawer. Copy the ticket number onto a white repair slip and attach the slip to the envelope with a paper band."
+            }
+          ]
+        ]
+      },
+      {
+        "id": "V10C2",
+        "fact": "River Path's issue stayed unchanged. Its March 15 outward stamp belongs to Harvest, placing its ordinary split-seam envelope in the flax drawer.",
+        "alternatives": [
+          [
+            {
+              "document": "change-book.md",
+              "start_line": 25,
+              "end_line": 25,
+              "quote": "The River Path consignment was checked on the same day. Its outward paperwork needed a replacement folder, and its issue was left unchanged."
+            },
+            {
+              "document": "change-book.md",
+              "start_line": 13,
+              "end_line": 13,
+              "quote": "The Rains field issue took effect at the start of March 18, 2026. Field tickets stamped through March 17, 2026 belong to Harvest."
+            },
+            {
+              "document": "harvest-desk.md",
+              "start_line": 13,
+              "end_line": 13,
+              "quote": "Under Harvest, a field envelope with a split seam goes to the flax drawer. Copy its existing ticket number onto a peach repair slip and tuck the slip under the drawer clip."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V11",
+    "question": "A Rains intake clerk has an unlabelled envelope accompanied by a signed notebook. What goes together in the transfer, who receives it, and in which book is it recorded?",
+    "kind": "cross-document",
+    "claims": [
+      {
+        "id": "V11C1",
+        "fact": "The envelope and signed notebook are transferred together.",
+        "alternatives": [
+          [
+            {
+              "document": "rains-desk.md",
+              "start_line": 29,
+              "end_line": 29,
+              "quote": "If a signed notebook arrives with an unlabelled envelope, use route M2 in the field correspondence list. The custodian listed there receives the envelope and notebook together."
+            }
+          ]
+        ]
+      },
+      {
+        "id": "V11C2",
+        "fact": "The receiving desk is the Fen Copyist and the transfer goes in the linen book.",
+        "alternatives": [
+          [
+            {
+              "document": "service-directory.md",
+              "start_line": 9,
+              "end_line": 9,
+              "quote": "M2 directs field correspondence to the Fen Copyist. Make the transfer in the linen book."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V12",
+    "question": "A returning carrying case is missing its own strap buckle. Where does the case wait, which repair route code, desk and docket apply, and what changes if the original buckle is found in the lining before transfer?",
+    "kind": "cross-document",
+    "claims": [
+      {
+        "id": "V12C1",
+        "fact": "For the missing fitting, route C4 applies and the case waits under the workbench.",
+        "alternatives": [
+          [
+            {
+              "document": "carrier-manual.md",
+              "start_line": 13,
+              "end_line": 13,
+              "quote": "For a missing strap buckle on the carrying case itself, use route C4 in the case-repair directory. Store the case under the workbench until its fitting is returned."
+            }
+          ]
+        ]
+      },
+      {
+        "id": "V12C2",
+        "fact": "The repair goes to the Oak Fitter with a grey docket.",
+        "alternatives": [
+          [
+            {
+              "document": "service-directory.md",
+              "start_line": 33,
+              "end_line": 33,
+              "quote": "C4 sends a case repair to the Oak Fitter. Open a grey docket."
+            }
+          ]
+        ]
+      },
+      {
+        "id": "V12C3",
+        "fact": "If recovered before transfer, place the case on the adjustment stand and cancel the missing-part entry.",
+        "alternatives": [
+          [
+            {
+              "document": "carrier-manual.md",
+              "start_line": 15,
+              "end_line": 15,
+              "quote": "A loose buckle may turn up in the felt lining. If the original buckle is recovered before transfer, put the case on the adjustment stand and cancel the missing-part entry."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V13",
+    "question": "A workshop prop buckle is missing from an exchange set carried inside a sound case. The set has a continuous copper-border tally. Which service and route code own the shortage, which assessor and docket apply, and where should the tally remain while waiting for a reply?",
+    "kind": "cross-document",
+    "claims": [
+      {
+        "id": "V13C1",
+        "fact": "A missing exchange-set buckle is handled by the exchange service rather than the case workshop, even inside a carrying case.",
+        "alternatives": [
+          [
+            {
+              "document": "carrier-manual.md",
+              "start_line": 27,
+              "end_line": 27,
+              "quote": "A missing buckle supplied as part of an exchange set is an exchange shortage, even when discovered inside a carrying case. Follow the exchange slips for that set. The case workshop handles only its own fittings."
+            }
+          ],
+          [
+            {
+              "document": "exchange-slips.md",
+              "start_line": 3,
+              "end_line": 3,
+              "quote": "Workshop groups exchange sets of listening props, including buckles used in familiarisation sessions. A tally slip is printed for each set. A carrying case is often used to move two or three sets together."
+            },
+            {
+              "document": "exchange-slips.md",
+              "start_line": 17,
+              "end_line": 17,
+              "quote": "A copper-border tally overrides the ordinary shortage route. Send a shortage on that tally by exchange discrepancy route C8, and retain the tally slip at the counter until the assessor replies."
+            }
+          ]
+        ]
+      },
+      {
+        "id": "V13C2",
+        "fact": "The copper-border tally routes the shortage by exchange discrepancy C8 and stays at the counter until the assessor replies.",
+        "alternatives": [
+          [
+            {
+              "document": "exchange-slips.md",
+              "start_line": 17,
+              "end_line": 17,
+              "quote": "A copper-border tally overrides the ordinary shortage route. Send a shortage on that tally by exchange discrepancy route C8, and retain the tally slip at the counter until the assessor replies."
+            }
+          ]
+        ]
+      },
+      {
+        "id": "V13C3",
+        "fact": "Exchange discrepancy C8 goes to the Tarn Assessor with an indigo docket.",
+        "alternatives": [
+          [
+            {
+              "document": "service-directory.md",
+              "start_line": 29,
+              "end_line": 29,
+              "quote": "C8 sends an exchange discrepancy to the Tarn Assessor. Open an indigo docket."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V14",
+    "question": "A workshop returns an ordinary exchange set one component short. A different carrying case is missing its own strap buckle. Which code do the two procedures assign, and what distinct desk and docket does it lead to for each?",
+    "kind": "cross-document",
+    "claims": [
+      {
+        "id": "V14C1",
+        "fact": "An ordinary exchange shortage and a missing case buckle both use C4 within their respective services.",
+        "alternatives": [
+          [
+            {
+              "document": "exchange-slips.md",
+              "start_line": 11,
+              "end_line": 11,
+              "quote": "Under the ordinary exchange procedure a shortage goes by exchange discrepancy route C4. Keep the tally slip with the set while the discrepancy is under review."
+            },
+            {
+              "document": "carrier-manual.md",
+              "start_line": 13,
+              "end_line": 13,
+              "quote": "For a missing strap buckle on the carrying case itself, use route C4 in the case-repair directory. Store the case under the workbench until its fitting is returned."
+            }
+          ]
+        ]
+      },
+      {
+        "id": "V14C2",
+        "fact": "The exchange discrepancy goes to the Rush Assessor with an amber docket.",
+        "alternatives": [
+          [
+            {
+              "document": "service-directory.md",
+              "start_line": 27,
+              "end_line": 27,
+              "quote": "C4 sends an exchange discrepancy to the Rush Assessor. Open an amber docket."
+            }
+          ]
+        ]
+      },
+      {
+        "id": "V14C3",
+        "fact": "The case repair goes to the Oak Fitter with a grey docket.",
+        "alternatives": [
+          [
+            {
+              "document": "service-directory.md",
+              "start_line": 33,
+              "end_line": 33,
+              "quote": "C4 sends a case repair to the Oak Fitter. Open a grey docket."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V15",
+    "question": "A recording has a green-notched sleeve. A host wants to play it in the staffed room and send an extract to a closed class. Explain what the notch permits inside, whether it covers sending a copy, and who signs the teaching request.",
+    "kind": "separated sections",
+    "claims": [
+      {
+        "id": "V15C1",
+        "fact": "The green notch permits the complete recording to be played at the staffed desk.",
+        "alternatives": [
+          [
+            {
+              "document": "permissions.md",
+              "start_line": 7,
+              "end_line": 7,
+              "quote": "A green notch on the permission sleeve allows the complete recording to be played at a staffed listening desk. An unmarked sleeve permits only the opening minute at that desk."
+            }
+          ]
+        ]
+      },
+      {
+        "id": "V15C2",
+        "fact": "The notch does not authorize sending a copy outside the room.",
+        "alternatives": [
+          [
+            {
+              "document": "permissions.md",
+              "start_line": 9,
+              "end_line": 9,
+              "quote": "Neither sleeve marking grants permission to send a copy outside the room. For an external request, decide first whether the recipient is a closed teaching group or a public audience."
+            }
+          ]
+        ]
+      },
+      {
+        "id": "V15C3",
+        "fact": "The programme convenor signs for the closed teaching group.",
+        "alternatives": [
+          [
+            {
+              "document": "permissions.md",
+              "start_line": 13,
+              "end_line": 13,
+              "quote": "A request to send an extract to a closed teaching group needs the programme convenor's signature. A signed teaching voucher covers a single scheduled class."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V16",
+    "question": "A staffed listening desk has a chalk square by its number. The visitor presents a recording in an unmarked permission sleeve. What does the square establish and how much may be played there?",
+    "kind": "cross-document",
+    "claims": [
+      {
+        "id": "V16C1",
+        "fact": "The chalk square reserves a physical seat and does not establish recording permissions.",
+        "alternatives": [
+          [
+            {
+              "document": "quiet-room.md",
+              "start_line": 7,
+              "end_line": 7,
+              "quote": "Place a chalk square beside each booked desk number. The square reserves a physical seat. It does not indicate which recordings the guest may use."
+            }
+          ]
+        ]
+      },
+      {
+        "id": "V16C2",
+        "fact": "Only the opening minute is permitted from an unmarked sleeve at a staffed desk.",
+        "alternatives": [
+          [
+            {
+              "document": "permissions.md",
+              "start_line": 7,
+              "end_line": 7,
+              "quote": "A green notch on the permission sleeve allows the complete recording to be played at a staffed listening desk. An unmarked sleeve permits only the opening minute at that desk."
+            }
+          ]
+        ]
+      }
+    ]
+  }
+]

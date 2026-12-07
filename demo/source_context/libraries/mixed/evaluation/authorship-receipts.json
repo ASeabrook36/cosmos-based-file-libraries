@@ -1,0 +1,460 @@
+{
+  "study": "mixed",
+  "manifestSHA256": "23d6a98b1ae022de2bcc674a7578e4eef90e83a9ca79938b03ae7b2cb8bb3dd1",
+  "sourceProtocolSHA256": "b6f490885abd1c4c5deedc7a4db4726276c043e0a2652605793d8c57fdb845be",
+  "authorScriptsSHA256": {
+    "build.py": "e39617661833422e114b8df45506eca021402312bae6a05b28af13dd9cc61488",
+    "qualify.py": "744151320b1f6ea2e26d2ba496ad811139e93e957905a335f0bca2f97dfd37a4",
+    "audit.py": "e17dbbd7481e61e474da109ad2e411628f5b176e14ec9afcc050d1e285a2ae69"
+  },
+  "receipts": {
+    "chorus/question-author": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "7826380487f9cb374271a6b95c1dc60d7f132e1aad04d7056223cf8ff913e839",
+      "schemaHash": "57736f5b4ba9754fa8f9f5e90ec31a5728ce21d9566ad73f804a22ed2f6f9465",
+      "outputHash": "2b4dbbed1c895d6f6f20a874ae670e8166d694d0322419ecb731afffd90b2854",
+      "usage": {
+        "input_tokens": 17646,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3599,
+        "reasoning_output_tokens": 1028
+      },
+      "attempt": 1
+    },
+    "chorus/source-author": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "4f066200f732e284b8e346bc34a26572db09b9198947490c235f03c8a522518f",
+      "schemaHash": "5baf12e0c70961c2f4b4661f6e7bd81c706d30a601daa29dce117fee279aed47",
+      "outputHash": "ebd04f5ec823aa2f8fbf24657573fdb4a1518a9295d59b722d3da892ec0f1384",
+      "usage": {
+        "input_tokens": 13380,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4881,
+        "reasoning_output_tokens": 917
+      },
+      "attempt": 1
+    },
+    "folio/question-author": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "65ac3366acad915a98502c91e716541e173f9ea1d3f42c5563695c3efaa6852e",
+      "schemaHash": "57736f5b4ba9754fa8f9f5e90ec31a5728ce21d9566ad73f804a22ed2f6f9465",
+      "outputHash": "c563258c0861b2776fc15aeb3f05dadc706759e262e288f271ff0be13b4ae10f",
+      "usage": {
+        "input_tokens": 17397,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3489,
+        "reasoning_output_tokens": 1084
+      },
+      "attempt": 1
+    },
+    "folio/source-author": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "c7a7a7c3dc9764b58d7b04c9daaed3b0e7b6753571d09ff1195f3f822fbf3152",
+      "schemaHash": "49b860dc6781c2f62a65e06929ad09494ec571dc6621edfd0f73ea8691295b91",
+      "outputHash": "a5ac508cc3f7731b865ae38accbd2c4bffd24dc74b1e6ed451217057db5f2896",
+      "usage": {
+        "input_tokens": 13380,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4399,
+        "reasoning_output_tokens": 686
+      },
+      "attempt": 1
+    },
+    "foundry/question-author": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "eb924754687482746b5aeb4d90fa636a1948b42a8abf483b066cadd92046bce3",
+      "schemaHash": "57736f5b4ba9754fa8f9f5e90ec31a5728ce21d9566ad73f804a22ed2f6f9465",
+      "outputHash": "bf3133874f4a2d2649bd1e8aaf86b6493297edc7b5a2e336fc236c12c5c4f10f",
+      "usage": {
+        "input_tokens": 17209,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2865,
+        "reasoning_output_tokens": 859
+      },
+      "attempt": 1
+    },
+    "foundry/source-author": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "fa1994fc3b2efdad11b0c7137bacc3d461765407e0622485ad970109488d856a",
+      "schemaHash": "26dcf71c61a4d9fefdd3b59303e7daee83525d3025f92eb2ed7b640842b1f6f2",
+      "outputHash": "1e8be53775fd24e429ce9456e01b35a226dde6e32af60f6b002030b796cc927f",
+      "usage": {
+        "input_tokens": 13389,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3838,
+        "reasoning_output_tokens": 333
+      },
+      "attempt": 1
+    },
+    "validation/mixed/repair-1-folio": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "eacdc80581346f67bec37cfdc2b1e0565ff04699f2e9d6cb70ce76b2c88dbb4e",
+      "schemaHash": "605a9605100825748df8c006e074fbf14488d01b32ddd25ff206cd75f147cff4",
+      "outputHash": "18485262d90e8c7c59bdda2c289a9d4cd88ec13e5b1bd35b7bb0dd3e10f0a577",
+      "usage": {
+        "input_tokens": 17755,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 696,
+        "reasoning_output_tokens": 303
+      },
+      "attempt": 1
+    },
+    "validation/mixed/repair-2-folio": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "4bf741f3bb3a0ab719fcc764f4e1bfa5b9b75102656e66dfea0f71b602d83ed9",
+      "schemaHash": "605a9605100825748df8c006e074fbf14488d01b32ddd25ff206cd75f147cff4",
+      "outputHash": "521e20bcd49361841e184d72aac73ebdc9a5d867cc271872161d2f3fb0cb6d8b",
+      "usage": {
+        "input_tokens": 18260,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 806,
+        "reasoning_output_tokens": 314
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-1/audit-M01": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "c6092c8773f90f7699a7a51799ceeebb7d33d88a454ec2c4d19227a0e194b0cf",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "eb78dac4c8211d57780f1df64b4d6cd7f876605fe4f55e74c68be795a3d3e0da",
+      "usage": {
+        "input_tokens": 26634,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 777,
+        "reasoning_output_tokens": 461
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-1/audit-M04": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "7ff40c49df369138dbd521fb9ef86525043ef32c0c79e86b6e4e066673204980",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "cb7dacd91f47062985e6e3e2eedced7d2ade14dc76aed9a80fcf589aa65e576f",
+      "usage": {
+        "input_tokens": 25912,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 482,
+        "reasoning_output_tokens": 172
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-1/audit-M07": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "e68fb059954b143426b9a3d75bdd013a160e6ca8aba1d515dcafaea10b56c098",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "e634db0d904ea6bc9b42f639ef87850f92f7a621a450bfd1f813db68da54c0f1",
+      "usage": {
+        "input_tokens": 25574,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 589,
+        "reasoning_output_tokens": 362
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-1/audit-M10": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "da0010af92122d92672355557091fdce696370b597947ed71dcd37f81c6a55c2",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "284015f0ec1c06982edfc0bcc36e9bae42f05ea9267fcc1d47822f0e616a00c1",
+      "usage": {
+        "input_tokens": 26845,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 599,
+        "reasoning_output_tokens": 275
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-1/audit-M13": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "0b0a38703ce8266dbeeee426764f3d3f641535d0084fda3b5912620f1197ae89",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "237f748d5dab68d7d1713440950c8d974e0d5d4cba1e520e717a6944cba8d3d4",
+      "usage": {
+        "input_tokens": 25457,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 409,
+        "reasoning_output_tokens": 147
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-1/audit-M16": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "7646bd4fc23af344e2a0aa8ec8fb461bde8f644c6752d92857fef402039f4f8e",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "f2213ae03ed5d1f382205ea502b510c4584fb6ea9e5e275ddd9e2c23961e1f33",
+      "usage": {
+        "input_tokens": 25953,
+        "cached_input_tokens": 10624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 492,
+        "reasoning_output_tokens": 156
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-1/audit-M19": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "0e074cdd3c84200a889c812501a523038c1625fa262c2d700a631d89a08780a1",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "d3d8b01c2ad6ec0f040984e6b43716d8e07c568000fd7c0fabb65187208482b0",
+      "usage": {
+        "input_tokens": 25585,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 532,
+        "reasoning_output_tokens": 187
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-1/audit-M22": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "b5836209da87d2967e7f206471786b94d837a34e38b566da5089b66ee71bb7a7",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "53a95d7094e632ef09c652061c19fe0ec4666e0998067812a46353845dec18d2",
+      "usage": {
+        "input_tokens": 25058,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 416,
+        "reasoning_output_tokens": 158
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-2/audit-M01": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "c6092c8773f90f7699a7a51799ceeebb7d33d88a454ec2c4d19227a0e194b0cf",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "2b73c39f4ae3ddc3dad29669c73d8416ec4bc4edcdd7786ad97ae3d5bfa43382",
+      "usage": {
+        "input_tokens": 26634,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1037,
+        "reasoning_output_tokens": 698
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-2/audit-M04": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "6a33c48b8851b80fd753f6322c060a5f6f08c6806ae3979a057350938d298cea",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "fe76917b99caded69ba96554dea18d4bb4e2df36f799072549f43389a821c361",
+      "usage": {
+        "input_tokens": 26269,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 587,
+        "reasoning_output_tokens": 264
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-2/audit-M07": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "e68fb059954b143426b9a3d75bdd013a160e6ca8aba1d515dcafaea10b56c098",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "8002bb40f65050ab063654c09dad19e88818a11be7b8352c347b6847bc7d6da7",
+      "usage": {
+        "input_tokens": 25574,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 799,
+        "reasoning_output_tokens": 498
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-2/audit-M10": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "da0010af92122d92672355557091fdce696370b597947ed71dcd37f81c6a55c2",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "d88d088d6e0d74395b1437f3a788ce87fe4108492e6d2f6746fddd652936ff2e",
+      "usage": {
+        "input_tokens": 26845,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 527,
+        "reasoning_output_tokens": 177
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-2/audit-M13": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "0b0a38703ce8266dbeeee426764f3d3f641535d0084fda3b5912620f1197ae89",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "9a099a625be1a46d06cfc023bb75ce7704801992d4188fe70bf0d7369f2e0908",
+      "usage": {
+        "input_tokens": 25457,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 550,
+        "reasoning_output_tokens": 311
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-2/audit-M16": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "7646bd4fc23af344e2a0aa8ec8fb461bde8f644c6752d92857fef402039f4f8e",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "acc03debbc23b958a57412ef429012a3e97b906ddbfcee5e9d616e807ea5cf86",
+      "usage": {
+        "input_tokens": 25953,
+        "cached_input_tokens": 10624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 493,
+        "reasoning_output_tokens": 171
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-2/audit-M19": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "0e074cdd3c84200a889c812501a523038c1625fa262c2d700a631d89a08780a1",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "82d86372d2966de057f7dc2c336ae0d3c285266522e4bab5ca68c9f89e9d6c91",
+      "usage": {
+        "input_tokens": 25585,
+        "cached_input_tokens": 10624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 600,
+        "reasoning_output_tokens": 287
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-2/audit-M22": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "b5836209da87d2967e7f206471786b94d837a34e38b566da5089b66ee71bb7a7",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "9bbad2b47be2c69cef61e040c98207776621bda41f04decb4c1fa860a0eee721",
+      "usage": {
+        "input_tokens": 25058,
+        "cached_input_tokens": 10624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 472,
+        "reasoning_output_tokens": 232
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-3/audit-M01": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "2bef6993e459f69215fb54e703e2ad89079a5d6ad9a6726b2f1ad50a236f53dc",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "f0e0a8b340bceaee1c205a649f654a57678a2dd5048b30a051dbb618e1785128",
+      "usage": {
+        "input_tokens": 27185,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 563,
+        "reasoning_output_tokens": 230
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-3/audit-M04": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "6a33c48b8851b80fd753f6322c060a5f6f08c6806ae3979a057350938d298cea",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "202a4c4f2092212663e99cf3f8a6bb77bb5ee9c4046f76559b26f0811a711578",
+      "usage": {
+        "input_tokens": 26269,
+        "cached_input_tokens": 10624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 623,
+        "reasoning_output_tokens": 314
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-3/audit-M07": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "e68fb059954b143426b9a3d75bdd013a160e6ca8aba1d515dcafaea10b56c098",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "1a6ef82af1889b21dd5c98e5b856976f0a6823d458e5381fe9fcd04c3b003ac1",
+      "usage": {
+        "input_tokens": 25574,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 493,
+        "reasoning_output_tokens": 209
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-3/audit-M10": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "da0010af92122d92672355557091fdce696370b597947ed71dcd37f81c6a55c2",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "3dc29fed5aabb77dcd43bebcc86dd7ee81281a0be75b793e10c7e05610b87605",
+      "usage": {
+        "input_tokens": 26845,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 537,
+        "reasoning_output_tokens": 233
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-3/audit-M13": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "0b0a38703ce8266dbeeee426764f3d3f641535d0084fda3b5912620f1197ae89",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "8d60b40aed0ec0207409fc328b15828f9860d92a901b485cd2feba471728ddbc",
+      "usage": {
+        "input_tokens": 25457,
+        "cached_input_tokens": 10624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 404,
+        "reasoning_output_tokens": 157
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-3/audit-M16": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "7646bd4fc23af344e2a0aa8ec8fb461bde8f644c6752d92857fef402039f4f8e",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "cb4b11f2ad9b47125ce59a8713aefd8315f2d35d1a18894f8c1b95eb171e53ca",
+      "usage": {
+        "input_tokens": 25953,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 640,
+        "reasoning_output_tokens": 341
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-3/audit-M19": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "0e074cdd3c84200a889c812501a523038c1625fa262c2d700a631d89a08780a1",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "9f7c4311754dd9b54ae9089bc068ae885f0399550b759b4f64301da3345d63f9",
+      "usage": {
+        "input_tokens": 25585,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 521,
+        "reasoning_output_tokens": 208
+      },
+      "attempt": 1
+    },
+    "validation/mixed/round-3/audit-M22": {
+      "model": "gpt-6.2-sol",
+      "inputHash": "b5836209da87d2967e7f206471786b94d837a34e38b566da5089b66ee71bb7a7",
+      "schemaHash": "2d8f96be335db1761b893f47defd0e0af5d9b0eda0a58e6b8460f307e76f5f76",
+      "outputHash": "eb0b57ab57eb507045f34121687abd7978c473246dc95af1c658adb081fcd236",
+      "usage": {
+        "input_tokens": 25058,
+        "cached_input_tokens": 10624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 472,
+        "reasoning_output_tokens": 226
+      },
+      "attempt": 1
+    }
+  }
+}

@@ -51,6 +51,7 @@ from typing import Any, Literal, Protocol
 from .enums import ExtractionMethod
 
 EXTRACTION_VERSION = "extract-py-v2"
+DOCX_EXTRACTION_VERSION = EXTRACTION_VERSION + "+docx-outline-v1"
 # A spreadsheet is cut into sections of this many rows so that a chunk can cite its rows (spec §4.3).
 ROWS_PER_SECTION = 25
 OLE_MAGIC = bytes.fromhex("D0CF11E0A1B11AE1")
@@ -63,6 +64,8 @@ class Section:
     heading: str | None
     text: str
     location: dict[str, Any] | None = None
+    # A structured Word heading is itself a source paragraph, with its own location.
+    is_heading_paragraph: bool = False
 
 
 @dataclass
@@ -153,29 +156,41 @@ def _docx(data: bytes) -> tuple[list[Section], tuple[str | None, datetime | None
     from docx.table import Table
     from docx.text.paragraph import Paragraph
 
+    from .docx_outline import DocxOutline, is_flat_heading_name
+
     document = docx.Document(io.BytesIO(data))
+    outline = DocxOutline(document)
     props = document.core_properties
     meta = _metadata(lambda: (_clean(props.author), _utc(props.created)))
     sections: list[Section] = []
-    heading: str | None = None
+    heading: Paragraph | None = None
+    contains_figure = False
     buffer: list[str] = []
     first_paragraph = None
+
+    def flush() -> None:
+        if buffer:
+            title = heading.text.strip() if heading is not None else None
+            sections.append(Section(title, "\n".join(buffer), {"paragraph": first_paragraph}))
+            buffer.clear()
+        elif heading is not None:
+            # A legacy figure-only heading is already owned by its image.
+            # Newly recognized clauses must survive even if a figure is skipped.
+            if contains_figure and is_flat_heading_name(heading.style.name if heading.style else None):
+                return
+            sections.append(Section(None, heading.text.strip(), {"paragraph": paragraphs[heading._p]}))
+
     paragraphs = {element: i for i, element in enumerate(document.element.body.iter(qn("w:p")), 1)}
     # Walk the body in document order so a table stays under the heading it appears beneath.
     for child in document.element.body.iterchildren():
         if child.tag.endswith("}p"):
             para = Paragraph(child, document)
-            style = (para.style.name if para.style is not None else "") or ""
             text = para.text.strip()
-            if not text:
-                continue
-            if style.startswith("Heading") or style == "Title":
-                if buffer:
-                    sections.append(Section(heading, "\n".join(buffer), {"paragraph": first_paragraph}))
-                    buffer = []
-                    first_paragraph = None
-                heading = text
-            else:
+            if text and outline.level(para, flat_extraction=True) is not None:
+                flush()
+                heading = para
+                contains_figure = False
+            elif text:
                 if not buffer:
                     first_paragraph = paragraphs[child]
                 buffer.append(text)
@@ -197,8 +212,11 @@ def _docx(data: bytes) -> tuple[list[Section], tuple[str | None, datetime | None
                 if not buffer:
                     first_paragraph = next((paragraphs[p] for p in child.iter(qn("w:p"))), None)
                 buffer.extend(rows)
-    if buffer:
-        sections.append(Section(heading, "\n".join(buffer), {"paragraph": first_paragraph}))
+        if heading is not None and not buffer and not contains_figure:
+            contains_figure = any(
+                blip.get(qn("r:embed")) in document.part.related_parts for blip in child.iter(qn("a:blip"))
+            )
+    flush()
     return sections, meta
 
 
@@ -466,7 +484,13 @@ async def extract(data: bytes, *, filename: str, content_type: str = "", ocr: Oc
             # (queue lock renewal and other lanes run on it).
             parse = {"docx": _docx, "pptx": _pptx, "xlsx": _xlsx}[ext]
             sections, (author, authored_at) = await asyncio.to_thread(parse, data)
-            return Extracted("ok", sections, author=author, authored_at=authored_at)
+            return Extracted(
+                "ok",
+                sections,
+                author=author,
+                authored_at=authored_at,
+                extraction_version=DOCX_EXTRACTION_VERSION if ext == "docx" else EXTRACTION_VERSION,
+            )
         if ext == "pdf":
             if b"/MicrosoftIRMServices" in data[:1_000_000]:
                 return Extracted("encrypted", method=ExtractionMethod.UNSUPPORTED)

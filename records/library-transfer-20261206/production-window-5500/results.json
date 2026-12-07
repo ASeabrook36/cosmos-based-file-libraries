@@ -1,0 +1,1198 @@
+{
+  "sourceClusters": 46,
+  "cohorts": {
+    "all": {
+      "arms": {
+        "production500": {
+          "n": 128,
+          "supported": 105,
+          "correct": 110,
+          "sourceProof": 59,
+          "sourceProofN": 63,
+          "meanSourceTokens": 5499.875,
+          "meanFullTokens": 17977.53125,
+          "medianSeconds": 17.464512354
+        },
+        "production5000": {
+          "n": 128,
+          "supported": 102,
+          "correct": 111,
+          "sourceProof": 56,
+          "sourceProofN": 63,
+          "meanSourceTokens": 5499.921875,
+          "meanFullTokens": 18120.375,
+          "medianSeconds": 17.1754187085
+        }
+      },
+      "contrast": {
+        "wins": 17,
+        "losses": 20,
+        "ties": 91,
+        "gainPP": -2.34,
+        "pairedClusterBootstrap95PP": [
+          -11.02,
+          6.25
+        ],
+        "familiesPP": {
+          "encyclopedia": -16.67,
+          "fiction": 6.0,
+          "finance": -33.33,
+          "studentaid": 18.75,
+          "dmv": 25.0,
+          "research": 0
+        },
+        "familyResample95PP": [
+          -16.22,
+          12.5
+        ],
+        "leaveOneFamilyOutPP": {
+          "encyclopedia": 6.25,
+          "fiction": -7.69,
+          "finance": -0.82,
+          "studentaid": -5.36,
+          "dmv": -3.23,
+          "research": -2.42
+        },
+        "tiersPP": {
+          "luna": -4.69,
+          "sol": 0
+        },
+        "clusters": 46
+      },
+      "resource": {
+        "n": 128,
+        "sourceGroupsByFamily": {
+          "encyclopedia": 15,
+          "fiction": 16,
+          "finance": 3,
+          "studentaid": 8,
+          "dmv": 2,
+          "research": 2
+        },
+        "measurements": {
+          "fullProviderTokens": {
+            "meanDifference": 142.84375,
+            "medianWithinPairDifference": 2.0,
+            "sourceCluster95Difference": [
+              0.5165254237288139,
+              416.0565860215053
+            ],
+            "totalPercentDifference": 0.7945682197048054,
+            "sourceCluster95Percent": [
+              0.0028713157623815573,
+              2.3129047334118487
+            ]
+          },
+          "uncachedInputTokens": {
+            "meanDifference": 99.2890625,
+            "medianWithinPairDifference": -1.0,
+            "sourceCluster95Difference": [
+              -548.6333470169677,
+              712.1148437499999
+            ],
+            "totalPercentDifference": 1.286093913494013,
+            "sourceCluster95Percent": [
+              -6.796941334228621,
+              9.600168698121214
+            ]
+          },
+          "optionalReads": {
+            "meanDifference": 0.0,
+            "medianWithinPairDifference": 0.0,
+            "sourceCluster95Difference": [
+              0.0,
+              0.0
+            ]
+          },
+          "nativeSeconds": {
+            "meanDifference": -0.1008884172968752,
+            "medianWithinPairDifference": -0.3545395209999995,
+            "sourceCluster95Difference": [
+              -1.130877109287228,
+              0.8955356944392832
+            ],
+            "totalPercentDifference": -0.5875956484475586,
+            "sourceCluster95Percent": [
+              -6.410416052423272,
+              5.366752790855838
+            ]
+          }
+        }
+      }
+    },
+    "U1": {
+      "arms": {
+        "production500": {
+          "n": 58,
+          "supported": 46,
+          "correct": 50,
+          "sourceProof": 26,
+          "sourceProofN": 28,
+          "meanSourceTokens": 5499.758620689655,
+          "meanFullTokens": 17986.706896551725,
+          "medianSeconds": 17.990000562499997
+        },
+        "production5000": {
+          "n": 58,
+          "supported": 43,
+          "correct": 46,
+          "sourceProof": 23,
+          "sourceProofN": 28,
+          "meanSourceTokens": 5499.862068965517,
+          "meanFullTokens": 17987.896551724138,
+          "medianSeconds": 17.3518284585
+        }
+      },
+      "contrast": {
+        "wins": 8,
+        "losses": 11,
+        "ties": 39,
+        "gainPP": -5.17,
+        "pairedClusterBootstrap95PP": [
+          -17.4,
+          8.62
+        ],
+        "familiesPP": {
+          "encyclopedia": -31.82,
+          "fiction": 12.5,
+          "finance": -50.0,
+          "studentaid": 20.0
+        },
+        "familyResample95PP": [
+          -33.33,
+          15.62
+        ],
+        "leaveOneFamilyOutPP": {
+          "encyclopedia": 11.11,
+          "fiction": -17.65,
+          "finance": -3.57,
+          "studentaid": -10.42
+        },
+        "tiersPP": {
+          "luna": -6.9,
+          "sol": -3.45
+        },
+        "clusters": 21
+      },
+      "resource": {
+        "n": 58,
+        "sourceGroupsByFamily": {
+          "encyclopedia": 7,
+          "fiction": 8,
+          "finance": 1,
+          "studentaid": 5
+        },
+        "measurements": {
+          "fullProviderTokens": {
+            "meanDifference": 1.1896551724137931,
+            "medianWithinPairDifference": 1.5,
+            "sourceCluster95Difference": [
+              -16.45028846153846,
+              23.320173076923076
+            ],
+            "totalPercentDifference": 0.006614079938338513,
+            "sourceCluster95Percent": [
+              -0.09150715443542558,
+              0.12965217739790527
+            ]
+          },
+          "uncachedInputTokens": {
+            "meanDifference": -288.7931034482759,
+            "medianWithinPairDifference": 2.0,
+            "sourceCluster95Difference": [
+              -1464.5026785714285,
+              826.9405450500554
+            ],
+            "totalPercentDifference": -3.6114237418230943,
+            "sourceCluster95Percent": [
+              -16.725444003291763,
+              11.104086094804947
+            ]
+          },
+          "optionalReads": {
+            "meanDifference": 0.0,
+            "medianWithinPairDifference": 0.0,
+            "sourceCluster95Difference": [
+              0.0,
+              0.0
+            ]
+          },
+          "nativeSeconds": {
+            "meanDifference": -0.43553995187931077,
+            "medianWithinPairDifference": -0.7340339794999995,
+            "sourceCluster95Difference": [
+              -1.8937144058982494,
+              1.046956705571458
+            ],
+            "totalPercentDifference": -2.517733120470056,
+            "sourceCluster95Percent": [
+              -10.357854756614868,
+              6.257648445660118
+            ]
+          }
+        }
+      }
+    },
+    "U2": {
+      "arms": {
+        "production500": {
+          "n": 70,
+          "supported": 59,
+          "correct": 60,
+          "sourceProof": 33,
+          "sourceProofN": 35,
+          "meanSourceTokens": 5499.971428571429,
+          "meanFullTokens": 17969.928571428572,
+          "medianSeconds": 16.868098458499997
+        },
+        "production5000": {
+          "n": 70,
+          "supported": 59,
+          "correct": 65,
+          "sourceProof": 33,
+          "sourceProofN": 35,
+          "meanSourceTokens": 5499.971428571429,
+          "meanFullTokens": 18230.14285714286,
+          "medianSeconds": 16.352796978999997
+        }
+      },
+      "contrast": {
+        "wins": 9,
+        "losses": 9,
+        "ties": 52,
+        "gainPP": 0.0,
+        "pairedClusterBootstrap95PP": [
+          -10.0,
+          9.72
+        ],
+        "familiesPP": {
+          "dmv": 25.0,
+          "encyclopedia": -3.85,
+          "fiction": 0,
+          "finance": -25.0,
+          "research": 0,
+          "studentaid": 16.67
+        },
+        "familyResample95PP": [
+          -5.88,
+          10.71
+        ],
+        "leaveOneFamilyOutPP": {
+          "dmv": -1.52,
+          "encyclopedia": 2.27,
+          "fiction": 0,
+          "finance": 1.52,
+          "research": 0,
+          "studentaid": -1.56
+        },
+        "tiersPP": {
+          "luna": -2.86,
+          "sol": 2.86
+        },
+        "clusters": 25
+      },
+      "resource": {
+        "n": 70,
+        "sourceGroupsByFamily": {
+          "dmv": 2,
+          "encyclopedia": 8,
+          "fiction": 8,
+          "finance": 2,
+          "research": 2,
+          "studentaid": 3
+        },
+        "measurements": {
+          "fullProviderTokens": {
+            "meanDifference": 260.2142857142857,
+            "medianWithinPairDifference": 3.0,
+            "sourceCluster95Difference": [
+              4.88943080357143,
+              752.1367542016806
+            ],
+            "totalPercentDifference": 1.4480540903652583,
+            "sourceCluster95Percent": [
+              0.027221042586786308,
+              4.183568474792775
+            ]
+          },
+          "uncachedInputTokens": {
+            "meanDifference": 420.84285714285716,
+            "medianWithinPairDifference": -2.0,
+            "sourceCluster95Difference": [
+              -36.656689189189166,
+              899.7042323573573
+            ],
+            "totalPercentDifference": 5.617872535184398,
+            "sourceCluster95Percent": [
+              -0.4902096589625844,
+              12.05423281189572
+            ]
+          },
+          "optionalReads": {
+            "meanDifference": 0.0,
+            "medianWithinPairDifference": 0.0,
+            "sourceCluster95Difference": [
+              0.0,
+              0.0
+            ]
+          },
+          "nativeSeconds": {
+            "meanDifference": 0.1763942827857145,
+            "medianWithinPairDifference": 0.12206033349999945,
+            "sourceCluster95Difference": [
+              -1.269286888712584,
+              1.4512463408960212
+            ],
+            "totalPercentDifference": 1.0338031432378658,
+            "sourceCluster95Percent": [
+              -7.208248955024034,
+              8.852757105016359
+            ]
+          }
+        }
+      }
+    },
+    "luna": {
+      "arms": {
+        "production500": {
+          "n": 64,
+          "supported": 45,
+          "correct": 50,
+          "sourceProof": 59,
+          "sourceProofN": 63,
+          "meanSourceTokens": 5499.875,
+          "meanFullTokens": 16938.8125,
+          "medianSeconds": 17.387939854
+        },
+        "production5000": {
+          "n": 64,
+          "supported": 42,
+          "correct": 50,
+          "sourceProof": 56,
+          "sourceProofN": 63,
+          "meanSourceTokens": 5499.921875,
+          "meanFullTokens": 17197.46875,
+          "medianSeconds": 16.530275666499996
+        }
+      },
+      "contrast": {
+        "wins": 13,
+        "losses": 16,
+        "ties": 35,
+        "gainPP": -4.69,
+        "pairedClusterBootstrap95PP": [
+          -19.3,
+          9.38
+        ],
+        "familiesPP": {
+          "encyclopedia": -20.83,
+          "fiction": 0,
+          "finance": -33.33,
+          "studentaid": 37.5,
+          "dmv": 50.0,
+          "research": -50.0
+        },
+        "familyResample95PP": [
+          -22.22,
+          23.08
+        ],
+        "leaveOneFamilyOutPP": {
+          "encyclopedia": 5.0,
+          "fiction": -7.69,
+          "finance": -3.28,
+          "studentaid": -10.71,
+          "dmv": -6.45,
+          "research": -3.23
+        },
+        "tiersPP": {
+          "luna": -4.69
+        },
+        "clusters": 46
+      },
+      "resource": {
+        "n": 64,
+        "sourceGroupsByFamily": {
+          "encyclopedia": 15,
+          "fiction": 16,
+          "finance": 3,
+          "studentaid": 8,
+          "dmv": 2,
+          "research": 2
+        },
+        "measurements": {
+          "fullProviderTokens": {
+            "meanDifference": 258.65625,
+            "medianWithinPairDifference": -2.0,
+            "sourceCluster95Difference": [
+              -15.9234126984127,
+              806.0031746031746
+            ],
+            "totalPercentDifference": 1.5270034425376666,
+            "sourceCluster95Percent": [
+              -0.09403588033472245,
+              4.759132158176065
+            ]
+          },
+          "uncachedInputTokens": {
+            "meanDifference": -3.796875,
+            "medianWithinPairDifference": -2.0,
+            "sourceCluster95Difference": [
+              -800.7287313432836,
+              767.9826515151511
+            ],
+            "totalPercentDifference": -0.05010257626210102,
+            "sourceCluster95Percent": [
+              -10.008204529514334,
+              10.498471448182421
+            ]
+          },
+          "optionalReads": {
+            "meanDifference": 0.0,
+            "medianWithinPairDifference": 0.0,
+            "sourceCluster95Difference": [
+              0.0,
+              0.0
+            ]
+          },
+          "nativeSeconds": {
+            "meanDifference": -0.6359886814843754,
+            "medianWithinPairDifference": -0.6679367289999982,
+            "sourceCluster95Difference": [
+              -2.163357211190258,
+              0.8678627496826445
+            ],
+            "totalPercentDifference": -3.7285709856015203,
+            "sourceCluster95Percent": [
+              -12.09256493016333,
+              5.320547482905641
+            ]
+          }
+        }
+      }
+    },
+    "sol": {
+      "arms": {
+        "production500": {
+          "n": 64,
+          "supported": 60,
+          "correct": 60,
+          "sourceProof": 59,
+          "sourceProofN": 63,
+          "meanSourceTokens": 5499.875,
+          "meanFullTokens": 19016.25,
+          "medianSeconds": 17.505784583500002
+        },
+        "production5000": {
+          "n": 64,
+          "supported": 60,
+          "correct": 61,
+          "sourceProof": 56,
+          "sourceProofN": 63,
+          "meanSourceTokens": 5499.921875,
+          "meanFullTokens": 19043.28125,
+          "medianSeconds": 17.7472398955
+        }
+      },
+      "contrast": {
+        "wins": 4,
+        "losses": 4,
+        "ties": 56,
+        "gainPP": 0.0,
+        "pairedClusterBootstrap95PP": [
+          -7.81,
+          7.46
+        ],
+        "familiesPP": {
+          "encyclopedia": -12.5,
+          "fiction": 12.0,
+          "finance": -33.33,
+          "studentaid": 0,
+          "dmv": 0,
+          "research": 50.0
+        },
+        "familyResample95PP": [
+          -13.33,
+          13.56
+        ],
+        "leaveOneFamilyOutPP": {
+          "encyclopedia": 7.5,
+          "fiction": -7.69,
+          "finance": 1.64,
+          "studentaid": 0,
+          "dmv": 0,
+          "research": -1.61
+        },
+        "tiersPP": {
+          "sol": 0
+        },
+        "clusters": 46
+      },
+      "resource": {
+        "n": 64,
+        "sourceGroupsByFamily": {
+          "encyclopedia": 15,
+          "fiction": 16,
+          "finance": 3,
+          "studentaid": 8,
+          "dmv": 2,
+          "research": 2
+        },
+        "measurements": {
+          "fullProviderTokens": {
+            "meanDifference": 27.03125,
+            "medianWithinPairDifference": 8.5,
+            "sourceCluster95Difference": [
+              3.5422193564234834,
+              57.27562111801242
+            ],
+            "totalPercentDifference": 0.14214816275552877,
+            "sourceCluster95Percent": [
+              0.018629848216321365,
+              0.30132923964894953
+            ]
+          },
+          "uncachedInputTokens": {
+            "meanDifference": 202.375,
+            "medianWithinPairDifference": 1.5,
+            "sourceCluster95Difference": [
+              -592.223163841808,
+              1024.8423947132615
+            ],
+            "totalPercentDifference": 2.574024058937052,
+            "sourceCluster95Percent": [
+              -7.264706631754953,
+              13.517568723469104
+            ]
+          },
+          "optionalReads": {
+            "meanDifference": 0.0,
+            "medianWithinPairDifference": 0.0,
+            "sourceCluster95Difference": [
+              0.0,
+              0.0
+            ]
+          },
+          "nativeSeconds": {
+            "meanDifference": 0.434211846890625,
+            "medianWithinPairDifference": 0.12206033349999945,
+            "sourceCluster95Difference": [
+              -0.9961263219265466,
+              1.8923852602514033
+            ],
+            "totalPercentDifference": 2.512475404644965,
+            "sourceCluster95Percent": [
+              -5.572481899731224,
+              11.34321575914868
+            ]
+          }
+        }
+      }
+    },
+    "dmv": {
+      "arms": {
+        "production500": {
+          "n": 4,
+          "supported": 3,
+          "correct": 3,
+          "sourceProof": 2,
+          "sourceProofN": 2,
+          "meanSourceTokens": 5500,
+          "meanFullTokens": 18191,
+          "medianSeconds": 20.087251583500002
+        },
+        "production5000": {
+          "n": 4,
+          "supported": 4,
+          "correct": 4,
+          "sourceProof": 2,
+          "sourceProofN": 2,
+          "meanSourceTokens": 5500,
+          "meanFullTokens": 18222,
+          "medianSeconds": 20.226174604
+        }
+      },
+      "contrast": {
+        "wins": 1,
+        "losses": 0,
+        "ties": 3,
+        "gainPP": 25.0,
+        "pairedClusterBootstrap95PP": [
+          0.0,
+          50.0
+        ],
+        "familiesPP": {
+          "dmv": 25.0
+        },
+        "familyResample95PP": [
+          25.0,
+          25.0
+        ],
+        "tiersPP": {
+          "luna": 50.0,
+          "sol": 0
+        },
+        "clusters": 2
+      },
+      "resource": {
+        "n": 4,
+        "sourceGroupsByFamily": {
+          "dmv": 2
+        },
+        "measurements": {
+          "fullProviderTokens": {
+            "meanDifference": 31.0,
+            "medianWithinPairDifference": 44.5,
+            "sourceCluster95Difference": [
+              17.5,
+              44.5
+            ],
+            "totalPercentDifference": 0.17041394095982376,
+            "sourceCluster95Percent": [
+              0.09703354588300526,
+              0.24254646536218455
+            ]
+          },
+          "uncachedInputTokens": {
+            "meanDifference": 5.0,
+            "medianWithinPairDifference": 5.0,
+            "sourceCluster95Difference": [
+              -7.0,
+              17.0
+            ],
+            "totalPercentDifference": 0.05889281507656108,
+            "sourceCluster95Percent": [
+              -0.0824014125956445,
+              0.20035356511490865
+            ]
+          },
+          "optionalReads": {
+            "meanDifference": 0.0,
+            "medianWithinPairDifference": 0.0,
+            "sourceCluster95Difference": [
+              0.0,
+              0.0
+            ]
+          },
+          "nativeSeconds": {
+            "meanDifference": -0.27440827074999996,
+            "medianWithinPairDifference": -0.9655248744999989,
+            "sourceCluster95Difference": [
+              -2.9653113960000006,
+              2.4164948545000016
+            ],
+            "totalPercentDifference": -1.2680973894886427,
+            "sourceCluster95Percent": [
+              -12.786206955431837,
+              12.029992477840773
+            ]
+          }
+        }
+      }
+    },
+    "encyclopedia": {
+      "arms": {
+        "production500": {
+          "n": 48,
+          "supported": 45,
+          "correct": 47,
+          "sourceProof": 24,
+          "sourceProofN": 24,
+          "meanSourceTokens": 5500,
+          "meanFullTokens": 17897.8125,
+          "medianSeconds": 16.3448950205
+        },
+        "production5000": {
+          "n": 48,
+          "supported": 37,
+          "correct": 40,
+          "sourceProof": 21,
+          "sourceProofN": 24,
+          "meanSourceTokens": 5500,
+          "meanFullTokens": 18265.854166666668,
+          "medianSeconds": 15.5407405415
+        }
+      },
+      "contrast": {
+        "wins": 3,
+        "losses": 11,
+        "ties": 34,
+        "gainPP": -16.67,
+        "pairedClusterBootstrap95PP": [
+          -31.58,
+          -4.0
+        ],
+        "familiesPP": {
+          "encyclopedia": -16.67
+        },
+        "familyResample95PP": [
+          -16.67,
+          -16.67
+        ],
+        "tiersPP": {
+          "luna": -20.83,
+          "sol": -12.5
+        },
+        "clusters": 15
+      },
+      "resource": {
+        "n": 48,
+        "sourceGroupsByFamily": {
+          "encyclopedia": 15
+        },
+        "measurements": {
+          "fullProviderTokens": {
+            "meanDifference": 368.0416666666667,
+            "medianWithinPairDifference": 7.0,
+            "sourceCluster95Difference": [
+              1.5646286231884063,
+              1106.5130434782607
+            ],
+            "totalPercentDifference": 2.056349996216955,
+            "sourceCluster95Percent": [
+              0.008739467933890807,
+              6.185176003040496
+            ]
+          },
+          "uncachedInputTokens": {
+            "meanDifference": -109.6875,
+            "medianWithinPairDifference": 1.5,
+            "sourceCluster95Difference": [
+              -1664.1775,
+              1103.95875
+            ],
+            "totalPercentDifference": -1.345721296390967,
+            "sourceCluster95Percent": [
+              -18.214831049316157,
+              14.490864437407419
+            ]
+          },
+          "optionalReads": {
+            "meanDifference": 0.0,
+            "medianWithinPairDifference": 0.0,
+            "sourceCluster95Difference": [
+              0.0,
+              0.0
+            ]
+          },
+          "nativeSeconds": {
+            "meanDifference": 0.19387581947916618,
+            "medianWithinPairDifference": 0.3853151659999998,
+            "sourceCluster95Difference": [
+              -0.9955984080380075,
+              1.4920257509677066
+            ],
+            "totalPercentDifference": 1.2259299818286884,
+            "sourceCluster95Percent": [
+              -6.261685057353796,
+              9.477650864601928
+            ]
+          }
+        }
+      }
+    },
+    "fiction": {
+      "arms": {
+        "production500": {
+          "n": 50,
+          "supported": 37,
+          "correct": 37,
+          "sourceProof": 20,
+          "sourceProofN": 24,
+          "meanSourceTokens": 5499.68,
+          "meanFullTokens": 17969,
+          "medianSeconds": 18.634992645500002
+        },
+        "production5000": {
+          "n": 50,
+          "supported": 40,
+          "correct": 42,
+          "sourceProof": 20,
+          "sourceProofN": 24,
+          "meanSourceTokens": 5500,
+          "meanFullTokens": 17992.38,
+          "medianSeconds": 17.711378770499998
+        }
+      },
+      "contrast": {
+        "wins": 9,
+        "losses": 6,
+        "ties": 35,
+        "gainPP": 6.0,
+        "pairedClusterBootstrap95PP": [
+          -10.34,
+          23.08
+        ],
+        "familiesPP": {
+          "fiction": 6.0
+        },
+        "familyResample95PP": [
+          6.0,
+          6.0
+        ],
+        "tiersPP": {
+          "luna": 0,
+          "sol": 12.0
+        },
+        "clusters": 16
+      },
+      "resource": {
+        "n": 50,
+        "sourceGroupsByFamily": {
+          "fiction": 16
+        },
+        "measurements": {
+          "fullProviderTokens": {
+            "meanDifference": 23.38,
+            "medianWithinPairDifference": 2.0,
+            "sourceCluster95Difference": [
+              -0.5221956521739126,
+              51.35481249999999
+            ],
+            "totalPercentDifference": 0.1301129723412453,
+            "sourceCluster95Percent": [
+              -0.0029057854602892895,
+              0.2859544267162398
+            ]
+          },
+          "uncachedInputTokens": {
+            "meanDifference": 91.16,
+            "medianWithinPairDifference": -5.0,
+            "sourceCluster95Difference": [
+              -651.1208333333334,
+              994.8596230158723
+            ],
+            "totalPercentDifference": 1.2074428067349707,
+            "sourceCluster95Percent": [
+              -8.293008574032035,
+              13.6959498195638
+            ]
+          },
+          "optionalReads": {
+            "meanDifference": 0.0,
+            "medianWithinPairDifference": 0.0,
+            "sourceCluster95Difference": [
+              0.0,
+              0.0
+            ]
+          },
+          "nativeSeconds": {
+            "meanDifference": -1.2312466266999997,
+            "medianWithinPairDifference": -0.864119854000001,
+            "sourceCluster95Difference": [
+              -3.43192601478177,
+              0.8297564168993008
+            ],
+            "totalPercentDifference": -6.6950390792306465,
+            "sourceCluster95Percent": [
+              -17.591595211923153,
+              4.838145863011473
+            ]
+          }
+        }
+      }
+    },
+    "finance": {
+      "arms": {
+        "production500": {
+          "n": 6,
+          "supported": 5,
+          "correct": 5,
+          "sourceProof": 3,
+          "sourceProofN": 3,
+          "meanSourceTokens": 5500,
+          "meanFullTokens": 17955.666666666668,
+          "medianSeconds": 13.380922458
+        },
+        "production5000": {
+          "n": 6,
+          "supported": 3,
+          "correct": 5,
+          "sourceProof": 3,
+          "sourceProofN": 3,
+          "meanSourceTokens": 5499.666666666667,
+          "meanFullTokens": 17964.166666666668,
+          "medianSeconds": 16.169327354
+        }
+      },
+      "contrast": {
+        "wins": 0,
+        "losses": 2,
+        "ties": 4,
+        "gainPP": -33.33,
+        "pairedClusterBootstrap95PP": [
+          -50.0,
+          0.0
+        ],
+        "familiesPP": {
+          "finance": -33.33
+        },
+        "familyResample95PP": [
+          -33.33,
+          -33.33
+        ],
+        "tiersPP": {
+          "luna": -33.33,
+          "sol": -33.33
+        },
+        "clusters": 3
+      },
+      "resource": {
+        "n": 6,
+        "sourceGroupsByFamily": {
+          "finance": 3
+        },
+        "measurements": {
+          "fullProviderTokens": {
+            "meanDifference": 8.5,
+            "medianWithinPairDifference": 4.5,
+            "sourceCluster95Difference": [
+              -47.0,
+              60.0
+            ],
+            "totalPercentDifference": 0.047338815972675086,
+            "sourceCluster95Percent": [
+              -0.26082130965593786,
+              0.3347373706379536
+            ]
+          },
+          "uncachedInputTokens": {
+            "meanDifference": -2.0,
+            "medianWithinPairDifference": -2.0,
+            "sourceCluster95Difference": [
+              -15.0,
+              11.0
+            ],
+            "totalPercentDifference": -0.02483032610495206,
+            "sourceCluster95Percent": [
+              -0.17576751816264355,
+              0.1291231365183707
+            ]
+          },
+          "optionalReads": {
+            "meanDifference": 0.0,
+            "medianWithinPairDifference": 0.0,
+            "sourceCluster95Difference": [
+              0.0,
+              0.0
+            ]
+          },
+          "nativeSeconds": {
+            "meanDifference": 0.6950021666666674,
+            "medianWithinPairDifference": -0.986770686999999,
+            "sourceCluster95Difference": [
+              -2.392242562,
+              6.473648603499998
+            ],
+            "totalPercentDifference": 5.2418741937207525,
+            "sourceCluster95Percent": [
+              -27.461267580109944,
+              52.117200940245645
+            ]
+          }
+        }
+      }
+    },
+    "research": {
+      "arms": {
+        "production500": {
+          "n": 4,
+          "supported": 3,
+          "correct": 3,
+          "sourceProof": 2,
+          "sourceProofN": 2,
+          "meanSourceTokens": 5500,
+          "meanFullTokens": 18064,
+          "medianSeconds": 12.541867
+        },
+        "production5000": {
+          "n": 4,
+          "supported": 3,
+          "correct": 4,
+          "sourceProof": 2,
+          "sourceProofN": 2,
+          "meanSourceTokens": 5500,
+          "meanFullTokens": 18069.75,
+          "medianSeconds": 17.670809124999998
+        }
+      },
+      "contrast": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 2,
+        "gainPP": 0.0,
+        "pairedClusterBootstrap95PP": [
+          0.0,
+          0.0
+        ],
+        "familiesPP": {
+          "research": 0
+        },
+        "familyResample95PP": [
+          0.0,
+          0.0
+        ],
+        "tiersPP": {
+          "luna": -50.0,
+          "sol": 50.0
+        },
+        "clusters": 2
+      },
+      "resource": {
+        "n": 4,
+        "sourceGroupsByFamily": {
+          "research": 2
+        },
+        "measurements": {
+          "fullProviderTokens": {
+            "meanDifference": 5.75,
+            "medianWithinPairDifference": 6.0,
+            "sourceCluster95Difference": [
+              0.0,
+              11.5
+            ],
+            "totalPercentDifference": 0.03183126660761815,
+            "sourceCluster95Percent": [
+              0.0,
+              0.06365196214091991
+            ]
+          },
+          "uncachedInputTokens": {
+            "meanDifference": 2.0,
+            "medianWithinPairDifference": 2.0,
+            "sourceCluster95Difference": [
+              -1.0,
+              5.0
+            ],
+            "totalPercentDifference": 0.023432923257171723,
+            "sourceCluster95Percent": [
+              -0.011710973181871413,
+              0.05860977611065526
+            ]
+          },
+          "optionalReads": {
+            "meanDifference": 0.0,
+            "medianWithinPairDifference": 0.0,
+            "sourceCluster95Difference": [
+              0.0,
+              0.0
+            ]
+          },
+          "nativeSeconds": {
+            "meanDifference": 4.143070302250001,
+            "medianWithinPairDifference": 2.815596771000001,
+            "sourceCluster95Difference": [
+              2.815596770999999,
+              5.470543833500001
+            ],
+            "totalPercentDifference": 29.99994693093646,
+            "sourceCluster95Percent": [
+              15.696190349026912,
+              56.499714360652455
+            ]
+          }
+        }
+      }
+    },
+    "studentaid": {
+      "arms": {
+        "production500": {
+          "n": 16,
+          "supported": 12,
+          "correct": 15,
+          "sourceProof": 8,
+          "sourceProofN": 8,
+          "meanSourceTokens": 5500,
+          "meanFullTokens": 18176.5625,
+          "medianSeconds": 18.422440979500003
+        },
+        "production5000": {
+          "n": 16,
+          "supported": 15,
+          "correct": 16,
+          "sourceProof": 8,
+          "sourceProofN": 8,
+          "meanSourceTokens": 5499.5,
+          "meanFullTokens": 18129.75,
+          "medianSeconds": 19.591084229
+        }
+      },
+      "contrast": {
+        "wins": 3,
+        "losses": 0,
+        "ties": 13,
+        "gainPP": 18.75,
+        "pairedClusterBootstrap95PP": [
+          6.25,
+          37.5
+        ],
+        "familiesPP": {
+          "studentaid": 18.75
+        },
+        "familyResample95PP": [
+          18.75,
+          18.75
+        ],
+        "tiersPP": {
+          "luna": 37.5,
+          "sol": 0
+        },
+        "clusters": 8
+      },
+      "resource": {
+        "n": 16,
+        "sourceGroupsByFamily": {
+          "studentaid": 8
+        },
+        "measurements": {
+          "fullProviderTokens": {
+            "meanDifference": -46.8125,
+            "medianWithinPairDifference": -25.0,
+            "sourceCluster95Difference": [
+              -88.375,
+              -14.0625
+            ],
+            "totalPercentDifference": -0.2575431960801122,
+            "sourceCluster95Percent": [
+              -0.48520829511962055,
+              -0.07735042147385211
+            ]
+          },
+          "uncachedInputTokens": {
+            "meanDifference": 837.5,
+            "medianWithinPairDifference": -0.5,
+            "sourceCluster95Difference": [
+              -537.125,
+              2721.628125
+            ],
+            "totalPercentDifference": 13.006425562479373,
+            "sourceCluster95Percent": [
+              -6.942151462150808,
+              61.76386669710112
+            ]
+          },
+          "optionalReads": {
+            "meanDifference": 0.0,
+            "medianWithinPairDifference": 0.0,
+            "sourceCluster95Difference": [
+              0.0,
+              0.0
+            ]
+          },
+          "nativeSeconds": {
+            "meanDifference": 1.2311195912499993,
+            "medianWithinPairDifference": -0.4922740405000008,
+            "sourceCluster95Difference": [
+              0.1551389090000015,
+              2.3703992942499994
+            ],
+            "totalPercentDifference": 6.615603791840585,
+            "sourceCluster95Percent": [
+              0.8528988883973667,
+              13.261551026973956
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -54,7 +54,7 @@ does not list gpt-5-mini.
 
 Only a separate S0 Document Intelligence account and its dedicated resource group
 were created. Local key authentication was disabled; local development calls used
-the operator's Entra identity with Cognitive Services User. No existing demo account,
+the administrator's Entra identity with Cognitive Services User. No existing demo account,
 identity assignment, workflow provider registration or model deployment was changed.
 Cleanup status is recorded separately in the measurement record.
 

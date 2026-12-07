@@ -1,0 +1,9 @@
+# Selecting individual worksheet values
+
+Use the same four complete Census XLSX files as the first worksheet study. An independent author selects twelve fresh questions and checks the numerical answers against the Bureau's separate data or native XML. The reader developer sees the layout and previous questions while developing this extension. Freeze the controls, methods, prompt and scoring before inspecting the new questions or any new answers.
+
+Each native MCP session starts with the same instruction to search the question verbatim. The passage condition offers only literal passage search. The worksheet condition adds the existing row search, which returns all matching geographical rows with their original title, edition lines and ordered column paths. The cell condition additionally lets the agent select the workbook editions, exact row name, physical column letters or printed words in the header path. If two paths match a label, both qualify. Each displayed value keeps its physical address, printed original row, hierarchical header and edition scope. The tool distinguishes zero cells from a blank cell, reports the complete match count and pages after 24 values.
+
+Use one attempt per question, method and model. Shuffle the dispatch order and give each the same allowance of four successful calls. Include all trials, failed calls, skipped actions and premature final answers. Verify both native MCP representations and the original source lines before blinded claim and citation grading. Report fully supported answers, correctness of all requested facts, choice of tool, time and model-reported input/output. Compare both model tiers and examine individual corrections and regressions. These new questions test generalization to other cells of the same publisher and editions.
+
+The live client uses the included Codex allowance. The input freeze and offline replay use local files alone.

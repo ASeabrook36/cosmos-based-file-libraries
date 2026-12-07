@@ -17,10 +17,13 @@ from fli_demo.navigation_refs import ReferenceError, validate_reference
 CONTRACT = "fli.navigation.v1"
 INSTRUCTIONS = (
     "Granular navigation replies use readable labels and exact turn-local action references. "
-    'For a returned actions.outline or actions.read value, send {"reference":"<copy that value>"}, '
+    'For a returned actions value, send {"reference":"<copy that value>"}, '
     "replacing the placeholder. That action already contains mode, source snapshot and scope: never add "
     "mode/documents/paging, never put it in nodeIds/outlineNodeId, and never use documentRef for reads. "
-    "Bootstrap with explicit mode=outline and documents containing every returned snapshot pin. "
+    "A search hit's actions.readSection opens its containing authored section's own content, excluding "
+    "nested authored subsections. On source rows, actions.section opens the containing subtree including "
+    "subsections, or the root if there is no authored section. For an outline, bootstrap with explicit "
+    "mode=outline and documents containing every returned snapshot pin. "
     "Compatible selected-read references "
     "may be combined with references. A paragraph union does not establish whole-cell completeness. "
     "References never authorize access or drop snapshot checks, and expire outside this turn. Rediscover "
@@ -200,6 +203,47 @@ def _human_context(value):
     return result
 
 
+def _search_sections(payload, library_id, register):
+    """Replace only an exact section action bound to its own granular passage."""
+    result = copy.deepcopy(payload)
+    if (
+        not isinstance(payload.get("library"), dict)
+        or payload["library"].get("libraryId") != library_id
+        or payload.get("resultUnit") != "passages"
+        or not isinstance(payload.get("results"), list)
+        or "presentation" in payload
+    ):
+        return result
+    section_hits = []
+    for row in result["results"]:
+        if not isinstance(row, dict) or "actions" in row:
+            return result
+        if "authoredSectionSelector" not in row:
+            continue
+        if (
+            not _valid_pin(row)
+            or not isinstance(row.get("processingCoverage"), dict)
+            or row["processingCoverage"].get("sourceStructure") != "fli.granular-source.v1"
+        ):
+            return result
+        selector = row["authoredSectionSelector"]
+        try:
+            validate_reference("read", selector)
+        except ReferenceError:
+            return result
+        if selector != {
+            "mode": "selected",
+            "documents": [{**_pin(row), "evidenceIds": [row.get("evidenceId")], "evidenceScope": "containing_section"}],
+        }:
+            return result
+        section_hits.append(row)
+    if section_hits:
+        result["presentation"] = CONTRACT
+        for row in section_hits:
+            row["actions"] = {"readSection": register("read", library_id, row.pop("authoredSectionSelector"))}
+    return result
+
+
 def _pagination(document, request):
     if not document.get("hasMore") or not isinstance(request, dict) or request.get("mode") != "outline":
         return None
@@ -240,7 +284,11 @@ def present(payload, *, library_id, register, introduced, request=None):
     """
     if request is not None and not isinstance(request, dict):
         return copy.deepcopy(payload)
-    if (request or {}).get("details") is True or not _supported(payload, library_id):
+    if (request or {}).get("details") is True:
+        return copy.deepcopy(payload)
+    if isinstance(payload, dict) and payload.get("mode") == "evidence_search":
+        return _search_sections(payload, library_id, register)
+    if not _supported(payload, library_id):
         return copy.deepcopy(payload)
     pages = {d["documentId"]: _pagination(d, request) for d in payload["documents"]}
     if any(d.get("hasMore") and pages[d["documentId"]] is None for d in payload["documents"]):

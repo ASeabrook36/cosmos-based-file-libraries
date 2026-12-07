@@ -1,8 +1,8 @@
 # Cosmos DB Key-Based File Libraries
+
+[Research findings: when document structure improves file-library search](docs/retrieval-findings.md)
 *Working name.*
 
-
-*From Seabrook Lab*
 
 A search service that stores agent file libraries in Azure Cosmos DB instead of Azure AI Search.
 
@@ -147,6 +147,12 @@ Chat shows retrieval RU/time, total response time and actual cumulative model to
 | `docs/observability.md` | Prototype performance views, metric definitions, exclusions and telemetry setup | Azure architects and AI developers |
 | `docs/image-retrieval.md` | Figure/caption ingestion, semantic retrieval, inline rendering, processing bounds and rollout | Platform integrators and reviewers |
 | `docs/document-retrieval.md` | Passage/full-file selection, mixed retrieval, API contracts, agent guidance and rollout | Platform integrators and reviewers |
+| [Worksheet citation experiment](docs/worksheet-date-citation-results.md) | Local MCP reader that cites an Excel value together with its row and date headers, with paired answer results | Anyone evaluating spreadsheet answers |
+| [Verified citations in the local reader](docs/default-table-citations-20261206.md) | End-to-end test of the default on a transit specification and its example data, with prose controls | Anyone choosing how file-library answers should cite their evidence |
+| [Open a governing definition or exception](docs/governing-passage-trial-20261206.md) | Matched comparisons on unfamiliar contracts, policies and wikis, with original evidence and answering costs | Anyone designing retrieval across prose libraries |
+| [Section visibility experiment](docs/structure-visibility-trial-20261204.md) | Paired retrieval tests measuring what happens when an agent sees section paths and reading costs alongside its search hits | Anyone designing file-library search tools |
+| [Follow a directory reference](docs/reference-follow-trial-20261204.md) | Local MCP tool and paired agent test for codes reused across directories | Anyone evaluating cross-file answers |
+| [Include a referenced entry in a search hit](docs/inline-reference-trial-20261204.md) | Paired comparison of automatic entry delivery and on-demand lookup, with answer quality, calls, time and tokens | Anyone choosing how to present cross-file evidence |
 | `docs/agent-retrieval.md` | Current file discovery, scoped evidence retrieval, bounded reads and selected-image inspection contract | Platform integrators and developers |
 | `docs/consults/2026-10-27-retrieval-roadmap.md` | Planned compact REST responses, shared section summaries and document summaries, in priority order | Developers and product reviewers |
 | `docs/testing/2026-10-27/` | Reproducible retrieval corpus, questions, observed results and evaluation limits | Developers and reviewers |

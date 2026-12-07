@@ -1,0 +1,2030 @@
+{
+  "groups": {
+    "all": {
+      "outcomes": {
+        "pageText": {
+          "n": 112,
+          "correct": 31,
+          "fullySupported": 28,
+          "firstAttemptFullySupported": 28,
+          "failed": 22,
+          "missingGrade": 8,
+          "meanTokens": 32080.76785714286,
+          "meanInput": 31906.410714285714,
+          "meanOutput": 174.35714285714286,
+          "successfulTimed": 90,
+          "medianSuccessfulSeconds": 20.9068173335,
+          "selected": {
+            "pageText": 112
+          }
+        },
+        "pageImage": {
+          "n": 112,
+          "correct": 45,
+          "fullySupported": 42,
+          "firstAttemptFullySupported": 42,
+          "failed": 1,
+          "missingGrade": 0,
+          "meanTokens": 19409.526785714286,
+          "meanInput": 19282.928571428572,
+          "meanOutput": 126.59821428571429,
+          "successfulTimed": 111,
+          "medianSuccessfulSeconds": 20.688871291999998,
+          "selected": {
+            "pageImage": 112
+          }
+        },
+        "flat1900": {
+          "n": 112,
+          "correct": 38,
+          "fullySupported": 32,
+          "firstAttemptFullySupported": 32,
+          "failed": 25,
+          "missingGrade": 8,
+          "meanTokens": 26462.45535714286,
+          "meanInput": 26312.303571428572,
+          "meanOutput": 150.15178571428572,
+          "successfulTimed": 87,
+          "medianSuccessfulSeconds": 20.089164333,
+          "selected": {
+            "flat1900": 112
+          }
+        },
+        "near1900": {
+          "n": 112,
+          "correct": 37,
+          "fullySupported": 29,
+          "firstAttemptFullySupported": 29,
+          "failed": 24,
+          "missingGrade": 6,
+          "meanTokens": 26007.16964285714,
+          "meanInput": 25862.54464285714,
+          "meanOutput": 144.625,
+          "successfulTimed": 88,
+          "medianSuccessfulSeconds": 20.595778334000002,
+          "selected": {
+            "near1900": 112
+          }
+        },
+        "flat900": {
+          "n": 112,
+          "correct": 33,
+          "fullySupported": 28,
+          "firstAttemptFullySupported": 28,
+          "failed": 26,
+          "missingGrade": 8,
+          "meanTokens": 29641.866071428572,
+          "meanInput": 29468.401785714286,
+          "meanOutput": 173.46428571428572,
+          "successfulTimed": 86,
+          "medianSuccessfulSeconds": 19.393264083,
+          "selected": {
+            "flat900": 112
+          }
+        },
+        "region": {
+          "n": 112,
+          "correct": 43,
+          "fullySupported": 40,
+          "firstAttemptFullySupported": 40,
+          "failed": 4,
+          "missingGrade": 0,
+          "meanTokens": 20528.946428571428,
+          "meanInput": 20404.285714285714,
+          "meanOutput": 124.66071428571429,
+          "successfulTimed": 108,
+          "medianSuccessfulSeconds": 20.555168416999997,
+          "selected": {
+            "pageImage": 68,
+            "flat1900": 44
+          }
+        },
+        "file": {
+          "n": 112,
+          "correct": 43,
+          "fullySupported": 39,
+          "firstAttemptFullySupported": 39,
+          "failed": 1,
+          "missingGrade": 0,
+          "meanTokens": 19303,
+          "meanInput": 19185.321428571428,
+          "meanOutput": 117.67857142857143,
+          "successfulTimed": 111,
+          "medianSuccessfulSeconds": 20.949331958,
+          "selected": {
+            "pageImage": 92,
+            "flat1900": 20
+          }
+        }
+      },
+      "regionVs": {
+        "pageText": {
+          "wins": 14,
+          "losses": 2,
+          "ties": 96,
+          "gainPP": 10.71,
+          "pairedClusterBootstrap95PP": [
+            4.46,
+            17.86
+          ],
+          "familiesPP": {
+            "Academic paper": 12.5,
+            "Tutorial/Workshop": 31.25,
+            "Financial report": 18.75,
+            "Administration/Industry file": -6.25,
+            "Brochure": 0,
+            "Guidebook": 12.5,
+            "Research report / Introduction": 6.25
+          },
+          "familyResample95PP": [
+            2.68,
+            19.64
+          ],
+          "leaveOneFamilyOutPP": {
+            "Academic paper": 10.42,
+            "Tutorial/Workshop": 7.29,
+            "Financial report": 9.38,
+            "Administration/Industry file": 13.54,
+            "Brochure": 12.5,
+            "Guidebook": 10.42,
+            "Research report / Introduction": 11.46
+          },
+          "tiersPP": {
+            "sol": 8.93,
+            "luna": 12.5
+          },
+          "clusters": 28
+        },
+        "pageImage": {
+          "wins": 2,
+          "losses": 4,
+          "ties": 106,
+          "gainPP": -1.79,
+          "pairedClusterBootstrap95PP": [
+            -6.25,
+            2.68
+          ],
+          "familiesPP": {
+            "Academic paper": 0,
+            "Tutorial/Workshop": 0,
+            "Financial report": 12.5,
+            "Administration/Industry file": -6.25,
+            "Brochure": -12.5,
+            "Guidebook": -6.25,
+            "Research report / Introduction": 0
+          },
+          "familyResample95PP": [
+            -7.14,
+            3.57
+          ],
+          "leaveOneFamilyOutPP": {
+            "Academic paper": -2.08,
+            "Tutorial/Workshop": -2.08,
+            "Financial report": -4.17,
+            "Administration/Industry file": -1.04,
+            "Brochure": 0,
+            "Guidebook": -1.04,
+            "Research report / Introduction": -2.08
+          },
+          "tiersPP": {
+            "sol": -1.79,
+            "luna": -1.79
+          },
+          "clusters": 28
+        },
+        "flat1900": {
+          "wins": 11,
+          "losses": 3,
+          "ties": 98,
+          "gainPP": 7.14,
+          "pairedClusterBootstrap95PP": [
+            0.89,
+            13.39
+          ],
+          "familiesPP": {
+            "Academic paper": 6.25,
+            "Tutorial/Workshop": 25.0,
+            "Financial report": -6.25,
+            "Administration/Industry file": 6.25,
+            "Brochure": -6.25,
+            "Guidebook": 18.75,
+            "Research report / Introduction": 6.25
+          },
+          "familyResample95PP": [
+            -0.89,
+            15.18
+          ],
+          "leaveOneFamilyOutPP": {
+            "Academic paper": 7.29,
+            "Tutorial/Workshop": 4.17,
+            "Financial report": 9.38,
+            "Administration/Industry file": 7.29,
+            "Brochure": 9.38,
+            "Guidebook": 5.21,
+            "Research report / Introduction": 7.29
+          },
+          "tiersPP": {
+            "sol": 7.14,
+            "luna": 7.14
+          },
+          "clusters": 28
+        },
+        "near1900": {
+          "wins": 14,
+          "losses": 3,
+          "ties": 95,
+          "gainPP": 9.82,
+          "pairedClusterBootstrap95PP": [
+            2.68,
+            16.96
+          ],
+          "familiesPP": {
+            "Academic paper": 6.25,
+            "Tutorial/Workshop": 25.0,
+            "Financial report": 18.75,
+            "Administration/Industry file": 0,
+            "Brochure": -6.25,
+            "Guidebook": 18.75,
+            "Research report / Introduction": 6.25
+          },
+          "familyResample95PP": [
+            1.79,
+            16.96
+          ],
+          "leaveOneFamilyOutPP": {
+            "Academic paper": 10.42,
+            "Tutorial/Workshop": 7.29,
+            "Financial report": 8.33,
+            "Administration/Industry file": 11.46,
+            "Brochure": 12.5,
+            "Guidebook": 8.33,
+            "Research report / Introduction": 10.42
+          },
+          "tiersPP": {
+            "sol": 7.14,
+            "luna": 12.5
+          },
+          "clusters": 28
+        },
+        "flat900": {
+          "wins": 13,
+          "losses": 1,
+          "ties": 98,
+          "gainPP": 10.71,
+          "pairedClusterBootstrap95PP": [
+            4.46,
+            16.96
+          ],
+          "familiesPP": {
+            "Academic paper": 12.5,
+            "Tutorial/Workshop": 25.0,
+            "Financial report": 18.75,
+            "Administration/Industry file": 0,
+            "Brochure": 0,
+            "Guidebook": 12.5,
+            "Research report / Introduction": 6.25
+          },
+          "familyResample95PP": [
+            4.46,
+            16.96
+          ],
+          "leaveOneFamilyOutPP": {
+            "Academic paper": 10.42,
+            "Tutorial/Workshop": 8.33,
+            "Financial report": 9.38,
+            "Administration/Industry file": 12.5,
+            "Brochure": 12.5,
+            "Guidebook": 10.42,
+            "Research report / Introduction": 11.46
+          },
+          "tiersPP": {
+            "sol": 10.71,
+            "luna": 10.71
+          },
+          "clusters": 28
+        },
+        "file": {
+          "wins": 2,
+          "losses": 1,
+          "ties": 109,
+          "gainPP": 0.89,
+          "pairedClusterBootstrap95PP": [
+            -1.79,
+            4.46
+          ],
+          "familiesPP": {
+            "Academic paper": 0,
+            "Tutorial/Workshop": 0,
+            "Financial report": 12.5,
+            "Administration/Industry file": 0,
+            "Brochure": 0,
+            "Guidebook": -6.25,
+            "Research report / Introduction": 0
+          },
+          "familyResample95PP": [
+            -2.68,
+            5.36
+          ],
+          "leaveOneFamilyOutPP": {
+            "Academic paper": 1.04,
+            "Tutorial/Workshop": 1.04,
+            "Financial report": -1.04,
+            "Administration/Industry file": 1.04,
+            "Brochure": 1.04,
+            "Guidebook": 2.08,
+            "Research report / Introduction": 1.04
+          },
+          "tiersPP": {
+            "sol": 0,
+            "luna": 1.79
+          },
+          "clusters": 28
+        }
+      }
+    },
+    "A": {
+      "outcomes": {
+        "pageText": {
+          "n": 56,
+          "correct": 12,
+          "fullySupported": 12,
+          "firstAttemptFullySupported": 12,
+          "failed": 10,
+          "missingGrade": 4,
+          "meanTokens": 31941.25,
+          "meanInput": 31765.571428571428,
+          "meanOutput": 175.67857142857142,
+          "successfulTimed": 46,
+          "medianSuccessfulSeconds": 22.530647437,
+          "selected": {
+            "pageText": 56
+          }
+        },
+        "pageImage": {
+          "n": 56,
+          "correct": 22,
+          "fullySupported": 22,
+          "firstAttemptFullySupported": 22,
+          "failed": 0,
+          "missingGrade": 0,
+          "meanTokens": 17969.875,
+          "meanInput": 17859.785714285714,
+          "meanOutput": 110.08928571428571,
+          "successfulTimed": 56,
+          "medianSuccessfulSeconds": 21.155566833499996,
+          "selected": {
+            "pageImage": 56
+          }
+        },
+        "flat1900": {
+          "n": 56,
+          "correct": 16,
+          "fullySupported": 13,
+          "firstAttemptFullySupported": 13,
+          "failed": 12,
+          "missingGrade": 3,
+          "meanTokens": 26193.785714285714,
+          "meanInput": 26033.410714285714,
+          "meanOutput": 160.375,
+          "successfulTimed": 44,
+          "medianSuccessfulSeconds": 20.419821249500004,
+          "selected": {
+            "flat1900": 56
+          }
+        },
+        "near1900": {
+          "n": 56,
+          "correct": 18,
+          "fullySupported": 15,
+          "firstAttemptFullySupported": 15,
+          "failed": 10,
+          "missingGrade": 2,
+          "meanTokens": 25916.053571428572,
+          "meanInput": 25767.98214285714,
+          "meanOutput": 148.07142857142858,
+          "successfulTimed": 46,
+          "medianSuccessfulSeconds": 21.027991958499996,
+          "selected": {
+            "near1900": 56
+          }
+        },
+        "flat900": {
+          "n": 56,
+          "correct": 15,
+          "fullySupported": 13,
+          "firstAttemptFullySupported": 13,
+          "failed": 12,
+          "missingGrade": 3,
+          "meanTokens": 29678.35714285714,
+          "meanInput": 29499.196428571428,
+          "meanOutput": 179.16071428571428,
+          "successfulTimed": 44,
+          "medianSuccessfulSeconds": 20.3927359375,
+          "selected": {
+            "flat900": 56
+          }
+        },
+        "region": {
+          "n": 56,
+          "correct": 22,
+          "fullySupported": 22,
+          "firstAttemptFullySupported": 22,
+          "failed": 2,
+          "missingGrade": 0,
+          "meanTokens": 20155.071428571428,
+          "meanInput": 20025.446428571428,
+          "meanOutput": 129.625,
+          "successfulTimed": 54,
+          "medianSuccessfulSeconds": 20.9792078335,
+          "selected": {
+            "pageImage": 36,
+            "flat1900": 20
+          }
+        },
+        "file": {
+          "n": 56,
+          "correct": 22,
+          "fullySupported": 22,
+          "firstAttemptFullySupported": 22,
+          "failed": 0,
+          "missingGrade": 0,
+          "meanTokens": 18514.714285714286,
+          "meanInput": 18396.98214285714,
+          "meanOutput": 117.73214285714286,
+          "successfulTimed": 56,
+          "medianSuccessfulSeconds": 21.155566833499996,
+          "selected": {
+            "pageImage": 50,
+            "flat1900": 6
+          }
+        }
+      },
+      "regionVs": {
+        "pageText": {
+          "wins": 10,
+          "losses": 0,
+          "ties": 46,
+          "gainPP": 17.86,
+          "pairedClusterBootstrap95PP": [
+            12.5,
+            23.21
+          ],
+          "familiesPP": {
+            "Academic paper": 25.0,
+            "Tutorial/Workshop": 50.0,
+            "Financial report": 12.5,
+            "Administration/Industry file": 0,
+            "Brochure": 0,
+            "Guidebook": 37.5,
+            "Research report / Introduction": 0
+          },
+          "familyResample95PP": [
+            5.36,
+            32.14
+          ],
+          "leaveOneFamilyOutPP": {
+            "Academic paper": 16.67,
+            "Tutorial/Workshop": 12.5,
+            "Financial report": 18.75,
+            "Administration/Industry file": 20.83,
+            "Brochure": 20.83,
+            "Guidebook": 14.58,
+            "Research report / Introduction": 20.83
+          },
+          "tiersPP": {
+            "sol": 17.86,
+            "luna": 17.86
+          },
+          "clusters": 14
+        },
+        "pageImage": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 56,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "Academic paper": 0,
+            "Tutorial/Workshop": 0,
+            "Financial report": 0,
+            "Administration/Industry file": 0,
+            "Brochure": 0,
+            "Guidebook": 0,
+            "Research report / Introduction": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Academic paper": 0,
+            "Tutorial/Workshop": 0,
+            "Financial report": 0,
+            "Administration/Industry file": 0,
+            "Brochure": 0,
+            "Guidebook": 0,
+            "Research report / Introduction": 0
+          },
+          "tiersPP": {
+            "sol": 0,
+            "luna": 0
+          },
+          "clusters": 14
+        },
+        "flat1900": {
+          "wins": 9,
+          "losses": 0,
+          "ties": 47,
+          "gainPP": 16.07,
+          "pairedClusterBootstrap95PP": [
+            10.71,
+            21.43
+          ],
+          "familiesPP": {
+            "Academic paper": 12.5,
+            "Tutorial/Workshop": 37.5,
+            "Financial report": 12.5,
+            "Administration/Industry file": 12.5,
+            "Brochure": 0,
+            "Guidebook": 37.5,
+            "Research report / Introduction": 0
+          },
+          "familyResample95PP": [
+            5.36,
+            26.79
+          ],
+          "leaveOneFamilyOutPP": {
+            "Academic paper": 16.67,
+            "Tutorial/Workshop": 12.5,
+            "Financial report": 16.67,
+            "Administration/Industry file": 16.67,
+            "Brochure": 18.75,
+            "Guidebook": 12.5,
+            "Research report / Introduction": 18.75
+          },
+          "tiersPP": {
+            "sol": 21.43,
+            "luna": 10.71
+          },
+          "clusters": 14
+        },
+        "near1900": {
+          "wins": 9,
+          "losses": 2,
+          "ties": 45,
+          "gainPP": 12.5,
+          "pairedClusterBootstrap95PP": [
+            3.57,
+            21.43
+          ],
+          "familiesPP": {
+            "Academic paper": 12.5,
+            "Tutorial/Workshop": 37.5,
+            "Financial report": 12.5,
+            "Administration/Industry file": -12.5,
+            "Brochure": 0,
+            "Guidebook": 37.5,
+            "Research report / Introduction": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            25.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Academic paper": 12.5,
+            "Tutorial/Workshop": 8.33,
+            "Financial report": 12.5,
+            "Administration/Industry file": 16.67,
+            "Brochure": 14.58,
+            "Guidebook": 8.33,
+            "Research report / Introduction": 14.58
+          },
+          "tiersPP": {
+            "sol": 14.29,
+            "luna": 10.71
+          },
+          "clusters": 14
+        },
+        "flat900": {
+          "wins": 9,
+          "losses": 0,
+          "ties": 47,
+          "gainPP": 16.07,
+          "pairedClusterBootstrap95PP": [
+            8.93,
+            25.0
+          ],
+          "familiesPP": {
+            "Academic paper": 25.0,
+            "Tutorial/Workshop": 37.5,
+            "Financial report": 12.5,
+            "Administration/Industry file": 12.5,
+            "Brochure": 0,
+            "Guidebook": 25.0,
+            "Research report / Introduction": 0
+          },
+          "familyResample95PP": [
+            7.14,
+            25.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Academic paper": 14.58,
+            "Tutorial/Workshop": 12.5,
+            "Financial report": 16.67,
+            "Administration/Industry file": 16.67,
+            "Brochure": 18.75,
+            "Guidebook": 14.58,
+            "Research report / Introduction": 18.75
+          },
+          "tiersPP": {
+            "sol": 17.86,
+            "luna": 14.29
+          },
+          "clusters": 14
+        },
+        "file": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 56,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "Academic paper": 0,
+            "Tutorial/Workshop": 0,
+            "Financial report": 0,
+            "Administration/Industry file": 0,
+            "Brochure": 0,
+            "Guidebook": 0,
+            "Research report / Introduction": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Academic paper": 0,
+            "Tutorial/Workshop": 0,
+            "Financial report": 0,
+            "Administration/Industry file": 0,
+            "Brochure": 0,
+            "Guidebook": 0,
+            "Research report / Introduction": 0
+          },
+          "tiersPP": {
+            "sol": 0,
+            "luna": 0
+          },
+          "clusters": 14
+        }
+      }
+    },
+    "B": {
+      "outcomes": {
+        "pageText": {
+          "n": 56,
+          "correct": 19,
+          "fullySupported": 16,
+          "firstAttemptFullySupported": 16,
+          "failed": 12,
+          "missingGrade": 4,
+          "meanTokens": 32220.285714285714,
+          "meanInput": 32047.25,
+          "meanOutput": 173.03571428571428,
+          "successfulTimed": 44,
+          "medianSuccessfulSeconds": 19.743769229,
+          "selected": {
+            "pageText": 56
+          }
+        },
+        "pageImage": {
+          "n": 56,
+          "correct": 23,
+          "fullySupported": 20,
+          "firstAttemptFullySupported": 20,
+          "failed": 1,
+          "missingGrade": 0,
+          "meanTokens": 20849.178571428572,
+          "meanInput": 20706.071428571428,
+          "meanOutput": 143.10714285714286,
+          "successfulTimed": 55,
+          "medianSuccessfulSeconds": 19.876040625,
+          "selected": {
+            "pageImage": 56
+          }
+        },
+        "flat1900": {
+          "n": 56,
+          "correct": 22,
+          "fullySupported": 19,
+          "firstAttemptFullySupported": 19,
+          "failed": 13,
+          "missingGrade": 5,
+          "meanTokens": 26731.125,
+          "meanInput": 26591.196428571428,
+          "meanOutput": 139.92857142857142,
+          "successfulTimed": 43,
+          "medianSuccessfulSeconds": 18.786497792,
+          "selected": {
+            "flat1900": 56
+          }
+        },
+        "near1900": {
+          "n": 56,
+          "correct": 19,
+          "fullySupported": 14,
+          "firstAttemptFullySupported": 14,
+          "failed": 14,
+          "missingGrade": 4,
+          "meanTokens": 26098.285714285714,
+          "meanInput": 25957.10714285714,
+          "meanOutput": 141.17857142857142,
+          "successfulTimed": 42,
+          "medianSuccessfulSeconds": 19.480108833,
+          "selected": {
+            "near1900": 56
+          }
+        },
+        "flat900": {
+          "n": 56,
+          "correct": 18,
+          "fullySupported": 15,
+          "firstAttemptFullySupported": 15,
+          "failed": 14,
+          "missingGrade": 5,
+          "meanTokens": 29605.375,
+          "meanInput": 29437.60714285714,
+          "meanOutput": 167.76785714285714,
+          "successfulTimed": 42,
+          "medianSuccessfulSeconds": 18.333193645999998,
+          "selected": {
+            "flat900": 56
+          }
+        },
+        "region": {
+          "n": 56,
+          "correct": 21,
+          "fullySupported": 18,
+          "firstAttemptFullySupported": 18,
+          "failed": 2,
+          "missingGrade": 0,
+          "meanTokens": 20902.821428571428,
+          "meanInput": 20783.125,
+          "meanOutput": 119.69642857142857,
+          "successfulTimed": 54,
+          "medianSuccessfulSeconds": 20.2553149375,
+          "selected": {
+            "flat1900": 24,
+            "pageImage": 32
+          }
+        },
+        "file": {
+          "n": 56,
+          "correct": 21,
+          "fullySupported": 17,
+          "firstAttemptFullySupported": 17,
+          "failed": 1,
+          "missingGrade": 0,
+          "meanTokens": 20091.285714285714,
+          "meanInput": 19973.660714285714,
+          "meanOutput": 117.625,
+          "successfulTimed": 55,
+          "medianSuccessfulSeconds": 20.688871291999998,
+          "selected": {
+            "pageImage": 42,
+            "flat1900": 14
+          }
+        }
+      },
+      "regionVs": {
+        "pageText": {
+          "wins": 4,
+          "losses": 2,
+          "ties": 50,
+          "gainPP": 3.57,
+          "pairedClusterBootstrap95PP": [
+            -3.57,
+            10.71
+          ],
+          "familiesPP": {
+            "Guidebook": -12.5,
+            "Financial report": 25.0,
+            "Research report / Introduction": 12.5,
+            "Tutorial/Workshop": 12.5,
+            "Administration/Industry file": -12.5,
+            "Brochure": 0,
+            "Academic paper": 0
+          },
+          "familyResample95PP": [
+            -5.36,
+            12.5
+          ],
+          "leaveOneFamilyOutPP": {
+            "Guidebook": 6.25,
+            "Financial report": 0,
+            "Research report / Introduction": 2.08,
+            "Tutorial/Workshop": 2.08,
+            "Administration/Industry file": 6.25,
+            "Brochure": 4.17,
+            "Academic paper": 4.17
+          },
+          "tiersPP": {
+            "sol": 0,
+            "luna": 7.14
+          },
+          "clusters": 14
+        },
+        "pageImage": {
+          "wins": 2,
+          "losses": 4,
+          "ties": 50,
+          "gainPP": -3.57,
+          "pairedClusterBootstrap95PP": [
+            -10.71,
+            3.57
+          ],
+          "familiesPP": {
+            "Guidebook": -12.5,
+            "Financial report": 25.0,
+            "Research report / Introduction": 0,
+            "Tutorial/Workshop": 0,
+            "Administration/Industry file": -12.5,
+            "Brochure": -25.0,
+            "Academic paper": 0
+          },
+          "familyResample95PP": [
+            -14.29,
+            7.14
+          ],
+          "leaveOneFamilyOutPP": {
+            "Guidebook": -2.08,
+            "Financial report": -8.33,
+            "Research report / Introduction": -4.17,
+            "Tutorial/Workshop": -4.17,
+            "Administration/Industry file": -2.08,
+            "Brochure": 0,
+            "Academic paper": -4.17
+          },
+          "tiersPP": {
+            "sol": -3.57,
+            "luna": -3.57
+          },
+          "clusters": 14
+        },
+        "flat1900": {
+          "wins": 2,
+          "losses": 3,
+          "ties": 51,
+          "gainPP": -1.79,
+          "pairedClusterBootstrap95PP": [
+            -8.93,
+            5.36
+          ],
+          "familiesPP": {
+            "Guidebook": 0,
+            "Financial report": -25.0,
+            "Research report / Introduction": 12.5,
+            "Tutorial/Workshop": 12.5,
+            "Administration/Industry file": 0,
+            "Brochure": -12.5,
+            "Academic paper": 0
+          },
+          "familyResample95PP": [
+            -10.71,
+            7.14
+          ],
+          "leaveOneFamilyOutPP": {
+            "Guidebook": -2.08,
+            "Financial report": 2.08,
+            "Research report / Introduction": -4.17,
+            "Tutorial/Workshop": -4.17,
+            "Administration/Industry file": -2.08,
+            "Brochure": 0,
+            "Academic paper": -2.08
+          },
+          "tiersPP": {
+            "sol": -7.14,
+            "luna": 3.57
+          },
+          "clusters": 14
+        },
+        "near1900": {
+          "wins": 5,
+          "losses": 1,
+          "ties": 50,
+          "gainPP": 7.14,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            14.29
+          ],
+          "familiesPP": {
+            "Guidebook": 0,
+            "Financial report": 25.0,
+            "Research report / Introduction": 12.5,
+            "Tutorial/Workshop": 12.5,
+            "Administration/Industry file": 12.5,
+            "Brochure": -12.5,
+            "Academic paper": 0
+          },
+          "familyResample95PP": [
+            -1.79,
+            16.07
+          ],
+          "leaveOneFamilyOutPP": {
+            "Guidebook": 8.33,
+            "Financial report": 4.17,
+            "Research report / Introduction": 6.25,
+            "Tutorial/Workshop": 6.25,
+            "Administration/Industry file": 6.25,
+            "Brochure": 10.42,
+            "Academic paper": 8.33
+          },
+          "tiersPP": {
+            "sol": 0,
+            "luna": 14.29
+          },
+          "clusters": 14
+        },
+        "flat900": {
+          "wins": 4,
+          "losses": 1,
+          "ties": 51,
+          "gainPP": 5.36,
+          "pairedClusterBootstrap95PP": [
+            -1.79,
+            12.5
+          ],
+          "familiesPP": {
+            "Guidebook": 0,
+            "Financial report": 25.0,
+            "Research report / Introduction": 12.5,
+            "Tutorial/Workshop": 12.5,
+            "Administration/Industry file": -12.5,
+            "Brochure": 0,
+            "Academic paper": 0
+          },
+          "familyResample95PP": [
+            -3.57,
+            14.29
+          ],
+          "leaveOneFamilyOutPP": {
+            "Guidebook": 6.25,
+            "Financial report": 2.08,
+            "Research report / Introduction": 4.17,
+            "Tutorial/Workshop": 4.17,
+            "Administration/Industry file": 8.33,
+            "Brochure": 6.25,
+            "Academic paper": 6.25
+          },
+          "tiersPP": {
+            "sol": 3.57,
+            "luna": 7.14
+          },
+          "clusters": 14
+        },
+        "file": {
+          "wins": 2,
+          "losses": 1,
+          "ties": 53,
+          "gainPP": 1.79,
+          "pairedClusterBootstrap95PP": [
+            -3.57,
+            7.14
+          ],
+          "familiesPP": {
+            "Guidebook": -12.5,
+            "Financial report": 25.0,
+            "Research report / Introduction": 0,
+            "Tutorial/Workshop": 0,
+            "Administration/Industry file": 0,
+            "Brochure": 0,
+            "Academic paper": 0
+          },
+          "familyResample95PP": [
+            -5.36,
+            10.71
+          ],
+          "leaveOneFamilyOutPP": {
+            "Guidebook": 4.17,
+            "Financial report": -2.08,
+            "Research report / Introduction": 2.08,
+            "Tutorial/Workshop": 2.08,
+            "Administration/Industry file": 2.08,
+            "Brochure": 2.08,
+            "Academic paper": 2.08
+          },
+          "tiersPP": {
+            "sol": 0,
+            "luna": 3.57
+          },
+          "clusters": 14
+        }
+      }
+    },
+    "luna": {
+      "outcomes": {
+        "flat900": {
+          "n": 56,
+          "correct": 18,
+          "fullySupported": 14,
+          "firstAttemptFullySupported": 14,
+          "failed": 4,
+          "missingGrade": 8,
+          "meanTokens": 23174.446428571428,
+          "meanInput": 23014.660714285714,
+          "meanOutput": 159.78571428571428,
+          "successfulTimed": 52,
+          "medianSuccessfulSeconds": 19.125917271,
+          "selected": {
+            "flat900": 56
+          }
+        },
+        "near1900": {
+          "n": 56,
+          "correct": 20,
+          "fullySupported": 13,
+          "firstAttemptFullySupported": 13,
+          "failed": 6,
+          "missingGrade": 6,
+          "meanTokens": 17164.321428571428,
+          "meanInput": 17043.5,
+          "meanOutput": 120.82142857142857,
+          "successfulTimed": 50,
+          "medianSuccessfulSeconds": 20.476574542,
+          "selected": {
+            "near1900": 56
+          }
+        },
+        "pageImage": {
+          "n": 56,
+          "correct": 21,
+          "fullySupported": 21,
+          "firstAttemptFullySupported": 21,
+          "failed": 0,
+          "missingGrade": 0,
+          "meanTokens": 13461.910714285714,
+          "meanInput": 13378.214285714286,
+          "meanOutput": 83.69642857142857,
+          "successfulTimed": 56,
+          "medianSuccessfulSeconds": 19.149629542,
+          "selected": {
+            "pageImage": 56
+          }
+        },
+        "pageText": {
+          "n": 56,
+          "correct": 14,
+          "fullySupported": 13,
+          "firstAttemptFullySupported": 13,
+          "failed": 4,
+          "missingGrade": 8,
+          "meanTokens": 16406.714285714286,
+          "meanInput": 16284.69642857143,
+          "meanOutput": 122.01785714285714,
+          "successfulTimed": 52,
+          "medianSuccessfulSeconds": 20.0356774585,
+          "selected": {
+            "pageText": 56
+          }
+        },
+        "flat1900": {
+          "n": 56,
+          "correct": 20,
+          "fullySupported": 16,
+          "firstAttemptFullySupported": 16,
+          "failed": 4,
+          "missingGrade": 8,
+          "meanTokens": 17060.23214285714,
+          "meanInput": 16930.214285714286,
+          "meanOutput": 130.01785714285714,
+          "successfulTimed": 52,
+          "medianSuccessfulSeconds": 20.050614438000004,
+          "selected": {
+            "flat1900": 56
+          }
+        },
+        "region": {
+          "n": 56,
+          "correct": 21,
+          "fullySupported": 20,
+          "firstAttemptFullySupported": 20,
+          "failed": 0,
+          "missingGrade": 0,
+          "meanTokens": 13612.535714285714,
+          "meanInput": 13516.517857142857,
+          "meanOutput": 96.01785714285714,
+          "successfulTimed": 56,
+          "medianSuccessfulSeconds": 20.237656708499998,
+          "selected": {
+            "pageImage": 34,
+            "flat1900": 22
+          }
+        },
+        "file": {
+          "n": 56,
+          "correct": 20,
+          "fullySupported": 19,
+          "firstAttemptFullySupported": 19,
+          "failed": 0,
+          "missingGrade": 0,
+          "meanTokens": 13443.285714285714,
+          "meanInput": 13354.44642857143,
+          "meanOutput": 88.83928571428571,
+          "successfulTimed": 56,
+          "medianSuccessfulSeconds": 19.9770115835,
+          "selected": {
+            "pageImage": 46,
+            "flat1900": 10
+          }
+        }
+      },
+      "regionVs": {
+        "flat900": {
+          "wins": 7,
+          "losses": 1,
+          "ties": 48,
+          "gainPP": 10.71,
+          "pairedClusterBootstrap95PP": [
+            3.57,
+            17.86
+          ],
+          "familiesPP": {
+            "Tutorial/Workshop": 25.0,
+            "Financial report": 25.0,
+            "Academic paper": 12.5,
+            "Administration/Industry file": -12.5,
+            "Brochure": 0,
+            "Guidebook": 12.5,
+            "Research report / Introduction": 12.5
+          },
+          "familyResample95PP": [
+            1.79,
+            19.64
+          ],
+          "leaveOneFamilyOutPP": {
+            "Tutorial/Workshop": 8.33,
+            "Financial report": 8.33,
+            "Academic paper": 10.42,
+            "Administration/Industry file": 14.58,
+            "Brochure": 12.5,
+            "Guidebook": 10.42,
+            "Research report / Introduction": 10.42
+          },
+          "tiersPP": {
+            "luna": 10.71
+          },
+          "clusters": 28
+        },
+        "near1900": {
+          "wins": 8,
+          "losses": 1,
+          "ties": 47,
+          "gainPP": 12.5,
+          "pairedClusterBootstrap95PP": [
+            3.57,
+            21.43
+          ],
+          "familiesPP": {
+            "Tutorial/Workshop": 25.0,
+            "Financial report": 25.0,
+            "Academic paper": 12.5,
+            "Administration/Industry file": 0,
+            "Brochure": 0,
+            "Guidebook": 12.5,
+            "Research report / Introduction": 12.5
+          },
+          "familyResample95PP": [
+            5.36,
+            19.64
+          ],
+          "leaveOneFamilyOutPP": {
+            "Tutorial/Workshop": 10.42,
+            "Financial report": 10.42,
+            "Academic paper": 12.5,
+            "Administration/Industry file": 14.58,
+            "Brochure": 14.58,
+            "Guidebook": 12.5,
+            "Research report / Introduction": 12.5
+          },
+          "tiersPP": {
+            "luna": 12.5
+          },
+          "clusters": 28
+        },
+        "pageImage": {
+          "wins": 1,
+          "losses": 2,
+          "ties": 53,
+          "gainPP": -1.79,
+          "pairedClusterBootstrap95PP": [
+            -7.14,
+            3.57
+          ],
+          "familiesPP": {
+            "Tutorial/Workshop": 0,
+            "Financial report": 12.5,
+            "Academic paper": 0,
+            "Administration/Industry file": -12.5,
+            "Brochure": -12.5,
+            "Guidebook": 0,
+            "Research report / Introduction": 0
+          },
+          "familyResample95PP": [
+            -7.14,
+            3.57
+          ],
+          "leaveOneFamilyOutPP": {
+            "Tutorial/Workshop": -2.08,
+            "Financial report": -4.17,
+            "Academic paper": -2.08,
+            "Administration/Industry file": 0,
+            "Brochure": 0,
+            "Guidebook": -2.08,
+            "Research report / Introduction": -2.08
+          },
+          "tiersPP": {
+            "luna": -1.79
+          },
+          "clusters": 28
+        },
+        "pageText": {
+          "wins": 8,
+          "losses": 1,
+          "ties": 47,
+          "gainPP": 12.5,
+          "pairedClusterBootstrap95PP": [
+            5.36,
+            19.64
+          ],
+          "familiesPP": {
+            "Tutorial/Workshop": 37.5,
+            "Financial report": 25.0,
+            "Academic paper": 12.5,
+            "Administration/Industry file": -12.5,
+            "Brochure": 0,
+            "Guidebook": 12.5,
+            "Research report / Introduction": 12.5
+          },
+          "familyResample95PP": [
+            1.79,
+            23.21
+          ],
+          "leaveOneFamilyOutPP": {
+            "Tutorial/Workshop": 8.33,
+            "Financial report": 10.42,
+            "Academic paper": 12.5,
+            "Administration/Industry file": 16.67,
+            "Brochure": 14.58,
+            "Guidebook": 12.5,
+            "Research report / Introduction": 12.5
+          },
+          "tiersPP": {
+            "luna": 12.5
+          },
+          "clusters": 28
+        },
+        "flat1900": {
+          "wins": 5,
+          "losses": 1,
+          "ties": 50,
+          "gainPP": 7.14,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            14.29
+          ],
+          "familiesPP": {
+            "Tutorial/Workshop": 25.0,
+            "Financial report": 0,
+            "Academic paper": 0,
+            "Administration/Industry file": 0,
+            "Brochure": 0,
+            "Guidebook": 12.5,
+            "Research report / Introduction": 12.5
+          },
+          "familyResample95PP": [
+            1.79,
+            14.29
+          ],
+          "leaveOneFamilyOutPP": {
+            "Tutorial/Workshop": 4.17,
+            "Financial report": 8.33,
+            "Academic paper": 8.33,
+            "Administration/Industry file": 8.33,
+            "Brochure": 8.33,
+            "Guidebook": 6.25,
+            "Research report / Introduction": 6.25
+          },
+          "tiersPP": {
+            "luna": 7.14
+          },
+          "clusters": 28
+        },
+        "file": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 55,
+          "gainPP": 1.79,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            5.36
+          ],
+          "familiesPP": {
+            "Tutorial/Workshop": 0,
+            "Financial report": 12.5,
+            "Academic paper": 0,
+            "Administration/Industry file": 0,
+            "Brochure": 0,
+            "Guidebook": 0,
+            "Research report / Introduction": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            5.36
+          ],
+          "leaveOneFamilyOutPP": {
+            "Tutorial/Workshop": 2.08,
+            "Financial report": 0,
+            "Academic paper": 2.08,
+            "Administration/Industry file": 2.08,
+            "Brochure": 2.08,
+            "Guidebook": 2.08,
+            "Research report / Introduction": 2.08
+          },
+          "tiersPP": {
+            "luna": 1.79
+          },
+          "clusters": 28
+        }
+      }
+    },
+    "sol": {
+      "outcomes": {
+        "pageText": {
+          "n": 56,
+          "correct": 17,
+          "fullySupported": 15,
+          "firstAttemptFullySupported": 15,
+          "failed": 18,
+          "missingGrade": 0,
+          "meanTokens": 47754.82142857143,
+          "meanInput": 47528.125,
+          "meanOutput": 226.69642857142858,
+          "successfulTimed": 38,
+          "medianSuccessfulSeconds": 21.7163427705,
+          "selected": {
+            "pageText": 56
+          }
+        },
+        "pageImage": {
+          "n": 56,
+          "correct": 24,
+          "fullySupported": 21,
+          "firstAttemptFullySupported": 21,
+          "failed": 1,
+          "missingGrade": 0,
+          "meanTokens": 25357.14285714286,
+          "meanInput": 25187.64285714286,
+          "meanOutput": 169.5,
+          "successfulTimed": 55,
+          "medianSuccessfulSeconds": 21.238626707999998,
+          "selected": {
+            "pageImage": 56
+          }
+        },
+        "flat1900": {
+          "n": 56,
+          "correct": 18,
+          "fullySupported": 16,
+          "firstAttemptFullySupported": 16,
+          "failed": 21,
+          "missingGrade": 0,
+          "meanTokens": 35864.67857142857,
+          "meanInput": 35694.392857142855,
+          "meanOutput": 170.28571428571428,
+          "successfulTimed": 35,
+          "medianSuccessfulSeconds": 20.089164333,
+          "selected": {
+            "flat1900": 56
+          }
+        },
+        "near1900": {
+          "n": 56,
+          "correct": 17,
+          "fullySupported": 16,
+          "firstAttemptFullySupported": 16,
+          "failed": 18,
+          "missingGrade": 0,
+          "meanTokens": 34850.017857142855,
+          "meanInput": 34681.58928571428,
+          "meanOutput": 168.42857142857142,
+          "successfulTimed": 38,
+          "medianSuccessfulSeconds": 20.736730688,
+          "selected": {
+            "near1900": 56
+          }
+        },
+        "flat900": {
+          "n": 56,
+          "correct": 15,
+          "fullySupported": 14,
+          "firstAttemptFullySupported": 14,
+          "failed": 22,
+          "missingGrade": 0,
+          "meanTokens": 36109.28571428572,
+          "meanInput": 35922.142857142855,
+          "meanOutput": 187.14285714285714,
+          "successfulTimed": 34,
+          "medianSuccessfulSeconds": 20.1190865415,
+          "selected": {
+            "flat900": 56
+          }
+        },
+        "region": {
+          "n": 56,
+          "correct": 22,
+          "fullySupported": 20,
+          "firstAttemptFullySupported": 20,
+          "failed": 4,
+          "missingGrade": 0,
+          "meanTokens": 27445.35714285714,
+          "meanInput": 27292.053571428572,
+          "meanOutput": 153.30357142857142,
+          "successfulTimed": 52,
+          "medianSuccessfulSeconds": 20.78739,
+          "selected": {
+            "pageImage": 34,
+            "flat1900": 22
+          }
+        },
+        "file": {
+          "n": 56,
+          "correct": 23,
+          "fullySupported": 20,
+          "firstAttemptFullySupported": 20,
+          "failed": 1,
+          "missingGrade": 0,
+          "meanTokens": 25162.714285714286,
+          "meanInput": 25016.196428571428,
+          "meanOutput": 146.51785714285714,
+          "successfulTimed": 55,
+          "medianSuccessfulSeconds": 21.238626707999998,
+          "selected": {
+            "pageImage": 46,
+            "flat1900": 10
+          }
+        }
+      },
+      "regionVs": {
+        "pageText": {
+          "wins": 6,
+          "losses": 1,
+          "ties": 49,
+          "gainPP": 8.93,
+          "pairedClusterBootstrap95PP": [
+            1.79,
+            16.07
+          ],
+          "familiesPP": {
+            "Academic paper": 12.5,
+            "Tutorial/Workshop": 25.0,
+            "Administration/Industry file": 0,
+            "Guidebook": 12.5,
+            "Research report / Introduction": 0,
+            "Brochure": 0,
+            "Financial report": 12.5
+          },
+          "familyResample95PP": [
+            3.57,
+            16.07
+          ],
+          "leaveOneFamilyOutPP": {
+            "Academic paper": 8.33,
+            "Tutorial/Workshop": 6.25,
+            "Administration/Industry file": 10.42,
+            "Guidebook": 8.33,
+            "Research report / Introduction": 10.42,
+            "Brochure": 10.42,
+            "Financial report": 8.33
+          },
+          "tiersPP": {
+            "sol": 8.93
+          },
+          "clusters": 28
+        },
+        "pageImage": {
+          "wins": 1,
+          "losses": 2,
+          "ties": 53,
+          "gainPP": -1.79,
+          "pairedClusterBootstrap95PP": [
+            -7.14,
+            3.57
+          ],
+          "familiesPP": {
+            "Academic paper": 0,
+            "Tutorial/Workshop": 0,
+            "Administration/Industry file": 0,
+            "Guidebook": -12.5,
+            "Research report / Introduction": 0,
+            "Brochure": -12.5,
+            "Financial report": 12.5
+          },
+          "familyResample95PP": [
+            -7.14,
+            3.57
+          ],
+          "leaveOneFamilyOutPP": {
+            "Academic paper": -2.08,
+            "Tutorial/Workshop": -2.08,
+            "Administration/Industry file": -2.08,
+            "Guidebook": 0,
+            "Research report / Introduction": -2.08,
+            "Brochure": 0,
+            "Financial report": -4.17
+          },
+          "tiersPP": {
+            "sol": -1.79
+          },
+          "clusters": 28
+        },
+        "flat1900": {
+          "wins": 6,
+          "losses": 2,
+          "ties": 48,
+          "gainPP": 7.14,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            14.29
+          ],
+          "familiesPP": {
+            "Academic paper": 12.5,
+            "Tutorial/Workshop": 25.0,
+            "Administration/Industry file": 12.5,
+            "Guidebook": 25.0,
+            "Research report / Introduction": 0,
+            "Brochure": -12.5,
+            "Financial report": -12.5
+          },
+          "familyResample95PP": [
+            -3.57,
+            17.86
+          ],
+          "leaveOneFamilyOutPP": {
+            "Academic paper": 6.25,
+            "Tutorial/Workshop": 4.17,
+            "Administration/Industry file": 6.25,
+            "Guidebook": 4.17,
+            "Research report / Introduction": 8.33,
+            "Brochure": 10.42,
+            "Financial report": 10.42
+          },
+          "tiersPP": {
+            "sol": 7.14
+          },
+          "clusters": 28
+        },
+        "near1900": {
+          "wins": 6,
+          "losses": 2,
+          "ties": 48,
+          "gainPP": 7.14,
+          "pairedClusterBootstrap95PP": [
+            -1.79,
+            16.07
+          ],
+          "familiesPP": {
+            "Academic paper": 0,
+            "Tutorial/Workshop": 25.0,
+            "Administration/Industry file": 0,
+            "Guidebook": 25.0,
+            "Research report / Introduction": 0,
+            "Brochure": -12.5,
+            "Financial report": 12.5
+          },
+          "familyResample95PP": [
+            -1.79,
+            16.07
+          ],
+          "leaveOneFamilyOutPP": {
+            "Academic paper": 8.33,
+            "Tutorial/Workshop": 4.17,
+            "Administration/Industry file": 8.33,
+            "Guidebook": 4.17,
+            "Research report / Introduction": 8.33,
+            "Brochure": 10.42,
+            "Financial report": 6.25
+          },
+          "tiersPP": {
+            "sol": 7.14
+          },
+          "clusters": 28
+        },
+        "flat900": {
+          "wins": 6,
+          "losses": 0,
+          "ties": 50,
+          "gainPP": 10.71,
+          "pairedClusterBootstrap95PP": [
+            3.57,
+            17.86
+          ],
+          "familiesPP": {
+            "Academic paper": 12.5,
+            "Tutorial/Workshop": 25.0,
+            "Administration/Industry file": 12.5,
+            "Guidebook": 12.5,
+            "Research report / Introduction": 0,
+            "Brochure": 0,
+            "Financial report": 12.5
+          },
+          "familyResample95PP": [
+            5.36,
+            16.07
+          ],
+          "leaveOneFamilyOutPP": {
+            "Academic paper": 10.42,
+            "Tutorial/Workshop": 8.33,
+            "Administration/Industry file": 10.42,
+            "Guidebook": 10.42,
+            "Research report / Introduction": 12.5,
+            "Brochure": 12.5,
+            "Financial report": 10.42
+          },
+          "tiersPP": {
+            "sol": 10.71
+          },
+          "clusters": 28
+        },
+        "file": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 54,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -3.57,
+            3.57
+          ],
+          "familiesPP": {
+            "Academic paper": 0,
+            "Tutorial/Workshop": 0,
+            "Administration/Industry file": 0,
+            "Guidebook": -12.5,
+            "Research report / Introduction": 0,
+            "Brochure": 0,
+            "Financial report": 12.5
+          },
+          "familyResample95PP": [
+            -5.36,
+            5.36
+          ],
+          "leaveOneFamilyOutPP": {
+            "Academic paper": 0,
+            "Tutorial/Workshop": 0,
+            "Administration/Industry file": 0,
+            "Guidebook": 2.08,
+            "Research report / Introduction": 0,
+            "Brochure": 0,
+            "Financial report": -2.08
+          },
+          "tiersPP": {
+            "sol": 0
+          },
+          "clusters": 28
+        }
+      }
+    },
+    "file vs region changed": {
+      "outcomes": {
+        "flat900": {
+          "n": 24,
+          "correct": 7,
+          "fullySupported": 6,
+          "firstAttemptFullySupported": 6,
+          "failed": 2,
+          "missingGrade": 0,
+          "meanTokens": 17999.25,
+          "meanInput": 17864.333333333332,
+          "meanOutput": 134.91666666666666,
+          "successfulTimed": 22,
+          "medianSuccessfulSeconds": 20.970968521000003,
+          "selected": {
+            "flat900": 24
+          }
+        },
+        "pageImage": {
+          "n": 24,
+          "correct": 8,
+          "fullySupported": 7,
+          "firstAttemptFullySupported": 7,
+          "failed": 0,
+          "missingGrade": 0,
+          "meanTokens": 15632.375,
+          "meanInput": 15531.458333333334,
+          "meanOutput": 100.91666666666667,
+          "successfulTimed": 24,
+          "medianSuccessfulSeconds": 20.483184062499998,
+          "selected": {
+            "pageImage": 24
+          }
+        },
+        "pageText": {
+          "n": 24,
+          "correct": 9,
+          "fullySupported": 7,
+          "firstAttemptFullySupported": 7,
+          "failed": 0,
+          "missingGrade": 0,
+          "meanTokens": 18382.833333333332,
+          "meanInput": 18250.333333333332,
+          "meanOutput": 132.5,
+          "successfulTimed": 24,
+          "medianSuccessfulSeconds": 20.191402771,
+          "selected": {
+            "pageText": 24
+          }
+        },
+        "near1900": {
+          "n": 24,
+          "correct": 7,
+          "fullySupported": 6,
+          "firstAttemptFullySupported": 6,
+          "failed": 2,
+          "missingGrade": 0,
+          "meanTokens": 17727.375,
+          "meanInput": 17592.541666666668,
+          "meanOutput": 134.83333333333334,
+          "successfulTimed": 22,
+          "medianSuccessfulSeconds": 19.694240395999998,
+          "selected": {
+            "near1900": 24
+          }
+        },
+        "flat1900": {
+          "n": 24,
+          "correct": 8,
+          "fullySupported": 8,
+          "firstAttemptFullySupported": 8,
+          "failed": 3,
+          "missingGrade": 0,
+          "meanTokens": 21353.458333333332,
+          "meanInput": 21219.958333333332,
+          "meanOutput": 133.5,
+          "successfulTimed": 21,
+          "medianSuccessfulSeconds": 19.237889542,
+          "selected": {
+            "flat1900": 24
+          }
+        },
+        "region": {
+          "n": 24,
+          "correct": 8,
+          "fullySupported": 8,
+          "firstAttemptFullySupported": 8,
+          "failed": 3,
+          "missingGrade": 0,
+          "meanTokens": 21353.458333333332,
+          "meanInput": 21219.958333333332,
+          "meanOutput": 133.5,
+          "successfulTimed": 21,
+          "medianSuccessfulSeconds": 19.237889542,
+          "selected": {
+            "flat1900": 24
+          }
+        },
+        "file": {
+          "n": 24,
+          "correct": 8,
+          "fullySupported": 7,
+          "firstAttemptFullySupported": 7,
+          "failed": 0,
+          "missingGrade": 0,
+          "meanTokens": 15632.375,
+          "meanInput": 15531.458333333334,
+          "meanOutput": 100.91666666666667,
+          "successfulTimed": 24,
+          "medianSuccessfulSeconds": 20.483184062499998,
+          "selected": {
+            "pageImage": 24
+          }
+        }
+      },
+      "regionVs": {
+        "flat900": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 22,
+          "gainPP": 8.33,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            18.18
+          ],
+          "familiesPP": {
+            "Financial report": 50.0,
+            "Tutorial/Workshop": 0,
+            "Guidebook": 0,
+            "Research report / Introduction": 0,
+            "Brochure": 0,
+            "Administration/Industry file": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            30.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Financial report": 0,
+            "Tutorial/Workshop": 9.09,
+            "Guidebook": 14.29,
+            "Research report / Introduction": 9.09,
+            "Brochure": 10.0,
+            "Administration/Industry file": 9.09
+          },
+          "tiersPP": {
+            "luna": 8.33,
+            "sol": 8.33
+          },
+          "clusters": 11
+        },
+        "pageImage": {
+          "wins": 2,
+          "losses": 1,
+          "ties": 21,
+          "gainPP": 4.17,
+          "pairedClusterBootstrap95PP": [
+            -7.69,
+            18.18
+          ],
+          "familiesPP": {
+            "Financial report": 50.0,
+            "Tutorial/Workshop": 0,
+            "Guidebook": -10.0,
+            "Research report / Introduction": 0,
+            "Brochure": 0,
+            "Administration/Industry file": 0
+          },
+          "familyResample95PP": [
+            -7.89,
+            30.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Financial report": -5.0,
+            "Tutorial/Workshop": 4.55,
+            "Guidebook": 14.29,
+            "Research report / Introduction": 4.55,
+            "Brochure": 5.0,
+            "Administration/Industry file": 4.55
+          },
+          "tiersPP": {
+            "luna": 8.33,
+            "sol": 0
+          },
+          "clusters": 11
+        },
+        "pageText": {
+          "wins": 2,
+          "losses": 1,
+          "ties": 21,
+          "gainPP": 4.17,
+          "pairedClusterBootstrap95PP": [
+            -9.09,
+            16.67
+          ],
+          "familiesPP": {
+            "Financial report": 50.0,
+            "Tutorial/Workshop": 0,
+            "Guidebook": -10.0,
+            "Research report / Introduction": 0,
+            "Brochure": 0,
+            "Administration/Industry file": 0
+          },
+          "familyResample95PP": [
+            -7.89,
+            30.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Financial report": -5.0,
+            "Tutorial/Workshop": 4.55,
+            "Guidebook": 14.29,
+            "Research report / Introduction": 4.55,
+            "Brochure": 5.0,
+            "Administration/Industry file": 4.55
+          },
+          "tiersPP": {
+            "luna": 8.33,
+            "sol": 0
+          },
+          "clusters": 11
+        },
+        "near1900": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 22,
+          "gainPP": 8.33,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            18.18
+          ],
+          "familiesPP": {
+            "Financial report": 50.0,
+            "Tutorial/Workshop": 0,
+            "Guidebook": 0,
+            "Research report / Introduction": 0,
+            "Brochure": 0,
+            "Administration/Industry file": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            30.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Financial report": 0,
+            "Tutorial/Workshop": 9.09,
+            "Guidebook": 14.29,
+            "Research report / Introduction": 9.09,
+            "Brochure": 10.0,
+            "Administration/Industry file": 9.09
+          },
+          "tiersPP": {
+            "luna": 8.33,
+            "sol": 8.33
+          },
+          "clusters": 11
+        },
+        "flat1900": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 24,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "Financial report": 0,
+            "Tutorial/Workshop": 0,
+            "Guidebook": 0,
+            "Research report / Introduction": 0,
+            "Brochure": 0,
+            "Administration/Industry file": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Financial report": 0,
+            "Tutorial/Workshop": 0,
+            "Guidebook": 0,
+            "Research report / Introduction": 0,
+            "Brochure": 0,
+            "Administration/Industry file": 0
+          },
+          "tiersPP": {
+            "luna": 0,
+            "sol": 0
+          },
+          "clusters": 11
+        },
+        "file": {
+          "wins": 2,
+          "losses": 1,
+          "ties": 21,
+          "gainPP": 4.17,
+          "pairedClusterBootstrap95PP": [
+            -7.69,
+            18.18
+          ],
+          "familiesPP": {
+            "Financial report": 50.0,
+            "Tutorial/Workshop": 0,
+            "Guidebook": -10.0,
+            "Research report / Introduction": 0,
+            "Brochure": 0,
+            "Administration/Industry file": 0
+          },
+          "familyResample95PP": [
+            -7.89,
+            30.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Financial report": -5.0,
+            "Tutorial/Workshop": 4.55,
+            "Guidebook": 14.29,
+            "Research report / Introduction": 4.55,
+            "Brochure": 5.0,
+            "Administration/Industry file": 4.55
+          },
+          "tiersPP": {
+            "luna": 8.33,
+            "sol": 0
+          },
+          "clusters": 11
+        }
+      }
+    }
+  }
+}

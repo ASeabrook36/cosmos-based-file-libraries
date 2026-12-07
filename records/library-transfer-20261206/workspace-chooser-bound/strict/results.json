@@ -1,0 +1,265 @@
+{
+  "all": {
+    "read": {
+      "n": 90,
+      "supported": 12,
+      "grounded": 15,
+      "assertedErrors": 2,
+      "official": 23,
+      "actions": {
+        "finish": 35,
+        "nearby": 44,
+        "whole": 10,
+        "null": 1
+      },
+      "valid": 89,
+      "meanInput": 1511.7222222222222,
+      "meanOutput": 134.01111111111112,
+      "medianSeconds": 8.894297416321933,
+      "meanCalls": 1.6111111111111112
+    },
+    "source": {
+      "n": 90,
+      "supported": 9,
+      "grounded": 13,
+      "assertedErrors": 3,
+      "official": 17,
+      "actions": {
+        "finish": 19,
+        "nearby": 25,
+        "context": 26,
+        "null": 16,
+        "calculate": 3,
+        "whole": 1
+      },
+      "calculationReplay": {
+        "verified": 3
+      },
+      "valid": 74,
+      "meanInput": 1627.0444444444445,
+      "meanOutput": 249.1,
+      "medianSeconds": 12.177511415909976,
+      "meanCalls": 1.788888888888889
+    },
+    "paired95PP": [
+      -7.291666666666667,
+      0.0
+    ]
+  },
+  "logistics_manager": {
+    "read": {
+      "n": 30,
+      "supported": 9,
+      "grounded": 10,
+      "assertedErrors": 1,
+      "official": 13,
+      "actions": {
+        "finish": 10,
+        "nearby": 15,
+        "whole": 5
+      },
+      "valid": 30,
+      "meanInput": 1520.2666666666667,
+      "meanOutput": 118.53333333333333,
+      "medianSeconds": 8.650497979484499,
+      "meanCalls": 1.6666666666666667
+    },
+    "source": {
+      "n": 30,
+      "supported": 7,
+      "grounded": 8,
+      "assertedErrors": 2,
+      "official": 9,
+      "actions": {
+        "finish": 5,
+        "nearby": 9,
+        "context": 11,
+        "null": 3,
+        "calculate": 2
+      },
+      "calculationReplay": {
+        "verified": 2
+      },
+      "valid": 27,
+      "meanInput": 1622.7666666666667,
+      "meanOutput": 232.3,
+      "medianSeconds": 11.90555095858872,
+      "meanCalls": 1.8333333333333333
+    },
+    "paired95PP": [
+      -16.666666666666668,
+      0.0
+    ]
+  },
+  "operations_manager": {
+    "read": {
+      "n": 30,
+      "supported": 1,
+      "grounded": 2,
+      "assertedErrors": 0,
+      "official": 6,
+      "actions": {
+        "whole": 2,
+        "nearby": 14,
+        "finish": 13,
+        "null": 1
+      },
+      "valid": 29,
+      "meanInput": 1501.8666666666666,
+      "meanOutput": 159.0,
+      "medianSeconds": 9.874467541230842,
+      "meanCalls": 1.5666666666666667
+    },
+    "source": {
+      "n": 30,
+      "supported": 1,
+      "grounded": 3,
+      "assertedErrors": 0,
+      "official": 3,
+      "actions": {
+        "finish": 1,
+        "nearby": 9,
+        "context": 14,
+        "null": 5,
+        "calculate": 1
+      },
+      "calculationReplay": {
+        "verified": 1
+      },
+      "valid": 25,
+      "meanInput": 1843.0333333333333,
+      "meanOutput": 292.8666666666667,
+      "medianSeconds": 12.673714728327468,
+      "meanCalls": 1.9666666666666666
+    },
+    "paired95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  "researcher": {
+    "read": {
+      "n": 30,
+      "supported": 2,
+      "grounded": 3,
+      "assertedErrors": 1,
+      "official": 4,
+      "actions": {
+        "finish": 12,
+        "nearby": 15,
+        "whole": 3
+      },
+      "valid": 30,
+      "meanInput": 1513.0333333333333,
+      "meanOutput": 124.5,
+      "medianSeconds": 7.767062687315047,
+      "meanCalls": 1.6
+    },
+    "source": {
+      "n": 30,
+      "supported": 1,
+      "grounded": 2,
+      "assertedErrors": 1,
+      "official": 5,
+      "actions": {
+        "finish": 13,
+        "null": 8,
+        "nearby": 7,
+        "whole": 1,
+        "context": 1
+      },
+      "valid": 22,
+      "meanInput": 1415.3333333333333,
+      "meanOutput": 222.13333333333333,
+      "medianSeconds": 12.052450937218964,
+      "meanCalls": 1.5666666666666667
+    },
+    "paired95PP": [
+      -11.538461538461538,
+      0.0
+    ]
+  },
+  "small": {
+    "read": {
+      "n": 45,
+      "supported": 2,
+      "grounded": 2,
+      "assertedErrors": 2,
+      "official": 10,
+      "actions": {
+        "finish": 35,
+        "whole": 10
+      },
+      "valid": 45,
+      "meanInput": 1029.7333333333333,
+      "meanOutput": 131.15555555555557,
+      "medianSeconds": 2.3310720836743712,
+      "meanCalls": 1.2222222222222223
+    },
+    "source": {
+      "n": 45,
+      "supported": 1,
+      "grounded": 1,
+      "assertedErrors": 3,
+      "official": 4,
+      "actions": {
+        "finish": 19,
+        "context": 23,
+        "null": 2,
+        "whole": 1
+      },
+      "valid": 43,
+      "meanInput": 1350.7555555555555,
+      "meanOutput": 261.0888888888889,
+      "medianSeconds": 4.853439915925264,
+      "meanCalls": 1.5777777777777777
+    },
+    "paired95PP": [
+      -6.818181818181818,
+      0.0
+    ]
+  },
+  "large": {
+    "read": {
+      "n": 45,
+      "supported": 10,
+      "grounded": 13,
+      "assertedErrors": 0,
+      "official": 13,
+      "actions": {
+        "nearby": 44,
+        "null": 1
+      },
+      "valid": 44,
+      "meanInput": 1993.7111111111112,
+      "meanOutput": 136.86666666666667,
+      "medianSeconds": 14.077866499312222,
+      "meanCalls": 2.0
+    },
+    "source": {
+      "n": 45,
+      "supported": 8,
+      "grounded": 12,
+      "assertedErrors": 0,
+      "official": 13,
+      "actions": {
+        "nearby": 25,
+        "null": 14,
+        "context": 3,
+        "calculate": 3
+      },
+      "calculationReplay": {
+        "verified": 3
+      },
+      "valid": 31,
+      "meanInput": 1903.3333333333333,
+      "meanOutput": 237.11111111111111,
+      "medianSeconds": 21.661263374611735,
+      "meanCalls": 2.0
+    },
+    "paired95PP": [
+      -11.363636363636363,
+      0.0
+    ]
+  }
+}

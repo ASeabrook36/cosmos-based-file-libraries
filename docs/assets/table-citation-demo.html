@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open the evidence · Table citation reader</title><style>
+:root {
+  color-scheme:light;
+  --paper:#f7f5ee;
+  --card:#fffef9;
+  --ink:#172b29;
+  --muted:#4b625e;
+  --green:#125447;
+  --tint:#e5efe5;
+  --rule:#d7ded4;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Consolas,monospace;
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+}
+* {
+  box-sizing:border-box;
+}
+body {
+  margin:0;
+  line-height:1.52;
+}
+.wrap {
+  width:min(1120px,100% - 3rem);
+  margin:auto;
+}
+header {
+  padding:2.5rem 0 1.3rem;
+}
+h1,h2,h3,h4,p {
+  margin:0;
+}
+h1,h2.question {
+  font-family:"Source Serif 4",Georgia,serif;
+  font-weight:500;
+  letter-spacing:-.035em;
+}
+h1 {
+  line-height:1.08;
+  font-size:clamp(2.3rem,5vw,3.6rem);
+}
+header p {
+  color:var(--muted);
+  margin-top:.6rem;
+  font-size:1.04rem;
+}
+nav {
+  display:flex;
+  gap:.5rem;
+  flex-wrap:wrap;
+  padding:0 0 1.1rem;
+  border-bottom:1px solid var(--rule);
+  margin-bottom:1.3rem;
+}
+nav a {
+  border-radius:99px;
+  padding:.37rem .9rem;
+  text-decoration:none;
+  border:1px solid #aebfb4;
+  background:var(--card);
+  color:var(--green);
+  font-weight:630;
+  font-size:.91rem;
+}
+nav a[aria-current=true] {
+  background:var(--green);
+  color:white;
+  border-color:var(--green);
+}
+.grid {
+  display:grid;
+  grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr);
+  gap:clamp(1.7rem,5vw,4rem);
+  align-items:start;
+}
+.qa {
+  padding:.85rem 0;
+}
+.label {
+  display:block;
+  font-size:.79rem;
+  font-weight:700;
+  letter-spacing:.035em;
+  color:var(--muted);
+  margin-bottom:.5rem;
+}
+h2.question {
+  font-size:clamp(1.65rem,3.1vw,2.47rem);
+  line-height:1.18;
+}
+.answer {
+  border-top:1px solid var(--rule);
+  margin-top:1.65rem;
+  padding:1.15rem 0;
+}
+.answer p {
+  font-size:1.12rem;
+  line-height:1.62;
+}
+a {
+  color:var(--green);
+}
+a:focus-visible,summary:focus-visible {
+  outline:3px solid #a44b00;
+  outline-offset:3px;
+}
+.cite {
+  font:650 .88rem var(--mono);
+  text-decoration:none;
+  padding:.13em .28em;
+  background:#e9eee7;
+  color:var(--green);
+  border:1px solid #a4b8a9;
+  border-radius:.32em;
+  white-space:nowrap;
+  display:inline-block;
+  line-height:1.34;
+}
+.cite[aria-current=true] {
+  background:var(--green);
+  color:white;
+  border-color:var(--green);
+}
+.sources {
+  min-width:0;
+}
+.evidence {
+  border:1px solid var(--rule);
+  border-top:4px solid var(--green);
+  border-radius:.5rem;
+  background:var(--card);
+  overflow:hidden;
+}
+.evidence-head,.fields,.metadata {
+  padding:1rem 1.25rem;
+}
+.evidence-head {
+  border-bottom:1px solid var(--rule);
+}
+.evidence-head h3 {
+  font-size:1.17rem;
+  color:var(--green);
+  margin-bottom:.45rem;
+}
+.filename {
+  font:600 .9rem/1.4 var(--mono);
+  overflow-wrap:anywhere;
+}
+.place {
+  color:var(--muted);
+  font-size:.9rem;
+  margin:.4rem 0 .2rem;
+}
+.lines {
+  font-size:.81rem;
+  color:var(--muted);
+}
+table {
+  border-collapse:collapse;
+  width:100%;
+  text-align:left;
+  font-size:.95rem;
+  line-height:1.35;
+}
+th,td {
+  padding:.6rem .45rem;
+  border-bottom:1px solid var(--rule);
+  overflow-wrap:anywhere;
+  vertical-align:top;
+}
+thead th {
+  font-size:.78rem;
+  color:var(--muted);
+  border-bottom:1px solid #b5c2b7;
+}
+tbody th {
+  font-weight:500;
+  width:66%;
+}
+tbody td {
+  font-weight:650;
+  font-variant-numeric:tabular-nums;
+}
+.fields > table tbody tr:last-child {
+  background:var(--tint);
+}
+details {
+  font-size:.87rem;
+  color:var(--muted);
+}
+summary {
+  cursor:pointer;
+  color:var(--green);
+  font-weight:650;
+  padding:.48rem 0;
+}
+details details {
+  margin:0;
+}
+.fields details {
+  margin-top:.55rem;
+}
+details table {
+  margin-top:.4rem;
+}
+.metadata {
+  padding-top:.2rem;
+  padding-bottom:.85rem;
+}
+.metadata details {
+  border-top:1px solid var(--rule);
+}
+dl {
+  margin:.45rem 0;
+}
+dt {
+  font-weight:650;
+  color:var(--ink);
+  margin:.5rem 0 .12rem;
+}
+dd {
+  margin:0;
+}
+pre,code {
+  font-family:var(--mono);
+  font-size:.77rem;
+  overflow-wrap:anywhere;
+  white-space:pre-wrap;
+  margin:.24rem 0 .8rem;
+  line-height:1.4;
+}
+footer {
+  margin:1.8rem 0 2rem;
+  padding-top:.7rem;
+  border-top:1px solid var(--rule);
+  color:var(--muted);
+  font-size:.85rem;
+}
+footer p {
+  max-width:80ch;
+  margin:.45rem 0;
+}
+.visually-hidden {
+  position:absolute;
+  width:1px;
+  height:1px;
+  padding:0;
+  margin:-1px;
+  overflow:hidden;
+  clip-path:inset(50%);
+  white-space:nowrap;
+  border:0;
+}
+[hidden] {
+  display:none!important;
+}
+@media(max-width:740px) {
+  .wrap {
+    width:min(100% - 2rem,38rem);
+  }
+  header {
+    padding-top:1.45rem;
+  }
+  .grid {
+    grid-template-columns:minmax(0,1fr);
+    gap:.6rem;
+  }
+  .qa {
+    padding:.4rem 0;
+  }
+  .answer {
+    margin-top:1rem;
+    padding:.8rem 0;
+  }
+  .evidence-head,.fields,.metadata {
+    padding-left:.9rem;
+    padding-right:.9rem;
+  }
+  footer {
+    margin-top:1.25rem;
+  }
+}
+@media print {
+  nav,.visually-hidden {
+    display:none;
+  }
+  .grid {
+    display:block;
+  }
+  .evidence {
+    margin:.6rem 0;
+    break-inside:avoid;
+  }
+  .sources [hidden] {
+    display:block!important;
+  }
+  .wrap {
+    width:100%;
+  }
+  header {
+    padding-top:0;
+  }
+}
+</style></head><body>
+<main class="wrap"><header><h1>Open the evidence</h1>
+<p>Select a citation in the answer to see the exact table row and its column headers.</p></header>
+<nav aria-label="Choose an example"><a href="#W02-R7" data-route="W02-R7" aria-controls="case-W02">Portland rainfall</a><a href="#B05-R4" data-route="B05-R4" aria-controls="case-B05">Penguin body mass</a></nav>
+
+<section class="grid" id="case-W02" data-case="W02" aria-labelledby="question-W02">
+  <div class="qa"><span class="label">Question</span>
+  <h2 class="question" id="question-W02">For July, which Portland airport is wetter on average: the Jetport in Maine or the International Airport in Oregon? Give the difference in inches.</h2>
+  <div class="answer"><span class="label">Saved answer · gpt-6-luna</span>
+  <p>The Portland Jetport in Maine is wetter in July: 3.43 inches versus 0.51 inches at Portland International Airport in Oregon, a difference of 2.92 inches <a class="cite" href="#W02-R7" data-route="W02-R7" aria-controls="W02-R7" aria-label="Open evidence for R7">[R7]</a> <a class="cite" href="#W02-R19" data-route="W02-R19" aria-controls="W02-R19" aria-label="Open evidence for R19">[R19]</a>.</p></div></div>
+  <div class="sources">
+<article class="evidence" id="W02-R7" data-opening="W02-R7" aria-labelledby="heading-W02-R7">
+  <div class="evidence-head">
+    <h3 id="heading-W02-R7">Evidence for [R7]</h3>
+    <div class="filename">portland-maine.md</div>
+    <div class="place">Portland International Jetport, Maine — USW00014764 — NOAA monthly climate normals, 1991–2020</div>
+    <div class="lines">Header on line 3 · Row on line 11</div>
+  </div>
+  <div class="fields">
+    <table><thead><tr><th scope="col">Column header</th><th scope="col">Printed value</th></tr></thead><tbody><tr><th scope="row">Month</th><td>July</td></tr><tr><th scope="row">Normal precipitation total (in)</th><td>3.43</td></tr></tbody></table>
+    <details><summary>All 6 source fields</summary><table><thead><tr><th scope="col">Column header</th><th scope="col">Printed value</th></tr></thead><tbody><tr><th scope="row">Month</th><td>July</td></tr><tr><th scope="row">Mean temperature (°F)</th><td>70.4</td></tr><tr><th scope="row">Mean daily maximum temperature (°F)</th><td>79.5</td></tr><tr><th scope="row">Mean daily minimum temperature (°F)</th><td>61.2</td></tr><tr><th scope="row">Normal precipitation total (in)</th><td>3.43</td></tr><tr><th scope="row">Normal snowfall total (in)</th><td>0.0</td></tr></tbody></table></details>
+  </div>
+  <div class="metadata">
+    <details><summary>Original lines</summary>
+      <dl><dt>Header · line 3</dt><dd><pre>| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) | Normal snowfall total (in) |
+</pre></dd>
+      <dt>Row · line 11</dt><dd><pre>| July | 70.4 | 79.5 | 61.2 | 3.43 | 0.0 |
+</pre></dd></dl>
+    </details>
+    <details><summary>Library and source revision</summary><dl>
+      <dt>Library</dt><dd><code>transfer-noaa</code></dd>
+      <dt>Source file SHA-256</dt><dd><code>7abb00a285903f2870a210d0fb149d3fc69cbf7fae81ca1ebb8d5a9a7fe5e08d</code></dd>
+      <dt>Canonical citation</dt><dd><code>table1-2f2bbaf6f9a5e1e4865946bbc5846b9f0b5ca07904d694ac1079607558df4004-11-3f9e209dcc5b1d007cda5b13</code></dd>
+      <dt>Saved answer</dt><dd><code>answer-c1d6cc06a57f756c2cf65e260d4dd2daf5dc096c04ed2fbeb09b8b6c2773d904</code></dd>
+      <dt>Publisher</dt><dd>NOAA National Centers for Environmental Information.
+      <a href="https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals">Dataset information</a></dd>
+    </dl></details>
+  </div>
+</article>
+<article class="evidence" id="W02-R19" data-opening="W02-R19" aria-labelledby="heading-W02-R19">
+  <div class="evidence-head">
+    <h3 id="heading-W02-R19">Evidence for [R19]</h3>
+    <div class="filename">portland-oregon.md</div>
+    <div class="place">Portland International Airport, Oregon — USW00024229 — NOAA monthly climate normals, 1991–2020</div>
+    <div class="lines">Header on line 3 · Row on line 11</div>
+  </div>
+  <div class="fields">
+    <table><thead><tr><th scope="col">Column header</th><th scope="col">Printed value</th></tr></thead><tbody><tr><th scope="row">Month</th><td>July</td></tr><tr><th scope="row">Normal precipitation total (in)</th><td>0.51</td></tr></tbody></table>
+    <details><summary>All 6 source fields</summary><table><thead><tr><th scope="col">Column header</th><th scope="col">Printed value</th></tr></thead><tbody><tr><th scope="row">Month</th><td>July</td></tr><tr><th scope="row">Mean temperature (°F)</th><td>70.2</td></tr><tr><th scope="row">Mean daily maximum temperature (°F)</th><td>81.9</td></tr><tr><th scope="row">Mean daily minimum temperature (°F)</th><td>58.5</td></tr><tr><th scope="row">Normal precipitation total (in)</th><td>0.51</td></tr><tr><th scope="row">Normal snowfall total (in)</th><td>0.0</td></tr></tbody></table></details>
+  </div>
+  <div class="metadata">
+    <details><summary>Original lines</summary>
+      <dl><dt>Header · line 3</dt><dd><pre>| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) | Normal snowfall total (in) |
+</pre></dd>
+      <dt>Row · line 11</dt><dd><pre>| July | 70.2 | 81.9 | 58.5 | 0.51 | 0.0 |
+</pre></dd></dl>
+    </details>
+    <details><summary>Library and source revision</summary><dl>
+      <dt>Library</dt><dd><code>transfer-noaa</code></dd>
+      <dt>Source file SHA-256</dt><dd><code>422731814d648e1fc8e44af6cab6400c6ec0b699014c22c945a263235007a6e3</code></dd>
+      <dt>Canonical citation</dt><dd><code>table1-41d80e7ced6ac24a1b3c26b0007bcbb94fe143e0654cde89e47b7c628f2b5a86-11-54eb1b57d83d9b981e08c015</code></dd>
+      <dt>Saved answer</dt><dd><code>answer-c1d6cc06a57f756c2cf65e260d4dd2daf5dc096c04ed2fbeb09b8b6c2773d904</code></dd>
+      <dt>Publisher</dt><dd>NOAA National Centers for Environmental Information.
+      <a href="https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals">Dataset information</a></dd>
+    </dl></details>
+  </div>
+</article></div>
+</section>
+<section class="grid" id="case-B05" data-case="B05" aria-labelledby="question-B05">
+  <div class="qa"><span class="label">Question</span>
+  <h2 class="question" id="question-B05">Can the PAL0708 Adelie entry for N2A2 supply a numerical body mass? What does the field note say about why?</h2>
+  <div class="answer"><span class="label">Saved answer · gpt-6-luna</span>
+  <p>No. The N2A2 Adelie entry has no numerical body mass: its Body Mass (g) field is NA, and its field note says “Adult not sampled.” <a class="cite" href="#B05-R4" data-route="B05-R4" aria-controls="B05-R4" aria-label="Open evidence for R4">[R4]</a></p></div></div>
+  <div class="sources">
+<article class="evidence" id="B05-R4" data-opening="B05-R4" aria-labelledby="heading-B05-R4">
+  <div class="evidence-head">
+    <h3 id="heading-B05-R4">Evidence for [R4]</h3>
+    <div class="filename">pal0708-adelie.md</div>
+    <div class="place">Palmer penguin field measurements — Adelie — PAL0708</div>
+    <div class="lines">Header on line 3 · Row on line 8</div>
+  </div>
+  <div class="fields">
+    <table><thead><tr><th scope="col">Column header</th><th scope="col">Printed value</th></tr></thead><tbody><tr><th scope="row">studyName</th><td>PAL0708</td></tr><tr><th scope="row">Individual ID</th><td>N2A2</td></tr><tr><th scope="row">Body Mass (g)</th><td>NA</td></tr><tr><th scope="row">Comments</th><td>Adult not sampled.</td></tr></tbody></table>
+    <details><summary>All 17 source fields</summary><table><thead><tr><th scope="col">Column header</th><th scope="col">Printed value</th></tr></thead><tbody><tr><th scope="row">studyName</th><td>PAL0708</td></tr><tr><th scope="row">Sample Number</th><td>4</td></tr><tr><th scope="row">Species</th><td>Adelie Penguin (Pygoscelis adeliae)</td></tr><tr><th scope="row">Region</th><td>Anvers</td></tr><tr><th scope="row">Island</th><td>Torgersen</td></tr><tr><th scope="row">Stage</th><td>Adult, 1 Egg Stage</td></tr><tr><th scope="row">Individual ID</th><td>N2A2</td></tr><tr><th scope="row">Clutch Completion</th><td>Yes</td></tr><tr><th scope="row">Date Egg</th><td>2007-11-16</td></tr><tr><th scope="row">Culmen Length (mm)</th><td>NA</td></tr><tr><th scope="row">Culmen Depth (mm)</th><td>NA</td></tr><tr><th scope="row">Flipper Length (mm)</th><td>NA</td></tr><tr><th scope="row">Body Mass (g)</th><td>NA</td></tr><tr><th scope="row">Sex</th><td>NA</td></tr><tr><th scope="row">Delta 15 N (o/oo)</th><td>NA</td></tr><tr><th scope="row">Delta 13 C (o/oo)</th><td>NA</td></tr><tr><th scope="row">Comments</th><td>Adult not sampled.</td></tr></tbody></table></details>
+  </div>
+  <div class="metadata">
+    <details><summary>Original lines</summary>
+      <dl><dt>Header · line 3</dt><dd><pre>| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |
+</pre></dd>
+      <dt>Row · line 8</dt><dd><pre>| PAL0708 | 4 | Adelie Penguin (Pygoscelis adeliae) | Anvers | Torgersen | Adult, 1 Egg Stage | N2A2 | Yes | 2007-11-16 | NA | NA | NA | NA | NA | NA | NA | Adult not sampled. |
+</pre></dd></dl>
+    </details>
+    <details><summary>Library and source revision</summary><dl>
+      <dt>Library</dt><dd><code>transfer-palmer</code></dd>
+      <dt>Source file SHA-256</dt><dd><code>63f051e5d30fdfd32ecdf7cf383d64fa3e4480edc78f75c13bd31e02112ca727</code></dd>
+      <dt>Canonical citation</dt><dd><code>table1-1abdfd5f74f1d48a8572c15a724589faf585efef2724c7f0017e5fbacb539c85-8-a1f0e66259e346b287da2b95</code></dd>
+      <dt>Saved answer</dt><dd><code>answer-1a3997dd464b318a2da960a803f21ae170bfd35ff2f614a70fb4cf4146cddc42</code></dd>
+      <dt>Publisher</dt><dd>Palmer Station Antarctica LTER and Kristen Gorman, distributed by Allison Horst, Alison Hill and Kristen Gorman in palmerpenguins.
+      <a href="https://allisonhorst.github.io/palmerpenguins/">Dataset information</a></dd>
+    </dl></details>
+  </div>
+</article></div>
+</section>
+<span class="visually-hidden" role="status" aria-live="polite"></span>
+<footer><details><summary>About this offline demo</summary>
+<p>These two answers came from the blind NOAA and Palmer table trial. Each short label belongs to its saved answer.
+Its permanent citation identifies the library, file revision and source row.</p>
+<p>The page builder reopened the saved citations through the local archive and checked the header and row
+against the original Markdown file bytes. This snapshot embeds those verified excerpts and works offline.
+Copies retain the embedded evidence after live access changes.</p>
+</details></footer></main><script>
+(() => {
+ const pages = Array.from(document.querySelectorAll('[data-case]'));
+ const links = Array.from(document.querySelectorAll('a[data-route]'));
+ function show() {
+   const route = location.hash.slice(1);
+   const chosen = links.find(link => link.dataset.route === route) || links[0];
+   const active = chosen.dataset.route;
+   const id = active.split('-')[0];
+   for (const page of pages) page.hidden = page.dataset.case !== id;
+   for (const panel of document.querySelectorAll('[data-opening]')) panel.hidden = panel.dataset.opening !== active;
+   for (const link of links) {
+     const current = link.closest('nav') ? link.dataset.route.startsWith(id+'-') : link.dataset.route === active;
+     if (current) link.setAttribute('aria-current','true'); else link.removeAttribute('aria-current');
+   }
+   const panel = document.querySelector('[data-opening="'+active+'"]');
+   const label = panel.querySelector('h3').textContent + ', ' + panel.querySelector('.filename').textContent;
+   document.querySelector('[role="status"]').textContent = label;
+ }
+ for (const link of links) {
+   link.addEventListener('click', event => {
+     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+     event.preventDefault();
+     if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+     show();
+   });
+ }
+ addEventListener('popstate', show);
+ addEventListener('hashchange', show);
+ show();
+})();
+</script></body></html>

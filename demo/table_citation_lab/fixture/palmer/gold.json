@@ -1,0 +1,322 @@
+[
+  {
+    "id": "B01",
+    "question": "In the PAL0708 Adelie records, what culmen length and culmen depth were recorded for N13A2?",
+    "answer": "PAL0708 Adelie N13A2 has a culmen length of 35.3 mm and depth of 18.9 mm.",
+    "facts": [
+      {
+        "text": "PAL0708 Adelie N13A2 has a culmen length of 35.3 mm and depth of 18.9 mm.",
+        "evidence": [
+          {
+            "document": "pal0708-adelie.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0708-adelie.md",
+            "quote": "| PAL0708 | 26 | Adelie Penguin (Pygoscelis adeliae) | Anvers | Biscoe | Adult, 1 Egg Stage | N13A2 | Yes | 2007-11-10 | 35.3 | 18.9 | 187 | 3800 | FEMALE | 9.21292 | -24.3613 | NA |"
+          }
+        ]
+      }
+    ],
+    "category": "single-row",
+    "expectedAbsence": false
+  },
+  {
+    "id": "B02",
+    "question": "The ID N1A1 appears in the PAL0708 Adelie records and in the PAL0910 Gentoo records. Which record has the heavier body mass, and by how many grams?",
+    "answer": "The PAL0910 Gentoo record is heavier by 875 g.",
+    "facts": [
+      {
+        "text": "The PAL0910 Gentoo record is heavier by 875 g.",
+        "evidence": [
+          {
+            "document": "pal0708-adelie.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0708-adelie.md",
+            "quote": "| PAL0708 | 1 | Adelie Penguin (Pygoscelis adeliae) | Anvers | Torgersen | Adult, 1 Egg Stage | N1A1 | Yes | 2007-11-11 | 39.1 | 18.7 | 181 | 3750 | MALE | NA | NA | Not enough blood for isotopes. |"
+          },
+          {
+            "document": "pal0910-gentoo.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0910-gentoo.md",
+            "quote": "| PAL0910 | 81 | Gentoo penguin (Pygoscelis papua) | Anvers | Biscoe | Adult, 1 Egg Stage | N1A1 | Yes | 2009-11-18 | 49.1 | 14.5 | 212 | 4625 | FEMALE | 8.35802 | -26.2766 | NA |"
+          }
+        ]
+      }
+    ],
+    "category": "cross-study-cross-species",
+    "expectedAbsence": false
+  },
+  {
+    "id": "B03",
+    "question": "For the PAL0809 Chinstrap individual N61A1, what egg date is entered and was the clutch marked complete?",
+    "answer": "The egg date is November 25, 2008, and the clutch is marked incomplete.",
+    "facts": [
+      {
+        "text": "The egg date is November 25, 2008, and the clutch is marked incomplete.",
+        "evidence": [
+          {
+            "document": "pal0809-chinstrap.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0809-chinstrap.md",
+            "quote": "| PAL0809 | 27 | Chinstrap penguin (Pygoscelis antarctica) | Anvers | Dream | Adult, 1 Egg Stage | N61A1 | No | 2008-11-25 | 50.5 | 18.4 | 200 | 3400 | FEMALE | 8.9399 | -23.89017 | Nest never observed with full clutch. |"
+          }
+        ]
+      }
+    ],
+    "category": "single-row",
+    "expectedAbsence": false
+  },
+  {
+    "id": "B04",
+    "question": "Of the N61A2 records for PAL0708 Chinstrap, PAL0809 Chinstrap and PAL0910 Adelie, which one has the longest flipper, and how long is it?",
+    "answer": "The PAL0809 Chinstrap record has the longest flipper of the three, 200 mm.",
+    "facts": [
+      {
+        "text": "The PAL0809 Chinstrap record has the longest flipper of the three, 200 mm.",
+        "evidence": [
+          {
+            "document": "pal0708-chinstrap.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0708-chinstrap.md",
+            "quote": "| PAL0708 | 2 | Chinstrap penguin (Pygoscelis antarctica) | Anvers | Dream | Adult, 1 Egg Stage | N61A2 | No | 2007-11-19 | 50 | 19.5 | 196 | 3900 | MALE | 8.92069 | -24.23592 | Nest never observed with full clutch. |"
+          },
+          {
+            "document": "pal0809-chinstrap.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0809-chinstrap.md",
+            "quote": "| PAL0809 | 28 | Chinstrap penguin (Pygoscelis antarctica) | Anvers | Dream | Adult, 1 Egg Stage | N61A2 | No | 2008-11-25 | 49.5 | 19 | 200 | 3800 | MALE | 9.63074 | -24.34684 | Nest never observed with full clutch. |"
+          },
+          {
+            "document": "pal0910-adelie.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0910-adelie.md",
+            "quote": "| PAL0910 | 116 | Adelie Penguin (Pygoscelis adeliae) | Anvers | Biscoe | Adult, 1 Egg Stage | N61A2 | Yes | 2009-11-17 | 42.7 | 18.3 | 196 | 4075 | MALE | 8.91434 | -26.42018 | NA |"
+          }
+        ]
+      }
+    ],
+    "category": "three-record-comparison",
+    "expectedAbsence": false
+  },
+  {
+    "id": "B05",
+    "question": "Can the PAL0708 Adelie entry for N2A2 supply a numerical body mass? What does the field note say about why?",
+    "answer": "No body mass was recorded; the note says the adult was not sampled.",
+    "facts": [
+      {
+        "text": "No body mass was recorded; the note says the adult was not sampled.",
+        "evidence": [
+          {
+            "document": "pal0708-adelie.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0708-adelie.md",
+            "quote": "| PAL0708 | 4 | Adelie Penguin (Pygoscelis adeliae) | Anvers | Torgersen | Adult, 1 Egg Stage | N2A2 | Yes | 2007-11-16 | NA | NA | NA | NA | NA | NA | NA | Adult not sampled. |"
+          }
+        ]
+      }
+    ],
+    "category": "missing-observation",
+    "expectedAbsence": true
+  },
+  {
+    "id": "B06",
+    "question": "For N13A1 on Biscoe, which of the Gentoo records has the longer flipper, PAL0809 or PAL0910? Give the difference.",
+    "answer": "The PAL0910 Gentoo flipper is 8 mm longer.",
+    "facts": [
+      {
+        "text": "The PAL0910 Gentoo flipper is 8 mm longer.",
+        "evidence": [
+          {
+            "document": "pal0809-gentoo.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0809-gentoo.md",
+            "quote": "| PAL0809 | 51 | Gentoo penguin (Pygoscelis papua) | Anvers | Biscoe | Adult, 1 Egg Stage | N13A1 | Yes | 2008-11-04 | 46.6 | 14.2 | 210 | 4850 | FEMALE | 8.38289 | -26.86352 | NA |"
+          },
+          {
+            "document": "pal0910-gentoo.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0910-gentoo.md",
+            "quote": "| PAL0910 | 87 | Gentoo penguin (Pygoscelis papua) | Anvers | Biscoe | Adult, 1 Egg Stage | N13A1 | Yes | 2009-11-20 | 43.4 | 14.4 | 218 | 4600 | FEMALE | 8.2346800000000009 | -26.18599 | NA |"
+          }
+        ]
+      }
+    ],
+    "category": "cross-study",
+    "expectedAbsence": false
+  },
+  {
+    "id": "B07",
+    "question": "For the PAL0708 Gentoo N31A1, convert the recorded body mass to kilograms and give the flipper length in millimetres.",
+    "answer": "Body mass is 4.5 kg and flipper length is 211 mm.",
+    "facts": [
+      {
+        "text": "Body mass is 4.5 kg and flipper length is 211 mm.",
+        "evidence": [
+          {
+            "document": "pal0708-gentoo.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0708-gentoo.md",
+            "quote": "| PAL0708 | 1 | Gentoo penguin (Pygoscelis papua) | Anvers | Biscoe | Adult, 1 Egg Stage | N31A1 | Yes | 2007-11-27 | 46.1 | 13.2 | 211 | 4500 | FEMALE | 7.993 | -25.5139 | NA |"
+          }
+        ]
+      }
+    ],
+    "category": "single-row-unit-conversion",
+    "expectedAbsence": false
+  },
+  {
+    "id": "B08",
+    "question": "Does the PAL0910 Gentoo record for N23A1 give its age in years? What stage is actually recorded?",
+    "answer": "The record provides no age in years; the recorded stage is “Adult, 1 Egg Stage.”",
+    "facts": [
+      {
+        "text": "The record provides no age in years; the recorded stage is “Adult, 1 Egg Stage.”",
+        "evidence": [
+          {
+            "document": "pal0910-gentoo.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0910-gentoo.md",
+            "quote": "| PAL0910 | 103 | Gentoo penguin (Pygoscelis papua) | Anvers | Biscoe | Adult, 1 Egg Stage | N23A1 | Yes | 2009-11-18 | 47.2 | 15.5 | 215 | 4975 | FEMALE | 8.30817 | -26.21651 | NA |"
+          }
+        ]
+      }
+    ],
+    "category": "absent-field",
+    "expectedAbsence": true
+  },
+  {
+    "id": "B09",
+    "question": "For Gentoo N32A2, how much greater or smaller is the PAL0910 body mass than the PAL0708 body mass? For those same two entries, what is the change in flipper length?",
+    "answer": "The PAL0910 entry is 250 g heavier. The PAL0910 flipper is 11 mm longer.",
+    "facts": [
+      {
+        "text": "The PAL0910 entry is 250 g heavier.",
+        "evidence": [
+          {
+            "document": "pal0708-gentoo.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0708-gentoo.md",
+            "quote": "| PAL0708 | 4 | Gentoo penguin (Pygoscelis papua) | Anvers | Biscoe | Adult, 1 Egg Stage | N32A2 | Yes | 2007-11-27 | 50 | 15.2 | 218 | 5700 | MALE | 8.2554 | -25.40075 | NA |"
+          },
+          {
+            "document": "pal0910-gentoo.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0910-gentoo.md",
+            "quote": "| PAL0910 | 112 | Gentoo penguin (Pygoscelis papua) | Anvers | Biscoe | Adult, 1 Egg Stage | N32A2 | Yes | 2009-11-20 | 49.8 | 15.9 | 229 | 5950 | MALE | 8.29226 | -26.21019 | NA |"
+          }
+        ]
+      },
+      {
+        "text": "The PAL0910 flipper is 11 mm longer.",
+        "evidence": [
+          {
+            "document": "pal0708-gentoo.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0708-gentoo.md",
+            "quote": "| PAL0708 | 4 | Gentoo penguin (Pygoscelis papua) | Anvers | Biscoe | Adult, 1 Egg Stage | N32A2 | Yes | 2007-11-27 | 50 | 15.2 | 218 | 5700 | MALE | 8.2554 | -25.40075 | NA |"
+          },
+          {
+            "document": "pal0910-gentoo.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0910-gentoo.md",
+            "quote": "| PAL0910 | 112 | Gentoo penguin (Pygoscelis papua) | Anvers | Biscoe | Adult, 1 Egg Stage | N32A2 | Yes | 2009-11-20 | 49.8 | 15.9 | 229 | 5950 | MALE | 8.29226 | -26.21019 | NA |"
+          }
+        ]
+      }
+    ],
+    "category": "cross-study",
+    "expectedAbsence": false
+  },
+  {
+    "id": "B10",
+    "question": "I have four field records to label: PAL0708 Adelie N1A1, PAL0910 Gentoo N1A1, PAL0708 Chinstrap N85A1 and PAL0910 Adelie N85A1. Which island is listed on each record?",
+    "answer": "PAL0708 Adelie N1A1 is from Torgersen. PAL0910 Gentoo N1A1 is from Biscoe. PAL0708 Chinstrap N85A1 is from Dream. PAL0910 Adelie N85A1 is from Dream.",
+    "facts": [
+      {
+        "text": "PAL0708 Adelie N1A1 is from Torgersen.",
+        "evidence": [
+          {
+            "document": "pal0708-adelie.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0708-adelie.md",
+            "quote": "| PAL0708 | 1 | Adelie Penguin (Pygoscelis adeliae) | Anvers | Torgersen | Adult, 1 Egg Stage | N1A1 | Yes | 2007-11-11 | 39.1 | 18.7 | 181 | 3750 | MALE | NA | NA | Not enough blood for isotopes. |"
+          }
+        ]
+      },
+      {
+        "text": "PAL0910 Gentoo N1A1 is from Biscoe.",
+        "evidence": [
+          {
+            "document": "pal0910-gentoo.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0910-gentoo.md",
+            "quote": "| PAL0910 | 81 | Gentoo penguin (Pygoscelis papua) | Anvers | Biscoe | Adult, 1 Egg Stage | N1A1 | Yes | 2009-11-18 | 49.1 | 14.5 | 212 | 4625 | FEMALE | 8.35802 | -26.2766 | NA |"
+          }
+        ]
+      },
+      {
+        "text": "PAL0708 Chinstrap N85A1 is from Dream.",
+        "evidence": [
+          {
+            "document": "pal0708-chinstrap.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0708-chinstrap.md",
+            "quote": "| PAL0708 | 23 | Chinstrap penguin (Pygoscelis antarctica) | Anvers | Dream | Adult, 1 Egg Stage | N85A1 | No | 2007-11-28 | 43.2 | 16.6 | 187 | 2900 | FEMALE | 9.35416 | -25.01185 | Nest never observed with full clutch. |"
+          }
+        ]
+      },
+      {
+        "text": "PAL0910 Adelie N85A1 is from Dream.",
+        "evidence": [
+          {
+            "document": "pal0910-adelie.md",
+            "quote": "| studyName | Sample Number | Species | Region | Island | Stage | Individual ID | Clutch Completion | Date Egg | Culmen Length (mm) | Culmen Depth (mm) | Flipper Length (mm) | Body Mass (g) | Sex | Delta 15 N (o/oo) | Delta 13 C (o/oo) | Comments |"
+          },
+          {
+            "document": "pal0910-adelie.md",
+            "quote": "| PAL0910 | 151 | Adelie Penguin (Pygoscelis adeliae) | Anvers | Dream | Adult, 1 Egg Stage | N85A1 | Yes | 2009-11-17 | 36 | 17.1 | 187 | 3700 | FEMALE | 8.93465 | -26.07081 | NA |"
+          }
+        ]
+      }
+    ],
+    "category": "four-record-identification",
+    "expectedAbsence": false
+  }
+]

@@ -1,0 +1,499 @@
+{
+  "procedure": "Four authors saw designated publisher articles only. Four independent reviewers saw all six complete original texts in a deduplicated, line-addressed serialization. A fresh reviewer checked each repaired key. Unresolved repairs and rejections are withheld prior to retrieval. Accepted original keys and independently confirmed repairs are used. Inputs, raw output, events and quota snapshots are archived privately at the recorded SHA-256 values.",
+  "decisions": [
+    {
+      "id": "W01",
+      "firstReviewer": "accept",
+      "secondReviewerOfRepair": null,
+      "included": true
+    },
+    {
+      "id": "W02",
+      "firstReviewer": "repair",
+      "secondReviewerOfRepair": "repair",
+      "included": false
+    },
+    {
+      "id": "W03",
+      "firstReviewer": "repair",
+      "secondReviewerOfRepair": "accept",
+      "included": true
+    },
+    {
+      "id": "W04",
+      "firstReviewer": "accept",
+      "secondReviewerOfRepair": null,
+      "included": true
+    },
+    {
+      "id": "W05",
+      "firstReviewer": "accept",
+      "secondReviewerOfRepair": null,
+      "included": true
+    },
+    {
+      "id": "W06",
+      "firstReviewer": "accept",
+      "secondReviewerOfRepair": null,
+      "included": true
+    },
+    {
+      "id": "W07",
+      "firstReviewer": "accept",
+      "secondReviewerOfRepair": null,
+      "included": true
+    },
+    {
+      "id": "W08",
+      "firstReviewer": "accept",
+      "secondReviewerOfRepair": null,
+      "included": true
+    },
+    {
+      "id": "W09",
+      "firstReviewer": "accept",
+      "secondReviewerOfRepair": null,
+      "included": true
+    },
+    {
+      "id": "W10",
+      "firstReviewer": "repair",
+      "secondReviewerOfRepair": "accept",
+      "included": true
+    },
+    {
+      "id": "W11",
+      "firstReviewer": "repair",
+      "secondReviewerOfRepair": "accept",
+      "included": true
+    },
+    {
+      "id": "W12",
+      "firstReviewer": "repair",
+      "secondReviewerOfRepair": "repair",
+      "included": false
+    },
+    {
+      "id": "W13",
+      "firstReviewer": "repair",
+      "secondReviewerOfRepair": "accept",
+      "included": true
+    },
+    {
+      "id": "W14",
+      "firstReviewer": "repair",
+      "secondReviewerOfRepair": "repair",
+      "included": false
+    },
+    {
+      "id": "W15",
+      "firstReviewer": "accept",
+      "secondReviewerOfRepair": null,
+      "included": true
+    },
+    {
+      "id": "W16",
+      "firstReviewer": "accept",
+      "secondReviewerOfRepair": null,
+      "included": true
+    },
+    {
+      "id": "W17",
+      "firstReviewer": "accept",
+      "secondReviewerOfRepair": null,
+      "included": true
+    },
+    {
+      "id": "W18",
+      "firstReviewer": "accept",
+      "secondReviewerOfRepair": null,
+      "included": true
+    },
+    {
+      "id": "W19",
+      "firstReviewer": "accept",
+      "secondReviewerOfRepair": null,
+      "included": true
+    },
+    {
+      "id": "W20",
+      "firstReviewer": "accept",
+      "secondReviewerOfRepair": null,
+      "included": true
+    },
+    {
+      "id": "W21",
+      "firstReviewer": "accept",
+      "secondReviewerOfRepair": null,
+      "included": true
+    },
+    {
+      "id": "W22",
+      "firstReviewer": "accept",
+      "secondReviewerOfRepair": null,
+      "included": true
+    },
+    {
+      "id": "W23",
+      "firstReviewer": "accept",
+      "secondReviewerOfRepair": null,
+      "included": true
+    },
+    {
+      "id": "W24",
+      "firstReviewer": "repair",
+      "secondReviewerOfRepair": "accept",
+      "included": true
+    }
+  ],
+  "calls": {
+    "authors/officials": {
+      "inputHash": "b0a3082a7e56bb1ab6cf2c7e3f5670a0b3ee6809d5180425e8b03411521555f2",
+      "schemaHash": "ab52c901546fe4e544868594cd4ff25eeb3608f1373e7f01f4e24cee316e9db8",
+      "model": "gpt-6.2-sol",
+      "provider": "ChatGPT-authenticated Codex",
+      "reasoning": "medium",
+      "attempt": 1,
+      "output": "reply-1.json",
+      "outputHash": "d153478c8dcca6c67eea30494032dde165aa184a392f08a49d23ef9b51453b2d",
+      "eventsHash": "3736e85a1acf5f4309b2b2fa21fb6ddea004ee247c70e46b089135d3a6178e90",
+      "seconds": 61.147,
+      "usage": {
+        "input_tokens": 23170,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1645,
+        "reasoning_output_tokens": 301
+      },
+      "guard": {
+        "limitId": "codex",
+        "primary": {
+          "usedPercent": 28,
+          "windowDurationMins": 10080,
+          "resetsAt": 1796887643
+        },
+        "secondary": null,
+        "spendControlReached": false
+      }
+    },
+    "reviews/officials": {
+      "inputHash": "5607c15414ad69316cce9cb8d9ae2a069773470ebda9b82f1e5516fb15f1d3d3",
+      "schemaHash": "8d606d6978d64e46cabad188845b535667998a194223ace9ceef699675813ac5",
+      "model": "gpt-6.2-sol",
+      "provider": "ChatGPT-authenticated Codex",
+      "reasoning": "medium",
+      "attempt": 1,
+      "output": "reply-1.json",
+      "outputHash": "b3f545cc524bfaabab98d97e2cb0b08bf24c4b4a610377986d90bbce6d040d76",
+      "eventsHash": "12c9831f700d0de63c26bdb708518f4949f43660e78a3e2db0cf9fa8375d0c0b",
+      "seconds": 51.379,
+      "usage": {
+        "input_tokens": 64360,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2001,
+        "reasoning_output_tokens": 193
+      },
+      "guard": {
+        "limitId": "codex",
+        "primary": {
+          "usedPercent": 29,
+          "windowDurationMins": 10080,
+          "resetsAt": 1796887643
+        },
+        "secondary": null,
+        "spendControlReached": false
+      }
+    },
+    "certification/officials": {
+      "inputHash": "8aaa8886eb7c3d8f8ea983bc90d9176f082a8245369967fc4a2ad7e05fd36652",
+      "schemaHash": "8d606d6978d64e46cabad188845b535667998a194223ace9ceef699675813ac5",
+      "model": "gpt-6.2-sol",
+      "provider": "ChatGPT-authenticated Codex",
+      "reasoning": "medium",
+      "attempt": 1,
+      "output": "reply-1.json",
+      "outputHash": "11a76d23306009fe8f9879c3986165009065e73f715a8494a0ff999aed86b0d0",
+      "eventsHash": "cefaffa18df827bf304c19d1410f35f9e8052fb7677a5c3931653a7464c927b8",
+      "seconds": 47.007,
+      "usage": {
+        "input_tokens": 63626,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 961,
+        "reasoning_output_tokens": 229
+      },
+      "guard": {
+        "limitId": "codex",
+        "primary": {
+          "usedPercent": 30,
+          "windowDurationMins": 10080,
+          "resetsAt": 1796887643
+        },
+        "secondary": null,
+        "spendControlReached": false
+      }
+    },
+    "authors/equipment": {
+      "inputHash": "c0d5e0046b79181a664d9cd73ce6caa6b51c4f76b7fa41b257cb12da7db023a5",
+      "schemaHash": "ab52c901546fe4e544868594cd4ff25eeb3608f1373e7f01f4e24cee316e9db8",
+      "model": "gpt-6.2-sol",
+      "provider": "ChatGPT-authenticated Codex",
+      "reasoning": "medium",
+      "attempt": 1,
+      "output": "reply-1.json",
+      "outputHash": "48731a0abe751439ec382375747ddfa143338451ee27636d059ab7483939b8b3",
+      "eventsHash": "6e5447af4dfe72bc8afdc290ba72e08e8a7007c72597a344d3b94d08f950df09",
+      "seconds": 62.786,
+      "usage": {
+        "input_tokens": 23783,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1615,
+        "reasoning_output_tokens": 404
+      },
+      "guard": {
+        "limitId": "codex",
+        "primary": {
+          "usedPercent": 28,
+          "windowDurationMins": 10080,
+          "resetsAt": 1796887643
+        },
+        "secondary": null,
+        "spendControlReached": false
+      }
+    },
+    "reviews/equipment": {
+      "inputHash": "a8e6d2283cc2b1dea72a1592710be6ac6b0df5e6968872487f7029f7222b1e7b",
+      "schemaHash": "8d606d6978d64e46cabad188845b535667998a194223ace9ceef699675813ac5",
+      "model": "gpt-6.2-sol",
+      "provider": "ChatGPT-authenticated Codex",
+      "reasoning": "medium",
+      "attempt": 1,
+      "output": "reply-1.json",
+      "outputHash": "688b48c305ce74078eb2e787211485ba09efa5795bc8f5dd5832ea1a3e734ece",
+      "eventsHash": "801cd5a4c0697f06b055b91412426f7f8664a71fb7cf9311a3d697146a48cfa1",
+      "seconds": 56.979,
+      "usage": {
+        "input_tokens": 64231,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2268,
+        "reasoning_output_tokens": 656
+      },
+      "guard": {
+        "limitId": "codex",
+        "primary": {
+          "usedPercent": 29,
+          "windowDurationMins": 10080,
+          "resetsAt": 1796887643
+        },
+        "secondary": null,
+        "spendControlReached": false
+      }
+    },
+    "certification/equipment": {
+      "inputHash": "7b3b399922243434af6d36b877907a5a69086efd8c59109cf038f747a4b19301",
+      "schemaHash": "8d606d6978d64e46cabad188845b535667998a194223ace9ceef699675813ac5",
+      "model": "gpt-6.2-sol",
+      "provider": "ChatGPT-authenticated Codex",
+      "reasoning": "medium",
+      "attempt": 1,
+      "output": "reply-1.json",
+      "outputHash": "2aed3450fec0582443b1317c4a7304f3e7e00ee7d06d8c17dbc9c6d26111f4be",
+      "eventsHash": "469f8a478c4000f66ed7da72cb2066b42b43b0e90ee5e819d6673ac192ec73a5",
+      "seconds": 49.016,
+      "usage": {
+        "input_tokens": 63549,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 987,
+        "reasoning_output_tokens": 223
+      },
+      "guard": {
+        "limitId": "codex",
+        "primary": {
+          "usedPercent": 30,
+          "windowDurationMins": 10080,
+          "resetsAt": 1796887643
+        },
+        "secondary": null,
+        "spendControlReached": false
+      }
+    },
+    "authors/rounds": {
+      "inputHash": "44d316497f9d63af513d312bc1b71a0b2e758dd60d3ce1d61d09370858b07528",
+      "schemaHash": "ab52c901546fe4e544868594cd4ff25eeb3608f1373e7f01f4e24cee316e9db8",
+      "model": "gpt-6.2-sol",
+      "provider": "ChatGPT-authenticated Codex",
+      "reasoning": "medium",
+      "attempt": 1,
+      "output": "reply-1.json",
+      "outputHash": "6126298e4f085ae1cba3939523243bc8c5997d121697d08f716eab1f640b8397",
+      "eventsHash": "e8d1acd65cf4aa7d8266ac4ada3ec4907db2e0c539751aba2027d0385dfc750b",
+      "seconds": 72.51,
+      "usage": {
+        "input_tokens": 27045,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1985,
+        "reasoning_output_tokens": 558
+      },
+      "guard": {
+        "limitId": "codex",
+        "primary": {
+          "usedPercent": 28,
+          "windowDurationMins": 10080,
+          "resetsAt": 1796887643
+        },
+        "secondary": null,
+        "spendControlReached": false
+      }
+    },
+    "reviews/rounds": {
+      "inputHash": "89bf18d0bec60a53e5ce21b9edc0f65e0d909a5cf30a0ab7482728f46b405464",
+      "schemaHash": "8d606d6978d64e46cabad188845b535667998a194223ace9ceef699675813ac5",
+      "model": "gpt-6.2-sol",
+      "provider": "ChatGPT-authenticated Codex",
+      "reasoning": "medium",
+      "attempt": 1,
+      "output": "reply-1.json",
+      "outputHash": "54116231c5cf1f61db29cc581af92c9e9bea4c5656d48bb603a67c50afec5e6c",
+      "eventsHash": "9faa65f5ab72118b38c21cffdba59ad4057072ea4750b860bc2cfe131af35d6d",
+      "seconds": 50.49,
+      "usage": {
+        "input_tokens": 64432,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2037,
+        "reasoning_output_tokens": 152
+      },
+      "guard": {
+        "limitId": "codex",
+        "primary": {
+          "usedPercent": 29,
+          "windowDurationMins": 10080,
+          "resetsAt": 1796887643
+        },
+        "secondary": null,
+        "spendControlReached": false
+      }
+    },
+    "certification/rounds": {
+      "inputHash": "e9db080b619dec4502c2b4898d6a5a74b4d2ceb586b7ae350d3b236f2211b7a7",
+      "schemaHash": "8d606d6978d64e46cabad188845b535667998a194223ace9ceef699675813ac5",
+      "model": "gpt-6.2-sol",
+      "provider": "ChatGPT-authenticated Codex",
+      "reasoning": "medium",
+      "attempt": 1,
+      "output": "reply-1.json",
+      "outputHash": "1140e1bb325cd3a9cd7ab9c1f7a156d6e059fbdf34425d873e48f8dd74da2ba3",
+      "eventsHash": "767ce9acf1027ac7d45b957839ffe367879732038acce9bfb1c84a0d6835a794",
+      "seconds": 53.827,
+      "usage": {
+        "input_tokens": 63739,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1198,
+        "reasoning_output_tokens": 310
+      },
+      "guard": {
+        "limitId": "codex",
+        "primary": {
+          "usedPercent": 30,
+          "windowDurationMins": 10080,
+          "resetsAt": 1796887643
+        },
+        "secondary": null,
+        "spendControlReached": false
+      }
+    },
+    "authors/attempts": {
+      "inputHash": "e30b98bdffbc598bee0720769d7aff531c367ccb15eaf4951dc1473c689d24cc",
+      "schemaHash": "ab52c901546fe4e544868594cd4ff25eeb3608f1373e7f01f4e24cee316e9db8",
+      "model": "gpt-6.2-sol",
+      "provider": "ChatGPT-authenticated Codex",
+      "reasoning": "medium",
+      "attempt": 1,
+      "output": "reply-1.json",
+      "outputHash": "679e1dccc783283c956f713406ccce36e3e0d07c756584ed8b2da549b89c3d44",
+      "eventsHash": "a753d402b96837f8f1ee483f07f34056e01ecbb70504cf8b47d4f77cd7d5c852",
+      "seconds": 67.2,
+      "usage": {
+        "input_tokens": 33456,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1902,
+        "reasoning_output_tokens": 497
+      },
+      "guard": {
+        "limitId": "codex",
+        "primary": {
+          "usedPercent": 28,
+          "windowDurationMins": 10080,
+          "resetsAt": 1796887643
+        },
+        "secondary": null,
+        "spendControlReached": false
+      }
+    },
+    "reviews/attempts": {
+      "inputHash": "a0c6301e14e7c543e6e379f0690d1791f8e3612043a5dd62046a0bfae4fe3199",
+      "schemaHash": "8d606d6978d64e46cabad188845b535667998a194223ace9ceef699675813ac5",
+      "model": "gpt-6.2-sol",
+      "provider": "ChatGPT-authenticated Codex",
+      "reasoning": "medium",
+      "attempt": 1,
+      "output": "reply-1.json",
+      "outputHash": "93092321e23d1d5a577dd9d6a6a9986b6e356a29b711527034f27bd19dfe53b1",
+      "eventsHash": "f1fe04d6851630ad9cffecd6c3452ed4a71a0b80d1116f8fc90dfc80b92e9838",
+      "seconds": 55.816,
+      "usage": {
+        "input_tokens": 64417,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2098,
+        "reasoning_output_tokens": 263
+      },
+      "guard": {
+        "limitId": "codex",
+        "primary": {
+          "usedPercent": 29,
+          "windowDurationMins": 10080,
+          "resetsAt": 1796887643
+        },
+        "secondary": null,
+        "spendControlReached": false
+      }
+    },
+    "certification/attempts": {
+      "inputHash": "cc1c05e3f2a65d00f326f3ded8f138eb03f4383626583cd620b5433e919b2a41",
+      "schemaHash": "8d606d6978d64e46cabad188845b535667998a194223ace9ceef699675813ac5",
+      "model": "gpt-6.2-sol",
+      "provider": "ChatGPT-authenticated Codex",
+      "reasoning": "medium",
+      "attempt": 1,
+      "output": "reply-1.json",
+      "outputHash": "3377a5eba0b15d3f36c4c62836a657d2a890d0efcb6f600aa5b77b8bf2f19607",
+      "eventsHash": "a2d155c6104e0c50bc985b9f95393184e1db17df1d2b5a0ec6b5bd18f6138315",
+      "seconds": 32.342,
+      "usage": {
+        "input_tokens": 63233,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 214,
+        "reasoning_output_tokens": 0
+      },
+      "guard": {
+        "limitId": "codex",
+        "primary": {
+          "usedPercent": 30,
+          "windowDurationMins": 10080,
+          "resetsAt": 1796887643
+        },
+        "secondary": null,
+        "spendControlReached": false
+      }
+    }
+  }
+}

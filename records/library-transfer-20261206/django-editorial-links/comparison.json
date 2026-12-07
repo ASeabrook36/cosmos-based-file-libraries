@@ -1,0 +1,192 @@
+{
+  "summary": {
+    "all/flat": {
+      "n": 46,
+      "meanSourceTokens": 889.4,
+      "medianLookupMs": 36.92,
+      "origin": 41,
+      "anyDestinationWithPointer": 4,
+      "anyLeadWithPointer": 1,
+      "allLeadsWithPointers": 1,
+      "activated": 0
+    },
+    "all/nearby": {
+      "n": 46,
+      "meanSourceTokens": 890.7,
+      "medianLookupMs": 49.69,
+      "origin": 39,
+      "anyDestinationWithPointer": 2,
+      "anyLeadWithPointer": 1,
+      "allLeadsWithPointers": 1,
+      "activated": 0
+    },
+    "all/seed_near": {
+      "n": 46,
+      "meanSourceTokens": 890.3,
+      "medianLookupMs": 74.19,
+      "origin": 41,
+      "anyDestinationWithPointer": 4,
+      "anyLeadWithPointer": 1,
+      "allLeadsWithPointers": 1,
+      "activated": 0
+    },
+    "all/seed_links": {
+      "n": 46,
+      "meanSourceTokens": 890.2,
+      "medianLookupMs": 79.57,
+      "origin": 40,
+      "anyDestinationWithPointer": 7,
+      "anyLeadWithPointer": 6,
+      "allLeadsWithPointers": 6,
+      "activated": 20
+    },
+    "linked/flat": {
+      "n": 13,
+      "meanSourceTokens": 891.1,
+      "medianLookupMs": 42.09,
+      "origin": 12,
+      "anyDestinationWithPointer": 4,
+      "anyLeadWithPointer": 1,
+      "allLeadsWithPointers": 1,
+      "activated": 0
+    },
+    "linked/nearby": {
+      "n": 13,
+      "meanSourceTokens": 891.5,
+      "medianLookupMs": 52.35,
+      "origin": 11,
+      "anyDestinationWithPointer": 2,
+      "anyLeadWithPointer": 1,
+      "allLeadsWithPointers": 1,
+      "activated": 0
+    },
+    "linked/seed_near": {
+      "n": 13,
+      "meanSourceTokens": 891.3,
+      "medianLookupMs": 77.87,
+      "origin": 12,
+      "anyDestinationWithPointer": 4,
+      "anyLeadWithPointer": 1,
+      "allLeadsWithPointers": 1,
+      "activated": 0
+    },
+    "linked/seed_links": {
+      "n": 13,
+      "meanSourceTokens": 891,
+      "medianLookupMs": 85.11,
+      "origin": 11,
+      "anyDestinationWithPointer": 7,
+      "anyLeadWithPointer": 6,
+      "allLeadsWithPointers": 6,
+      "activated": 9
+    },
+    "unlinked/flat": {
+      "n": 33,
+      "meanSourceTokens": 888.7,
+      "medianLookupMs": 36.63,
+      "origin": 29,
+      "anyDestinationWithPointer": 0,
+      "anyLeadWithPointer": 0,
+      "allLeadsWithPointers": 0,
+      "activated": 0
+    },
+    "unlinked/nearby": {
+      "n": 33,
+      "meanSourceTokens": 890.4,
+      "medianLookupMs": 48.98,
+      "origin": 28,
+      "anyDestinationWithPointer": 0,
+      "anyLeadWithPointer": 0,
+      "allLeadsWithPointers": 0,
+      "activated": 0
+    },
+    "unlinked/seed_near": {
+      "n": 33,
+      "meanSourceTokens": 890.0,
+      "medianLookupMs": 73.62,
+      "origin": 29,
+      "anyDestinationWithPointer": 0,
+      "anyLeadWithPointer": 0,
+      "allLeadsWithPointers": 0,
+      "activated": 0
+    },
+    "unlinked/seed_links": {
+      "n": 33,
+      "meanSourceTokens": 889.8,
+      "medianLookupMs": 78.66,
+      "origin": 29,
+      "anyDestinationWithPointer": 0,
+      "anyLeadWithPointer": 0,
+      "allLeadsWithPointers": 0,
+      "activated": 11
+    },
+    "redirect/flat": {
+      "n": 4,
+      "meanSourceTokens": 894.8,
+      "medianLookupMs": 44.49,
+      "origin": 4,
+      "anyDestinationWithPointer": 3,
+      "anyLeadWithPointer": 1,
+      "allLeadsWithPointers": 1,
+      "activated": 0
+    },
+    "redirect/nearby": {
+      "n": 4,
+      "meanSourceTokens": 889.8,
+      "medianLookupMs": 45.46,
+      "origin": 4,
+      "anyDestinationWithPointer": 1,
+      "anyLeadWithPointer": 1,
+      "allLeadsWithPointers": 1,
+      "activated": 0
+    },
+    "redirect/seed_near": {
+      "n": 4,
+      "meanSourceTokens": 892.5,
+      "medianLookupMs": 85.63,
+      "origin": 4,
+      "anyDestinationWithPointer": 3,
+      "anyLeadWithPointer": 1,
+      "allLeadsWithPointers": 1,
+      "activated": 0
+    },
+    "redirect/seed_links": {
+      "n": 4,
+      "meanSourceTokens": 891.2,
+      "medianLookupMs": 95.09,
+      "origin": 3,
+      "anyDestinationWithPointer": 3,
+      "anyLeadWithPointer": 3,
+      "allLeadsWithPointers": 3,
+      "activated": 4
+    }
+  },
+  "paired": {
+    "linked/flat": {
+      "wins": 5,
+      "losses": 0
+    },
+    "linked/nearby": {
+      "wins": 5,
+      "losses": 0
+    },
+    "linked/seed_near": {
+      "wins": 5,
+      "losses": 0
+    },
+    "redirect/flat": {
+      "wins": 2,
+      "losses": 0
+    },
+    "redirect/nearby": {
+      "wins": 2,
+      "losses": 0
+    },
+    "redirect/seed_near": {
+      "wins": 2,
+      "losses": 0
+    }
+  },
+  "parsedOriginalEdges": 2577,
+  "sourceWords": 778401
+}

@@ -1,0 +1,741 @@
+{
+  "tables": {
+    "specific/all": {
+      "meetings": 35,
+      "byArm": {
+        "flat": {
+          "fractionIntervals": 0.8060109289617486,
+          "referenceBigramRecall": 0.1920387791815278,
+          "retrievalMs": 19.164519850164652,
+          "allIntervals": 0.7704918032786885,
+          "tokens": 893.577868852459,
+          "relevantSourceFraction": 0.3297865234661565
+        },
+        "nearby": {
+          "fractionIntervals": 0.7226775956284153,
+          "referenceBigramRecall": 0.1875857471833292,
+          "retrievalMs": 17.611272167414427,
+          "allIntervals": 0.6762295081967213,
+          "tokens": 893.2418032786885,
+          "relevantSourceFraction": 0.3332344382985933
+        },
+        "wideNearby": {
+          "fractionIntervals": 0.5819672131147541,
+          "referenceBigramRecall": 0.1798318602443807,
+          "retrievalMs": 19.260354107245803,
+          "allIntervals": 0.5327868852459017,
+          "tokens": 894.5983606557377,
+          "relevantSourceFraction": 0.3371632565767997
+        },
+        "diverse": {
+          "fractionIntervals": 0.8292349726775956,
+          "referenceBigramRecall": 0.19027092917494115,
+          "retrievalMs": 19.793645478785038,
+          "allIntervals": 0.7950819672131147,
+          "tokens": 893.516393442623,
+          "relevantSourceFraction": 0.2832770617550464
+        },
+        "regularParents": {
+          "fractionIntervals": 0.8176229508196722,
+          "referenceBigramRecall": 0.1795225955960216,
+          "retrievalMs": 18.539354670792818,
+          "allIntervals": 0.7786885245901639,
+          "tokens": 893.2704918032787,
+          "relevantSourceFraction": 0.25051149948225654
+        },
+        "topicParents": {
+          "fractionIntervals": 0.8278688524590164,
+          "referenceBigramRecall": 0.17650165633685833,
+          "retrievalMs": 15.630250331014395,
+          "allIntervals": 0.7909836065573771,
+          "tokens": 892.9180327868852,
+          "relevantSourceFraction": 0.2389668641040257
+        }
+      },
+      "pairedIntervalsPP": {
+        "fractionIntervals vs flat": [
+          -1.6732768194461747,
+          6.011118700667882
+        ],
+        "fractionIntervals vs nearby": [
+          5.0605766465343685,
+          15.750954390194897
+        ],
+        "fractionIntervals vs wideNearby": [
+          18.903296906345687,
+          30.51950335178183
+        ],
+        "fractionIntervals vs diverse": [
+          -2.074406352161148,
+          1.728974690592948
+        ],
+        "fractionIntervals vs regularParents": [
+          0.0,
+          2.262466715081094
+        ],
+        "relevantSourceFraction vs flat": [
+          -11.751045105202248,
+          -6.616914770339005
+        ],
+        "relevantSourceFraction vs nearby": [
+          -12.332207462745346,
+          -6.431857805233532
+        ],
+        "relevantSourceFraction vs wideNearby": [
+          -13.712205159557191,
+          -5.97832309097905
+        ],
+        "relevantSourceFraction vs diverse": [
+          -5.759721411508767,
+          -3.1444207975888103
+        ],
+        "relevantSourceFraction vs regularParents": [
+          -1.8329454908988556,
+          -0.4837410128219864
+        ]
+      }
+    },
+    "specific/Academic": {
+      "meetings": 9,
+      "byArm": {
+        "flat": {
+          "fractionIntervals": 0.7551020408163265,
+          "referenceBigramRecall": 0.09204573548196188,
+          "retrievalMs": 21.277708932757378,
+          "allIntervals": 0.7551020408163265,
+          "tokens": 893.4897959183673,
+          "relevantSourceFraction": 0.24745340646389466
+        },
+        "nearby": {
+          "fractionIntervals": 0.5714285714285714,
+          "referenceBigramRecall": 0.08250667896646693,
+          "retrievalMs": 23.878207430243492,
+          "allIntervals": 0.5714285714285714,
+          "tokens": 893.5714285714286,
+          "relevantSourceFraction": 0.2538683963374122
+        },
+        "wideNearby": {
+          "fractionIntervals": 0.4897959183673469,
+          "referenceBigramRecall": 0.08032568755662163,
+          "retrievalMs": 26.221416424959898,
+          "allIntervals": 0.4897959183673469,
+          "tokens": 894.6530612244898,
+          "relevantSourceFraction": 0.29357410163615416
+        },
+        "diverse": {
+          "fractionIntervals": 0.7551020408163265,
+          "referenceBigramRecall": 0.09735673181229978,
+          "retrievalMs": 26.07237407937646,
+          "allIntervals": 0.7551020408163265,
+          "tokens": 892.8367346938776,
+          "relevantSourceFraction": 0.22697084338432885
+        },
+        "regularParents": {
+          "fractionIntervals": 0.7755102040816326,
+          "referenceBigramRecall": 0.09214937185245735,
+          "retrievalMs": 23.345375899225473,
+          "allIntervals": 0.7755102040816326,
+          "tokens": 893.7551020408164,
+          "relevantSourceFraction": 0.1881437601018344
+        },
+        "topicParents": {
+          "fractionIntervals": 0.7755102040816326,
+          "referenceBigramRecall": 0.09263500124200076,
+          "retrievalMs": 18.699999898672104,
+          "allIntervals": 0.7755102040816326,
+          "tokens": 892.6122448979592,
+          "relevantSourceFraction": 0.18610859655621645
+        }
+      },
+      "pairedIntervalsPP": {
+        "fractionIntervals vs flat": [
+          -4.166666666666666,
+          8.88888888888889
+        ],
+        "fractionIntervals vs nearby": [
+          5.769230769230769,
+          36.95652173913043
+        ],
+        "fractionIntervals vs wideNearby": [
+          11.76470588235294,
+          46.666666666666664
+        ],
+        "fractionIntervals vs diverse": [
+          0.0,
+          6.666666666666667
+        ],
+        "fractionIntervals vs regularParents": [
+          0.0,
+          0.0
+        ],
+        "relevantSourceFraction vs flat": [
+          -11.5153552040971,
+          -1.827325907090821
+        ],
+        "relevantSourceFraction vs nearby": [
+          -14.230554248844207,
+          0.8486133073632292
+        ],
+        "relevantSourceFraction vs wideNearby": [
+          -20.85662839383336,
+          -1.5674323182758445
+        ],
+        "relevantSourceFraction vs diverse": [
+          -7.180155396301645,
+          -1.4552808489162539
+        ],
+        "relevantSourceFraction vs regularParents": [
+          -1.3946388903572822,
+          0.6020156825652565
+        ]
+      }
+    },
+    "specific/Product": {
+      "meetings": 20,
+      "byArm": {
+        "flat": {
+          "fractionIntervals": 0.8049095607235142,
+          "referenceBigramRecall": 0.15078756338439636,
+          "retrievalMs": 20.235500298440456,
+          "allIntervals": 0.751937984496124,
+          "tokens": 894.8837209302326,
+          "relevantSourceFraction": 0.34050105037176037
+        },
+        "nearby": {
+          "fractionIntervals": 0.7286821705426356,
+          "referenceBigramRecall": 0.14495126470674954,
+          "retrievalMs": 17.496667336672544,
+          "allIntervals": 0.6666666666666666,
+          "tokens": 894.6279069767442,
+          "relevantSourceFraction": 0.3344022641806865
+        },
+        "wideNearby": {
+          "fractionIntervals": 0.5219638242894057,
+          "referenceBigramRecall": 0.13827354216045729,
+          "retrievalMs": 18.576001282781363,
+          "allIntervals": 0.4496124031007752,
+          "tokens": 895.953488372093,
+          "relevantSourceFraction": 0.3074584283823778
+        },
+        "diverse": {
+          "fractionIntervals": 0.834625322997416,
+          "referenceBigramRecall": 0.14913792154295888,
+          "retrievalMs": 18.139792140573263,
+          "allIntervals": 0.7829457364341085,
+          "tokens": 894.2248062015503,
+          "relevantSourceFraction": 0.2934352342610723
+        },
+        "regularParents": {
+          "fractionIntervals": 0.8204134366925064,
+          "referenceBigramRecall": 0.1410681072349872,
+          "retrievalMs": 18.24962440878153,
+          "allIntervals": 0.7596899224806202,
+          "tokens": 894.062015503876,
+          "relevantSourceFraction": 0.27369062360843943
+        },
+        "topicParents": {
+          "fractionIntervals": 0.8320413436692506,
+          "referenceBigramRecall": 0.14244553789946365,
+          "retrievalMs": 15.122583601623774,
+          "allIntervals": 0.7751937984496124,
+          "tokens": 893.7674418604652,
+          "relevantSourceFraction": 0.2659659440378631
+        }
+      },
+      "pairedIntervalsPP": {
+        "fractionIntervals vs flat": [
+          -3.3625381970970203,
+          8.274026763990273
+        ],
+        "fractionIntervals vs nearby": [
+          2.731501993797076,
+          16.784236118465177
+        ],
+        "fractionIntervals vs wideNearby": [
+          24.574051545462737,
+          38.37238665727038
+        ],
+        "fractionIntervals vs diverse": [
+          -3.3333333333333335,
+          2.692829457364343
+        ],
+        "fractionIntervals vs regularParents": [
+          0.0,
+          3.0534351145038165
+        ],
+        "relevantSourceFraction vs flat": [
+          -10.954535795234271,
+          -4.111903772558417
+        ],
+        "relevantSourceFraction vs nearby": [
+          -11.068871440327916,
+          -2.7328013217517153
+        ],
+        "relevantSourceFraction vs wideNearby": [
+          -8.782958525995497,
+          0.6460218489442803
+        ],
+        "relevantSourceFraction vs diverse": [
+          -4.335694874701344,
+          -0.9744017412680064
+        ],
+        "relevantSourceFraction vs regularParents": [
+          -1.8851261617505837,
+          0.40772000775579864
+        ]
+      }
+    },
+    "specific/Committee": {
+      "meetings": 6,
+      "byArm": {
+        "flat": {
+          "fractionIntervals": 0.8459595959595959,
+          "referenceBigramRecall": 0.34690341522862916,
+          "retrievalMs": 14.408854534849524,
+          "allIntervals": 0.8181818181818182,
+          "tokens": 891.0909090909091,
+          "relevantSourceFraction": 0.36997059562203427
+        },
+        "nearby": {
+          "fractionIntervals": 0.8232323232323232,
+          "referenceBigramRecall": 0.3489300287303751,
+          "retrievalMs": 15.01785428263247,
+          "allIntervals": 0.7727272727272727,
+          "tokens": 890.2878787878788,
+          "relevantSourceFraction": 0.3898751431062879
+        },
+        "wideNearby": {
+          "fractionIntervals": 0.7676767676767676,
+          "referenceBigramRecall": 0.3349352768281127,
+          "retrievalMs": 15.930917114019394,
+          "allIntervals": 0.7272727272727273,
+          "tokens": 891.9090909090909,
+          "relevantSourceFraction": 0.4275843388369823
+        },
+        "diverse": {
+          "fractionIntervals": 0.8737373737373737,
+          "referenceBigramRecall": 0.33964901486123117,
+          "retrievalMs": 20.348687190562487,
+          "allIntervals": 0.8484848484848485,
+          "tokens": 892.6363636363636,
+          "relevantSourceFraction": 0.3052255533745588
+        },
+        "regularParents": {
+          "fractionIntervals": 0.8434343434343434,
+          "referenceBigramRecall": 0.31955164047493195,
+          "retrievalMs": 17.43491762317717,
+          "allIntervals": 0.8181818181818182,
+          "tokens": 891.3636363636364,
+          "relevantSourceFraction": 0.25151016944230326
+        },
+        "topicParents": {
+          "fractionIntervals": 0.8585858585858586,
+          "referenceBigramRecall": 0.30533052570158464,
+          "retrievalMs": 15.63600031659007,
+          "allIntervals": 0.8333333333333334,
+          "tokens": 891.4848484848485,
+          "relevantSourceFraction": 0.22543919438247462
+        }
+      },
+      "pairedIntervalsPP": {
+        "fractionIntervals vs flat": [
+          -6.018518518518518,
+          8.88888888888889
+        ],
+        "fractionIntervals vs nearby": [
+          -5.0,
+          12.654320987654321
+        ],
+        "fractionIntervals vs wideNearby": [
+          -2.0202020202020203,
+          20.833333333333336
+        ],
+        "fractionIntervals vs diverse": [
+          -4.545454545454546,
+          0.0
+        ],
+        "fractionIntervals vs regularParents": [
+          0.0,
+          4.545454545454546
+        ],
+        "relevantSourceFraction vs flat": [
+          -20.34860477211732,
+          -10.228970518899848
+        ],
+        "relevantSourceFraction vs nearby": [
+          -21.01445984453395,
+          -11.687357531135973
+        ],
+        "relevantSourceFraction vs wideNearby": [
+          -26.482715551029116,
+          -12.865013944500433
+        ],
+        "relevantSourceFraction vs diverse": [
+          -10.758118983562632,
+          -5.472840891545623
+        ],
+        "relevantSourceFraction vs regularParents": [
+          -3.412472930622438,
+          -1.7376454632294012
+        ]
+      }
+    },
+    "overview/all": {
+      "meetings": 32,
+      "byArm": {
+        "flat": {
+          "tokens": 893.8787878787879,
+          "topicCoverage": 0.6296536796536797,
+          "retrievalMs": 22.673875093460083,
+          "referenceBigramRecall": 0.07068346461275249
+        },
+        "nearby": {
+          "tokens": 894.5757575757576,
+          "topicCoverage": 0.4884559884559885,
+          "retrievalMs": 18.922625109553337,
+          "referenceBigramRecall": 0.07117499228290393
+        },
+        "wideNearby": {
+          "tokens": 895.2727272727273,
+          "topicCoverage": 0.32546897546897546,
+          "retrievalMs": 19.69449920579791,
+          "referenceBigramRecall": 0.06855013925304854
+        },
+        "diverse": {
+          "tokens": 892.4848484848485,
+          "topicCoverage": 0.7541847041847042,
+          "retrievalMs": 18.282958306372166,
+          "referenceBigramRecall": 0.08032066105184854
+        },
+        "regularParents": {
+          "tokens": 893.8787878787879,
+          "topicCoverage": 0.8024531024531024,
+          "retrievalMs": 20.797000266611576,
+          "referenceBigramRecall": 0.07342879885237237
+        },
+        "topicParents": {
+          "tokens": 894.060606060606,
+          "topicCoverage": 0.8254689754689755,
+          "retrievalMs": 21.07387548312545,
+          "referenceBigramRecall": 0.07651328775838812
+        }
+      },
+      "pairedIntervalsPP": {
+        "topicCoverage vs flat": [
+          10.37799807422969,
+          28.369436553030315
+        ],
+        "topicCoverage vs nearby": [
+          23.198175216032354,
+          43.9443824404762
+        ],
+        "topicCoverage vs wideNearby": [
+          44.84090909090909,
+          55.130024737167595
+        ],
+        "topicCoverage vs diverse": [
+          0.5505952380952391,
+          13.687144886363638
+        ],
+        "topicCoverage vs regularParents": [
+          -2.150195078031213,
+          6.958429157647913
+        ]
+      }
+    },
+    "overview/Academic": {
+      "meetings": 6,
+      "byArm": {
+        "flat": {
+          "tokens": 894.6666666666666,
+          "topicCoverage": 0.4,
+          "retrievalMs": 32.67850005067885,
+          "referenceBigramRecall": 0.03384857633924684
+        },
+        "nearby": {
+          "tokens": 892.3333333333334,
+          "topicCoverage": 0.275,
+          "retrievalMs": 27.363999281078577,
+          "referenceBigramRecall": 0.0338139008586353
+        },
+        "wideNearby": {
+          "tokens": 895.6666666666666,
+          "topicCoverage": 0.24166666666666667,
+          "retrievalMs": 31.215665629133582,
+          "referenceBigramRecall": 0.028351188623724766
+        },
+        "diverse": {
+          "tokens": 893,
+          "topicCoverage": 0.5777777777777777,
+          "retrievalMs": 49.78177114389837,
+          "referenceBigramRecall": 0.03970343666738176
+        },
+        "regularParents": {
+          "tokens": 892.6666666666666,
+          "topicCoverage": 0.6972222222222222,
+          "retrievalMs": 63.60964640043676,
+          "referenceBigramRecall": 0.0392812201381153
+        },
+        "topicParents": {
+          "tokens": 892.3333333333334,
+          "topicCoverage": 0.7638888888888888,
+          "retrievalMs": 26.79272973909974,
+          "referenceBigramRecall": 0.05344786713670229
+        }
+      },
+      "pairedIntervalsPP": {
+        "topicCoverage vs flat": [
+          9.722222222222221,
+          58.61805555555558
+        ],
+        "topicCoverage vs nearby": [
+          25.0,
+          73.34722222222227
+        ],
+        "topicCoverage vs wideNearby": [
+          37.5,
+          68.33333333333333
+        ],
+        "topicCoverage vs diverse": [
+          -2.777777777777778,
+          36.11111111111111
+        ],
+        "topicCoverage vs regularParents": [
+          -8.333333333333332,
+          21.666666666666668
+        ]
+      }
+    },
+    "overview/Product": {
+      "meetings": 20,
+      "byArm": {
+        "flat": {
+          "tokens": 894.3809523809524,
+          "topicCoverage": 0.696031746031746,
+          "retrievalMs": 18.969707190990448,
+          "referenceBigramRecall": 0.07629959584521337
+        },
+        "nearby": {
+          "tokens": 896.047619047619,
+          "topicCoverage": 0.5484126984126985,
+          "retrievalMs": 15.503000002354383,
+          "referenceBigramRecall": 0.07641468439890431
+        },
+        "wideNearby": {
+          "tokens": 896.6666666666666,
+          "topicCoverage": 0.346031746031746,
+          "retrievalMs": 16.849916893988848,
+          "referenceBigramRecall": 0.0694772246122535
+        },
+        "diverse": {
+          "tokens": 892.3809523809524,
+          "topicCoverage": 0.8341269841269842,
+          "retrievalMs": 15.327708795666695,
+          "referenceBigramRecall": 0.08894764076102209
+        },
+        "regularParents": {
+          "tokens": 895.3333333333334,
+          "topicCoverage": 0.8650793650793651,
+          "retrievalMs": 16.524957958608866,
+          "referenceBigramRecall": 0.08048294012023043
+        },
+        "topicParents": {
+          "tokens": 896.2857142857143,
+          "topicCoverage": 0.8753968253968254,
+          "retrievalMs": 15.823541674762964,
+          "referenceBigramRecall": 0.07881745556419925
+        }
+      },
+      "pairedIntervalsPP": {
+        "topicCoverage vs flat": [
+          6.060606060606061,
+          30.081547619047633
+        ],
+        "topicCoverage vs nearby": [
+          18.694530710835057,
+          46.75208333333335
+        ],
+        "topicCoverage vs wideNearby": [
+          46.581448412698414,
+          58.96825396825397
+        ],
+        "topicCoverage vs diverse": [
+          -3.7509469696969693,
+          12.5
+        ],
+        "topicCoverage vs regularParents": [
+          -3.8888888888888897,
+          6.9454365079365115
+        ]
+      }
+    },
+    "overview/Committee": {
+      "meetings": 6,
+      "byArm": {
+        "flat": {
+          "tokens": 891.3333333333334,
+          "topicCoverage": 0.626984126984127,
+          "retrievalMs": 200.38212463259697,
+          "referenceBigramRecall": 0.08786189357264504
+        },
+        "nearby": {
+          "tokens": 891.6666666666666,
+          "topicCoverage": 0.49206349206349204,
+          "retrievalMs": 192.08268751390278,
+          "referenceBigramRecall": 0.0901971613011712
+        },
+        "wideNearby": {
+          "tokens": 890,
+          "topicCoverage": 0.33730158730158727,
+          "retrievalMs": 195.98904205486178,
+          "referenceBigramRecall": 0.10550429112515496
+        },
+        "diverse": {
+          "tokens": 892.3333333333334,
+          "topicCoverage": 0.6507936507936508,
+          "retrievalMs": 192.86952121183276,
+          "referenceBigramRecall": 0.09074345645420792
+        },
+        "regularParents": {
+          "tokens": 890,
+          "topicCoverage": 0.6884920634920635,
+          "retrievalMs": 197.71158345974982,
+          "referenceBigramRecall": 0.0828868831291262
+        },
+        "topicParents": {
+          "tokens": 888,
+          "topicCoverage": 0.7123015873015873,
+          "retrievalMs": 194.72108338959515,
+          "referenceBigramRecall": 0.09151412105973492
+        }
+      },
+      "pairedIntervalsPP": {
+        "topicCoverage vs flat": [
+          -6.944444444444442,
+          20.238095238095244
+        ],
+        "topicCoverage vs nearby": [
+          0.5952380952380949,
+          40.47619047619048
+        ],
+        "topicCoverage vs wideNearby": [
+          28.17460317460317,
+          50.0
+        ],
+        "topicCoverage vs diverse": [
+          -7.34126984126984,
+          15.873015873015877
+        ],
+        "topicCoverage vs regularParents": [
+          0.0,
+          7.142857142857142
+        ]
+      }
+    },
+    "otherGeneral/all": {
+      "meetings": 4,
+      "byArm": {
+        "flat": {
+          "tokens": 894,
+          "retrievalMs": 146.75472839735448,
+          "referenceBigramRecall": 0.08978738136812227
+        },
+        "nearby": {
+          "tokens": 896,
+          "retrievalMs": 148.83566671051085,
+          "referenceBigramRecall": 0.0962098511516141
+        },
+        "wideNearby": {
+          "tokens": 894.75,
+          "retrievalMs": 234.74995815195143,
+          "referenceBigramRecall": 0.07793106765617851
+        },
+        "diverse": {
+          "tokens": 890,
+          "retrievalMs": 152.22118655219674,
+          "referenceBigramRecall": 0.09810434255353774
+        },
+        "regularParents": {
+          "tokens": 891.5,
+          "retrievalMs": 142.00295764021575,
+          "referenceBigramRecall": 0.0970381755853289
+        },
+        "topicParents": {
+          "tokens": 889.75,
+          "retrievalMs": 241.6765410453081,
+          "referenceBigramRecall": 0.09467968501929117
+        }
+      }
+    },
+    "otherGeneral/Academic": {
+      "meetings": 3,
+      "byArm": {
+        "flat": {
+          "tokens": 895.6666666666666,
+          "retrievalMs": 157.19729103147984,
+          "referenceBigramRecall": 0.04879452267522685
+        },
+        "nearby": {
+          "tokens": 895.6666666666666,
+          "retrievalMs": 160.62991693615913,
+          "referenceBigramRecall": 0.053811716429102485
+        },
+        "wideNearby": {
+          "tokens": 893.6666666666666,
+          "retrievalMs": 297.47475031763315,
+          "referenceBigramRecall": 0.05426270013731603
+        },
+        "diverse": {
+          "tokens": 886.6666666666666,
+          "retrievalMs": 152.32616616412997,
+          "referenceBigramRecall": 0.049245506383440385
+        },
+        "regularParents": {
+          "tokens": 891,
+          "retrievalMs": 152.96129090711474,
+          "referenceBigramRecall": 0.0478239504258286
+        },
+        "topicParents": {
+          "tokens": 892.3333333333334,
+          "retrievalMs": 328.9049160666764,
+          "referenceBigramRecall": 0.044679296337778285
+        }
+      }
+    },
+    "otherGeneral/Product": {
+      "meetings": 1,
+      "byArm": {
+        "flat": {
+          "tokens": 889,
+          "retrievalMs": 12.03766604885459,
+          "referenceBigramRecall": 0.2127659574468085
+        },
+        "nearby": {
+          "tokens": 897,
+          "retrievalMs": 13.53608351200819,
+          "referenceBigramRecall": 0.22340425531914893
+        },
+        "wideNearby": {
+          "tokens": 898,
+          "retrievalMs": 15.219917055219412,
+          "referenceBigramRecall": 0.14893617021276595
+        },
+        "diverse": {
+          "tokens": 900,
+          "retrievalMs": 11.170166544616222,
+          "referenceBigramRecall": 0.24468085106382978
+        },
+        "regularParents": {
+          "tokens": 893,
+          "retrievalMs": 10.311207734048367,
+          "referenceBigramRecall": 0.24468085106382978
+        },
+        "topicParents": {
+          "tokens": 882,
+          "retrievalMs": 10.775999631732702,
+          "referenceBigramRecall": 0.24468085106382978
+        }
+      }
+    }
+  }
+}

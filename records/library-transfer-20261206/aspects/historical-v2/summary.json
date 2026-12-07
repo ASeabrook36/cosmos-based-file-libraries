@@ -1,0 +1,337 @@
+{
+  "stats": {
+    "flatPassages": 166,
+    "structuralUnits": 403,
+    "sections": 131,
+    "aliases": 0,
+    "flatBuildMs": 41.35991679504514,
+    "additionalStructureMs": 28.504166286438704,
+    "additionalAliasesMs": 0.004958827048540115
+  },
+  "summary": {
+    "450/nearby": {
+      "full": 14,
+      "factsExposed": 27,
+      "factsTotal": 31,
+      "split": 0,
+      "evidenceTokensMean": 438.1666666666667,
+      "msMedian": 10.92087454162538,
+      "msP95": 32.59566705673933,
+      "searchInputTokensMean": 39.611111111111114,
+      "meanQueries": 1
+    },
+    "450/structure": {
+      "full": 14,
+      "factsExposed": 26,
+      "factsTotal": 31,
+      "split": 0,
+      "evidenceTokensMean": 439.05555555555554,
+      "msMedian": 11.386458529159427,
+      "msP95": 26.869917288422585,
+      "searchInputTokensMean": 39.611111111111114,
+      "meanQueries": 1
+    },
+    "450/aspect-structure": {
+      "full": 13,
+      "factsExposed": 24,
+      "factsTotal": 31,
+      "split": 13,
+      "evidenceTokensMean": 437.3888888888889,
+      "msMedian": 21.898333448916674,
+      "msP95": 98.66954199969769,
+      "searchInputTokensMean": 68.94444444444444,
+      "meanQueries": 2.4444444444444446
+    },
+    "450/flat": {
+      "full": 15,
+      "factsExposed": 27,
+      "factsTotal": 31,
+      "split": 0,
+      "evidenceTokensMean": 438.72222222222223,
+      "msMedian": 9.014187846332788,
+      "msP95": 30.25266667827964,
+      "searchInputTokensMean": 39.611111111111114,
+      "meanQueries": 1
+    },
+    "450/aspect-nearby": {
+      "full": 14,
+      "factsExposed": 27,
+      "factsTotal": 31,
+      "split": 13,
+      "evidenceTokensMean": 437.6666666666667,
+      "msMedian": 19.9903124012053,
+      "msP95": 137.26854184642434,
+      "searchInputTokensMean": 68.94444444444444,
+      "meanQueries": 2.4444444444444446
+    },
+    "450/aspect-flat": {
+      "full": 14,
+      "factsExposed": 26,
+      "factsTotal": 31,
+      "split": 13,
+      "evidenceTokensMean": 439.55555555555554,
+      "msMedian": 21.580812521278858,
+      "msP95": 42.52062505111098,
+      "searchInputTokensMean": 68.94444444444444,
+      "meanQueries": 2.4444444444444446
+    },
+    "900/structure": {
+      "full": 15,
+      "factsExposed": 27,
+      "factsTotal": 31,
+      "split": 0,
+      "evidenceTokensMean": 886.1111111111111,
+      "msMedian": 13.453291030600667,
+      "msP95": 52.11283406242728,
+      "searchInputTokensMean": 39.611111111111114,
+      "meanQueries": 1
+    },
+    "900/aspect-structure": {
+      "full": 16,
+      "factsExposed": 28,
+      "factsTotal": 31,
+      "split": 13,
+      "evidenceTokensMean": 886.7222222222222,
+      "msMedian": 30.54841631092131,
+      "msP95": 82.69595913589,
+      "searchInputTokensMean": 68.94444444444444,
+      "meanQueries": 2.4444444444444446
+    },
+    "900/aspect-flat": {
+      "full": 16,
+      "factsExposed": 29,
+      "factsTotal": 31,
+      "split": 13,
+      "evidenceTokensMean": 886.5,
+      "msMedian": 23.763646138831973,
+      "msP95": 146.0205828770995,
+      "searchInputTokensMean": 68.94444444444444,
+      "meanQueries": 2.4444444444444446
+    },
+    "900/nearby": {
+      "full": 16,
+      "factsExposed": 29,
+      "factsTotal": 31,
+      "split": 0,
+      "evidenceTokensMean": 883.7777777777778,
+      "msMedian": 12.371520977467299,
+      "msP95": 169.1250829026103,
+      "searchInputTokensMean": 39.611111111111114,
+      "meanQueries": 1
+    },
+    "900/aspect-nearby": {
+      "full": 16,
+      "factsExposed": 29,
+      "factsTotal": 31,
+      "split": 13,
+      "evidenceTokensMean": 885.2222222222222,
+      "msMedian": 22.245958214625716,
+      "msP95": 151.58320823684335,
+      "searchInputTokensMean": 68.94444444444444,
+      "meanQueries": 2.4444444444444446
+    },
+    "900/flat": {
+      "full": 16,
+      "factsExposed": 29,
+      "factsTotal": 31,
+      "split": 0,
+      "evidenceTokensMean": 885.8888888888889,
+      "msMedian": 11.598542099818587,
+      "msP95": 53.29299997538328,
+      "searchInputTokensMean": 39.611111111111114,
+      "meanQueries": 1
+    }
+  },
+  "comparisons": {
+    "450/aspect-structure vs flat": {
+      "byGenre": {
+        "contract": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "policy": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        },
+        "wiki": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        }
+      }
+    },
+    "450/aspect-structure vs nearby": {
+      "byGenre": {
+        "contract": {
+          "n": 6,
+          "wins": 2,
+          "losses": 1
+        },
+        "policy": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        },
+        "wiki": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        }
+      }
+    },
+    "450/aspect-structure vs structure": {
+      "byGenre": {
+        "contract": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "policy": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        },
+        "wiki": {
+          "n": 6,
+          "wins": 1,
+          "losses": 1
+        }
+      }
+    },
+    "450/aspect-structure vs aspect-flat": {
+      "byGenre": {
+        "contract": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "policy": {
+          "n": 6,
+          "wins": 1,
+          "losses": 1
+        },
+        "wiki": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        }
+      }
+    },
+    "450/aspect-structure vs aspect-nearby": {
+      "byGenre": {
+        "contract": {
+          "n": 6,
+          "wins": 1,
+          "losses": 1
+        },
+        "policy": {
+          "n": 6,
+          "wins": 1,
+          "losses": 1
+        },
+        "wiki": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        }
+      }
+    },
+    "900/aspect-structure vs flat": {
+      "byGenre": {
+        "contract": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "policy": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "wiki": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    "900/aspect-structure vs nearby": {
+      "byGenre": {
+        "contract": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "policy": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "wiki": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    "900/aspect-structure vs structure": {
+      "byGenre": {
+        "contract": {
+          "n": 6,
+          "wins": 1,
+          "losses": 0
+        },
+        "policy": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "wiki": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    "900/aspect-structure vs aspect-flat": {
+      "byGenre": {
+        "contract": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "policy": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "wiki": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    "900/aspect-structure vs aspect-nearby": {
+      "byGenre": {
+        "contract": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "policy": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "wiki": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    }
+  }
+}

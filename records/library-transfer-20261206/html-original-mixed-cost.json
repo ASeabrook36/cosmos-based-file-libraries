@@ -1,0 +1,130 @@
+{
+  "cold": {
+    "totalStartupSeconds": 14.1550816250965,
+    "stages": {
+      "ordinaryProjection": {
+        "seconds": 0.0378457079641521,
+        "inferredTexts": 0,
+        "cachedTexts": 0
+      },
+      "htmlOriginalsAndLinks": {
+        "seconds": 0.05311554204672575,
+        "inferredTexts": 0,
+        "cachedTexts": 0
+      },
+      "htmlProjection": {
+        "seconds": 0.000759500078856945,
+        "inferredTexts": 0,
+        "cachedTexts": 0
+      },
+      "commonMixedIndexes": {
+        "seconds": 11.710456999950111,
+        "inferredTexts": 571,
+        "cachedTexts": 0
+      },
+      "extraEndpointScoringIndex": {
+        "seconds": 2.2114691250026226,
+        "inferredTexts": 187,
+        "cachedTexts": 98
+      }
+    },
+    "ordinaryIndexes": {
+      "flat_index": {
+        "entries": 122,
+        "vectorBytes": 187392,
+        "ftsBytes": 114688
+      },
+      "unit_index": {
+        "entries": 405,
+        "vectorBytes": 622080,
+        "ftsBytes": 122880
+      },
+      "sec_index": {
+        "entries": 41,
+        "vectorBytes": 62976,
+        "ftsBytes": 40960
+      },
+      "doc_index": {
+        "entries": 6,
+        "vectorBytes": 9216,
+        "ftsBytes": 24576
+      }
+    },
+    "additionalEndpointIndex": {
+      "entries": 288,
+      "vectorBytes": 442368,
+      "ftsBytes": 122880,
+      "originalHtmlEndpoints": 190,
+      "ordinaryCompetitorWindows": 98,
+      "actualResolvableLinks": 13,
+      "sharedDestinationCollections": 2,
+      "sharedBlockMemberships": 64,
+      "equivalentExpandedPairs": 566
+    },
+    "sqliteVectorCacheBytes": 1597440
+  },
+  "warm": {
+    "totalStartupSeconds": 0.3987118750810623,
+    "stages": {
+      "ordinaryProjection": {
+        "seconds": 0.12819908279925585,
+        "inferredTexts": 0,
+        "cachedTexts": 0
+      },
+      "htmlOriginalsAndLinks": {
+        "seconds": 0.08147975010797381,
+        "inferredTexts": 0,
+        "cachedTexts": 0
+      },
+      "htmlProjection": {
+        "seconds": 0.0011612921953201294,
+        "inferredTexts": 0,
+        "cachedTexts": 0
+      },
+      "commonMixedIndexes": {
+        "seconds": 0.028431500308215618,
+        "inferredTexts": 0,
+        "cachedTexts": 571
+      },
+      "extraEndpointScoringIndex": {
+        "seconds": 0.005030333995819092,
+        "inferredTexts": 0,
+        "cachedTexts": 285
+      }
+    },
+    "ordinaryIndexes": {
+      "flat_index": {
+        "entries": 122,
+        "vectorBytes": 187392,
+        "ftsBytes": 114688
+      },
+      "unit_index": {
+        "entries": 405,
+        "vectorBytes": 622080,
+        "ftsBytes": 122880
+      },
+      "sec_index": {
+        "entries": 41,
+        "vectorBytes": 62976,
+        "ftsBytes": 40960
+      },
+      "doc_index": {
+        "entries": 6,
+        "vectorBytes": 9216,
+        "ftsBytes": 24576
+      }
+    },
+    "additionalEndpointIndex": {
+      "entries": 288,
+      "vectorBytes": 442368,
+      "ftsBytes": 122880,
+      "originalHtmlEndpoints": 190,
+      "ordinaryCompetitorWindows": 98,
+      "actualResolvableLinks": 13,
+      "sharedDestinationCollections": 2,
+      "sharedBlockMemberships": 64,
+      "equivalentExpandedPairs": 566
+    },
+    "sqliteVectorCacheBytes": 1597440
+  }
+}

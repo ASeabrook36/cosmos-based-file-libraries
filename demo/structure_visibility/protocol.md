@@ -1,0 +1,24 @@
+# Does showing document structure help an agent find the complete evidence?
+
+Compare two presentations of one local reader over previously unused documents and questions. The outcome of interest is the time and model tokens required to obtain all the original evidence for a question. Retrieval coverage and factual answer quality are scored separately.
+
+## What changes
+
+Every session starts with a search for the exact question. One agent sees a flat ranked passage list. The other sees the same ranked hits with their place in the document and section and the estimated cost of reading more. The source excerpts, ranks, file locations and usable identifiers must agree. The treatment can group matches or label their paths while preserving global rank. Both agents can use the same search, outline and read tools, with identical descriptions, scope options, source selection, budgets and instructions. An explicit outline or read produces the same view for both. The changed metadata consumes real context. Per-response source limits apply before rendering either presentation.
+
+The opening has at most three ranked passages. Each agent may request up to three further actions, including failed tool requests, and can answer earlier. A read can deliver up to 420 source tokens at a time. The controller keeps its exact action and tool history. Every logical agent starts fresh. All model decisions and answers use the same ChatGPT-authenticated Codex model, GPT-6-Luna at medium reasoning effort. No Azure services or separately billed API models are used.
+
+## Freshness and order
+
+The fixture author fixes original Markdown files, questions, required claims and acceptable sets of source spans without inspecting reader results. The retrieval implementation has no access to the key. Seal the sources, key, software, model instructions, opening responses and schedule before running the model. Use all frozen questions. Run two repeats per question and presentation, alternating which presentation goes first across questions, then reversing that order within each question and reversing the question sequence on the second repeat. Timed agent sessions run serially. Model-based review starts after timed sessions finish.
+
+If a transport attempt returns no completed turn, retain its elapsed time and permit bounded retry. Never replace a completed answer. Retain failed or budget-exhausted sessions with their actual evidence. Check included allowance before physical launches and stop at the preselected 90% account meter. Report any unrun slots explicitly.
+
+## Scoring
+
+1. Verify each returned source range and revision against the original file. Accumulate delivered original lines after every action, beginning with the opening. For each frozen claim, at least one of its complete acceptable span sets must be present. A question has complete evidence only when every required claim is covered. Outlines, tool descriptions and breadcrumb labels alone earn no original-source credit.
+2. First report complete sessions per attempted arm, partial claim recall, paired gains and losses, and the number complete on the opening alone. On pairs where both finish with complete evidence, compare elapsed time and actual provider tokens through the first complete **source delivery**. Report both the whole group and the subset that needed a follow-up after the common opening. A preloaded opening needs zero model tokens to request. Also report the independently tokenized visible search payload and full-session model tokens, including reading the returned evidence and writing the answer. Provider tokens mean reported input plus output; cached input is included in input and reported separately. A failed retrieval has no finite time to complete evidence.
+3. Time starts at opening retrieval and includes agent decision time and local tool time up to the qualifying response. Exclude quota-meter checks from agent time and keep wall times separately. Record the bytes presented, per-call timings, failures, input, cached input, output, and individual pairs. Report paired medians and wins, losses and ties, with unsuccessful retrievals shown alongside time comparisons. Examine individual questions and both orderings. This is a controlled local agent-loop benchmark with actual model calls.
+4. Review the final answer independently of the retrieval score. Hide method, timing, run identifiers and tool trace from the reviewers. Accept equivalent wording. A factually passing answer must give all requested facts accurately and contain no material incorrect addition. A correct answer can still miss a frozen source span.
+
+Make no claim of a joint improvement unless the structured presentation holds or improves complete recall and the relevant paired comparisons support lower time and fewer tokens. A small panel on one model cannot establish a general speed or accuracy effect.

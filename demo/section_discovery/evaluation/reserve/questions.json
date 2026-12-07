@@ -1,0 +1,34 @@
+[
+  {
+    "id": "R01",
+    "question": "The automatic conflict resolver has reused an old resolution. I want it reflected in my files but want to inspect the result before it is staged. What option gives me that separation, and how would I stage the reviewed result?"
+  },
+  {
+    "id": "R02",
+    "question": "We are transferring shelved changes to another repository. In a script, how can I create the export chain and obtain its object ID without storing it to a ref? By default does importing it replace or add to the destination’s existing stash list?"
+  },
+  {
+    "id": "R03",
+    "question": "Two guides describe creating an orphan branch. What happens to tracked paths with git switch, and what index and worktree contents does git checkout prepare when started from a specified commit?"
+  },
+  {
+    "id": "R04",
+    "question": "I will limit shelving and cleaning to particular paths. When shelving tracked edits, what happens to index and worktree entries outside that path selection? For cleaning with an explicit path selection, does the directory-recursion flag still change which matching untracked paths are considered?"
+  },
+  {
+    "id": "R05",
+    "question": "When parallel checkout has been enabled, what default minimum file count is used before Git attempts it, and why have a minimum at all?"
+  },
+  {
+    "id": "R06",
+    "question": "An expiration pass removes the previous top reflog entry. Which option updates the reference to the new top in this case, and for what kind of reference is that option ignored?"
+  },
+  {
+    "id": "R07",
+    "question": "These manuals mention that rename detection can take a similarity threshold. What exact numeric similarity percentage do they specify when that optional threshold is left out?"
+  },
+  {
+    "id": "R08",
+    "question": "These manuals say branch names have to pass reference-format checks. What exact numeric range of ASCII control code points do the supplied manuals say that checker rejects?"
+  }
+]

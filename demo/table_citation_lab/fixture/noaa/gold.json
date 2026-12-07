@@ -1,0 +1,333 @@
+[
+  {
+    "id": "W01",
+    "question": "At Boston Logan, what are September’s normal daily maximum and minimum temperatures?",
+    "answer": "At Boston Logan in September the normal daily maximum is 73.1 °F and the normal daily minimum is 58.2 °F.",
+    "facts": [
+      {
+        "text": "At Boston Logan in September the normal daily maximum is 73.1 °F and the normal daily minimum is 58.2 °F.",
+        "evidence": [
+          {
+            "document": "boston-logan.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) | Normal snowfall total (in) |"
+          },
+          {
+            "document": "boston-logan.md",
+            "quote": "| September | 65.6 | 73.1 | 58.2 | 3.56 | 0.0 |"
+          }
+        ]
+      }
+    ],
+    "category": "single-row",
+    "expectedAbsence": false
+  },
+  {
+    "id": "W02",
+    "question": "For July, which Portland airport is wetter on average: the Jetport in Maine or the International Airport in Oregon? Give the difference in inches.",
+    "answer": "The Maine Jetport has 2.92 inches more normal July precipitation than the Oregon airport.",
+    "facts": [
+      {
+        "text": "The Maine Jetport has 2.92 inches more normal July precipitation than the Oregon airport.",
+        "evidence": [
+          {
+            "document": "portland-maine.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) | Normal snowfall total (in) |"
+          },
+          {
+            "document": "portland-maine.md",
+            "quote": "| July | 70.4 | 79.5 | 61.2 | 3.43 | 0.0 |"
+          },
+          {
+            "document": "portland-oregon.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) | Normal snowfall total (in) |"
+          },
+          {
+            "document": "portland-oregon.md",
+            "quote": "| July | 70.2 | 81.9 | 58.5 | 0.51 | 0.0 |"
+          }
+        ]
+      }
+    ],
+    "category": "cross-station",
+    "expectedAbsence": false
+  },
+  {
+    "id": "W03",
+    "question": "How much cooler is the normal July daily high downtown in San Francisco than at San Francisco International Airport?",
+    "answer": "The downtown normal July daily maximum is 6.3 °F cooler than the airport's.",
+    "facts": [
+      {
+        "text": "The downtown normal July daily maximum is 6.3 °F cooler than the airport's.",
+        "evidence": [
+          {
+            "document": "san-francisco-downtown.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) |"
+          },
+          {
+            "document": "san-francisco-downtown.md",
+            "quote": "| July | 60.3 | 66.3 | 54.4 | 0.01 |"
+          },
+          {
+            "document": "san-francisco-airport.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) |"
+          },
+          {
+            "document": "san-francisco-airport.md",
+            "quote": "| July | 64.0 | 72.6 | 55.3 | 0.00 |"
+          }
+        ]
+      }
+    ],
+    "category": "cross-station",
+    "expectedAbsence": false
+  },
+  {
+    "id": "W04",
+    "question": "Do Central Park Tower and New York JFK have the same January normal daily maximum? What normal daily minimum goes with each?",
+    "answer": "The two January maximums agree. Central Park Tower's normal daily minimum is 27.9 °F and JFK's is 26.2 °F.",
+    "facts": [
+      {
+        "text": "The two January maximums agree.",
+        "evidence": [
+          {
+            "document": "central-park.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) | Normal snowfall total (in) |"
+          },
+          {
+            "document": "central-park.md",
+            "quote": "| January | 33.7 | 39.5 | 27.9 | 3.64 | 8.8 |"
+          },
+          {
+            "document": "new-york-jfk.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) | Normal snowfall total (in) |"
+          },
+          {
+            "document": "new-york-jfk.md",
+            "quote": "| January | 32.8 | 39.5 | 26.2 | 3.23 | 7.5 |"
+          }
+        ]
+      },
+      {
+        "text": "Central Park Tower's normal daily minimum is 27.9 °F and JFK's is 26.2 °F.",
+        "evidence": [
+          {
+            "document": "central-park.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) | Normal snowfall total (in) |"
+          },
+          {
+            "document": "central-park.md",
+            "quote": "| January | 33.7 | 39.5 | 27.9 | 3.64 | 8.8 |"
+          },
+          {
+            "document": "new-york-jfk.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) | Normal snowfall total (in) |"
+          },
+          {
+            "document": "new-york-jfk.md",
+            "quote": "| January | 32.8 | 39.5 | 26.2 | 3.23 | 7.5 |"
+          }
+        ]
+      }
+    ],
+    "category": "cross-station",
+    "expectedAbsence": false
+  },
+  {
+    "id": "W05",
+    "question": "At Atlanta Hartsfield, does normal precipitation go up or down between January and July, and by how much?",
+    "answer": "Atlanta's normal monthly precipitation increases by 0.16 inch from January to July.",
+    "facts": [
+      {
+        "text": "Atlanta's normal monthly precipitation increases by 0.16 inch from January to July.",
+        "evidence": [
+          {
+            "document": "atlanta-hartsfield.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) | Normal snowfall total (in) |"
+          },
+          {
+            "document": "atlanta-hartsfield.md",
+            "quote": "| January | 44.8 | 54.0 | 35.6 | 4.59 | 1.0 |"
+          },
+          {
+            "document": "atlanta-hartsfield.md",
+            "quote": "| July | 80.9 | 90.1 | 71.8 | 4.75 | 0.0 |"
+          }
+        ]
+      }
+    ],
+    "category": "same-table-comparison",
+    "expectedAbsence": false
+  },
+  {
+    "id": "W06",
+    "question": "For March snow planning, compare Boston Logan, Chicago O'Hare, Central Park Tower and Portland International Jetport in Maine. Which of those four has the greatest normal snowfall, and how many inches is it?",
+    "answer": "Portland International Jetport in Maine has the greatest normal March snowfall of the four, 13.6 inches.",
+    "facts": [
+      {
+        "text": "Portland International Jetport in Maine has the greatest normal March snowfall of the four, 13.6 inches.",
+        "evidence": [
+          {
+            "document": "boston-logan.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) | Normal snowfall total (in) |"
+          },
+          {
+            "document": "boston-logan.md",
+            "quote": "| March | 38.3 | 45.5 | 31.1 | 4.17 | 9.0 |"
+          },
+          {
+            "document": "chicago-ohare.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) | Normal snowfall total (in) |"
+          },
+          {
+            "document": "chicago-ohare.md",
+            "quote": "| March | 39.0 | 47.0 | 31.0 | 2.45 | 5.5 |"
+          },
+          {
+            "document": "central-park.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) | Normal snowfall total (in) |"
+          },
+          {
+            "document": "central-park.md",
+            "quote": "| March | 42.8 | 49.9 | 35.8 | 4.29 | 5.0 |"
+          },
+          {
+            "document": "portland-maine.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) | Normal snowfall total (in) |"
+          },
+          {
+            "document": "portland-maine.md",
+            "quote": "| March | 34.1 | 42.3 | 26.0 | 4.08 | 13.6 |"
+          }
+        ]
+      }
+    ],
+    "category": "four-station-comparison",
+    "expectedAbsence": false
+  },
+  {
+    "id": "W07",
+    "question": "Can I read a numerical July snowfall normal from the San Francisco Downtown table? What July precipitation normal does that table give?",
+    "answer": "The downtown table does not report a numerical snowfall normal. Its July normal precipitation is 0.01 inch.",
+    "facts": [
+      {
+        "text": "The downtown table does not report a numerical snowfall normal.",
+        "evidence": [
+          {
+            "document": "san-francisco-downtown.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) |"
+          }
+        ]
+      },
+      {
+        "text": "Its July normal precipitation is 0.01 inch.",
+        "evidence": [
+          {
+            "document": "san-francisco-downtown.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) |"
+          },
+          {
+            "document": "san-francisco-downtown.md",
+            "quote": "| July | 60.3 | 66.3 | 54.4 | 0.01 |"
+          }
+        ]
+      }
+    ],
+    "category": "absent-field",
+    "expectedAbsence": true
+  },
+  {
+    "id": "W08",
+    "question": "Does the Boston Logan July table entry tell me the temperature observed on July 4, 2015? What mean temperature does the entry actually give?",
+    "answer": "No. It reports a monthly climate normal, so it does not establish the observed temperature on that day. The July normal mean temperature is 74.1 °F.",
+    "facts": [
+      {
+        "text": "No. It reports a monthly climate normal, so it does not establish the observed temperature on that day.",
+        "evidence": [
+          {
+            "document": "boston-logan.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) | Normal snowfall total (in) |"
+          },
+          {
+            "document": "boston-logan.md",
+            "quote": "| July | 74.1 | 82.1 | 66.0 | 3.27 | 0.0 |"
+          }
+        ]
+      },
+      {
+        "text": "The July normal mean temperature is 74.1 °F.",
+        "evidence": [
+          {
+            "document": "boston-logan.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) | Normal snowfall total (in) |"
+          },
+          {
+            "document": "boston-logan.md",
+            "quote": "| July | 74.1 | 82.1 | 66.0 | 3.27 | 0.0 |"
+          }
+        ]
+      }
+    ],
+    "category": "outside-time-resolution",
+    "expectedAbsence": true
+  },
+  {
+    "id": "W09",
+    "question": "Is the gap in mean temperature between the Portland airports in Maine and Oregon bigger in January or October? By how many degrees is the larger gap bigger?",
+    "answer": "The gap is bigger in January. The January gap exceeds the October gap by 12.6 °F.",
+    "facts": [
+      {
+        "text": "The gap is bigger in January. The January gap exceeds the October gap by 12.6 °F.",
+        "evidence": [
+          {
+            "document": "portland-maine.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) | Normal snowfall total (in) |"
+          },
+          {
+            "document": "portland-maine.md",
+            "quote": "| January | 24.0 | 32.4 | 15.6 | 3.50 | 18.6 |"
+          },
+          {
+            "document": "portland-oregon.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) | Normal snowfall total (in) |"
+          },
+          {
+            "document": "portland-oregon.md",
+            "quote": "| January | 41.9 | 47.5 | 36.2 | 5.03 | 1.7 |"
+          },
+          {
+            "document": "portland-maine.md",
+            "quote": "| October | 50.3 | 59.5 | 41.0 | 5.25 | 0.2 |"
+          },
+          {
+            "document": "portland-oregon.md",
+            "quote": "| October | 55.6 | 64.4 | 46.7 | 3.42 | 0.0 |"
+          }
+        ]
+      }
+    ],
+    "category": "cross-station-cross-month",
+    "expectedAbsence": false
+  },
+  {
+    "id": "W10",
+    "question": "In the Chicago O'Hare February row, what numbers belong under normal precipitation and normal snowfall, respectively?",
+    "answer": "February normal precipitation is 1.97 inches and normal snowfall is 10.7 inches.",
+    "facts": [
+      {
+        "text": "February normal precipitation is 1.97 inches and normal snowfall is 10.7 inches.",
+        "evidence": [
+          {
+            "document": "chicago-ohare.md",
+            "quote": "| Month | Mean temperature (°F) | Mean daily maximum temperature (°F) | Mean daily minimum temperature (°F) | Normal precipitation total (in) | Normal snowfall total (in) |"
+          },
+          {
+            "document": "chicago-ohare.md",
+            "quote": "| February | 28.8 | 35.7 | 21.8 | 1.97 | 10.7 |"
+          }
+        ]
+      }
+    ],
+    "category": "single-row",
+    "expectedAbsence": false
+  }
+]

@@ -1,0 +1,617 @@
+{
+  "all": {
+    "arms": {
+      "flat": {
+        "supported": 81,
+        "n": 160,
+        "meanTotalTokens": 13912.6,
+        "medianSessionSeconds": 62.5
+      },
+      "nearby": {
+        "supported": 74,
+        "n": 160,
+        "meanTotalTokens": 13918.3,
+        "medianSessionSeconds": 66.4
+      },
+      "publisher": {
+        "supported": 79,
+        "n": 160,
+        "meanTotalTokens": 13881.2,
+        "medianSessionSeconds": 66.4
+      },
+      "structure": {
+        "supported": 60,
+        "n": 160,
+        "meanTotalTokens": 13920.2,
+        "medianSessionSeconds": 65.8
+      }
+    },
+    "comparisons": {
+      "flat": {
+        "wins": 6,
+        "losses": 27,
+        "ties": 127,
+        "gainPP": -13.12,
+        "pairedClusterBootstrap95PP": [
+          -20.62,
+          -5.62
+        ],
+        "familiesPP": {
+          "fiqa": -15.0,
+          "clapnq": -10.0,
+          "govt": -17.5,
+          "cloud": -10.0
+        },
+        "familyResample95PP": [
+          -16.25,
+          -10.0
+        ],
+        "leaveOneFamilyOutPP": {
+          "fiqa": -12.5,
+          "clapnq": -14.17,
+          "govt": -11.67,
+          "cloud": -14.17
+        },
+        "tiersPP": {
+          "luna": -15.0,
+          "sol": -11.25
+        },
+        "clusters": 80
+      },
+      "nearby": {
+        "wins": 3,
+        "losses": 17,
+        "ties": 140,
+        "gainPP": -8.75,
+        "pairedClusterBootstrap95PP": [
+          -14.37,
+          -3.75
+        ],
+        "familiesPP": {
+          "fiqa": -10.0,
+          "clapnq": -2.5,
+          "govt": -10.0,
+          "cloud": -12.5
+        },
+        "familyResample95PP": [
+          -11.88,
+          -4.38
+        ],
+        "leaveOneFamilyOutPP": {
+          "fiqa": -8.33,
+          "clapnq": -10.83,
+          "govt": -8.33,
+          "cloud": -7.5
+        },
+        "tiersPP": {
+          "luna": -12.5,
+          "sol": -5.0
+        },
+        "clusters": 80
+      },
+      "publisher": {
+        "wins": 9,
+        "losses": 28,
+        "ties": 123,
+        "gainPP": -11.88,
+        "pairedClusterBootstrap95PP": [
+          -20.0,
+          -3.12
+        ],
+        "familiesPP": {
+          "fiqa": -22.5,
+          "clapnq": -12.5,
+          "govt": -10.0,
+          "cloud": -2.5
+        },
+        "familyResample95PP": [
+          -19.38,
+          -5.0
+        ],
+        "leaveOneFamilyOutPP": {
+          "fiqa": -8.33,
+          "clapnq": -11.67,
+          "govt": -12.5,
+          "cloud": -15.0
+        },
+        "tiersPP": {
+          "luna": -10.0,
+          "sol": -13.75
+        },
+        "clusters": 80
+      }
+    }
+  },
+  "validKeys": {
+    "arms": {
+      "flat": {
+        "supported": 76,
+        "n": 140,
+        "meanTotalTokens": 13895.1,
+        "medianSessionSeconds": 64.0
+      },
+      "nearby": {
+        "supported": 72,
+        "n": 140,
+        "meanTotalTokens": 13900.2,
+        "medianSessionSeconds": 66.4
+      },
+      "publisher": {
+        "supported": 77,
+        "n": 140,
+        "meanTotalTokens": 13872.2,
+        "medianSessionSeconds": 67.3
+      },
+      "structure": {
+        "supported": 59,
+        "n": 140,
+        "meanTotalTokens": 13901.6,
+        "medianSessionSeconds": 65.8
+      }
+    },
+    "comparisons": {
+      "flat": {
+        "wins": 6,
+        "losses": 23,
+        "ties": 111,
+        "gainPP": -12.14,
+        "pairedClusterBootstrap95PP": [
+          -20.0,
+          -4.29
+        ],
+        "familiesPP": {
+          "fiqa": -8.82,
+          "clapnq": -11.11,
+          "govt": -19.44,
+          "cloud": -8.82
+        },
+        "familyResample95PP": [
+          -16.9,
+          -8.82
+        ],
+        "leaveOneFamilyOutPP": {
+          "fiqa": -13.21,
+          "clapnq": -12.5,
+          "govt": -9.62,
+          "cloud": -13.21
+        },
+        "tiersPP": {
+          "luna": -14.29,
+          "sol": -10.0
+        },
+        "clusters": 70
+      },
+      "nearby": {
+        "wins": 3,
+        "losses": 16,
+        "ties": 121,
+        "gainPP": -9.29,
+        "pairedClusterBootstrap95PP": [
+          -15.71,
+          -3.57
+        ],
+        "familiesPP": {
+          "fiqa": -11.76,
+          "clapnq": -2.78,
+          "govt": -11.11,
+          "cloud": -11.76
+        },
+        "familyResample95PP": [
+          -11.76,
+          -4.93
+        ],
+        "leaveOneFamilyOutPP": {
+          "fiqa": -8.49,
+          "clapnq": -11.54,
+          "govt": -8.65,
+          "cloud": -8.49
+        },
+        "tiersPP": {
+          "luna": -12.86,
+          "sol": -5.71
+        },
+        "clusters": 70
+      },
+      "publisher": {
+        "wins": 8,
+        "losses": 26,
+        "ties": 106,
+        "gainPP": -12.86,
+        "pairedClusterBootstrap95PP": [
+          -22.14,
+          -3.57
+        ],
+        "familiesPP": {
+          "fiqa": -20.59,
+          "clapnq": -13.89,
+          "govt": -11.11,
+          "cloud": -5.88
+        },
+        "familyResample95PP": [
+          -18.12,
+          -7.97
+        ],
+        "leaveOneFamilyOutPP": {
+          "fiqa": -10.38,
+          "clapnq": -12.5,
+          "govt": -13.46,
+          "cloud": -15.09
+        },
+        "tiersPP": {
+          "luna": -11.43,
+          "sol": -14.29
+        },
+        "clusters": 70
+      }
+    }
+  },
+  "answerable": {
+    "arms": {
+      "flat": {
+        "supported": 45,
+        "n": 96,
+        "meanTotalTokens": 13912.3,
+        "medianSessionSeconds": 59.9
+      },
+      "nearby": {
+        "supported": 38,
+        "n": 96,
+        "meanTotalTokens": 13921.4,
+        "medianSessionSeconds": 61.9
+      },
+      "publisher": {
+        "supported": 49,
+        "n": 96,
+        "meanTotalTokens": 13887.1,
+        "medianSessionSeconds": 61.2
+      },
+      "structure": {
+        "supported": 32,
+        "n": 96,
+        "meanTotalTokens": 13924.9,
+        "medianSessionSeconds": 61.3
+      }
+    },
+    "comparisons": {
+      "flat": {
+        "wins": 3,
+        "losses": 16,
+        "ties": 77,
+        "gainPP": -13.54,
+        "pairedClusterBootstrap95PP": [
+          -23.96,
+          -4.17
+        ],
+        "familiesPP": {
+          "fiqa": -12.5,
+          "clapnq": -8.33,
+          "govt": -20.83,
+          "cloud": -12.5
+        },
+        "familyResample95PP": [
+          -18.75,
+          -9.38
+        ],
+        "leaveOneFamilyOutPP": {
+          "fiqa": -13.89,
+          "clapnq": -15.28,
+          "govt": -11.11,
+          "cloud": -13.89
+        },
+        "tiersPP": {
+          "luna": -18.75,
+          "sol": -8.33
+        },
+        "clusters": 48
+      },
+      "nearby": {
+        "wins": 1,
+        "losses": 7,
+        "ties": 88,
+        "gainPP": -6.25,
+        "pairedClusterBootstrap95PP": [
+          -11.46,
+          -1.04
+        ],
+        "familiesPP": {
+          "fiqa": -8.33,
+          "clapnq": -4.17,
+          "govt": -8.33,
+          "cloud": -4.17
+        },
+        "familyResample95PP": [
+          -8.33,
+          -4.17
+        ],
+        "leaveOneFamilyOutPP": {
+          "fiqa": -5.56,
+          "clapnq": -6.94,
+          "govt": -5.56,
+          "cloud": -6.94
+        },
+        "tiersPP": {
+          "luna": -10.42,
+          "sol": -2.08
+        },
+        "clusters": 48
+      },
+      "publisher": {
+        "wins": 3,
+        "losses": 20,
+        "ties": 73,
+        "gainPP": -17.71,
+        "pairedClusterBootstrap95PP": [
+          -28.12,
+          -7.29
+        ],
+        "familiesPP": {
+          "fiqa": -25.0,
+          "clapnq": -12.5,
+          "govt": -16.67,
+          "cloud": -16.67
+        },
+        "familyResample95PP": [
+          -22.92,
+          -13.54
+        ],
+        "leaveOneFamilyOutPP": {
+          "fiqa": -15.28,
+          "clapnq": -19.44,
+          "govt": -18.06,
+          "cloud": -18.06
+        },
+        "tiersPP": {
+          "luna": -16.67,
+          "sol": -18.75
+        },
+        "clusters": 48
+      }
+    }
+  },
+  "partial": {
+    "arms": {
+      "flat": {
+        "supported": 9,
+        "n": 32,
+        "meanTotalTokens": 13903.4,
+        "medianSessionSeconds": 67.1
+      },
+      "nearby": {
+        "supported": 10,
+        "n": 32,
+        "meanTotalTokens": 13905.7,
+        "medianSessionSeconds": 76.5
+      },
+      "publisher": {
+        "supported": 5,
+        "n": 32,
+        "meanTotalTokens": 13859.6,
+        "medianSessionSeconds": 76.5
+      },
+      "structure": {
+        "supported": 5,
+        "n": 32,
+        "meanTotalTokens": 13908.2,
+        "medianSessionSeconds": 82.6
+      }
+    },
+    "comparisons": {
+      "flat": {
+        "wins": 0,
+        "losses": 4,
+        "ties": 28,
+        "gainPP": -12.5,
+        "pairedClusterBootstrap95PP": [
+          -21.88,
+          -3.12
+        ],
+        "familiesPP": {
+          "govt": -12.5,
+          "cloud": -25.0,
+          "fiqa": -12.5,
+          "clapnq": 0
+        },
+        "familyResample95PP": [
+          -21.88,
+          -3.12
+        ],
+        "leaveOneFamilyOutPP": {
+          "govt": -12.5,
+          "cloud": -8.33,
+          "fiqa": -12.5,
+          "clapnq": -16.67
+        },
+        "tiersPP": {
+          "luna": -12.5,
+          "sol": -12.5
+        },
+        "clusters": 16
+      },
+      "nearby": {
+        "wins": 0,
+        "losses": 5,
+        "ties": 27,
+        "gainPP": -15.62,
+        "pairedClusterBootstrap95PP": [
+          -28.12,
+          -6.25
+        ],
+        "familiesPP": {
+          "govt": -25.0,
+          "cloud": -37.5,
+          "fiqa": 0,
+          "clapnq": 0
+        },
+        "familyResample95PP": [
+          -31.25,
+          0.0
+        ],
+        "leaveOneFamilyOutPP": {
+          "govt": -12.5,
+          "cloud": -8.33,
+          "fiqa": -20.83,
+          "clapnq": -20.83
+        },
+        "tiersPP": {
+          "luna": -25.0,
+          "sol": -6.25
+        },
+        "clusters": 16
+      },
+      "publisher": {
+        "wins": 3,
+        "losses": 3,
+        "ties": 26,
+        "gainPP": 0.0,
+        "pairedClusterBootstrap95PP": [
+          -18.75,
+          18.75
+        ],
+        "familiesPP": {
+          "govt": 0,
+          "cloud": 12.5,
+          "fiqa": -12.5,
+          "clapnq": 0
+        },
+        "familyResample95PP": [
+          -9.38,
+          9.38
+        ],
+        "leaveOneFamilyOutPP": {
+          "govt": 0,
+          "cloud": -4.17,
+          "fiqa": 4.17,
+          "clapnq": 0
+        },
+        "tiersPP": {
+          "luna": 0,
+          "sol": 0
+        },
+        "clusters": 16
+      }
+    }
+  },
+  "unanswerable": {
+    "arms": {
+      "flat": {
+        "supported": 27,
+        "n": 32,
+        "meanTotalTokens": 13922.7,
+        "medianSessionSeconds": 66.5
+      },
+      "nearby": {
+        "supported": 26,
+        "n": 32,
+        "meanTotalTokens": 13921.5,
+        "medianSessionSeconds": 66.5
+      },
+      "publisher": {
+        "supported": 25,
+        "n": 32,
+        "meanTotalTokens": 13885.2,
+        "medianSessionSeconds": 64.4
+      },
+      "structure": {
+        "supported": 23,
+        "n": 32,
+        "meanTotalTokens": 13918.1,
+        "medianSessionSeconds": 68.4
+      }
+    },
+    "comparisons": {
+      "flat": {
+        "wins": 3,
+        "losses": 7,
+        "ties": 22,
+        "gainPP": -12.5,
+        "pairedClusterBootstrap95PP": [
+          -31.25,
+          6.25
+        ],
+        "familiesPP": {
+          "clapnq": -25.0,
+          "fiqa": -25.0,
+          "govt": -12.5,
+          "cloud": 12.5
+        },
+        "familyResample95PP": [
+          -25.0,
+          3.12
+        ],
+        "leaveOneFamilyOutPP": {
+          "clapnq": -8.33,
+          "fiqa": -8.33,
+          "govt": -12.5,
+          "cloud": -20.83
+        },
+        "tiersPP": {
+          "luna": -6.25,
+          "sol": -18.75
+        },
+        "clusters": 16
+      },
+      "nearby": {
+        "wins": 2,
+        "losses": 5,
+        "ties": 25,
+        "gainPP": -9.38,
+        "pairedClusterBootstrap95PP": [
+          -25.0,
+          3.12
+        ],
+        "familiesPP": {
+          "clapnq": 0,
+          "fiqa": -25.0,
+          "govt": 0,
+          "cloud": -12.5
+        },
+        "familyResample95PP": [
+          -18.75,
+          0.0
+        ],
+        "leaveOneFamilyOutPP": {
+          "clapnq": -12.5,
+          "fiqa": -4.17,
+          "govt": -12.5,
+          "cloud": -8.33
+        },
+        "tiersPP": {
+          "luna": -6.25,
+          "sol": -12.5
+        },
+        "clusters": 16
+      },
+      "publisher": {
+        "wins": 3,
+        "losses": 5,
+        "ties": 24,
+        "gainPP": -6.25,
+        "pairedClusterBootstrap95PP": [
+          -25.0,
+          12.5
+        ],
+        "familiesPP": {
+          "clapnq": -25.0,
+          "fiqa": -25.0,
+          "govt": 0,
+          "cloud": 25.0
+        },
+        "familyResample95PP": [
+          -25.0,
+          12.5
+        ],
+        "leaveOneFamilyOutPP": {
+          "clapnq": 0,
+          "fiqa": 0,
+          "govt": -8.33,
+          "cloud": -16.67
+        },
+        "tiersPP": {
+          "luna": 0,
+          "sol": -12.5
+        },
+        "clusters": 16
+      }
+    }
+  }
+}

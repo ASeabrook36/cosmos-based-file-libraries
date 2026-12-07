@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "flat": {
+      "count": 102,
+      "p50": 7.21,
+      "p95": 14.87
+    },
+    "ranked_single": {
+      "count": 102,
+      "p50": 7.8,
+      "p95": 16.94
+    },
+    "ranked_with_menu": {
+      "count": 102,
+      "p50": 11.78,
+      "p95": 45.25
+    }
+  },
+  "sourceParityComparisons": 170,
+  "standalone": {
+    "flat": {
+      "vectors": 630,
+      "float32VectorBytes": 967680,
+      "sqliteFTS5DatabaseBytes": 770048,
+      "indexedTextUtf8Bytes": 460635,
+      "combinedFTS5AndVectorBytes": 1737728
+    },
+    "ranked_single": {
+      "vectors": 1592,
+      "float32VectorBytes": 2445312,
+      "sqliteFTS5DatabaseBytes": 2134016,
+      "indexedTextUtf8Bytes": 1314579,
+      "combinedFTS5AndVectorBytes": 4579328
+    }
+  },
+  "extraPrecomputedOverlapIntegerBytes": 10288,
+  "indexedNotesFileBytes": 471335
+}

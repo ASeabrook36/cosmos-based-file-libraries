@@ -1,0 +1,224 @@
+[
+  {
+    "id": "M01",
+    "question": "What city and highway mileage are listed for the 1999 Chevrolet Corvette with the 5.7-litre engine and manual(m6) transmission?",
+    "answer": "16 city mpg and 26 highway mpg.",
+    "facts": [
+      {
+        "text": "16 city mpg and 26 highway mpg.",
+        "evidence": [
+          {
+            "document": "chevrolet.md",
+            "quote": "| Manufacturer | Model | Displacement (litres) | Year | Cylinders | Transmission | Drive | City mpg | Highway mpg | Fuel code | Class |"
+          },
+          {
+            "document": "chevrolet.md",
+            "quote": "| chevrolet | corvette | 5.7 | 1999 | 8 | manual(m6) | r | 16 | 26 | p | 2seater |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M02",
+    "question": "For model = sonata, year = 2008, displacement 2.4 litres and transmission = manual(m5), give city and highway mpg.",
+    "answer": "21 city mpg and 31 highway mpg.",
+    "facts": [
+      {
+        "text": "21 city mpg and 31 highway mpg.",
+        "evidence": [
+          {
+            "document": "hyundai.md",
+            "quote": "| Manufacturer | Model | Displacement (litres) | Year | Cylinders | Transmission | Drive | City mpg | Highway mpg | Fuel code | Class |"
+          },
+          {
+            "document": "hyundai.md",
+            "quote": "| hyundai | sonata | 2.4 | 2008 | 4 | manual(m5) | f | 21 | 31 | r | midsize |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M03",
+    "question": "How much more highway mileage does the 1999 1.9-litre New Beetle get with manual(m5) than with auto(l4)?",
+    "answer": "The manual gets 3 more highway mpg (44 versus 41).",
+    "facts": [
+      {
+        "text": "The manual gets 3 more highway mpg (44 versus 41).",
+        "evidence": [
+          {
+            "document": "volkswagen.md",
+            "quote": "| Manufacturer | Model | Displacement (litres) | Year | Cylinders | Transmission | Drive | City mpg | Highway mpg | Fuel code | Class |"
+          },
+          {
+            "document": "volkswagen.md",
+            "quote": "| volkswagen | new beetle | 1.9 | 1999 | 4 | manual(m5) | f | 35 | 44 | d | subcompact |"
+          },
+          {
+            "document": "volkswagen.md",
+            "quote": "| volkswagen | new beetle | 1.9 | 1999 | 4 | auto(l4) | f | 29 | 41 | d | subcompact |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M04",
+    "question": "Does specifying the 2008 Subaru forester awd, 2.5 litres and manual(m5), uniquely determine highway mpg? Give the listed possibilities and their fuel codes.",
+    "answer": "No. Fuel code r has 27 highway mpg. Fuel code p has 25 highway mpg.",
+    "facts": [
+      {
+        "text": "No. Fuel code r has 27 highway mpg.",
+        "evidence": [
+          {
+            "document": "subaru.md",
+            "quote": "| Manufacturer | Model | Displacement (litres) | Year | Cylinders | Transmission | Drive | City mpg | Highway mpg | Fuel code | Class |"
+          },
+          {
+            "document": "subaru.md",
+            "quote": "| subaru | forester awd | 2.5 | 2008 | 4 | manual(m5) | 4 | 20 | 27 | r | suv |"
+          }
+        ]
+      },
+      {
+        "text": "Fuel code p has 25 highway mpg.",
+        "evidence": [
+          {
+            "document": "subaru.md",
+            "quote": "| Manufacturer | Model | Displacement (litres) | Year | Cylinders | Transmission | Drive | City mpg | Highway mpg | Fuel code | Class |"
+          },
+          {
+            "document": "subaru.md",
+            "quote": "| subaru | forester awd | 2.5 | 2008 | 4 | manual(m5) | 4 | 19 | 25 | p | suv |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M05",
+    "question": "Which two city/highway mpg numbers are printed for the 2008 Range Rover, 4.2 litres?",
+    "answer": "12 city mpg and 18 highway mpg.",
+    "facts": [
+      {
+        "text": "12 city mpg and 18 highway mpg.",
+        "evidence": [
+          {
+            "document": "land-rover.md",
+            "quote": "| Manufacturer | Model | Displacement (litres) | Year | Cylinders | Transmission | Drive | City mpg | Highway mpg | Fuel code | Class |"
+          },
+          {
+            "document": "land-rover.md",
+            "quote": "| land rover | range rover | 4.2 | 2008 | 8 | auto(s6) | 4 | 12 | 18 | r | suv |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M06",
+    "question": "Compare highway mpg for the 1999 Toyota Corolla, 1.8 litres, with auto(l3) and auto(l4).",
+    "answer": "The auto(l3) is 30 highway mpg. The auto(l4) is 33 highway mpg.",
+    "facts": [
+      {
+        "text": "The auto(l3) is 30 highway mpg.",
+        "evidence": [
+          {
+            "document": "toyota.md",
+            "quote": "| Manufacturer | Model | Displacement (litres) | Year | Cylinders | Transmission | Drive | City mpg | Highway mpg | Fuel code | Class |"
+          },
+          {
+            "document": "toyota.md",
+            "quote": "| toyota | corolla | 1.8 | 1999 | 4 | auto(l3) | f | 24 | 30 | r | compact |"
+          }
+        ]
+      },
+      {
+        "text": "The auto(l4) is 33 highway mpg.",
+        "evidence": [
+          {
+            "document": "toyota.md",
+            "quote": "| Manufacturer | Model | Displacement (litres) | Year | Cylinders | Transmission | Drive | City mpg | Highway mpg | Fuel code | Class |"
+          },
+          {
+            "document": "toyota.md",
+            "quote": "| toyota | corolla | 1.8 | 1999 | 4 | auto(l4) | f | 24 | 33 | r | compact |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M07",
+    "question": "Model: tiburon. Year: 1999. Displacement: 2 litres. Transmission: manual(m5). What city and highway mpg does Hyundai list in this sample?",
+    "answer": "19 city mpg and 29 highway mpg.",
+    "facts": [
+      {
+        "text": "19 city mpg and 29 highway mpg.",
+        "evidence": [
+          {
+            "document": "hyundai.md",
+            "quote": "| Manufacturer | Model | Displacement (litres) | Year | Cylinders | Transmission | Drive | City mpg | Highway mpg | Fuel code | Class |"
+          },
+          {
+            "document": "hyundai.md",
+            "quote": "| hyundai | tiburon | 2 | 1999 | 4 | manual(m5) | f | 19 | 29 | r | subcompact |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M08",
+    "question": "Does the sample give the battery capacity in kWh for the 2008 Sonata?",
+    "answer": "No battery capacity (kWh) field is provided.",
+    "facts": [
+      {
+        "text": "No battery capacity (kWh) field is provided.",
+        "evidence": [
+          {
+            "document": "hyundai.md",
+            "quote": "| Manufacturer | Model | Displacement (litres) | Year | Cylinders | Transmission | Drive | City mpg | Highway mpg | Fuel code | Class |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M09",
+    "question": "What highway mpg is in the sample for a model-year 2004 Ford Mustang?",
+    "answer": "The dataset covers the 1999 and 2008 model years only, so no 2004 Mustang rating is supplied.",
+    "facts": [
+      {
+        "text": "The dataset covers the 1999 and 2008 model years only, so no 2004 Mustang rating is supplied.",
+        "evidence": [
+          {
+            "document": "ford.md",
+            "quote": "This dataset contains vehicle configurations for model years 1999 and 2008."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M10",
+    "question": "What city and highway ratings are listed for the 1999 Jeep Grand Cherokee 4WD with a 4-litre engine and auto(l4)?",
+    "answer": "15 city mpg and 20 highway mpg.",
+    "facts": [
+      {
+        "text": "15 city mpg and 20 highway mpg.",
+        "evidence": [
+          {
+            "document": "jeep.md",
+            "quote": "| Manufacturer | Model | Displacement (litres) | Year | Cylinders | Transmission | Drive | City mpg | Highway mpg | Fuel code | Class |"
+          },
+          {
+            "document": "jeep.md",
+            "quote": "| jeep | grand cherokee 4wd | 4 | 1999 | 6 | auto(l4) | 4 | 15 | 20 | r | suv |"
+          }
+        ]
+      }
+    ]
+  }
+]

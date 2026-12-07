@@ -1,0 +1,548 @@
+{
+  "boundaryAudit": {
+    "units": 46,
+    "thirdReviewed": 6,
+    "start": {
+      "yes": 31,
+      "no": 15
+    },
+    "end": {
+      "no": 20,
+      "yes": 25,
+      "unclear": 1
+    },
+    "level": {
+      "yes": 27,
+      "no": 19
+    },
+    "allThreeYes": 18
+  },
+  "metrics": {
+    "all/luna/windows": {
+      "n": 23,
+      "correct": 8,
+      "supported": 1,
+      "calls": {
+        "2": 8,
+        "1": 15
+      },
+      "attempts": 35,
+      "opened": {
+        "window": 17,
+        "nearby": 14
+      },
+      "matchedOfferedTypeChosen": {
+        "section": 7,
+        "nearby": 14,
+        "window": 10
+      },
+      "nonidenticalOpened": {
+        "window": 7
+      },
+      "sourceTokens": 2391.5,
+      "uniqueOriginalTokens": 2165.7,
+      "menuTokens": 227.9,
+      "applicationTokens": 2957.5,
+      "nativeSecondsMedian": 27.99,
+      "totalSecondsMedian": 28.16,
+      "grossInput": 48548.5,
+      "cachedInput": 38038.3,
+      "output": 226.1,
+      "supportedWithNewCitedLines": 1,
+      "supportedOnlyPostOpeningCitations": 0
+    },
+    "all/luna/headings": {
+      "n": 23,
+      "correct": 9,
+      "supported": 3,
+      "calls": {
+        "1": 18,
+        "2": 4,
+        "0": 1
+      },
+      "attempts": 27,
+      "opened": {
+        "window": 7,
+        "section": 12,
+        "nearby": 7
+      },
+      "matchedOfferedTypeChosen": {
+        "window": 7,
+        "section": 12,
+        "nearby": 7
+      },
+      "nonidenticalOpened": {
+        "section": 12
+      },
+      "sourceTokens": 2856.5,
+      "uniqueOriginalTokens": 2643.3,
+      "menuTokens": 202.0,
+      "applicationTokens": 3396.7,
+      "nativeSecondsMedian": 29.94,
+      "totalSecondsMedian": 30.06,
+      "grossInput": 43568.7,
+      "cachedInput": 32601.0,
+      "output": 231.8,
+      "supportedWithNewCitedLines": 0,
+      "supportedOnlyPostOpeningCitations": 0
+    },
+    "all/sol/windows": {
+      "n": 23,
+      "correct": 10,
+      "supported": 8,
+      "calls": {
+        "1": 16,
+        "2": 6,
+        "0": 1
+      },
+      "attempts": 28,
+      "opened": {
+        "nearby": 6,
+        "window": 22
+      },
+      "matchedOfferedTypeChosen": {
+        "nearby": 6,
+        "section": 7,
+        "window": 12,
+        "chapter": 3
+      },
+      "nonidenticalOpened": {
+        "window": 10
+      },
+      "sourceTokens": 3525.7,
+      "uniqueOriginalTokens": 3302,
+      "menuTokens": 227.9,
+      "applicationTokens": 4091.7,
+      "nativeSecondsMedian": 30.49,
+      "totalSecondsMedian": 30.64,
+      "grossInput": 54855.3,
+      "cachedInput": 44677.6,
+      "output": 397.3,
+      "supportedWithNewCitedLines": 5,
+      "supportedOnlyPostOpeningCitations": 3
+    },
+    "all/sol/headings": {
+      "n": 23,
+      "correct": 10,
+      "supported": 9,
+      "calls": {
+        "1": 19,
+        "2": 4
+      },
+      "attempts": 27,
+      "opened": {
+        "nearby": 5,
+        "window": 13,
+        "chapter": 4,
+        "section": 5
+      },
+      "matchedOfferedTypeChosen": {
+        "nearby": 5,
+        "window": 13,
+        "chapter": 4,
+        "section": 5
+      },
+      "nonidenticalOpened": {
+        "chapter": 4,
+        "section": 5
+      },
+      "sourceTokens": 3761.7,
+      "uniqueOriginalTokens": 3502.0,
+      "menuTokens": 202.0,
+      "applicationTokens": 4301.9,
+      "nativeSecondsMedian": 35.66,
+      "totalSecondsMedian": 35.91,
+      "grossInput": 59712.6,
+      "cachedInput": 46580.9,
+      "output": 601.7,
+      "supportedWithNewCitedLines": 7,
+      "supportedOnlyPostOpeningCitations": 2
+    },
+    "differentAuthoredOption/luna/windows": {
+      "n": 15,
+      "correct": 6,
+      "supported": 1,
+      "calls": {
+        "2": 4,
+        "1": 11
+      },
+      "attempts": 22,
+      "opened": {
+        "window": 9,
+        "nearby": 10
+      },
+      "matchedOfferedTypeChosen": {
+        "section": 7,
+        "nearby": 10,
+        "window": 2
+      },
+      "nonidenticalOpened": {
+        "window": 7
+      },
+      "sourceTokens": 2074.9,
+      "uniqueOriginalTokens": 1861,
+      "menuTokens": 227.2,
+      "applicationTokens": 2643.6,
+      "nativeSecondsMedian": 27.99,
+      "totalSecondsMedian": 28.16,
+      "grossInput": 46778.3,
+      "cachedInput": 36855.5,
+      "output": 231.5,
+      "supportedWithNewCitedLines": 1,
+      "supportedOnlyPostOpeningCitations": 0
+    },
+    "differentAuthoredOption/luna/headings": {
+      "n": 15,
+      "correct": 6,
+      "supported": 2,
+      "calls": {
+        "1": 11,
+        "2": 3,
+        "0": 1
+      },
+      "attempts": 17,
+      "opened": {
+        "window": 2,
+        "section": 12,
+        "nearby": 3
+      },
+      "matchedOfferedTypeChosen": {
+        "window": 2,
+        "section": 12,
+        "nearby": 3
+      },
+      "nonidenticalOpened": {
+        "section": 12
+      },
+      "sourceTokens": 2621.1,
+      "uniqueOriginalTokens": 2403.9,
+      "menuTokens": 187.6,
+      "applicationTokens": 3150.1,
+      "nativeSecondsMedian": 29.94,
+      "totalSecondsMedian": 30.06,
+      "grossInput": 42545.5,
+      "cachedInput": 30830.9,
+      "output": 235.1,
+      "supportedWithNewCitedLines": 0,
+      "supportedOnlyPostOpeningCitations": 0
+    },
+    "differentAuthoredOption/sol/windows": {
+      "n": 15,
+      "correct": 8,
+      "supported": 7,
+      "calls": {
+        "1": 9,
+        "2": 5,
+        "0": 1
+      },
+      "attempts": 19,
+      "opened": {
+        "nearby": 4,
+        "window": 15
+      },
+      "matchedOfferedTypeChosen": {
+        "nearby": 4,
+        "section": 7,
+        "window": 5,
+        "chapter": 3
+      },
+      "nonidenticalOpened": {
+        "window": 10
+      },
+      "sourceTokens": 3516.4,
+      "uniqueOriginalTokens": 3288.7,
+      "menuTokens": 227.2,
+      "applicationTokens": 4085.1,
+      "nativeSecondsMedian": 34.48,
+      "totalSecondsMedian": 34.6,
+      "grossInput": 56740.7,
+      "cachedInput": 46318.9,
+      "output": 410.7,
+      "supportedWithNewCitedLines": 5,
+      "supportedOnlyPostOpeningCitations": 3
+    },
+    "differentAuthoredOption/sol/headings": {
+      "n": 15,
+      "correct": 8,
+      "supported": 7,
+      "calls": {
+        "1": 12,
+        "2": 3
+      },
+      "attempts": 18,
+      "opened": {
+        "nearby": 3,
+        "window": 6,
+        "chapter": 4,
+        "section": 5
+      },
+      "matchedOfferedTypeChosen": {
+        "nearby": 3,
+        "window": 6,
+        "chapter": 4,
+        "section": 5
+      },
+      "nonidenticalOpened": {
+        "chapter": 4,
+        "section": 5
+      },
+      "sourceTokens": 3878.3,
+      "uniqueOriginalTokens": 3601.9,
+      "menuTokens": 187.6,
+      "applicationTokens": 4407.4,
+      "nativeSecondsMedian": 35.03,
+      "totalSecondsMedian": 35.14,
+      "grossInput": 62948.5,
+      "cachedInput": 49979.7,
+      "output": 697.6,
+      "supportedWithNewCitedLines": 6,
+      "supportedOnlyPostOpeningCitations": 2
+    },
+    "confirmedDifferentOption/luna/windows": {
+      "n": 10,
+      "correct": 4,
+      "supported": 1,
+      "calls": {
+        "2": 3,
+        "1": 7
+      },
+      "attempts": 14,
+      "opened": {
+        "window": 5,
+        "nearby": 8
+      },
+      "matchedOfferedTypeChosen": {
+        "section": 5,
+        "nearby": 8
+      },
+      "nonidenticalOpened": {
+        "window": 5
+      },
+      "sourceTokens": 1728.3,
+      "uniqueOriginalTokens": 1510.2,
+      "menuTokens": 227.3,
+      "applicationTokens": 2281.3,
+      "nativeSecondsMedian": 27.51,
+      "totalSecondsMedian": 27.65,
+      "grossInput": 44616.4,
+      "cachedInput": 34585.6,
+      "output": 228.8,
+      "supportedWithNewCitedLines": 1,
+      "supportedOnlyPostOpeningCitations": 0
+    },
+    "confirmedDifferentOption/luna/headings": {
+      "n": 10,
+      "correct": 3,
+      "supported": 1,
+      "calls": {
+        "1": 6,
+        "2": 3,
+        "0": 1
+      },
+      "attempts": 12,
+      "opened": {
+        "window": 2,
+        "section": 9,
+        "nearby": 1
+      },
+      "matchedOfferedTypeChosen": {
+        "window": 2,
+        "section": 9,
+        "nearby": 1
+      },
+      "nonidenticalOpened": {
+        "section": 9
+      },
+      "sourceTokens": 3051.2,
+      "uniqueOriginalTokens": 2835.9,
+      "menuTokens": 183.7,
+      "applicationTokens": 3560.6,
+      "nativeSecondsMedian": 30.27,
+      "totalSecondsMedian": 30.43,
+      "grossInput": 43781.6,
+      "cachedInput": 30707.2,
+      "output": 216.8,
+      "supportedWithNewCitedLines": 0,
+      "supportedOnlyPostOpeningCitations": 0
+    },
+    "confirmedDifferentOption/sol/windows": {
+      "n": 10,
+      "correct": 6,
+      "supported": 5,
+      "calls": {
+        "1": 6,
+        "2": 3,
+        "0": 1
+      },
+      "attempts": 12,
+      "opened": {
+        "window": 9,
+        "nearby": 3
+      },
+      "matchedOfferedTypeChosen": {
+        "section": 3,
+        "window": 3,
+        "chapter": 3,
+        "nearby": 3
+      },
+      "nonidenticalOpened": {
+        "window": 6
+      },
+      "sourceTokens": 3513.9,
+      "uniqueOriginalTokens": 3297.3,
+      "menuTokens": 227.3,
+      "applicationTokens": 4066.9,
+      "nativeSecondsMedian": 35.76,
+      "totalSecondsMedian": 36.12,
+      "grossInput": 56831.7,
+      "cachedInput": 45491.2,
+      "output": 455.4,
+      "supportedWithNewCitedLines": 3,
+      "supportedOnlyPostOpeningCitations": 2
+    },
+    "confirmedDifferentOption/sol/headings": {
+      "n": 10,
+      "correct": 5,
+      "supported": 4,
+      "calls": {
+        "1": 7,
+        "2": 3
+      },
+      "attempts": 13,
+      "opened": {
+        "window": 3,
+        "chapter": 4,
+        "nearby": 2,
+        "section": 4
+      },
+      "matchedOfferedTypeChosen": {
+        "window": 3,
+        "chapter": 4,
+        "nearby": 2,
+        "section": 4
+      },
+      "nonidenticalOpened": {
+        "chapter": 4,
+        "section": 4
+      },
+      "sourceTokens": 3804.1,
+      "uniqueOriginalTokens": 3519.7,
+      "menuTokens": 183.7,
+      "applicationTokens": 4313.5,
+      "nativeSecondsMedian": 27.44,
+      "totalSecondsMedian": 27.81,
+      "grossInput": 61174.8,
+      "cachedInput": 48550.4,
+      "output": 637.2,
+      "supportedWithNewCitedLines": 3,
+      "supportedOnlyPostOpeningCitations": 1
+    }
+  },
+  "comparisons": {
+    "all": {
+      "wins": 5,
+      "losses": 2,
+      "ties": 39,
+      "gainPP": 6.52,
+      "pairedClusterBootstrap95PP": [
+        -2.17,
+        15.22
+      ],
+      "familiesPP": {
+        "Legal": 0,
+        "Literary": 33.33,
+        "User guide QA": 0,
+        "Academic": -12.5,
+        "Financial": 25.0,
+        "Governmental": 0
+      },
+      "familyResample95PP": [
+        -4.17,
+        19.05
+      ],
+      "leaveOneFamilyOutPP": {
+        "Legal": 7.89,
+        "Literary": 2.5,
+        "User guide QA": 7.89,
+        "Academic": 10.53,
+        "Financial": 2.63,
+        "Governmental": 7.89
+      },
+      "tiersPP": {
+        "luna": 8.7,
+        "sol": 4.35
+      },
+      "clusters": 23
+    },
+    "differentAuthoredOption": {
+      "wins": 3,
+      "losses": 2,
+      "ties": 25,
+      "gainPP": 3.33,
+      "pairedClusterBootstrap95PP": [
+        -10.0,
+        16.67
+      ],
+      "familiesPP": {
+        "Legal": 0,
+        "Literary": 25.0,
+        "User guide QA": 0,
+        "Academic": -16.67,
+        "Financial": 16.67,
+        "Governmental": 0
+      },
+      "familyResample95PP": [
+        -6.67,
+        14.29
+      ],
+      "leaveOneFamilyOutPP": {
+        "Legal": 4.17,
+        "Literary": 0,
+        "User guide QA": 3.85,
+        "Academic": 8.33,
+        "Financial": 0,
+        "Governmental": 3.85
+      },
+      "tiersPP": {
+        "luna": 6.67,
+        "sol": 0
+      },
+      "clusters": 15
+    },
+    "confirmedDifferentOption": {
+      "wins": 1,
+      "losses": 2,
+      "ties": 17,
+      "gainPP": -5.0,
+      "pairedClusterBootstrap95PP": [
+        -15.0,
+        5.0
+      ],
+      "familiesPP": {
+        "Legal": -50.0,
+        "Literary": 0,
+        "Academic": -16.67,
+        "Financial": 25.0,
+        "User guide QA": 0,
+        "Governmental": 0
+      },
+      "familyResample95PP": [
+        -22.22,
+        12.5
+      ],
+      "leaveOneFamilyOutPP": {
+        "Legal": 0,
+        "Literary": -5.56,
+        "Academic": 0,
+        "Financial": -12.5,
+        "User guide QA": -5.56,
+        "Governmental": -6.25
+      },
+      "tiersPP": {
+        "luna": 0,
+        "sol": -10.0
+      },
+      "clusters": 10
+    }
+  }
+}

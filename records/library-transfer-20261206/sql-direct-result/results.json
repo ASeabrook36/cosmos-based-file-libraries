@@ -1,0 +1,100 @@
+{
+  "groups": {
+    "luna": {
+      "n": 24,
+      "direct": 23,
+      "exact": 20,
+      "supported": 19,
+      "confidentWrong": 3,
+      "confidentUnsupported": 4,
+      "meanModelEvidence": 199.33333333333334,
+      "meanClientTokens": 174.45833333333334,
+      "meanProviderInput": 13489.458333333334,
+      "meanProviderOutput": 92.95833333333333,
+      "medianSeconds": 6.368538916681526,
+      "meanSeconds": 7.684072244866788,
+      "ordinary900": {
+        "wins": 18,
+        "losses": 0,
+        "meanProviderInputSaving": -1122.375,
+        "meanSecondsSaving": -0.2412058179501213
+      },
+      "ordinary5000": {
+        "wins": 17,
+        "losses": 0,
+        "meanProviderInputSaving": 2941.4583333333335,
+        "meanSecondsSaving": 0.14321568904987905
+      },
+      "typed": {
+        "wins": 6,
+        "losses": 0,
+        "meanProviderInputSaving": 11061.458333333334,
+        "meanSecondsSaving": 7.521515034591546
+      }
+    },
+    "sol": {
+      "n": 24,
+      "direct": 24,
+      "exact": 21,
+      "supported": 20,
+      "confidentWrong": 3,
+      "confidentUnsupported": 4,
+      "meanModelEvidence": 161.83333333333334,
+      "meanClientTokens": 180.41666666666666,
+      "meanProviderInput": 14066.833333333334,
+      "meanProviderOutput": 101.29166666666667,
+      "medianSeconds": 6.942075146041992,
+      "meanSeconds": 7.895857803769011,
+      "ordinary900": {
+        "wins": 17,
+        "losses": 0,
+        "meanProviderInputSaving": 358.25,
+        "meanSecondsSaving": 1.609514453230989
+      },
+      "ordinary5000": {
+        "wins": 17,
+        "losses": 0,
+        "meanProviderInputSaving": 4422.083333333333,
+        "meanSecondsSaving": -0.3216237916023442
+      },
+      "typed": {
+        "wins": 1,
+        "losses": 0,
+        "meanProviderInputSaving": 13603.25,
+        "meanSecondsSaving": 7.281424763897656
+      }
+    },
+    "both": {
+      "n": 48,
+      "direct": 47,
+      "exact": 41,
+      "supported": 39,
+      "confidentWrong": 6,
+      "confidentUnsupported": 8,
+      "meanModelEvidence": 180.58333333333334,
+      "meanClientTokens": 177.4375,
+      "meanProviderInput": 13778.145833333334,
+      "meanProviderOutput": 97.125,
+      "medianSeconds": 6.533939812715856,
+      "meanSeconds": 7.789965024317899,
+      "ordinary900": {
+        "wins": 35,
+        "losses": 0,
+        "meanProviderInputSaving": -382.0625,
+        "meanSecondsSaving": 0.6841543176404339
+      },
+      "ordinary5000": {
+        "wins": 34,
+        "losses": 0,
+        "meanProviderInputSaving": 3681.7708333333335,
+        "meanSecondsSaving": -0.08920405127623258
+      },
+      "typed": {
+        "wins": 7,
+        "losses": 0,
+        "meanProviderInputSaving": 12332.354166666666,
+        "meanSecondsSaving": 7.4014698992446
+      }
+    }
+  }
+}

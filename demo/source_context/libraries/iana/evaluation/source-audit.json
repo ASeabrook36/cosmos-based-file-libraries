@@ -1,0 +1,128 @@
+{
+  "goldSHA256": "045b60940b9fefbf347976e21ad767bd4a2b209f68262d4c2dbf7baa335b8f41",
+  "documents": {
+    "australasia-2026e.md": "bd51d1f1855eaaa4ec06808d56fe5ff52b5b56dbf284bc61ff7b02fad68fbdd9",
+    "australasia-2026f.md": "4c5b3777317fbb4e88ccfe71fdc85ec7ae14884cf6912cc920b4e72d2363c840",
+    "backward-2026e.md": "65dd2e12f21adad1252cefbb04788e854f7535e38d9c0a3d63926de53d5b8bb3",
+    "backward-2026f.md": "816abf60e26a41b89f4afd0fe693cb8d7ce7ffb1fdb1fa4ccfc845422ca6b96d",
+    "news-2026e.md": "625cc3fb5b8008f2b75779456153b9e6fceda0e1110fe417a67646693e440a9d",
+    "news-2026f.md": "9841b830509089780dc4779510026dcfbec9e2b18012ff95f4c637dd2cbcb70b",
+    "northamerica-2026e.md": "0d5e63615dfd9588f95d405ee2c9d171f019cd30e3f69c46a19c0a6354fa8f58",
+    "northamerica-2026f.md": "1a595c2ed3adcb0ddb72efb4b123f224b2e465411d41c20b8311da91e9256150",
+    "southamerica-2026e.md": "483cbfd89dd815f13c732ca61c73e45fdec6b959fc5111b5a46735e30ec19a96",
+    "southamerica-2026f.md": "932e0a17f87dd6c031a514e010d79ec0e67962169337f13e8cb257b90adfad8c",
+    "zic-input-2026f.md": "3f680b79a1656402705b07417d3f3c34911e447211a3df3af7bebff2a8efbe23",
+    "zone1970-tab-2026e.md": "bb740c8c68d71561306c6c195bca6ee15250180ade6362bca2a266ced995bfcd",
+    "zone1970-tab-2026f.md": "db422fc3a238550a32357c059a1b9cc1e47a2b013b76cafbf82b95ae89ff222b"
+  },
+  "reviews": [
+    {
+      "questions": [
+        {
+          "id": "I01",
+          "finding": "ok",
+          "reason": "At 07:00 UTC on 1 November 2026, Havana shows 02:00 at UTC−05:00 in 2026e and 03:00 at UTC−04:00 in 2026f. The cited rules and zone rows support both results (northamerica-2026e.md lines 140–149, northamerica-2026f.md lines 140–151)."
+        },
+        {
+          "id": "I02",
+          "finding": "ok",
+          "reason": "In 2026e the March rule takes effect at 00:00 standard time, or 05:00 UTC, so the samples give UTC−05:00 and UTC−04:00 in order. In 2026f the 2026 daylight offset remains in effect at both samples (northamerica-2026e.md lines 140–149, northamerica-2026f.md lines 140–151)."
+        },
+        {
+          "id": "I03",
+          "finding": "ok",
+          "reason": "São Paulo returns 09:00 in 2026e and 10:00 in 2026f. The March 31 fallback moves from the start of the day to its end, placing 12:00 UTC after the 2026e transition and before the 2026f transition (southamerica-2026e.md lines 62–63 and 117–118, southamerica-2026f.md lines 62–63 and 118–119)."
+        }
+      ],
+      "inputSHA256": "26006c2fa3e882b991b302d19df4c2a4e7d83cf874b1e4b244fd736198048b91",
+      "usage": {
+        "input_tokens": 45487,
+        "cached_input_tokens": 10624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 500,
+        "reasoning_output_tokens": 136
+      }
+    },
+    {
+      "questions": [
+        {
+          "id": "I04",
+          "finding": "ok",
+          "reason": "The cited São Paulo and Brazil rows support both results. At 02:30 UTC the 2026e rollback had already occurred, yielding 28 February at 23:30, while the 2026f rollback was still ahead, yielding 1 March at 00:30."
+        },
+        {
+          "id": "I05",
+          "finding": "ok",
+          "reason": "The cited 2026f zone and seasonal rule rows support all four offsets. Both zones are UTC+11:00 in January. In July, Sydney is UTC+10:00 and Lord Howe is UTC+10:30."
+        },
+        {
+          "id": "I06",
+          "finding": "ok",
+          "reason": "The cited 2026f zone and April rule rows establish the July offsets of UTC+12:00 and UTC+12:45, yielding 23:30 on 15 July in Auckland and 00:15 on 16 July in the Chatham Islands."
+        }
+      ],
+      "inputSHA256": "760258cba21134bcfe8ffec805faf3816b8249d21e993ce31c7f85a4367c8895",
+      "usage": {
+        "input_tokens": 45427,
+        "cached_input_tokens": 10624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 516,
+        "reasoning_output_tokens": 264
+      }
+    },
+    {
+      "questions": [
+        {
+          "id": "I07",
+          "finding": "ok",
+          "reason": "The operative 2026f rows give UTC−04 for Santiago and UTC−03 for Coyhaique on 15 July 2026, yielding 08:00 and 09:00 respectively. Santiago’s April rule has ended daylight saving by July, and Coyhaique’s fixed offset has applied since 20 March 2025. (southamerica-2026f.md:157–160, 178–179, 197–198)"
+        },
+        {
+          "id": "I08",
+          "finding": "ok",
+          "reason": "The 2026f TARGET and LINK-NAME columns confirm both mappings in the stated direction. Australia/LHI points to Australia/Lord_Howe, and NZ-CHAT points to Pacific/Chatham. (backward-2026f.md:5, 8, 16)"
+        },
+        {
+          "id": "I09",
+          "finding": "ok",
+          "reason": "The 2026f Pacific/Chatham row gives exactly NZ and -4357-17633 in the requested columns. (zone1970-tab-2026f.md:39, 52)"
+        }
+      ],
+      "inputSHA256": "dfb8f6c2fd458a4d6682d5024c6591f3d766018704ec8dbd859d6f0e15c681aa",
+      "usage": {
+        "input_tokens": 44023,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 888,
+        "reasoning_output_tokens": 604
+      }
+    },
+    {
+      "questions": [
+        {
+          "id": "I10",
+          "finding": "ok",
+          "reason": "The 2026f link resolves Australia/LHI to Australia/Lord_Howe. July uses UTC+10:30 with zero daylight saving, so the display shows 00:45 on 16 July 2026. (backward-2026f.md:5–8, australasia-2026f.md:77–87)"
+        },
+        {
+          "id": "I11",
+          "finding": "ok",
+          "reason": "Both origins use CST on 15 January 2026. Havana uses UTC−05:00 and Chicago uses UTC−06:00, so noon corresponds to 17:00 UTC and 18:00 UTC respectively. The ticket cannot identify a unique instant. (northamerica-2026f.md:18–19, 42–43, 140–151)"
+        },
+        {
+          "id": "I12",
+          "finding": "ok",
+          "reason": "Sydney’s April transition occurs at 02:00 standard time, when the wall clock moves from 03:00 daylight time back to 02:00. The two occurrences of 02:15 map to 15:15 and 16:15 UTC on 4 April 2026. (australasia-2026f.md:50–59, zic-input-2026f.md:79–83)"
+        }
+      ],
+      "inputSHA256": "06f3c2a6eb0533ca787770e2d1b4fdf8bf055719475e1cce4456251cf0f20183",
+      "usage": {
+        "input_tokens": 45738,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 799,
+        "reasoning_output_tokens": 472
+      }
+    }
+  ]
+}

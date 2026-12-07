@@ -28,7 +28,7 @@ Each one prevents a failure that was measured, not imagined.
 
 **Data and secrets**
 
-**Reference-architecture privacy:** repository files, including examples, logs, evidence records, screenshots and generated artifacts, must not identify the operator's test Azure tenant, subscription, accounts, resource groups, endpoints or development computer. Use generic placeholders and role labels. Keep connection settings and local runtime identifiers outside the repository. Before adding live evidence, remove environment identifiers and check for absolute user-machine paths. Never copy a private deny list into the repository.
+**Reference-architecture privacy:** repository files, including examples, logs, evidence records, screenshots and generated artifacts, must not identify the administrator's test Azure tenant, subscription, accounts, resource groups, endpoints or development computer. Use generic placeholders and role labels. Keep connection settings and local runtime identifiers outside the repository. Before adding live evidence, remove environment identifiers and check for absolute user-machine paths. Never copy a private deny list into the repository.
 
 12. **Do not log query text, chunk text, full-document text or generated descriptions.** Personal libraries hold personal content.
 13. **Managed identity only.** No keys, connection strings or secrets in code or config. `AUTH_MODE=dev` must refuse to start unless `ENVIRONMENT=local`.

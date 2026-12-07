@@ -1,0 +1,470 @@
+{
+  "nativeSHA256": {
+    "census24-chg.xlsx": "ee046efe75e618605340fd3600172c99dce90c492bea750cd9ae59114294334d",
+    "census24-pop.xlsx": "4a98cd464d3f9e122e74b47b38f1584e78e9077f4b36be1cabf7a79ab5942852",
+    "census25-chg.xlsx": "bbeaab5395322d753da35b907fb36d7fc6ecc42dbfa968fa72d23d16e7d46c07",
+    "census25-pop.xlsx": "20a556d397a46b484dcc78785482a16d06dbf9159e67971fa69b1244b09c7559"
+  },
+  "csvSHA256": {
+    "2024": "b8b50bd345d8a5f33d5c8a28c95aeaa0a50971356f000d9b48276a65fd9022a7",
+    "2025": "92188e29cb0a67dcf95afa7d6c47359409782f086478b70ea4128eb70e223ca9"
+  },
+  "excludedPreviousStateNames": [
+    "Alabama",
+    "Arizona",
+    "Arkansas",
+    "District of Columbia",
+    "Indiana",
+    "Iowa",
+    "Massachusetts",
+    "Nebraska",
+    "New Mexico",
+    "New York",
+    "Rhode Island",
+    "South Dakota",
+    "Vermont",
+    "Washington"
+  ],
+  "dataChecks": [
+    {
+      "id": "CH01",
+      "year": 2025,
+      "kind": "chg",
+      "geography": "Louisiana",
+      "metric": "rank_annual_pct",
+      "source": "census25-chg.xlsx",
+      "sheet": "NST-EST2025-CHG",
+      "address": "U29",
+      "raw": "45",
+      "headers": {
+        "T3": "National Ranking of Regions and States",
+        "T4": "Change, July 1, 2024 to July 1,2025",
+        "U5": "Percent"
+      },
+      "inputs": {
+        "POPESTIMATE2025": "4618189",
+        "POPESTIMATE2024": "4614878",
+        "NPOPCHG_2025": "3311"
+      },
+      "csvName": "Louisiana",
+      "csvSUMLEV": "040",
+      "computed": "45"
+    },
+    {
+      "id": "CH01",
+      "year": 2025,
+      "kind": "chg",
+      "geography": "Louisiana",
+      "metric": "rank_cumulative_pct",
+      "source": "census25-chg.xlsx",
+      "sheet": "NST-EST2025-CHG",
+      "address": "W29",
+      "raw": "48",
+      "headers": {
+        "T3": "National Ranking of Regions and States",
+        "V4": "Change, April 1, 2020 to July 1,2025",
+        "W5": "Percent"
+      },
+      "inputs": {
+        "POPESTIMATE2025": "4618189",
+        "ESTIMATESBASE2020": "4657894"
+      },
+      "csvName": "Louisiana",
+      "csvSUMLEV": "040",
+      "computed": "48"
+    },
+    {
+      "id": "CH02",
+      "year": 2024,
+      "kind": "pop",
+      "geography": "Oklahoma",
+      "metric": "jul2022",
+      "source": "census24-pop.xlsx",
+      "sheet": "NST-EST2024-POP",
+      "address": "E46",
+      "raw": "4026229",
+      "headers": {
+        "C3": "Population Estimate (as of July 1)",
+        "E4": "2022"
+      },
+      "inputs": {
+        "POPESTIMATE2022": "4026229"
+      },
+      "csvName": "Oklahoma",
+      "csvSUMLEV": "040",
+      "computed": "4026229"
+    },
+    {
+      "id": "CH02",
+      "year": 2025,
+      "kind": "pop",
+      "geography": "Oklahoma",
+      "metric": "jul2022",
+      "source": "census25-pop.xlsx",
+      "sheet": "NST-EST2025-POP",
+      "address": "E46",
+      "raw": "4025327",
+      "headers": {
+        "C3": "Population Estimate (as of July 1)",
+        "E4": "2022"
+      },
+      "inputs": {
+        "POPESTIMATE2022": "4025327"
+      },
+      "csvName": "Oklahoma",
+      "csvSUMLEV": "040",
+      "computed": "4025327"
+    },
+    {
+      "id": "CH02",
+      "derived": "2025 minus 2024",
+      "inputs": [
+        "4026229",
+        "4025327"
+      ],
+      "computed": "-902"
+    },
+    {
+      "id": "CH03",
+      "year": 2025,
+      "kind": "chg",
+      "geography": "Georgia",
+      "metric": "cumulative_n",
+      "source": "census25-chg.xlsx",
+      "sheet": "NST-EST2025-CHG",
+      "address": "R21",
+      "raw": "588887",
+      "headers": {
+        "R3": "Change, April 1, 2020 to July 1,2025",
+        "R5": "Number"
+      },
+      "inputs": {
+        "POPESTIMATE2025": "11302748",
+        "ESTIMATESBASE2020": "10713861"
+      },
+      "csvName": "Georgia",
+      "csvSUMLEV": "040",
+      "computed": "588887"
+    },
+    {
+      "id": "CH03",
+      "year": 2025,
+      "kind": "chg",
+      "geography": "Georgia",
+      "metric": "rank_cumulative_n",
+      "source": "census25-chg.xlsx",
+      "sheet": "NST-EST2025-CHG",
+      "address": "V21",
+      "raw": "4",
+      "headers": {
+        "T3": "National Ranking of Regions and States",
+        "V4": "Change, April 1, 2020 to July 1,2025",
+        "V5": "Number"
+      },
+      "inputs": {
+        "POPESTIMATE2025": "11302748",
+        "ESTIMATESBASE2020": "10713861"
+      },
+      "csvName": "Georgia",
+      "csvSUMLEV": "040",
+      "computed": "4"
+    },
+    {
+      "id": "CH04",
+      "year": 2024,
+      "kind": "chg",
+      "geography": "New Jersey",
+      "metric": "rank_annual_n",
+      "source": "census24-chg.xlsx",
+      "sheet": "NST-EST2024-CHG",
+      "address": "R41",
+      "raw": "6",
+      "headers": {
+        "R3": "National Ranking of Regions and States",
+        "R4": "Change, July 1, 2023 to July 1,2024",
+        "R5": "Number"
+      },
+      "inputs": {
+        "POPESTIMATE2024": "9500851",
+        "POPESTIMATE2023": "9379642",
+        "NPOPCHG_2024": "121209"
+      },
+      "csvName": "New Jersey",
+      "csvSUMLEV": "040",
+      "computed": "6"
+    },
+    {
+      "id": "CH04",
+      "year": 2024,
+      "kind": "chg",
+      "geography": "New Jersey",
+      "metric": "rank_cumulative_n",
+      "source": "census24-chg.xlsx",
+      "sheet": "NST-EST2024-CHG",
+      "address": "T41",
+      "raw": "10",
+      "headers": {
+        "R3": "National Ranking of Regions and States",
+        "T4": "Change, April 1, 2020 to July 1,2024",
+        "T5": "Number"
+      },
+      "inputs": {
+        "POPESTIMATE2024": "9500851",
+        "ESTIMATESBASE2020": "9289014"
+      },
+      "csvName": "New Jersey",
+      "csvSUMLEV": "040",
+      "computed": "10"
+    },
+    {
+      "id": "CH05",
+      "year": 2024,
+      "kind": "chg",
+      "geography": "Wisconsin",
+      "metric": "rank_jul2024",
+      "source": "census24-chg.xlsx",
+      "sheet": "NST-EST2024-CHG",
+      "address": "M60",
+      "raw": "20",
+      "headers": {
+        "H3": "National Ranking of Regions and States",
+        "I4": "Population Estimate \n(as of July 1)",
+        "M5": "2024"
+      },
+      "inputs": {
+        "POPESTIMATE2024": "5960975"
+      },
+      "csvName": "Wisconsin",
+      "csvSUMLEV": "040",
+      "computed": "20"
+    },
+    {
+      "id": "CH05",
+      "year": 2025,
+      "kind": "chg",
+      "geography": "Wisconsin",
+      "metric": "rank_jul2024",
+      "source": "census25-chg.xlsx",
+      "sheet": "NST-EST2025-CHG",
+      "address": "N60",
+      "raw": "21",
+      "headers": {
+        "I3": "National Ranking of Regions and States",
+        "J4": "Population Estimate \n(as of July 1)",
+        "N5": "2024"
+      },
+      "inputs": {
+        "POPESTIMATE2024": "5957168"
+      },
+      "csvName": "Wisconsin",
+      "csvSUMLEV": "040",
+      "computed": "21"
+    },
+    {
+      "id": "CH06",
+      "year": 2025,
+      "kind": "chg",
+      "geography": "South",
+      "metric": "jul2025",
+      "source": "census25-chg.xlsx",
+      "sheet": "NST-EST2025-CHG",
+      "address": "H9",
+      "raw": "133833983",
+      "headers": {
+        "C3": "Population Estimate \n(as of July 1)",
+        "H5": "2025"
+      },
+      "inputs": {
+        "POPESTIMATE2025": "133833983"
+      },
+      "csvName": "South Region",
+      "csvSUMLEV": "020",
+      "computed": "133833983"
+    },
+    {
+      "id": "CH06",
+      "year": 2025,
+      "kind": "chg",
+      "geography": "South",
+      "metric": "rank_jul2025",
+      "source": "census25-chg.xlsx",
+      "sheet": "NST-EST2025-CHG",
+      "address": "O9",
+      "raw": "1",
+      "headers": {
+        "I3": "National Ranking of Regions and States",
+        "J4": "Population Estimate \n(as of July 1)",
+        "O5": "2025"
+      },
+      "inputs": {
+        "POPESTIMATE2025": "133833983"
+      },
+      "csvName": "South Region",
+      "csvSUMLEV": "020",
+      "computed": "1"
+    },
+    {
+      "id": "CH07",
+      "year": 2025,
+      "kind": "chg",
+      "geography": "Tennessee",
+      "metric": "rank_base",
+      "source": "census25-chg.xlsx",
+      "sheet": "NST-EST2025-CHG",
+      "address": "I53",
+      "raw": "16",
+      "headers": {
+        "I3": "National Ranking of Regions and States",
+        "I4": "April 1, 2020 Population Estimates Base"
+      },
+      "inputs": {
+        "ESTIMATESBASE2020": "6912319"
+      },
+      "csvName": "Tennessee",
+      "csvSUMLEV": "040",
+      "computed": "16"
+    },
+    {
+      "id": "CH07",
+      "year": 2025,
+      "kind": "chg",
+      "geography": "Tennessee",
+      "metric": "rank_jul2025",
+      "source": "census25-chg.xlsx",
+      "sheet": "NST-EST2025-CHG",
+      "address": "O53",
+      "raw": "15",
+      "headers": {
+        "I3": "National Ranking of Regions and States",
+        "J4": "Population Estimate \n(as of July 1)",
+        "O5": "2025"
+      },
+      "inputs": {
+        "POPESTIMATE2025": "7315076"
+      },
+      "csvName": "Tennessee",
+      "csvSUMLEV": "040",
+      "computed": "15"
+    },
+    {
+      "id": "CH08",
+      "year": 2024,
+      "kind": "chg",
+      "geography": "West Virginia",
+      "metric": "annual_pct",
+      "source": "census24-chg.xlsx",
+      "sheet": "NST-EST2024-CHG",
+      "address": "O59",
+      "raw": "-",
+      "headers": {
+        "N3": "Change, July 1, 2023 to July 1,2024",
+        "O5": "Percent"
+      },
+      "inputs": {
+        "POPESTIMATE2024": "1769979",
+        "POPESTIMATE2023": "1770495",
+        "NPOPCHG_2024": "-516"
+      },
+      "csvName": "West Virginia",
+      "csvSUMLEV": "040",
+      "computed": "-0.02914439182262587581439089068"
+    },
+    {
+      "id": "CH08",
+      "year": 2025,
+      "kind": "chg",
+      "geography": "West Virginia",
+      "metric": "annual_pct",
+      "source": "census25-chg.xlsx",
+      "sheet": "NST-EST2025-CHG",
+      "address": "Q59",
+      "raw": "-7.1008180368699367E-2",
+      "headers": {
+        "P3": "Change, July 1, 2024 to July 1,2025",
+        "Q5": "Percent"
+      },
+      "inputs": {
+        "POPESTIMATE2025": "1766147",
+        "POPESTIMATE2024": "1767402",
+        "NPOPCHG_2025": "-1255"
+      },
+      "csvName": "West Virginia",
+      "csvSUMLEV": "040",
+      "computed": "-0.07100818036869936777258371327"
+    },
+    {
+      "id": "CH09",
+      "year": 2024,
+      "kind": "pop",
+      "geography": "New Hampshire",
+      "metric": "jul2021",
+      "source": "census24-pop.xlsx",
+      "sheet": "NST-EST2024-POP",
+      "address": "D39",
+      "raw": "1387677",
+      "headers": {
+        "C3": "Population Estimate (as of July 1)",
+        "D4": "2021"
+      },
+      "inputs": {
+        "POPESTIMATE2021": "1387677"
+      },
+      "csvName": "New Hampshire",
+      "csvSUMLEV": "040",
+      "computed": "1387677"
+    },
+    {
+      "id": "CH10",
+      "year": 2024,
+      "kind": "chg",
+      "geography": "United States",
+      "metric": "cumulative_n",
+      "source": "census24-chg.xlsx",
+      "sheet": "NST-EST2024-CHG",
+      "address": "P6",
+      "raw": "8595252",
+      "headers": {
+        "P3": "Change, April 1, 2020 to July 1,2024",
+        "P5": "Number"
+      },
+      "inputs": {
+        "POPESTIMATE2024": "340110988",
+        "ESTIMATESBASE2020": "331515736"
+      },
+      "csvName": "United States",
+      "csvSUMLEV": "010",
+      "computed": "8595252"
+    },
+    {
+      "id": "CH10",
+      "year": 2024,
+      "kind": "chg",
+      "geography": "United States",
+      "metric": "rank_cumulative_n",
+      "source": "census24-chg.xlsx",
+      "sheet": "NST-EST2024-CHG",
+      "address": "T6",
+      "raw": "(X)",
+      "headers": {
+        "R3": "National Ranking of Regions and States",
+        "T4": "Change, April 1, 2020 to July 1,2024",
+        "T5": "Number"
+      },
+      "inputs": {
+        "POPESTIMATE2024": "340110988",
+        "ESTIMATESBASE2020": "331515736"
+      },
+      "csvName": "United States",
+      "csvSUMLEV": "010",
+      "computed": null
+    },
+    {
+      "id": "CH11",
+      "scope": "No births or deaths measure in any workbook header. Independent ALLDATA has both fields and is withheld from readers."
+    },
+    {
+      "id": "CH12",
+      "scope": "South Atlantic exists as a SUMLEV 030 row in ALLDATA and is absent from all four complete workbook geography lists."
+    }
+  ]
+}

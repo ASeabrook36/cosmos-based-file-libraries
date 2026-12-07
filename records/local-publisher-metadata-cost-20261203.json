@@ -1,0 +1,408 @@
+{
+  "wca": {
+    "changedFromPreviousReader": 19,
+    "documentsWithExplicitEditionField": 6,
+    "indexBuildMs": {
+      "plain": 12.941,
+      "context": 26.592,
+      "governing_context": 26.665,
+      "publisher_context": 27.272
+    },
+    "packetTotals": {
+      "plain": {
+        "queries": 21,
+        "extraRanges": 0,
+        "extraSourceTokens": 0,
+        "serializedResultTokens": 24916,
+        "serializedBytes": 86861
+      },
+      "context": {
+        "queries": 21,
+        "extraRanges": 107,
+        "extraSourceTokens": 1599,
+        "serializedResultTokens": 41886,
+        "serializedBytes": 131239
+      },
+      "governing_context": {
+        "queries": 21,
+        "extraRanges": 107,
+        "extraSourceTokens": 1599,
+        "serializedResultTokens": 41886,
+        "serializedBytes": 131239
+      },
+      "publisher_context": {
+        "queries": 21,
+        "extraRanges": 107,
+        "extraSourceTokens": 2262,
+        "serializedResultTokens": 42600,
+        "serializedBytes": 133111,
+        "publisherDeclarationLinesSelected": 51
+      }
+    },
+    "localQueryMs": {
+      "plain": {
+        "n": 168,
+        "p50Ms": 0.574,
+        "p95Ms": 1.157,
+        "maxMs": 10.358
+      },
+      "context": {
+        "n": 168,
+        "p50Ms": 0.935,
+        "p95Ms": 1.576,
+        "maxMs": 4.101
+      },
+      "governing_context": {
+        "n": 168,
+        "p50Ms": 0.924,
+        "p95Ms": 1.623,
+        "maxMs": 5.979
+      },
+      "publisher_context": {
+        "n": 168,
+        "p50Ms": 1.036,
+        "p95Ms": 1.783,
+        "maxMs": 15.586
+      }
+    }
+  },
+  "historical": {
+    ".": {
+      "changedFromPreviousReader": 0,
+      "documentsWithExplicitEditionField": 0,
+      "indexBuildMs": {
+        "plain": 11.176,
+        "context": 18.286,
+        "governing_context": 19.222,
+        "publisher_context": 19.647
+      },
+      "packetTotals": {
+        "plain": {
+          "queries": 24,
+          "extraRanges": 0,
+          "extraSourceTokens": 0,
+          "serializedResultTokens": 28783,
+          "serializedBytes": 103532
+        },
+        "context": {
+          "queries": 24,
+          "extraRanges": 86,
+          "extraSourceTokens": 591,
+          "serializedResultTokens": 41091,
+          "serializedBytes": 135533
+        },
+        "governing_context": {
+          "queries": 24,
+          "extraRanges": 86,
+          "extraSourceTokens": 591,
+          "serializedResultTokens": 41091,
+          "serializedBytes": 135533
+        },
+        "publisher_context": {
+          "queries": 24,
+          "extraRanges": 86,
+          "extraSourceTokens": 591,
+          "serializedResultTokens": 41091,
+          "serializedBytes": 135533,
+          "publisherDeclarationLinesSelected": 0
+        }
+      },
+      "localQueryMs": {
+        "plain": {
+          "n": 192,
+          "p50Ms": 0.274,
+          "p95Ms": 0.37,
+          "maxMs": 0.394
+        },
+        "context": {
+          "n": 192,
+          "p50Ms": 0.539,
+          "p95Ms": 0.668,
+          "maxMs": 0.722
+        },
+        "governing_context": {
+          "n": 192,
+          "p50Ms": 0.551,
+          "p95Ms": 0.692,
+          "maxMs": 0.732
+        },
+        "publisher_context": {
+          "n": 192,
+          "p50Ms": 0.561,
+          "p95Ms": 0.692,
+          "maxMs": 0.765
+        }
+      }
+    },
+    "hard": {
+      "changedFromPreviousReader": 0,
+      "documentsWithExplicitEditionField": 0,
+      "indexBuildMs": {
+        "plain": 4.557,
+        "context": 4.33,
+        "governing_context": 5.003,
+        "publisher_context": 5.267
+      },
+      "packetTotals": {
+        "plain": {
+          "queries": 24,
+          "extraRanges": 0,
+          "extraSourceTokens": 0,
+          "serializedResultTokens": 22627,
+          "serializedBytes": 84091
+        },
+        "context": {
+          "queries": 24,
+          "extraRanges": 81,
+          "extraSourceTokens": 872,
+          "serializedResultTokens": 34648,
+          "serializedBytes": 116343
+        },
+        "governing_context": {
+          "queries": 24,
+          "extraRanges": 81,
+          "extraSourceTokens": 872,
+          "serializedResultTokens": 34648,
+          "serializedBytes": 116343
+        },
+        "publisher_context": {
+          "queries": 24,
+          "extraRanges": 81,
+          "extraSourceTokens": 872,
+          "serializedResultTokens": 34648,
+          "serializedBytes": 116343,
+          "publisherDeclarationLinesSelected": 0
+        }
+      },
+      "localQueryMs": {
+        "plain": {
+          "n": 192,
+          "p50Ms": 0.184,
+          "p95Ms": 0.393,
+          "maxMs": 7.712
+        },
+        "context": {
+          "n": 192,
+          "p50Ms": 0.485,
+          "p95Ms": 0.929,
+          "maxMs": 1.495
+        },
+        "governing_context": {
+          "n": 192,
+          "p50Ms": 0.496,
+          "p95Ms": 0.936,
+          "maxMs": 9.286
+        },
+        "publisher_context": {
+          "n": 192,
+          "p50Ms": 0.5,
+          "p95Ms": 0.921,
+          "maxMs": 84.989
+        }
+      }
+    },
+    "hard/reserve": {
+      "changedFromPreviousReader": 0,
+      "documentsWithExplicitEditionField": 0,
+      "indexBuildMs": {
+        "plain": 3.631,
+        "context": 3.432,
+        "governing_context": 4.887,
+        "publisher_context": 5.121
+      },
+      "packetTotals": {
+        "plain": {
+          "queries": 12,
+          "extraRanges": 0,
+          "extraSourceTokens": 0,
+          "serializedResultTokens": 11523,
+          "serializedBytes": 43280
+        },
+        "context": {
+          "queries": 12,
+          "extraRanges": 38,
+          "extraSourceTokens": 415,
+          "serializedResultTokens": 17205,
+          "serializedBytes": 58743
+        },
+        "governing_context": {
+          "queries": 12,
+          "extraRanges": 38,
+          "extraSourceTokens": 415,
+          "serializedResultTokens": 17205,
+          "serializedBytes": 58743
+        },
+        "publisher_context": {
+          "queries": 12,
+          "extraRanges": 38,
+          "extraSourceTokens": 415,
+          "serializedResultTokens": 17205,
+          "serializedBytes": 58743,
+          "publisherDeclarationLinesSelected": 0
+        }
+      },
+      "localQueryMs": {
+        "plain": {
+          "n": 96,
+          "p50Ms": 0.205,
+          "p95Ms": 0.425,
+          "maxMs": 1.465
+        },
+        "context": {
+          "n": 96,
+          "p50Ms": 0.623,
+          "p95Ms": 1.459,
+          "maxMs": 2.364
+        },
+        "governing_context": {
+          "n": 96,
+          "p50Ms": 0.626,
+          "p95Ms": 2.154,
+          "maxMs": 2.795
+        },
+        "publisher_context": {
+          "n": 96,
+          "p50Ms": 0.641,
+          "p95Ms": 1.388,
+          "maxMs": 2.708
+        }
+      }
+    },
+    "hard/transfer": {
+      "changedFromPreviousReader": 0,
+      "documentsWithExplicitEditionField": 0,
+      "indexBuildMs": {
+        "plain": 4.827,
+        "context": 2.704,
+        "governing_context": 3.282,
+        "publisher_context": 8.628
+      },
+      "packetTotals": {
+        "plain": {
+          "queries": 8,
+          "extraRanges": 0,
+          "extraSourceTokens": 0,
+          "serializedResultTokens": 7386,
+          "serializedBytes": 28609
+        },
+        "context": {
+          "queries": 8,
+          "extraRanges": 29,
+          "extraSourceTokens": 460,
+          "serializedResultTokens": 11864,
+          "serializedBytes": 41328
+        },
+        "governing_context": {
+          "queries": 8,
+          "extraRanges": 29,
+          "extraSourceTokens": 460,
+          "serializedResultTokens": 11864,
+          "serializedBytes": 41328
+        },
+        "publisher_context": {
+          "queries": 8,
+          "extraRanges": 29,
+          "extraSourceTokens": 460,
+          "serializedResultTokens": 11864,
+          "serializedBytes": 41328,
+          "publisherDeclarationLinesSelected": 0
+        }
+      },
+      "localQueryMs": {
+        "plain": {
+          "n": 64,
+          "p50Ms": 0.253,
+          "p95Ms": 0.396,
+          "maxMs": 43.496
+        },
+        "context": {
+          "n": 64,
+          "p50Ms": 0.664,
+          "p95Ms": 3.771,
+          "maxMs": 29.832
+        },
+        "governing_context": {
+          "n": 64,
+          "p50Ms": 0.688,
+          "p95Ms": 1.759,
+          "maxMs": 18.375
+        },
+        "publisher_context": {
+          "n": 64,
+          "p50Ms": 0.689,
+          "p95Ms": 1.281,
+          "maxMs": 2.964
+        }
+      }
+    },
+    "hard/long": {
+      "changedFromPreviousReader": 0,
+      "documentsWithExplicitEditionField": 0,
+      "indexBuildMs": {
+        "plain": 2.773,
+        "context": 3.058,
+        "governing_context": 2.987,
+        "publisher_context": 3.021
+      },
+      "packetTotals": {
+        "plain": {
+          "queries": 8,
+          "extraRanges": 0,
+          "extraSourceTokens": 0,
+          "serializedResultTokens": 8633,
+          "serializedBytes": 34061
+        },
+        "context": {
+          "queries": 8,
+          "extraRanges": 48,
+          "extraSourceTokens": 2599,
+          "serializedResultTokens": 17838,
+          "serializedBytes": 64106
+        },
+        "governing_context": {
+          "queries": 8,
+          "extraRanges": 48,
+          "extraSourceTokens": 2599,
+          "serializedResultTokens": 17838,
+          "serializedBytes": 64106
+        },
+        "publisher_context": {
+          "queries": 8,
+          "extraRanges": 48,
+          "extraSourceTokens": 2599,
+          "serializedResultTokens": 17838,
+          "serializedBytes": 64106,
+          "publisherDeclarationLinesSelected": 0
+        }
+      },
+      "localQueryMs": {
+        "plain": {
+          "n": 64,
+          "p50Ms": 0.244,
+          "p95Ms": 0.4,
+          "maxMs": 0.486
+        },
+        "context": {
+          "n": 64,
+          "p50Ms": 0.804,
+          "p95Ms": 1.083,
+          "maxMs": 1.234
+        },
+        "governing_context": {
+          "n": 64,
+          "p50Ms": 0.852,
+          "p95Ms": 1.177,
+          "maxMs": 1.454
+        },
+        "publisher_context": {
+          "n": 64,
+          "p50Ms": 0.85,
+          "p95Ms": 1.209,
+          "maxMs": 1.412
+        }
+      }
+    }
+  },
+  "modelCalls": 0,
+  "azureRequests": 0
+}

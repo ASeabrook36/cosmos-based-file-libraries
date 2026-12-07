@@ -50,6 +50,7 @@ class Selection(DocumentScope):
     outlineNodeId: Value | None = None
     sectionIds: list[Value] = Field(default_factory=list, max_length=100)
     evidenceIds: list[Value] = Field(default_factory=list, max_length=20)
+    evidenceScope: Literal["containing_section"] | None = None
     pages: list[Annotated[StrictInt, Field(ge=1, le=2000)]] = Field(default_factory=list, max_length=20)
     slides: list[Annotated[StrictInt, Field(ge=1, le=10000)]] = Field(default_factory=list, max_length=20)
     paragraphs: list[Annotated[StrictInt, Field(ge=1, le=100000)]] = Field(default_factory=list, max_length=20)
@@ -69,6 +70,16 @@ class ReadBody(BaseModel):
         if len({s.documentId for s in self.documents}) != len(self.documents):
             raise ValueError("documents must have distinct documentIds")
         for selection in self.documents:
+            if selection.evidenceScope is not None and (
+                self.mode != "selected"
+                or not selection.evidenceIds
+                or selection.generation is None
+                or selection.contentRevision is None
+                or any(
+                    (selection.nodeIds, selection.sectionIds, selection.pages, selection.slides, selection.paragraphs)
+                )
+            ):
+                raise ValueError("containing_section requires only evidenceIds with generation and contentRevision")
             if (selection.nodeIds or selection.outlineNodeId) and (
                 selection.generation is None or selection.contentRevision is None
             ):

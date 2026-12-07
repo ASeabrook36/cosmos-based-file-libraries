@@ -1,0 +1,119 @@
+{
+  "sourceBytes": 246379,
+  "production_cold": {
+    "seconds": 62.46749049983919,
+    "actualNewEmbeddings": 330,
+    "cacheHits": 0,
+    "encoderSeconds": 61.2562185828574,
+    "indexes": {
+      "flat_index": {
+        "entries": 330,
+        "vectorBytes": 506880,
+        "ftsBytes": 339968
+      }
+    },
+    "vectorSlots": 330,
+    "denseBytes": 506880,
+    "ftsBytes": 339968,
+    "rankableLinks": 0,
+    "sourceFileCount": 16,
+    "embeddingCacheBytes": 704512
+  },
+  "frozen_cold": {
+    "seconds": 206.46969929197803,
+    "actualNewEmbeddings": 1263,
+    "cacheHits": 263,
+    "encoderSeconds": 205.3904184177518,
+    "indexes": {
+      "flat_index": {
+        "entries": 330,
+        "vectorBytes": 506880,
+        "ftsBytes": 339968
+      },
+      "unit_index": {
+        "entries": 463,
+        "vectorBytes": 711168,
+        "ftsBytes": 327680
+      },
+      "sec_index": {
+        "entries": 16,
+        "vectorBytes": 24576,
+        "ftsBytes": 36864
+      },
+      "doc_index": {
+        "entries": 16,
+        "vectorBytes": 24576,
+        "ftsBytes": 24576
+      },
+      "html_endpoints": {
+        "entries": 720,
+        "vectorBytes": 1105920,
+        "ftsBytes": 352256
+      }
+    },
+    "vectorSlots": 1545,
+    "denseBytes": 2373120,
+    "ftsBytes": 1081344,
+    "rankableLinks": 0,
+    "sourceFileCount": 16,
+    "embeddingCacheBytes": 2670592
+  },
+  "frozen_warm": {
+    "seconds": 0.9822356668300927,
+    "actualNewEmbeddings": 0,
+    "cacheHits": 1526,
+    "encoderSeconds": 0.0,
+    "indexes": {
+      "flat_index": {
+        "entries": 330,
+        "vectorBytes": 506880,
+        "ftsBytes": 339968
+      },
+      "unit_index": {
+        "entries": 463,
+        "vectorBytes": 711168,
+        "ftsBytes": 327680
+      },
+      "sec_index": {
+        "entries": 16,
+        "vectorBytes": 24576,
+        "ftsBytes": 36864
+      },
+      "doc_index": {
+        "entries": 16,
+        "vectorBytes": 24576,
+        "ftsBytes": 24576
+      },
+      "html_endpoints": {
+        "entries": 720,
+        "vectorBytes": 1105920,
+        "ftsBytes": 352256
+      }
+    },
+    "vectorSlots": 1545,
+    "denseBytes": 2373120,
+    "ftsBytes": 1081344,
+    "rankableLinks": 0,
+    "sourceFileCount": 16,
+    "embeddingCacheBytes": 2670592
+  },
+  "production_warm": {
+    "seconds": 0.8406842919066548,
+    "actualNewEmbeddings": 0,
+    "cacheHits": 330,
+    "encoderSeconds": 0.0,
+    "indexes": {
+      "flat_index": {
+        "entries": 330,
+        "vectorBytes": 506880,
+        "ftsBytes": 339968
+      }
+    },
+    "vectorSlots": 330,
+    "denseBytes": 506880,
+    "ftsBytes": 339968,
+    "rankableLinks": 0,
+    "sourceFileCount": 16,
+    "embeddingCacheBytes": 704512
+  }
+}

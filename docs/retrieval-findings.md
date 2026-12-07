@@ -1,0 +1,26 @@
+# When document structure improves file-library search
+
+A file library can save work at ingestion by recording relationships that readers would otherwise have to reconstruct. A table cell can point to its year, units and footnote. A manual can point to the preceding edition. A table row can point to an article. Keeping these addresses makes it possible to find a small passage with ordinary search and then return the particular evidence needed to answer the question.
+
+**The clearest gains came when answering required crossing one of those relationships.** Across two software and legal version-history collections, supplying the relevant changes produced 72 fully supported answers in 96 attempts. Ordinary passages produced 42, and nearby text produced 48. Across three mixed workplace libraries, automatic structured evidence tied nearby text at 25 supported answers in 180 attempts. Whether a library benefits depends on what people ask and how often its files contain a usable relationship.
+
+## What changed in the experiments
+
+| Question and search scope | Fully supported answers | Time and tokens |
+|---|---|---|
+| Which fact is in the source linked from a table row? Two libraries, 32 questions, two readers. | Returning the row with evidence from its linked destination scored **42/64**. Ordinary passages scored **27/64** and passages with neighbors **22/64**. | All used about 900 source tokens. Median answer time was 15.5 seconds with the linked evidence and 11.7 seconds with neighbors. [Paired measurements](../records/library-transfer-20261206/linked-tables/library-supported.json) |
+| What changed between editions? Two libraries, 48 questions, two readers. | Showing the change scored **72/96**. Listing available editions alone scored **70/96**. Version filtering scored **59/96**, neighbors **48/96** and ordinary passages **42/96**. | The change reader used 14,480 mean total model tokens and ordinary passages used 14,501. Median time was modestly lower in both collections. [Version-history experiment](../records/library-transfer-20261206/versioned-library/native-readout.md) |
+| What helps on an unfamiliar workplace library? Logistics, operations and research, 90 questions, two readers. | Automatically supplying a verified operation when applicable scored **25/180**, nearby text **25/180**, and ordinary passages **24/180**. The operation applied on three questions. | Mean model answering time was about nine seconds for all three. Mean total model tokens ranged from about 2,280 to 2,290. [Mixed-library answers](../records/library-transfer-20261206/workspace-offline/strict/all-readout.md) |
+| Does offering more reading tools help? Same initial hits, 45 workplace questions, two readers. | Adding context and calculations to the menu scored **9/90**, compared with **11/90** for the ordinary menu. | Mean input plus output tokens rose from 1,770 to 2,078. Median time rose from 8.6 to 11.5 seconds. [Agent-choice experiment](../records/library-transfer-20261206/workspace-chooser/strict/readout.md) |
+
+A fully supported answer gives the requested result and cites evidence for its material claims. Counts pair methods on the same questions and models. The targeted studies deliberately included questions requiring links or versions. They establish a gain on those tasks. Their question mix cannot estimate how often those tasks arise in another library. The fresh mixed-workspace study used two sizes of one local model family and an automated source grader. Independent checks found that the grader could credit an answer that omitted the requested value. Small differences in those rows warrant particular caution. [Answer-side checks](../records/library-transfer-20261206/workspace-transfer/answer-audit.md)
+
+## Implications for a library implementation
+
+Keep short, searchable passages for discovery. At ingestion, add addresses for relationships the source establishes. A single file may contain several kinds of content. Among 543 distinct file revisions in the fresh workspaces, 126 produced multiple recognized content types, including 32 with both ordinary text and table cells. Store the source revision with each address so the reader can reopen the cited evidence after an update. [Source inventory](../records/library-transfer-20261206/workspace-transfer/source-shapes.json)
+
+Use those addresses selectively. For a version-history question, exposing the edition inventory delivered nearly all the gain of showing the full change. For an ordinary lookup, expanding every plausible hit can use up the reading budget before search reaches the right file. Measure all three steps separately: finding the right files, returning enough evidence, and giving a complete answer supported by the citations actually used.
+
+A graph that proposes new associations between entities across files is a further research direction. The gains above came from relationships the system could verify in the sources. A product-wide accuracy gain, a general speedup, and lower amortized cost across arbitrary libraries remain open questions.
+
+[Detailed engineering findings](library-capability-decision.md) · [Experiment survey](library-transfer-20261206.md) · [Published numerical measurements](../records/published-measurements/README.md) · [Research implementation](../demo/library_transfer/)

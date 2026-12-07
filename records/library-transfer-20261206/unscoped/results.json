@@ -1,0 +1,497 @@
+{
+  "byArm": {
+    "flat": {
+      "evidenceTokensMean": 889.1,
+      "referenceExposure": {
+        "keyedDocumentsExposed": {
+          "yes": 34,
+          "total": 34
+        },
+        "wholeWitnessesExposed": {
+          "yes": 24,
+          "total": 34
+        }
+      },
+      "wholeWitnessesByFamily": {
+        "dmv": [
+          6,
+          6
+        ],
+        "encyclopedia": [
+          4,
+          5
+        ],
+        "fiction": [
+          1,
+          6
+        ],
+        "finance": [
+          5,
+          5
+        ],
+        "research": [
+          3,
+          6
+        ],
+        "studentaid": [
+          5,
+          6
+        ]
+      },
+      "lookupMsP50P95": [
+        5.26,
+        16.58
+      ],
+      "models": {
+        "luna": {
+          "correct": 27,
+          "supported": 26,
+          "n": 34,
+          "meanProviderTokens": {
+            "input_tokens": 12259.3,
+            "cached_input_tokens": 10224.9,
+            "output_tokens": 112.4,
+            "reasoning_output_tokens": 0.0
+          },
+          "meanAnswerSeconds": 37.09,
+          "p50p95AnswerSeconds": [
+            36.35,
+            59.25
+          ],
+          "meanFollowups": 0
+        },
+        "sol": {
+          "correct": 26,
+          "supported": 25,
+          "n": 34,
+          "meanProviderTokens": {
+            "input_tokens": 14309.3,
+            "cached_input_tokens": 11305.4,
+            "output_tokens": 133.8,
+            "reasoning_output_tokens": 6.4
+          },
+          "meanAnswerSeconds": 38.16,
+          "p50p95AnswerSeconds": [
+            33.85,
+            74.89
+          ],
+          "meanFollowups": 0
+        }
+      }
+    },
+    "nearby": {
+      "evidenceTokensMean": 885.1,
+      "referenceExposure": {
+        "keyedDocumentsExposed": {
+          "yes": 34,
+          "total": 34
+        },
+        "wholeWitnessesExposed": {
+          "yes": 27,
+          "total": 34
+        }
+      },
+      "wholeWitnessesByFamily": {
+        "dmv": [
+          6,
+          6
+        ],
+        "encyclopedia": [
+          5,
+          5
+        ],
+        "fiction": [
+          2,
+          6
+        ],
+        "finance": [
+          4,
+          5
+        ],
+        "research": [
+          4,
+          6
+        ],
+        "studentaid": [
+          6,
+          6
+        ]
+      },
+      "lookupMsP50P95": [
+        5.36,
+        40.05
+      ],
+      "models": {
+        "luna": {
+          "correct": 24,
+          "supported": 22,
+          "n": 34,
+          "meanProviderTokens": {
+            "input_tokens": 12254.9,
+            "cached_input_tokens": 10473.4,
+            "output_tokens": 104.7,
+            "reasoning_output_tokens": 0.0
+          },
+          "meanAnswerSeconds": 40.65,
+          "p50p95AnswerSeconds": [
+            42.97,
+            66.67
+          ],
+          "meanFollowups": 0
+        },
+        "sol": {
+          "correct": 27,
+          "supported": 27,
+          "n": 34,
+          "meanProviderTokens": {
+            "input_tokens": 14304.9,
+            "cached_input_tokens": 11858.8,
+            "output_tokens": 139.7,
+            "reasoning_output_tokens": 20.2
+          },
+          "meanAnswerSeconds": 42.57,
+          "p50p95AnswerSeconds": [
+            43.51,
+            70.21
+          ],
+          "meanFollowups": 0
+        }
+      }
+    },
+    "structure": {
+      "evidenceTokensMean": 888.4,
+      "referenceExposure": {
+        "keyedDocumentsExposed": {
+          "yes": 34,
+          "total": 34
+        },
+        "wholeWitnessesExposed": {
+          "yes": 22,
+          "total": 34
+        }
+      },
+      "wholeWitnessesByFamily": {
+        "dmv": [
+          6,
+          6
+        ],
+        "encyclopedia": [
+          4,
+          5
+        ],
+        "fiction": [
+          1,
+          6
+        ],
+        "finance": [
+          4,
+          5
+        ],
+        "research": [
+          2,
+          6
+        ],
+        "studentaid": [
+          5,
+          6
+        ]
+      },
+      "lookupMsP50P95": [
+        7.64,
+        33.6
+      ],
+      "models": {
+        "luna": {
+          "correct": 26,
+          "supported": 26,
+          "n": 34,
+          "meanProviderTokens": {
+            "input_tokens": 12259.6,
+            "cached_input_tokens": 10307.8,
+            "output_tokens": 108.1,
+            "reasoning_output_tokens": 0.0
+          },
+          "meanAnswerSeconds": 42.66,
+          "p50p95AnswerSeconds": [
+            42.7,
+            75.64
+          ],
+          "meanFollowups": 0
+        },
+        "sol": {
+          "correct": 27,
+          "supported": 27,
+          "n": 34,
+          "meanProviderTokens": {
+            "input_tokens": 14309.6,
+            "cached_input_tokens": 11222.6,
+            "output_tokens": 130.7,
+            "reasoning_output_tokens": 5.1
+          },
+          "meanAnswerSeconds": 44.39,
+          "p50p95AnswerSeconds": [
+            47.9,
+            66.02
+          ],
+          "meanFollowups": 0
+        }
+      }
+    },
+    "adaptive": {
+      "evidenceTokensMean": 734.6,
+      "referenceExposure": {
+        "keyedDocumentsExposed": {
+          "yes": 34,
+          "total": 34
+        },
+        "wholeWitnessesExposed": {
+          "yes": 22,
+          "total": 34
+        }
+      },
+      "wholeWitnessesByFamily": {
+        "dmv": [
+          6,
+          6
+        ],
+        "encyclopedia": [
+          4,
+          5
+        ],
+        "fiction": [
+          1,
+          6
+        ],
+        "finance": [
+          4,
+          5
+        ],
+        "research": [
+          2,
+          6
+        ],
+        "studentaid": [
+          5,
+          6
+        ]
+      },
+      "lookupMsP50P95": [
+        5.86,
+        16.16
+      ],
+      "models": {
+        "luna": {
+          "correct": 24,
+          "supported": 22,
+          "n": 34,
+          "meanProviderTokens": {
+            "input_tokens": 12104.1,
+            "cached_input_tokens": 9893.6,
+            "output_tokens": 105.1,
+            "reasoning_output_tokens": 0.0
+          },
+          "meanAnswerSeconds": 36.47,
+          "p50p95AnswerSeconds": [
+            36.95,
+            54.15
+          ],
+          "meanFollowups": 0
+        },
+        "sol": {
+          "correct": 27,
+          "supported": 27,
+          "n": 34,
+          "meanProviderTokens": {
+            "input_tokens": 14154.1,
+            "cached_input_tokens": 11113.4,
+            "output_tokens": 146.9,
+            "reasoning_output_tokens": 17.6
+          },
+          "meanAnswerSeconds": 38.26,
+          "p50p95AnswerSeconds": [
+            37.97,
+            64.08
+          ],
+          "meanFollowups": 0
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "structure vs flat": {
+      "wins": 4,
+      "losses": 2,
+      "ties": 62,
+      "gainPP": 2.94,
+      "pairedClusterBootstrap95PP": [
+        -2.98,
+        10.29
+      ],
+      "familiesPP": {
+        "dmv": -8.33,
+        "encyclopedia": 0,
+        "fiction": 25.0,
+        "finance": 0,
+        "research": 0,
+        "studentaid": 0
+      },
+      "familyResample95PP": [
+        -4.29,
+        12.86
+      ],
+      "leaveOneFamilyOutPP": {
+        "dmv": 5.36,
+        "encyclopedia": 3.45,
+        "fiction": -1.79,
+        "finance": 3.45,
+        "research": 3.57,
+        "studentaid": 3.57
+      },
+      "tiersPP": {
+        "luna": 0,
+        "sol": 5.88
+      },
+      "clusters": 34
+    },
+    "structure vs nearby": {
+      "wins": 5,
+      "losses": 1,
+      "ties": 62,
+      "gainPP": 5.88,
+      "pairedClusterBootstrap95PP": [
+        0.0,
+        11.76
+      ],
+      "familiesPP": {
+        "dmv": 16.67,
+        "encyclopedia": 0,
+        "fiction": 8.33,
+        "finance": 0,
+        "research": 0,
+        "studentaid": 8.33
+      },
+      "familyResample95PP": [
+        1.47,
+        11.11
+      ],
+      "leaveOneFamilyOutPP": {
+        "dmv": 3.57,
+        "encyclopedia": 6.9,
+        "fiction": 5.36,
+        "finance": 6.9,
+        "research": 7.14,
+        "studentaid": 5.36
+      },
+      "tiersPP": {
+        "luna": 11.76,
+        "sol": 0
+      },
+      "clusters": 34
+    },
+    "adaptive vs flat": {
+      "wins": 3,
+      "losses": 5,
+      "ties": 60,
+      "gainPP": -2.94,
+      "pairedClusterBootstrap95PP": [
+        -10.29,
+        4.41
+      ],
+      "familiesPP": {
+        "dmv": -16.67,
+        "encyclopedia": 0,
+        "fiction": 16.67,
+        "finance": -10.0,
+        "research": -8.33,
+        "studentaid": 0
+      },
+      "familyResample95PP": [
+        -11.11,
+        5.89
+      ],
+      "leaveOneFamilyOutPP": {
+        "dmv": 0,
+        "encyclopedia": -3.45,
+        "fiction": -7.14,
+        "finance": -1.72,
+        "research": -1.79,
+        "studentaid": -3.57
+      },
+      "tiersPP": {
+        "luna": -11.76,
+        "sol": 5.88
+      },
+      "clusters": 34
+    },
+    "adaptive vs nearby": {
+      "wins": 4,
+      "losses": 4,
+      "ties": 60,
+      "gainPP": 0.0,
+      "pairedClusterBootstrap95PP": [
+        -7.35,
+        7.35
+      ],
+      "familiesPP": {
+        "dmv": 8.33,
+        "encyclopedia": 0,
+        "fiction": 0,
+        "finance": -10.0,
+        "research": -8.33,
+        "studentaid": 8.33
+      },
+      "familyResample95PP": [
+        -6.06,
+        5.71
+      ],
+      "leaveOneFamilyOutPP": {
+        "dmv": -1.79,
+        "encyclopedia": 0,
+        "fiction": 0,
+        "finance": 1.72,
+        "research": 1.79,
+        "studentaid": -1.79
+      },
+      "tiersPP": {
+        "luna": 0,
+        "sol": 0
+      },
+      "clusters": 34
+    },
+    "adaptive vs structure": {
+      "wins": 0,
+      "losses": 4,
+      "ties": 64,
+      "gainPP": -5.88,
+      "pairedClusterBootstrap95PP": [
+        -11.76,
+        -1.47
+      ],
+      "familiesPP": {
+        "dmv": -8.33,
+        "encyclopedia": 0,
+        "fiction": -8.33,
+        "finance": -10.0,
+        "research": -8.33,
+        "studentaid": 0
+      },
+      "familyResample95PP": [
+        -8.82,
+        -2.86
+      ],
+      "leaveOneFamilyOutPP": {
+        "dmv": -5.36,
+        "encyclopedia": -6.9,
+        "fiction": -5.36,
+        "finance": -5.17,
+        "research": -5.36,
+        "studentaid": -7.14
+      },
+      "tiersPP": {
+        "luna": -11.76,
+        "sol": 0
+      },
+      "clusters": 34
+    }
+  }
+}

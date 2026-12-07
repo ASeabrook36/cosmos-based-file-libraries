@@ -1,0 +1,187 @@
+{
+  "docs": 71,
+  "source": {
+    "ranked_with_notes": {
+      "keyed": 20,
+      "complete": 18,
+      "meanSourceTokens": 667.7
+    },
+    "same_ranges_source_index": {
+      "keyed": 20,
+      "complete": 13,
+      "meanSourceTokens": 688.3
+    },
+    "multiscale_at_ranked_tokens": {
+      "keyed": 20,
+      "complete": 16,
+      "meanSourceTokens": 654.9
+    },
+    "flat_at_ranked_tokens": {
+      "keyed": 20,
+      "complete": 14,
+      "meanSourceTokens": 654.7
+    },
+    "nearby_at_ranked_tokens": {
+      "keyed": 20,
+      "complete": 17,
+      "meanSourceTokens": 655.7
+    },
+    "wide_at_ranked_tokens": {
+      "keyed": 20,
+      "complete": 15,
+      "meanSourceTokens": 657.1
+    }
+  },
+  "paired": {
+    "same_ranges_source_index": {
+      "wins": 5,
+      "losses": 0,
+      "ties": 15,
+      "gainPP": 25.0,
+      "pairedClusterBootstrap95PP": [
+        10.0,
+        45.0
+      ],
+      "familiesPP": {
+        "studentaid": 0,
+        "dmv": 0,
+        "encyclopedia": 30.77,
+        "research": 50.0
+      },
+      "familyResample95PP": [
+        0.0,
+        36.84
+      ],
+      "leaveOneFamilyOutPP": {
+        "studentaid": 29.41,
+        "dmv": 27.78,
+        "encyclopedia": 14.29,
+        "research": 22.22
+      },
+      "tiersPP": {
+        "source": 25.0
+      },
+      "clusters": 20
+    },
+    "multiscale_at_ranked_tokens": {
+      "wins": 4,
+      "losses": 2,
+      "ties": 14,
+      "gainPP": 10.0,
+      "pairedClusterBootstrap95PP": [
+        -10.0,
+        30.0
+      ],
+      "familiesPP": {
+        "studentaid": -33.33,
+        "dmv": 50.0,
+        "encyclopedia": 15.38,
+        "research": 0
+      },
+      "familyResample95PP": [
+        -20.0,
+        26.32
+      ],
+      "leaveOneFamilyOutPP": {
+        "studentaid": 17.65,
+        "dmv": 5.56,
+        "encyclopedia": 0,
+        "research": 11.11
+      },
+      "tiersPP": {
+        "source": 10.0
+      },
+      "clusters": 20
+    },
+    "flat_at_ranked_tokens": {
+      "wins": 5,
+      "losses": 1,
+      "ties": 14,
+      "gainPP": 20.0,
+      "pairedClusterBootstrap95PP": [
+        0.0,
+        40.0
+      ],
+      "familiesPP": {
+        "studentaid": -33.33,
+        "dmv": 0,
+        "encyclopedia": 30.77,
+        "research": 50.0
+      },
+      "familyResample95PP": [
+        -20.0,
+        36.84
+      ],
+      "leaveOneFamilyOutPP": {
+        "studentaid": 29.41,
+        "dmv": 22.22,
+        "encyclopedia": 0,
+        "research": 16.67
+      },
+      "tiersPP": {
+        "source": 20.0
+      },
+      "clusters": 20
+    },
+    "nearby_at_ranked_tokens": {
+      "wins": 2,
+      "losses": 1,
+      "ties": 17,
+      "gainPP": 5.0,
+      "pairedClusterBootstrap95PP": [
+        -10.0,
+        15.0
+      ],
+      "familiesPP": {
+        "studentaid": -33.33,
+        "dmv": 50.0,
+        "encyclopedia": 0,
+        "research": 50.0
+      },
+      "familyResample95PP": [
+        -18.18,
+        50.0
+      ],
+      "leaveOneFamilyOutPP": {
+        "studentaid": 11.76,
+        "dmv": 0,
+        "encyclopedia": 14.29,
+        "research": 0
+      },
+      "tiersPP": {
+        "source": 5.0
+      },
+      "clusters": 20
+    },
+    "wide_at_ranked_tokens": {
+      "wins": 5,
+      "losses": 2,
+      "ties": 13,
+      "gainPP": 15.0,
+      "pairedClusterBootstrap95PP": [
+        -5.0,
+        40.0
+      ],
+      "familiesPP": {
+        "studentaid": -33.33,
+        "dmv": 50.0,
+        "encyclopedia": 23.08,
+        "research": 0
+      },
+      "familyResample95PP": [
+        -20.0,
+        31.58
+      ],
+      "leaveOneFamilyOutPP": {
+        "studentaid": 23.53,
+        "dmv": 11.11,
+        "encyclopedia": 0,
+        "research": 16.67
+      },
+      "tiersPP": {
+        "source": 15.0
+      },
+      "clusters": 20
+    }
+  }
+}

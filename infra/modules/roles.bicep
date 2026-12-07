@@ -1,8 +1,8 @@
 // ---------------------------------------------------------------------------
 // roles.bicep — the spec §3 role set for one principal.
 //
-// Called once for the API/worker managed identity, and once for the operator
-// who runs scripts/canary.py and the local demo (they run as the operator's
+// Called once for the API/worker managed identity, and once for the administrator
+// who runs scripts/canary.py and the local demo (they run as the administrator's
 // `az login` identity, so they need the same data-plane access).
 // ---------------------------------------------------------------------------
 

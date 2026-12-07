@@ -1,0 +1,169 @@
+{
+  "counts": {
+    "Spider": {
+      "n": 1101,
+      "dbs": 40,
+      "projectionGrammar": 262,
+      "projectionReturned": 254,
+      "referenceAgrees": 254,
+      "reopenedAmongExact": 254,
+      "scalarGrammar": 59,
+      "scalarAgrees": 54,
+      "either": 308,
+      "resultSizes": [
+        254,
+        4,
+        210.7
+      ],
+      "answersCutAtSortOrNoOrderTie": 5,
+      "completeTableByBudget": {
+        "900": {
+          "originalTableFits": 575,
+          "correctProjectionWithLargerTable": 4,
+          "correctProjectionWithTableThatFits": 250
+        },
+        "1900": {
+          "originalTableFits": 587,
+          "correctProjectionWithLargerTable": 0,
+          "correctProjectionWithTableThatFits": 254
+        },
+        "5000": {
+          "originalTableFits": 592,
+          "correctProjectionWithLargerTable": 0,
+          "correctProjectionWithTableThatFits": 254
+        }
+      },
+      "refused": {
+        "computed or unknown source field": 290,
+        "unsupported source comparison": 52,
+        "unsupported SQL clause": 290,
+        "reference to another table": 162,
+        "nonliteral or SQL NULL comparison": 39,
+        "complete result exceeds the row cap": 5,
+        "expected original field or table": 1,
+        "complete result and receipt exceed the token cap": 3,
+        "unsupported SQL token": 5
+      }
+    },
+    "KaggleDBQA": {
+      "n": 76,
+      "dbs": 4,
+      "projectionGrammar": 21,
+      "projectionReturned": 15,
+      "referenceAgrees": 15,
+      "reopenedAmongExact": 15,
+      "scalarGrammar": 0,
+      "scalarAgrees": 0,
+      "either": 15,
+      "resultSizes": [
+        15,
+        0,
+        189.8
+      ],
+      "answersCutAtSortOrNoOrderTie": 0,
+      "completeTableByBudget": {
+        "900": {
+          "originalTableFits": 5,
+          "correctProjectionWithLargerTable": 12,
+          "correctProjectionWithTableThatFits": 3
+        },
+        "1900": {
+          "originalTableFits": 5,
+          "correctProjectionWithLargerTable": 12,
+          "correctProjectionWithTableThatFits": 3
+        },
+        "5000": {
+          "originalTableFits": 5,
+          "correctProjectionWithLargerTable": 12,
+          "correctProjectionWithTableThatFits": 3
+        }
+      },
+      "refused": {
+        "unsupported SQL clause": 23,
+        "computed or unknown source field": 13,
+        "unsupported source comparison": 2,
+        "unsupported SQL token": 6,
+        "reference to another table": 8,
+        "complete result exceeds the row cap": 6,
+        "nonliteral or SQL NULL comparison": 1,
+        "expected original field or table": 2
+      }
+    }
+  },
+  "reserved": {
+    "Spider": {
+      "n": 12,
+      "dbs": 10,
+      "projectionGrammar": 12,
+      "projectionReturned": 11,
+      "referenceAgrees": 11,
+      "reopenedAmongExact": 11,
+      "scalarGrammar": 0,
+      "scalarAgrees": 0,
+      "either": 11,
+      "resultSizes": [
+        11,
+        0,
+        238.5
+      ],
+      "answersCutAtSortOrNoOrderTie": 0,
+      "completeTableByBudget": {
+        "900": {
+          "originalTableFits": 10,
+          "correctProjectionWithLargerTable": 1,
+          "correctProjectionWithTableThatFits": 10
+        },
+        "1900": {
+          "originalTableFits": 11,
+          "correctProjectionWithLargerTable": 0,
+          "correctProjectionWithTableThatFits": 11
+        },
+        "5000": {
+          "originalTableFits": 11,
+          "correctProjectionWithLargerTable": 0,
+          "correctProjectionWithTableThatFits": 11
+        }
+      },
+      "refused": {
+        "complete result exceeds the row cap": 1
+      }
+    },
+    "KaggleDBQA": {
+      "n": 12,
+      "dbs": 4,
+      "projectionGrammar": 12,
+      "projectionReturned": 9,
+      "referenceAgrees": 9,
+      "reopenedAmongExact": 9,
+      "scalarGrammar": 0,
+      "scalarAgrees": 0,
+      "either": 9,
+      "resultSizes": [
+        9,
+        0,
+        181.7
+      ],
+      "answersCutAtSortOrNoOrderTie": 0,
+      "completeTableByBudget": {
+        "900": {
+          "originalTableFits": 2,
+          "correctProjectionWithLargerTable": 7,
+          "correctProjectionWithTableThatFits": 2
+        },
+        "1900": {
+          "originalTableFits": 2,
+          "correctProjectionWithLargerTable": 7,
+          "correctProjectionWithTableThatFits": 2
+        },
+        "5000": {
+          "originalTableFits": 2,
+          "correctProjectionWithLargerTable": 7,
+          "correctProjectionWithTableThatFits": 2
+        }
+      },
+      "refused": {
+        "complete result exceeds the row cap": 3
+      }
+    }
+  }
+}

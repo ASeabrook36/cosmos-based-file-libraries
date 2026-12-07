@@ -1,0 +1,47 @@
+{
+  "patterns": {
+    "losses": 15,
+    "allMissedStillVisuallyScored": 5,
+    "anyMissedLackedVisualIndex": 10,
+    "scanLosses": 4,
+    "scanLossNewUnencodedCompetitor": 4
+  },
+  "existingCompressionComparison": {
+    "perSource": {
+      "all": {
+        "passage": 147,
+        "full": 162,
+        "compact": 154,
+        "ordered": 145,
+        "fullInt8": 162
+      },
+      "pdf": {
+        "passage": 94,
+        "full": 105,
+        "compact": 99,
+        "ordered": 92,
+        "fullInt8": 105
+      },
+      "scan": {
+        "passage": 53,
+        "full": 57,
+        "compact": 55,
+        "ordered": 53,
+        "fullInt8": 57
+      }
+    },
+    "indexCost": {
+      "compactBytes": 7163904,
+      "orderedBytes": 7163904,
+      "fullInt8Bytes": 224270020,
+      "fullHalfBytes": 441639424,
+      "pooledBytes": 434176,
+      "clusterBuildSeconds": 33.294789800886065,
+      "medianVectorRankMs": {
+        "compact": 2.2729788906872272,
+        "ordered": 2.077937824651599,
+        "fullInt8": 61.24941702000797
+      }
+    }
+  }
+}

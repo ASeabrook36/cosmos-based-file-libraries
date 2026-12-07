@@ -1,0 +1,12 @@
+# What changed in the returned evidence?
+
+These are the first question IDs in each direction of the paired source comparison on each standalone library. The comparison is between description-ranked original excerpts and a mix of short and long ordinary passages given the same per-question token cap. A second control indexes the exact same excerpt boundaries using their original text alone. The examples were selected before grading the two models’ answers.
+
+| Question | What the two readers actually returned |
+| --- | --- |
+| U1. What publication did Philip Howard work for? | Both readers found the journalist’s name and his remarks about *Doctor Who*. The description index also returned the preceding words identifying *The Times*. The same excerpts indexed without descriptions and the matched ordinary passages both omitted the newspaper’s name. The description reader used 616 source tokens and the matched ordinary reader used 594. Original document |
+| U1. What was Ban Ki-Moon the Secretary General of? | Both readers returned the original words identifying him as Secretary General of the United Nations. Only the ordinary packet contained the entire independently annotated paragraph, so this counted as a coverage loss for the description reader even though its citation could answer the question. The respective packets used 617 and 594 tokens. Original document |
+| U2. I want to trade in my license for a New York one. | The description reader and the same-ranges control returned the opening rule giving new residents 30 days to exchange an out-of-state license. The matched ordinary reader selected a later passage about student residency and missed the deadline. This case shows the contribution of excerpt boundaries independently of the descriptions. Original document |
+| U2. What examples do the authors give of the difficulties posed by context-dependent online aggression? | The ordinary packet returned the paper’s example of an apparently harmless message whose meaning changes when earlier posts are read. The description packet omitted the example. The ordinary reader used 681 tokens and the description reader used 686. Original document |
+
+The original-source metric favors packets that contain a complete known proof. A shorter adequate sentence can still earn full credit in the separate blind answer review. [U1 paired results](menu-transfer-u1/independent-proof-coverage.json) · [U2 paired results](menu-transfer-u2/independent-proof-coverage.json) · [Full comparison](ingestion-description-transfer.md)

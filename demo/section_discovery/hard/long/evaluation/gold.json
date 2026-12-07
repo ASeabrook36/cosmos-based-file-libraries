@@ -1,0 +1,289 @@
+[
+  {
+    "question": "For an Inkward booking, a tray’s companion slip reads exactly 6 mm. The next scheduled run would miss the closing time on the workshop’s signed route card. The Packing Examiner has that card and the packing card, takes fresh readings of 2 mm from the same tray at rack minutes 60 and 75, and records both times and readings and signs PE-3 before loading. What hold and ordinary clearance rule apply, and may the Examiner lift the rack restriction at minute 75?",
+    "category": "within_section",
+    "claims": [
+      {
+        "fact": "Enter MIST HOLD when the reading reaches 6 mm.",
+        "evidence": [
+          {
+            "file": "current-book.md",
+            "start": 9,
+            "end": 9,
+            "quote": "If the wet edge reaches the 6 mm line, enter MIST HOLD and move the proof to the drying rack for at least 18 elapsed hours."
+          }
+        ],
+        "id": "L01C1"
+      },
+      {
+        "fact": "Ordinary clearance requires at least 18 elapsed hours from rack entry and a fresh companion slip from the same tray reading below 6 mm.",
+        "evidence": [
+          {
+            "file": "current-book.md",
+            "start": 9,
+            "end": 11,
+            "quote": "If the wet edge reaches the 6 mm line, enter MIST HOLD and move the proof to the drying rack for at least 18 elapsed hours.\n\nCount from the rack entry timestamp. After 18 hours, lift the hold only when a fresh companion slip from the same tray reads below 6 mm."
+          }
+        ],
+        "id": "L01C2"
+      },
+      {
+        "fact": "The Packing Examiner may lift the rack restriction at minute 75 under the stated conditions.",
+        "evidence": [
+          {
+            "file": "current-book.md",
+            "start": 45,
+            "end": 51,
+            "quote": "Mark any shipment already assigned to a closing workshop on the rack tag. Use the closing time printed on the workshop's signed route card.\n\nThe Packing Examiner handles early release when the next scheduled run would miss that closing time. Bring the route card and the held tray's packing card together.\n\nThe Examiner may lift the rack restriction after 75 elapsed minutes if two fresh slips from the tray, taken 15 minutes apart, both read below 3 mm.\n\nTake the first of those readings at or after minute 60. The Examiner must record both times and readings and sign field PE-3 before loading."
+          }
+        ],
+        "id": "L01C3"
+      }
+    ],
+    "id": "L01",
+    "unanswerable": false
+  },
+  {
+    "question": "For an Inkward booking, a held tray was moved to a different shelf and has since cleared the rack. What should I record about the shelf move, and what should I copy to the loading list and confirm before closing the dispatch case?",
+    "category": "within_section",
+    "claims": [
+      {
+        "fact": "Add the new shelf letter to the rack entry and preserve the original rack entry timestamp.",
+        "evidence": [
+          {
+            "file": "current-book.md",
+            "start": 27,
+            "end": 27,
+            "quote": "Start a separate rack entry for each tray. If you move a tray to another shelf, add the new shelf letter and preserve the original timestamp."
+          }
+        ],
+        "id": "L02C1"
+      },
+      {
+        "fact": "Copy the clearance time onto the loading list.",
+        "evidence": [
+          {
+            "file": "current-book.md",
+            "start": 55,
+            "end": 55,
+            "quote": "Before closing the case, copy the clearance time onto the loading list. Keep the jury release with the packing card, since both clearances are required for dispatch."
+          }
+        ],
+        "id": "L02C2"
+      },
+      {
+        "fact": "Confirm both packing clearance and jury release before dispatch.",
+        "evidence": [
+          {
+            "file": "current-book.md",
+            "start": 55,
+            "end": 55,
+            "quote": "Before closing the case, copy the clearance time onto the loading list. Keep the jury release with the packing card, since both clearances are required for dispatch."
+          }
+        ],
+        "id": "L02C3"
+      }
+    ],
+    "id": "L02",
+    "unanswerable": false
+  },
+  {
+    "question": "For an Inkward proof, the five valid signed ballots show three SEND and two KEEP votes. Before the custody line is signed, the Relief Examiner signs a red SPLIT BAR for a split crossing a printed contour and marks its position on the registered comparison strip. What disposition does the ballot count produce, and what disposition should the Jury Recorder enter after the Examiner’s finding?",
+    "category": "within_section",
+    "claims": [
+      {
+        "fact": "Three SEND votes out of five signed ballots produce JURY RELEASE under the ballot rule.",
+        "evidence": [
+          {
+            "file": "current-book.md",
+            "start": 61,
+            "end": 61,
+            "quote": "Count five signed ballots for each proof. The Jury Recorder enters JURY RELEASE for three or more SEND votes and JURY HOLD for two or fewer."
+          }
+        ],
+        "id": "L03C1"
+      },
+      {
+        "fact": "The signed SPLIT BAR is valid under the stated conditions and overrides the ballot result. Enter JURY HOLD.",
+        "evidence": [
+          {
+            "file": "current-book.md",
+            "start": 101,
+            "end": 103,
+            "quote": "Follow a signed red SPLIT BAR from the Relief Examiner even when the panel voted to send. Enter JURY HOLD and leave the proof in the jury cabinet.\n\nThe bar is valid when the Examiner identifies a split that crosses a printed contour and marks its position on the registered comparison strip before the custody line is signed."
+          }
+        ],
+        "id": "L03C2"
+      }
+    ],
+    "id": "L03",
+    "unanswerable": false
+  },
+  {
+    "question": "At Mallow Quay, an Inkward case physically arrives at 10:00 on 3 November 2026 with a broken outer seal, an intact inner jacket band, and four consecutive digits readable on the surviving seal tab. The Intake Warden signs CQ-6 with the booking number, recorded arrival time, and observed digits before the courier signs out. What is the standing disposition for a broken outer seal with an intact band, and what status should I enter for this case once the chit is signed?",
+    "category": "within_section",
+    "claims": [
+      {
+        "fact": "The standing disposition is RETURN ON NEXT RUN.",
+        "evidence": [
+          {
+            "file": "current-book.md",
+            "start": 115,
+            "end": 115,
+            "quote": "When the outer case seal arrives broken and the inner proof jacket band is intact, record RETURN ON NEXT RUN. Keep the jacket closed for the next staffed return run."
+          }
+        ],
+        "id": "L04C1"
+      },
+      {
+        "fact": "Enter RACK FOR WITNESS when the Intake Warden signs the timely CQ-6 for this qualifying Inkward arrival.",
+        "evidence": [
+          {
+            "file": "current-book.md",
+            "start": 155,
+            "end": 157,
+            "quote": "At Mallow Quay, consult adopted Notice MQ-6 for a qualifying arrival. A timely CQ-6 signed by the Intake Warden replaces the return instruction with RACK FOR WITNESS.\n\nUse the receiving window and case requirements in the notice. The Booking Steward's acceptance stamp must select this book before the Warden can issue that chit."
+          },
+          {
+            "file": "local-notice.md",
+            "start": 3,
+            "end": 3,
+            "quote": "The Exchange Convener, Nera Vossel, adopted MQ-6 on 30 October 2026. It applies only at the Mallow Quay receiving desk to Inkward Book IW-7 bookings that physically arrive at or after 09:00 on 2 November 2026 and before 17:00 on 16 November 2026. Use the arrival time entered in the receiving ledger and the Booking Steward's acceptance stamp in the Brine Desk ledger. IW-7 applies to acceptances at or after 08:00 on 19 October 2026. All times are on the studio clock in America/New_York."
+          },
+          {
+            "file": "local-notice.md",
+            "start": 7,
+            "end": 9,
+            "quote": "Use this notice when the outer seal is broken, the inner proof jacket band is intact, and at least four consecutive digits are readable on the surviving outer seal tab. Record those digits as observed. Keep the jacket closed.\n\nBefore the courier signs the departure line, the Intake Warden must sign chit CQ-6 and write the booking number, arrival time, and observed digits on it. Then enter RACK FOR WITNESS and put the case in the locked Whelk Rack. The arrival time controls the window even if the Warden signs after the window closes."
+          }
+        ],
+        "id": "L04C2"
+      }
+    ],
+    "id": "L04",
+    "unanswerable": false
+  },
+  {
+    "question": "At the close of ballot collection for a Reedward booking, one seat still has no valid ballot. What should the Jury Recorder do with the decision and the sitting?",
+    "category": "detail_control",
+    "claims": [
+      {
+        "fact": "Leave the decision pending.",
+        "evidence": [
+          {
+            "file": "earlier-book.md",
+            "start": 11,
+            "end": 11,
+            "quote": "The Jury Recorder counts five signed ballots, one per seated juror. Enter JURY RELEASE for four or five SEND votes and JURY HOLD for three or fewer. If a valid ballot is missing at close, leave the decision pending and call another sitting. Record the Relief Examiner's observations on the examination sheet and send a copy to the originating workshop. The signed ballot count controls the disposition. Dispatch requires both jury release and packing clearance."
+          }
+        ],
+        "id": "L05C1"
+      },
+      {
+        "fact": "Call another sitting.",
+        "evidence": [
+          {
+            "file": "earlier-book.md",
+            "start": 11,
+            "end": 11,
+            "quote": "The Jury Recorder counts five signed ballots, one per seated juror. Enter JURY RELEASE for four or five SEND votes and JURY HOLD for three or fewer. If a valid ballot is missing at close, leave the decision pending and call another sitting. Record the Relief Examiner's observations on the examination sheet and send a copy to the originating workshop. The signed ballot count controls the disposition. Dispatch requires both jury release and packing clearance."
+          }
+        ],
+        "id": "L05C2"
+      }
+    ],
+    "id": "L05",
+    "unanswerable": false
+  },
+  {
+    "question": "I’m recording a broken outer seal for an Inkward booking. Part of the seal number is missing from the surviving tab. How should I transcribe the number from the tab?",
+    "category": "detail_control",
+    "claims": [
+      {
+        "fact": "Transcribe the visible characters and mark the missing positions with squares.",
+        "evidence": [
+          {
+            "file": "current-book.md",
+            "start": 123,
+            "end": 123,
+            "quote": "Record the outer seal number from the surviving tab. If part of the number is missing, transcribe the visible characters and mark the missing positions with squares."
+          }
+        ],
+        "id": "L06C1"
+      }
+    ],
+    "id": "L06",
+    "unanswerable": false
+  },
+  {
+    "question": "A Mallow Quay booking was accepted at 08:00 on 19 October 2026 and physically arrived at 16:50 on 16 November 2026 with a broken outer seal, an intact jacket band, and four consecutive readable seal digits. The Intake Warden completed and signed CQ-6 at 17:02 with the booking number, recorded arrival time, and observed digits, and the courier signed out at 17:04. The band is still intact, but at 17:50 on 17 November there is still no signed witness verification. Can I keep the case for the proposed 48-hour period, or should it go on the return run? What was the applicable verification deadline?",
+    "category": "cross_document",
+    "claims": [
+      {
+        "fact": "The proposed 48-hour period has no effect because MQ-8 was never adopted.",
+        "evidence": [
+          {
+            "file": "edition-register.md",
+            "start": 12,
+            "end": 12,
+            "quote": "| MQ-8 | Proposal filed 9 November 2026 to extend witness receipt to all workshops and allow 48 hours from arrival. Adoption signature blank. The proposal has no effective date. Apply MQ-6 as adopted and use the controlling book where MQ-6 does not apply. |"
+          }
+        ],
+        "id": "L07C1"
+      },
+      {
+        "fact": "Under MQ-6, verification had to be signed before 16:50 on 17 November 2026, 24 elapsed hours after the recorded arrival. The arrival was within the notice window and CQ-6 was signed before courier departure.",
+        "evidence": [
+          {
+            "file": "local-notice.md",
+            "start": 3,
+            "end": 3,
+            "quote": "The Exchange Convener, Nera Vossel, adopted MQ-6 on 30 October 2026. It applies only at the Mallow Quay receiving desk to Inkward Book IW-7 bookings that physically arrive at or after 09:00 on 2 November 2026 and before 17:00 on 16 November 2026. Use the arrival time entered in the receiving ledger and the Booking Steward's acceptance stamp in the Brine Desk ledger. IW-7 applies to acceptances at or after 08:00 on 19 October 2026. All times are on the studio clock in America/New_York."
+          },
+          {
+            "file": "local-notice.md",
+            "start": 7,
+            "end": 11,
+            "quote": "Use this notice when the outer seal is broken, the inner proof jacket band is intact, and at least four consecutive digits are readable on the surviving outer seal tab. Record those digits as observed. Keep the jacket closed.\n\nBefore the courier signs the departure line, the Intake Warden must sign chit CQ-6 and write the booking number, arrival time, and observed digits on it. Then enter RACK FOR WITNESS and put the case in the locked Whelk Rack. The arrival time controls the window even if the Warden signs after the window closes.\n\nThe Receiving Witness has 24 elapsed hours from recorded arrival to compare the surviving digits against the sender's countersigned seal stub. Check that the stub carries the same booking number and that the digits match in their recorded positions. A legible copy of the countersigned stub suffices. If they match and the jacket band remains intact, sign the verification time on CQ-6 before the 24-hour deadline and move the case into ordinary receipt. A timely rack placement can run through its full witness period after the notice window closes."
+          }
+        ],
+        "id": "L07C2"
+      },
+      {
+        "fact": "Enter RETURN ON NEXT RUN and send the closed case on the next staffed return run because verification was unsigned at the deadline.",
+        "evidence": [
+          {
+            "file": "local-notice.md",
+            "start": 13,
+            "end": 13,
+            "quote": "For a broken outer seal and intact band, use RETURN ON NEXT RUN if any eligibility check fails, the Warden's signature is missing or late, or verification fails or remains unsigned at the deadline. Keep the jacket closed and send the case on the next staffed return run. If the inner band is cut or its join is lifted at either inspection, record INNER BREACH and refer the case to the Intake Warden."
+          }
+        ],
+        "id": "L07C3"
+      }
+    ],
+    "id": "L07",
+    "unanswerable": false
+  },
+  {
+    "question": "I need to confirm the paper provenance for proof TW-319F. Which mill actually produced the paper?",
+    "category": "missing_answer",
+    "claims": [
+      {
+        "fact": "The mill cannot be determined from the records. The stock sheet leaves the mill field blank, and the loose label attributing the paper to Sedgewhistle Mill gives no source.",
+        "evidence": [
+          {
+            "file": "edition-register.md",
+            "start": 22,
+            "end": 22,
+            "quote": "A loose label filed behind proof TW-319F attributes its paper to Sedgewhistle Mill. The sender's stock sheet leaves the mill field blank, and the label names no source. Leave the mill field blank in the accepted inventory and retain the attribution here with the booking reference."
+          }
+        ],
+        "id": "L08C1",
+        "abstention": true
+      }
+    ],
+    "id": "L08",
+    "unanswerable": true
+  }
+]

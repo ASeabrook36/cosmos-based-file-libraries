@@ -1,0 +1,350 @@
+{
+  "all": {
+    "metrics": {
+      "luna/flat": {
+        "scoped": {
+          "n": 48,
+          "fullySupported": 27,
+          "correct": 37,
+          "meanInputOutputTokens": 12316.354166666666,
+          "medianAnswerMs": 46836.417646
+        },
+        "previous": {
+          "n": 48,
+          "fullySupported": 26,
+          "correct": 37,
+          "meanInputOutputTokens": 12392.5,
+          "medianAnswerMs": 8985.8368955
+        },
+        "improvementPP": 2.0833333333333335,
+        "cluster95Pct": [
+          -10.42,
+          16.67
+        ]
+      },
+      "sol/flat": {
+        "scoped": {
+          "n": 48,
+          "fullySupported": 40,
+          "correct": 42,
+          "meanInputOutputTokens": 14432.458333333334,
+          "medianAnswerMs": 46062.043437500004
+        },
+        "previous": {
+          "n": 48,
+          "fullySupported": 39,
+          "correct": 40,
+          "meanInputOutputTokens": 14502.645833333334,
+          "medianAnswerMs": 9918.989521
+        },
+        "improvementPP": 2.0833333333333335,
+        "cluster95Pct": [
+          -4.17,
+          10.42
+        ]
+      },
+      "luna/nearby": {
+        "scoped": {
+          "n": 48,
+          "fullySupported": 26,
+          "correct": 36,
+          "meanInputOutputTokens": 12310.395833333334,
+          "medianAnswerMs": 46189.387917
+        },
+        "previous": {
+          "n": 48,
+          "fullySupported": 24,
+          "correct": 36,
+          "meanInputOutputTokens": 12391.229166666666,
+          "medianAnswerMs": 10036.746125500002
+        },
+        "improvementPP": 4.166666666666667,
+        "cluster95Pct": [
+          -4.17,
+          12.5
+        ]
+      },
+      "sol/nearby": {
+        "scoped": {
+          "n": 48,
+          "fullySupported": 40,
+          "correct": 41,
+          "meanInputOutputTokens": 14440.645833333334,
+          "medianAnswerMs": 47872.6845
+        },
+        "previous": {
+          "n": 48,
+          "fullySupported": 37,
+          "correct": 38,
+          "meanInputOutputTokens": 14500.166666666666,
+          "medianAnswerMs": 8896.9748755
+        },
+        "improvementPP": 6.25,
+        "cluster95Pct": [
+          -2.08,
+          14.58
+        ]
+      },
+      "luna/structure": {
+        "scoped": {
+          "n": 48,
+          "fullySupported": 26,
+          "correct": 35,
+          "meanInputOutputTokens": 12343.5625,
+          "medianAnswerMs": 46093.7735625
+        },
+        "previous": {
+          "n": 48,
+          "fullySupported": 27,
+          "correct": 35,
+          "meanInputOutputTokens": 12407.333333333334,
+          "medianAnswerMs": 8539.457020999998
+        },
+        "improvementPP": -2.0833333333333335,
+        "cluster95Pct": [
+          -14.58,
+          8.33
+        ]
+      },
+      "sol/structure": {
+        "scoped": {
+          "n": 48,
+          "fullySupported": 37,
+          "correct": 40,
+          "meanInputOutputTokens": 14459.4375,
+          "medianAnswerMs": 48831.529209
+        },
+        "previous": {
+          "n": 48,
+          "fullySupported": 42,
+          "correct": 42,
+          "meanInputOutputTokens": 14525.520833333334,
+          "medianAnswerMs": 11689.872833500001
+        },
+        "improvementPP": -10.416666666666666,
+        "cluster95Pct": [
+          -20.89,
+          0.0
+        ]
+      }
+    },
+    "interactions": {
+      "luna/structure-minus-flat": {
+        "changeInStructureAdvantagePP": -4.166666666666666,
+        "cluster95Pct": [
+          -16.67,
+          8.33
+        ]
+      },
+      "sol/structure-minus-flat": {
+        "changeInStructureAdvantagePP": -12.5,
+        "cluster95Pct": [
+          -20.83,
+          -4.17
+        ]
+      },
+      "pooled/structure-minus-flat": {
+        "changeInStructureAdvantagePP": -8.333333333333332,
+        "cluster95Pct": [
+          -16.69,
+          0.0
+        ]
+      },
+      "luna/structure-minus-nearby": {
+        "changeInStructureAdvantagePP": -6.25,
+        "cluster95Pct": [
+          -22.92,
+          8.33
+        ]
+      },
+      "sol/structure-minus-nearby": {
+        "changeInStructureAdvantagePP": -16.666666666666664,
+        "cluster95Pct": [
+          -31.25,
+          -2.08
+        ]
+      },
+      "pooled/structure-minus-nearby": {
+        "changeInStructureAdvantagePP": -11.458333333333332,
+        "cluster95Pct": [
+          -26.04,
+          0.03
+        ]
+      }
+    }
+  },
+  "sensitivity": {
+    "metrics": {
+      "luna/flat": {
+        "scoped": {
+          "n": 40,
+          "fullySupported": 24,
+          "correct": 32,
+          "meanInputOutputTokens": 12278.6,
+          "medianAnswerMs": 47286.111271
+        },
+        "previous": {
+          "n": 40,
+          "fullySupported": 26,
+          "correct": 33,
+          "meanInputOutputTokens": 12366.325,
+          "medianAnswerMs": 8414.37225
+        },
+        "improvementPP": -5.0,
+        "cluster95Pct": [
+          -17.95,
+          7.69
+        ]
+      },
+      "sol/flat": {
+        "scoped": {
+          "n": 40,
+          "fullySupported": 35,
+          "correct": 37,
+          "meanInputOutputTokens": 14373.775,
+          "medianAnswerMs": 45899.791708000004
+        },
+        "previous": {
+          "n": 40,
+          "fullySupported": 34,
+          "correct": 35,
+          "meanInputOutputTokens": 14458.15,
+          "medianAnswerMs": 9289.636104000001
+        },
+        "improvementPP": 2.5,
+        "cluster95Pct": [
+          -5.13,
+          12.51
+        ]
+      },
+      "luna/nearby": {
+        "scoped": {
+          "n": 40,
+          "fullySupported": 26,
+          "correct": 32,
+          "meanInputOutputTokens": 12276.05,
+          "medianAnswerMs": 46189.387917
+        },
+        "previous": {
+          "n": 40,
+          "fullySupported": 23,
+          "correct": 32,
+          "meanInputOutputTokens": 12367.95,
+          "medianAnswerMs": 9424.301
+        },
+        "improvementPP": 7.5,
+        "cluster95Pct": [
+          0.0,
+          17.5
+        ]
+      },
+      "sol/nearby": {
+        "scoped": {
+          "n": 40,
+          "fullySupported": 34,
+          "correct": 35,
+          "meanInputOutputTokens": 14385.2,
+          "medianAnswerMs": 47456.337583500004
+        },
+        "previous": {
+          "n": 40,
+          "fullySupported": 32,
+          "correct": 33,
+          "meanInputOutputTokens": 14450.975,
+          "medianAnswerMs": 8346.121479000001
+        },
+        "improvementPP": 5.0,
+        "cluster95Pct": [
+          -4.88,
+          12.82
+        ]
+      },
+      "luna/structure": {
+        "scoped": {
+          "n": 40,
+          "fullySupported": 24,
+          "correct": 32,
+          "meanInputOutputTokens": 12305.65,
+          "medianAnswerMs": 44729.084479
+        },
+        "previous": {
+          "n": 40,
+          "fullySupported": 24,
+          "correct": 30,
+          "meanInputOutputTokens": 12379.075,
+          "medianAnswerMs": 8459.209708499999
+        },
+        "improvementPP": 0.0,
+        "cluster95Pct": [
+          -14.63,
+          12.82
+        ]
+      },
+      "sol/structure": {
+        "scoped": {
+          "n": 40,
+          "fullySupported": 33,
+          "correct": 36,
+          "meanInputOutputTokens": 14404.4,
+          "medianAnswerMs": 47324.474729
+        },
+        "previous": {
+          "n": 40,
+          "fullySupported": 37,
+          "correct": 37,
+          "meanInputOutputTokens": 14477.3,
+          "medianAnswerMs": 10947.096521
+        },
+        "improvementPP": -10.0,
+        "cluster95Pct": [
+          -23.08,
+          2.44
+        ]
+      }
+    },
+    "interactions": {
+      "luna/structure-minus-flat": {
+        "changeInStructureAdvantagePP": 5.0,
+        "cluster95Pct": [
+          -7.32,
+          17.07
+        ]
+      },
+      "sol/structure-minus-flat": {
+        "changeInStructureAdvantagePP": -12.5,
+        "cluster95Pct": [
+          -23.08,
+          -2.5
+        ]
+      },
+      "pooled/structure-minus-flat": {
+        "changeInStructureAdvantagePP": -3.75,
+        "cluster95Pct": [
+          -12.82,
+          5.0
+        ]
+      },
+      "luna/structure-minus-nearby": {
+        "changeInStructureAdvantagePP": -7.5,
+        "cluster95Pct": [
+          -25.64,
+          7.5
+        ]
+      },
+      "sol/structure-minus-nearby": {
+        "changeInStructureAdvantagePP": -15.0,
+        "cluster95Pct": [
+          -32.5,
+          0.0
+        ]
+      },
+      "pooled/structure-minus-nearby": {
+        "changeInStructureAdvantagePP": -11.25,
+        "cluster95Pct": [
+          -28.75,
+          2.56
+        ]
+      }
+    }
+  }
+}

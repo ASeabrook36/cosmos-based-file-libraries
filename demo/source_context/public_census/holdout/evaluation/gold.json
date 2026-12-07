@@ -1,0 +1,806 @@
+[
+  {
+    "id": "CH01",
+    "category": "ambiguous_period",
+    "question": "My Vintage 2025 CHG note says “Louisiana, national rank by percent change through July 1, 2025” but omits the start date. Which rank goes with a July 2024 start, and which with the April 2020 base?",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "Vintage 2025 CHG reports 45 for Louisiana (rank by percentage change during the last July-to-July year).",
+        "evidence": [
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:W2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:H4=\"Population Estimate \\n(as of July 1)\" | I3:O3=\"National Ranking of Regions and States\" | P3:Q4=\"Change, July 1, 2024 to July 1,2025\" | R3:S4=\"Change, April 1, 2020 to July 1,2025\" | T3:W3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "I4:I5=\"April 1, 2020 Population Estimates Base\" | J4:O4=\"Population Estimate \\n(as of July 1)\" | T4:U4=\"Change, July 1, 2024 to July 1,2025\" | V4:W4=\"Change, April 1, 2020 to July 1,2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | H5=\"2025\" | J5=\"2020\" | K5=\"2021\" | L5=\"2022\" | M5=\"2023\" | N5=\"2024\" | O5=\"2025\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\" | V5=\"Number\" | W5=\"Percent\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 29,
+            "end": 29,
+            "quote": "A29=\".Louisiana\" | B29=\"4657894\" | C29=\"4652145\" | D29=\"4628595\" | E29=\"4600892\" | F29=\"4598777\" | G29=\"4614878\" | H29=\"4618189\" | I29=\"25\" | J29=\"25\" | K29=\"25\" | L29=\"25\" | M29=\"25\" | N29=\"25\" | O29=\"25\" | P29=\"3311\" | Q29=\"0.07174620867550562\" | R29=\"-39705\" | S29=\"-0.8524238636602722\" | T29=\"42\" | U29=\"45\" | V29=\"48\" | W29=\"48\""
+          }
+        ],
+        "id": "CH01C1"
+      },
+      {
+        "fact": "Vintage 2025 CHG reports 48 for Louisiana (rank by percentage change since the April 2020 base).",
+        "evidence": [
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:W2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:H4=\"Population Estimate \\n(as of July 1)\" | I3:O3=\"National Ranking of Regions and States\" | P3:Q4=\"Change, July 1, 2024 to July 1,2025\" | R3:S4=\"Change, April 1, 2020 to July 1,2025\" | T3:W3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "I4:I5=\"April 1, 2020 Population Estimates Base\" | J4:O4=\"Population Estimate \\n(as of July 1)\" | T4:U4=\"Change, July 1, 2024 to July 1,2025\" | V4:W4=\"Change, April 1, 2020 to July 1,2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | H5=\"2025\" | J5=\"2020\" | K5=\"2021\" | L5=\"2022\" | M5=\"2023\" | N5=\"2024\" | O5=\"2025\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\" | V5=\"Number\" | W5=\"Percent\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 29,
+            "end": 29,
+            "quote": "A29=\".Louisiana\" | B29=\"4657894\" | C29=\"4652145\" | D29=\"4628595\" | E29=\"4600892\" | F29=\"4598777\" | G29=\"4614878\" | H29=\"4618189\" | I29=\"25\" | J29=\"25\" | K29=\"25\" | L29=\"25\" | M29=\"25\" | N29=\"25\" | O29=\"25\" | P29=\"3311\" | Q29=\"0.07174620867550562\" | R29=\"-39705\" | S29=\"-0.8524238636602722\" | T29=\"42\" | U29=\"45\" | V29=\"48\" | W29=\"48\""
+          }
+        ],
+        "id": "CH01C2"
+      }
+    ]
+  },
+  {
+    "id": "CH02",
+    "category": "historical_revision",
+    "question": "For Oklahoma, what July 1, 2022 estimate appears in each POP workbook, and what signed revision in people does Vintage 2025 minus Vintage 2024 imply?",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "Vintage 2024 POP reports 4,026,229 for Oklahoma (July 1, 2022 resident population).",
+        "evidence": [
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:G2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020 to July 1, 2024\""
+          },
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A4=\"Geographic Area\" | B3:B4=\"April 1, 2020 Estimates Base\" | C3:G3=\"Population Estimate (as of July 1)\""
+          },
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "C4=\"2020\" | D4=\"2021\" | E4=\"2022\" | F4=\"2023\" | G4=\"2024\""
+          },
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 46,
+            "end": 46,
+            "quote": "A46=\".Oklahoma\" | B46=\"3959405\" | C46=\"3965415\" | D46=\"3992238\" | E46=\"4026229\" | F46=\"4063882\" | G46=\"4095393\""
+          }
+        ],
+        "id": "CH02C1"
+      },
+      {
+        "fact": "Vintage 2025 POP reports 4,025,327 for Oklahoma (July 1, 2022 resident population).",
+        "evidence": [
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:H2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020\\n to July 1, 2025\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A4=\"Geographic Area\" | B3:B4=\"April 1, 2020 Estimates Base\" | C3:H3=\"Population Estimate (as of July 1)\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "C4=\"2020\" | D4=\"2021\" | E4=\"2022\" | F4=\"2023\" | G4=\"2024\" | H4=\"2025\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 46,
+            "end": 46,
+            "quote": "A46=\".Oklahoma\" | B46=\"3959354\" | C46=\"3965243\" | D46=\"3992760\" | E46=\"4025327\" | F46=\"4062716\" | G46=\"4097758\" | H46=\"4123288\""
+          }
+        ],
+        "id": "CH02C2"
+      },
+      {
+        "fact": "The Vintage 2025 minus Vintage 2024 revision is -902 residents.",
+        "evidence": [
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:G2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020 to July 1, 2024\""
+          },
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A4=\"Geographic Area\" | B3:B4=\"April 1, 2020 Estimates Base\" | C3:G3=\"Population Estimate (as of July 1)\""
+          },
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "C4=\"2020\" | D4=\"2021\" | E4=\"2022\" | F4=\"2023\" | G4=\"2024\""
+          },
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 46,
+            "end": 46,
+            "quote": "A46=\".Oklahoma\" | B46=\"3959405\" | C46=\"3965415\" | D46=\"3992238\" | E46=\"4026229\" | F46=\"4063882\" | G46=\"4095393\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:H2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020\\n to July 1, 2025\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A4=\"Geographic Area\" | B3:B4=\"April 1, 2020 Estimates Base\" | C3:H3=\"Population Estimate (as of July 1)\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "C4=\"2020\" | D4=\"2021\" | E4=\"2022\" | F4=\"2023\" | G4=\"2024\" | H4=\"2025\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 46,
+            "end": 46,
+            "quote": "A46=\".Oklahoma\" | B46=\"3959354\" | C46=\"3965243\" | D46=\"3992760\" | E46=\"4025327\" | F46=\"4062716\" | G46=\"4097758\" | H46=\"4123288\""
+          }
+        ],
+        "id": "CH02C3"
+      }
+    ]
+  },
+  {
+    "id": "CH03",
+    "category": "count_vs_rank",
+    "question": "In the Vintage 2025 CHG sheet for Georgia, take the full interval from the April 2020 base through July 2025. What was the numeric change in residents, and what national rank did that numeric change receive?",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "Vintage 2025 CHG reports 588,887 for Georgia (numeric change from the April 2020 base to July of the vintage year).",
+        "evidence": [
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:W2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:H4=\"Population Estimate \\n(as of July 1)\" | I3:O3=\"National Ranking of Regions and States\" | P3:Q4=\"Change, July 1, 2024 to July 1,2025\" | R3:S4=\"Change, April 1, 2020 to July 1,2025\" | T3:W3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | H5=\"2025\" | J5=\"2020\" | K5=\"2021\" | L5=\"2022\" | M5=\"2023\" | N5=\"2024\" | O5=\"2025\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\" | V5=\"Number\" | W5=\"Percent\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 21,
+            "end": 21,
+            "quote": "A21=\".Georgia\" | B21=\"10713861\" | C21=\"10732595\" | D21=\"10793038\" | E21=\"10929992\" | F21=\"11063669\" | G21=\"11204208\" | H21=\"11302748\" | I21=\"8\" | J21=\"8\" | K21=\"8\" | L21=\"8\" | M21=\"8\" | N21=\"8\" | O21=\"8\" | P21=\"98540\" | Q21=\"0.879490991241862\" | R21=\"588887\" | S21=\"5.496496547789821\" | T21=\"4\" | U21=\"11\" | V21=\"4\" | W21=\"12\""
+          }
+        ],
+        "id": "CH03C1"
+      },
+      {
+        "fact": "Vintage 2025 CHG reports 4 for Georgia (rank by numeric change since the April 2020 base).",
+        "evidence": [
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:W2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:H4=\"Population Estimate \\n(as of July 1)\" | I3:O3=\"National Ranking of Regions and States\" | P3:Q4=\"Change, July 1, 2024 to July 1,2025\" | R3:S4=\"Change, April 1, 2020 to July 1,2025\" | T3:W3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "I4:I5=\"April 1, 2020 Population Estimates Base\" | J4:O4=\"Population Estimate \\n(as of July 1)\" | T4:U4=\"Change, July 1, 2024 to July 1,2025\" | V4:W4=\"Change, April 1, 2020 to July 1,2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | H5=\"2025\" | J5=\"2020\" | K5=\"2021\" | L5=\"2022\" | M5=\"2023\" | N5=\"2024\" | O5=\"2025\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\" | V5=\"Number\" | W5=\"Percent\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 21,
+            "end": 21,
+            "quote": "A21=\".Georgia\" | B21=\"10713861\" | C21=\"10732595\" | D21=\"10793038\" | E21=\"10929992\" | F21=\"11063669\" | G21=\"11204208\" | H21=\"11302748\" | I21=\"8\" | J21=\"8\" | K21=\"8\" | L21=\"8\" | M21=\"8\" | N21=\"8\" | O21=\"8\" | P21=\"98540\" | Q21=\"0.879490991241862\" | R21=\"588887\" | S21=\"5.496496547789821\" | T21=\"4\" | U21=\"11\" | V21=\"4\" | W21=\"12\""
+          }
+        ],
+        "id": "CH03C2"
+      }
+    ]
+  },
+  {
+    "id": "CH04",
+    "category": "annual_vs_cumulative",
+    "question": "Using the 2024 CHG workbook for New Jersey, give the national rank by numeric population change for July 2023–July 2024, then for April 2020–July 2024.",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "Vintage 2024 CHG reports 6 for New Jersey (rank by numeric change during the last July-to-July year).",
+        "evidence": [
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:U2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2024\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:G4=\"Population Estimate \\n(as of July 1)\" | H3:M3=\"National Ranking of Regions and States\" | N3:O4=\"Change, July 1, 2023 to July 1,2024\" | P3:Q4=\"Change, April 1, 2020 to July 1,2024\" | R3:U3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "H4:H5=\"April 1, 2020 Population Estimates Base\" | I4:M4=\"Population Estimate \\n(as of July 1)\" | R4:S4=\"Change, July 1, 2023 to July 1,2024\" | T4:U4=\"Change, April 1, 2020 to July 1,2024\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | I5=\"2020\" | J5=\"2021\" | K5=\"2022\" | L5=\"2023\" | M5=\"2024\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 41,
+            "end": 41,
+            "quote": "A41=\".New Jersey\" | B41=\"9289014\" | C41=\"9272794\" | D41=\"9270541\" | E41=\"9295227\" | F41=\"9379642\" | G41=\"9500851\" | H41=\"11\" | I41=\"11\" | J41=\"11\" | K41=\"11\" | L41=\"11\" | M41=\"11\" | N41=\"121209\" | O41=\"1.2922561436779783\" | P41=\"211837\" | Q41=\"2.28051115005317\" | R41=\"6\" | S41=\"11\" | T41=\"10\" | U41=\"21\""
+          }
+        ],
+        "id": "CH04C1"
+      },
+      {
+        "fact": "Vintage 2024 CHG reports 10 for New Jersey (rank by numeric change since the April 2020 base).",
+        "evidence": [
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:U2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2024\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:G4=\"Population Estimate \\n(as of July 1)\" | H3:M3=\"National Ranking of Regions and States\" | N3:O4=\"Change, July 1, 2023 to July 1,2024\" | P3:Q4=\"Change, April 1, 2020 to July 1,2024\" | R3:U3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "H4:H5=\"April 1, 2020 Population Estimates Base\" | I4:M4=\"Population Estimate \\n(as of July 1)\" | R4:S4=\"Change, July 1, 2023 to July 1,2024\" | T4:U4=\"Change, April 1, 2020 to July 1,2024\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | I5=\"2020\" | J5=\"2021\" | K5=\"2022\" | L5=\"2023\" | M5=\"2024\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 41,
+            "end": 41,
+            "quote": "A41=\".New Jersey\" | B41=\"9289014\" | C41=\"9272794\" | D41=\"9270541\" | E41=\"9295227\" | F41=\"9379642\" | G41=\"9500851\" | H41=\"11\" | I41=\"11\" | J41=\"11\" | K41=\"11\" | L41=\"11\" | M41=\"11\" | N41=\"121209\" | O41=\"1.2922561436779783\" | P41=\"211837\" | Q41=\"2.28051115005317\" | R41=\"6\" | S41=\"11\" | T41=\"10\" | U41=\"21\""
+          }
+        ],
+        "id": "CH04C2"
+      }
+    ]
+  },
+  {
+    "id": "CH05",
+    "category": "rank_revision",
+    "question": "I have two population-ranking sheets covering July 1, 2024. For Wisconsin, what national population rank is printed for that date in Vintage 2024 CHG and in Vintage 2025 CHG?",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "Vintage 2024 CHG reports 20 for Wisconsin (July 1, 2024 national population rank).",
+        "evidence": [
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:U2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2024\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:G4=\"Population Estimate \\n(as of July 1)\" | H3:M3=\"National Ranking of Regions and States\" | N3:O4=\"Change, July 1, 2023 to July 1,2024\" | P3:Q4=\"Change, April 1, 2020 to July 1,2024\" | R3:U3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "H4:H5=\"April 1, 2020 Population Estimates Base\" | I4:M4=\"Population Estimate \\n(as of July 1)\" | R4:S4=\"Change, July 1, 2023 to July 1,2024\" | T4:U4=\"Change, April 1, 2020 to July 1,2024\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | I5=\"2020\" | J5=\"2021\" | K5=\"2022\" | L5=\"2023\" | M5=\"2024\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 60,
+            "end": 60,
+            "quote": "A60=\".Wisconsin\" | B60=\"5894170\" | C60=\"5897375\" | D60=\"5881608\" | E60=\"5903975\" | F60=\"5930405\" | G60=\"5960975\" | H60=\"20\" | I60=\"20\" | J60=\"20\" | K60=\"20\" | L60=\"20\" | M60=\"20\" | N60=\"30570\" | O60=\"0.5154791283226019\" | P60=\"66805\" | Q60=\"1.1334080964749913\" | R60=\"29\" | S60=\"38\" | T60=\"27\" | U60=\"36\""
+          }
+        ],
+        "id": "CH05C1"
+      },
+      {
+        "fact": "Vintage 2025 CHG reports 21 for Wisconsin (July 1, 2024 national population rank).",
+        "evidence": [
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:W2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:H4=\"Population Estimate \\n(as of July 1)\" | I3:O3=\"National Ranking of Regions and States\" | P3:Q4=\"Change, July 1, 2024 to July 1,2025\" | R3:S4=\"Change, April 1, 2020 to July 1,2025\" | T3:W3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "I4:I5=\"April 1, 2020 Population Estimates Base\" | J4:O4=\"Population Estimate \\n(as of July 1)\" | T4:U4=\"Change, July 1, 2024 to July 1,2025\" | V4:W4=\"Change, April 1, 2020 to July 1,2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | H5=\"2025\" | J5=\"2020\" | K5=\"2021\" | L5=\"2022\" | M5=\"2023\" | N5=\"2024\" | O5=\"2025\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\" | V5=\"Number\" | W5=\"Percent\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 60,
+            "end": 60,
+            "quote": "A60=\".Wisconsin\" | B60=\"5894323\" | C60=\"5897371\" | D60=\"5882128\" | E60=\"5903472\" | F60=\"5930350\" | G60=\"5957168\" | H60=\"5972787\" | I60=\"20\" | J60=\"20\" | K60=\"20\" | L60=\"20\" | M60=\"20\" | N60=\"21\" | O60=\"21\" | P60=\"15619\" | Q60=\"0.2621883418429697\" | R60=\"78464\" | S60=\"1.331179170194779\" | T60=\"26\" | U60=\"37\" | V60=\"26\" | W60=\"36\""
+          }
+        ],
+        "id": "CH05C2"
+      }
+    ]
+  },
+  {
+    "id": "CH06",
+    "category": "regional_peer_group",
+    "question": "For the South region, what July 1, 2025 population estimate and what rank among regions does the Vintage 2025 CHG table show?",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "Vintage 2025 CHG reports 133,833,983 for South (July 1, 2025 resident population).",
+        "evidence": [
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:W2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:H4=\"Population Estimate \\n(as of July 1)\" | I3:O3=\"National Ranking of Regions and States\" | P3:Q4=\"Change, July 1, 2024 to July 1,2025\" | R3:S4=\"Change, April 1, 2020 to July 1,2025\" | T3:W3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | H5=\"2025\" | J5=\"2020\" | K5=\"2021\" | L5=\"2022\" | M5=\"2023\" | N5=\"2024\" | O5=\"2025\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\" | V5=\"Number\" | W5=\"Percent\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 9,
+            "end": 9,
+            "quote": "A9=\"South\" | B9=\"126281605\" | C9=\"126473371\" | D9=\"127380165\" | E9=\"129066102\" | F9=\"130894372\" | G9=\"132662072\" | H9=\"133833983\" | I9=\"1\" | J9=\"1\" | K9=\"1\" | L9=\"1\" | M9=\"1\" | N9=\"1\" | O9=\"1\" | P9=\"1171911\" | Q9=\"0.8833805942666115\" | R9=\"7552378\" | S9=\"5.9805844247861755\" | T9=\"1\" | U9=\"1\" | V9=\"1\" | W9=\"1\""
+          }
+        ],
+        "id": "CH06C1"
+      },
+      {
+        "fact": "Vintage 2025 CHG reports 1 for South (July 1, 2025 rank among the four regions).",
+        "evidence": [
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:W2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:H4=\"Population Estimate \\n(as of July 1)\" | I3:O3=\"National Ranking of Regions and States\" | P3:Q4=\"Change, July 1, 2024 to July 1,2025\" | R3:S4=\"Change, April 1, 2020 to July 1,2025\" | T3:W3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "I4:I5=\"April 1, 2020 Population Estimates Base\" | J4:O4=\"Population Estimate \\n(as of July 1)\" | T4:U4=\"Change, July 1, 2024 to July 1,2025\" | V4:W4=\"Change, April 1, 2020 to July 1,2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | H5=\"2025\" | J5=\"2020\" | K5=\"2021\" | L5=\"2022\" | M5=\"2023\" | N5=\"2024\" | O5=\"2025\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\" | V5=\"Number\" | W5=\"Percent\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 9,
+            "end": 9,
+            "quote": "A9=\"South\" | B9=\"126281605\" | C9=\"126473371\" | D9=\"127380165\" | E9=\"129066102\" | F9=\"130894372\" | G9=\"132662072\" | H9=\"133833983\" | I9=\"1\" | J9=\"1\" | K9=\"1\" | L9=\"1\" | M9=\"1\" | N9=\"1\" | O9=\"1\" | P9=\"1171911\" | Q9=\"0.8833805942666115\" | R9=\"7552378\" | S9=\"5.9805844247861755\" | T9=\"1\" | U9=\"1\" | V9=\"1\" | W9=\"1\""
+          }
+        ],
+        "id": "CH06C2"
+      }
+    ]
+  },
+  {
+    "id": "CH07",
+    "category": "base_vs_estimate_rank",
+    "question": "What population rank does the 2025 CHG sheet give Tennessee at the April 2020 estimates base and at July 1, 2025? Give the two ranks in that order.",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "Vintage 2025 CHG reports 16 for Tennessee (population rank at the April 2020 estimates base).",
+        "evidence": [
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:W2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:H4=\"Population Estimate \\n(as of July 1)\" | I3:O3=\"National Ranking of Regions and States\" | P3:Q4=\"Change, July 1, 2024 to July 1,2025\" | R3:S4=\"Change, April 1, 2020 to July 1,2025\" | T3:W3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "I4:I5=\"April 1, 2020 Population Estimates Base\" | J4:O4=\"Population Estimate \\n(as of July 1)\" | T4:U4=\"Change, July 1, 2024 to July 1,2025\" | V4:W4=\"Change, April 1, 2020 to July 1,2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 53,
+            "end": 53,
+            "quote": "A53=\".Tennessee\" | B53=\"6912319\" | C53=\"6927736\" | D53=\"6966687\" | E53=\"7063325\" | F53=\"7153029\" | G53=\"7251291\" | H53=\"7315076\" | I53=\"16\" | J53=\"16\" | K53=\"16\" | L53=\"15\" | M53=\"15\" | N53=\"15\" | O53=\"15\" | P53=\"63785\" | Q53=\"0.8796364674924781\" | R53=\"402757\" | S53=\"5.826655280232292\" | T53=\"8\" | U53=\"10\" | V53=\"7\" | W53=\"9\""
+          }
+        ],
+        "id": "CH07C1"
+      },
+      {
+        "fact": "Vintage 2025 CHG reports 15 for Tennessee (July 1, 2025 national population rank).",
+        "evidence": [
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:W2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:H4=\"Population Estimate \\n(as of July 1)\" | I3:O3=\"National Ranking of Regions and States\" | P3:Q4=\"Change, July 1, 2024 to July 1,2025\" | R3:S4=\"Change, April 1, 2020 to July 1,2025\" | T3:W3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "I4:I5=\"April 1, 2020 Population Estimates Base\" | J4:O4=\"Population Estimate \\n(as of July 1)\" | T4:U4=\"Change, July 1, 2024 to July 1,2025\" | V4:W4=\"Change, April 1, 2020 to July 1,2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | H5=\"2025\" | J5=\"2020\" | K5=\"2021\" | L5=\"2022\" | M5=\"2023\" | N5=\"2024\" | O5=\"2025\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\" | V5=\"Number\" | W5=\"Percent\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 53,
+            "end": 53,
+            "quote": "A53=\".Tennessee\" | B53=\"6912319\" | C53=\"6927736\" | D53=\"6966687\" | E53=\"7063325\" | F53=\"7153029\" | G53=\"7251291\" | H53=\"7315076\" | I53=\"16\" | J53=\"16\" | K53=\"16\" | L53=\"15\" | M53=\"15\" | N53=\"15\" | O53=\"15\" | P53=\"63785\" | Q53=\"0.8796364674924781\" | R53=\"402757\" | S53=\"5.826655280232292\" | T53=\"8\" | U53=\"10\" | V53=\"7\" | W53=\"9\""
+          }
+        ],
+        "id": "CH07C2"
+      }
+    ]
+  },
+  {
+    "id": "CH08",
+    "category": "successive_annual_windows",
+    "question": "What annual percentage change does the Vintage 2024 CHG workbook print for West Virginia for July 2023–July 2024, and what annual percentage change does Vintage 2025 CHG show for July 2024–July 2025? Round each to one decimal place.",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "Vintage 2024 CHG reports 0.0% at the requested precision for West Virginia (population change over the final July-to-July year, in percent).",
+        "evidence": [
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:U2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2024\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:G4=\"Population Estimate \\n(as of July 1)\" | H3:M3=\"National Ranking of Regions and States\" | N3:O4=\"Change, July 1, 2023 to July 1,2024\" | P3:Q4=\"Change, April 1, 2020 to July 1,2024\" | R3:U3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | I5=\"2020\" | J5=\"2021\" | K5=\"2022\" | L5=\"2023\" | M5=\"2024\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 59,
+            "end": 59,
+            "quote": "A59=\".West Virginia\" | B59=\"1793736\" | C59=\"1791646\" | D59=\"1785618\" | E59=\"1774122\" | F59=\"1770495\" | G59=\"1769979\" | H59=\"39\" | I59=\"39\" | J59=\"39\" | K59=\"39\" | L59=\"39\" | M59=\"39\" | N59=\"-516\" | O59=\"-\" | P59=\"-23757\" | Q59=\"-1.3244423928604878\" | R59=\"51\" | S59=\"50\" | T59=\"47\" | U59=\"50\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 64,
+            "end": 64,
+            "quote": "A64:U64=\"Dash (-) represents zero or rounds to zero. \""
+          }
+        ],
+        "id": "CH08C1"
+      },
+      {
+        "fact": "Vintage 2025 CHG reports -0.1% for West Virginia (population change over the final July-to-July year, in percent).",
+        "evidence": [
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:W2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:H4=\"Population Estimate \\n(as of July 1)\" | I3:O3=\"National Ranking of Regions and States\" | P3:Q4=\"Change, July 1, 2024 to July 1,2025\" | R3:S4=\"Change, April 1, 2020 to July 1,2025\" | T3:W3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | H5=\"2025\" | J5=\"2020\" | K5=\"2021\" | L5=\"2022\" | M5=\"2023\" | N5=\"2024\" | O5=\"2025\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\" | V5=\"Number\" | W5=\"Percent\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 59,
+            "end": 59,
+            "quote": "A59=\".West Virginia\" | B59=\"1793759\" | C59=\"1791670\" | D59=\"1785921\" | E59=\"1774003\" | F59=\"1770036\" | G59=\"1767402\" | H59=\"1766147\" | I59=\"39\" | J59=\"39\" | K59=\"39\" | L59=\"39\" | M59=\"39\" | N59=\"39\" | O59=\"39\" | P59=\"-1255\" | Q59=\"-0.07100818036869937\" | R59=\"-27612\" | S59=\"-1.5393372242313488\" | T59=\"47\" | U59=\"49\" | V59=\"47\" | W59=\"50\""
+          }
+        ],
+        "id": "CH08C2"
+      }
+    ]
+  },
+  {
+    "id": "CH09",
+    "category": "routine",
+    "question": "What July 1, 2021 resident population does the Vintage 2024 POP workbook give for New Hampshire?",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "Vintage 2024 POP reports 1,387,677 for New Hampshire (July 1, 2021 resident population).",
+        "evidence": [
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:G2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020 to July 1, 2024\""
+          },
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A4=\"Geographic Area\" | B3:B4=\"April 1, 2020 Estimates Base\" | C3:G3=\"Population Estimate (as of July 1)\""
+          },
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "C4=\"2020\" | D4=\"2021\" | E4=\"2022\" | F4=\"2023\" | G4=\"2024\""
+          },
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 39,
+            "end": 39,
+            "quote": "A39=\".New Hampshire\" | B39=\"1377546\" | C39=\"1378756\" | D39=\"1387677\" | E39=\"1396678\" | F39=\"1402199\" | G39=\"1409032\""
+          }
+        ],
+        "id": "CH09C1"
+      }
+    ]
+  },
+  {
+    "id": "CH10",
+    "category": "national_rank_scope",
+    "question": "For the United States total in Vintage 2024 CHG, what was the numeric change from the April 2020 base to July 2024? Is a national rank for that change printed as a number, and what does its cell marker mean?",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "Vintage 2024 CHG reports 8,595,252 for United States (numeric change from the April 2020 base to July of the vintage year).",
+        "evidence": [
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:U2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2024\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:G4=\"Population Estimate \\n(as of July 1)\" | H3:M3=\"National Ranking of Regions and States\" | N3:O4=\"Change, July 1, 2023 to July 1,2024\" | P3:Q4=\"Change, April 1, 2020 to July 1,2024\" | R3:U3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | I5=\"2020\" | J5=\"2021\" | K5=\"2022\" | L5=\"2023\" | M5=\"2024\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 6,
+            "end": 6,
+            "quote": "A6=\"United States\" | B6=\"331515736\" | C6=\"331577720\" | D6=\"332099760\" | E6=\"334017321\" | F6=\"336806231\" | G6=\"340110988\" | H6=\"(X)\" | I6=\"(X)\" | J6=\"(X)\" | K6=\"(X)\" | L6=\"(X)\" | M6=\"(X)\" | N6=\"3304757\" | O6=\"0.9812042343123991\" | P6=\"8595252\" | Q6=\"2.592713125388413\" | R6=\"(X)\" | S6=\"(X)\" | T6=\"(X)\" | U6=\"(X)\""
+          }
+        ],
+        "id": "CH10C1"
+      },
+      {
+        "fact": "The US numeric-change rank is marked (X), meaning not applicable; no numeric national rank is reported for the total.",
+        "evidence": [
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:U2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2024\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:G4=\"Population Estimate \\n(as of July 1)\" | H3:M3=\"National Ranking of Regions and States\" | N3:O4=\"Change, July 1, 2023 to July 1,2024\" | P3:Q4=\"Change, April 1, 2020 to July 1,2024\" | R3:U3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "H4:H5=\"April 1, 2020 Population Estimates Base\" | I4:M4=\"Population Estimate \\n(as of July 1)\" | R4:S4=\"Change, July 1, 2023 to July 1,2024\" | T4:U4=\"Change, April 1, 2020 to July 1,2024\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | I5=\"2020\" | J5=\"2021\" | K5=\"2022\" | L5=\"2023\" | M5=\"2024\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 6,
+            "end": 6,
+            "quote": "A6=\"United States\" | B6=\"331515736\" | C6=\"331577720\" | D6=\"332099760\" | E6=\"334017321\" | F6=\"336806231\" | G6=\"340110988\" | H6=\"(X)\" | I6=\"(X)\" | J6=\"(X)\" | K6=\"(X)\" | L6=\"(X)\" | M6=\"(X)\" | N6=\"3304757\" | O6=\"0.9812042343123991\" | P6=\"8595252\" | Q6=\"2.592713125388413\" | R6=\"(X)\" | S6=\"(X)\" | T6=\"(X)\" | U6=\"(X)\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 65,
+            "end": 65,
+            "quote": "A65:U65=\"(X) Not applicable.  \""
+          }
+        ],
+        "id": "CH10C2"
+      }
+    ]
+  },
+  {
+    "id": "CH11",
+    "category": "absent_components",
+    "question": "Using these four POP and CHG workbooks, can I recover the births count and deaths count separately for Texas from July 2024 to July 2025? What do their population-change columns measure?",
+    "unanswerable": true,
+    "claims": [
+      {
+        "fact": "The sheets report total resident population or its net change; they do not break the change into separately recoverable birth and death counts.",
+        "abstention": true,
+        "evidence": [],
+        "id": "CH11C1"
+      }
+    ]
+  },
+  {
+    "id": "CH12",
+    "category": "absent_division",
+    "question": "Do either edition’s state POP or CHG workbooks publish a July 1, 2024 population row for the South Atlantic Census Division as a single unit? If the division is missing, say so.",
+    "unanswerable": true,
+    "claims": [
+      {
+        "fact": "The four state workbooks have no published row for South Atlantic as a Census division.",
+        "abstention": true,
+        "evidence": [],
+        "id": "CH12C1"
+      }
+    ]
+  }
+]

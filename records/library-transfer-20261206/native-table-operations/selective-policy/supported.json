@@ -1,0 +1,994 @@
+{
+  "n": 28,
+  "results": {
+    "160/both/selective": {
+      "n": 56,
+      "exact": 19,
+      "supported": 17,
+      "sourceTokens": 159.73,
+      "finalSource": 105.3,
+      "previewTokens": 54.43,
+      "input_tokens": 22995.7,
+      "cached_input_tokens": 12432,
+      "output_tokens": 172.05,
+      "modelSessions": 1.79,
+      "calls": 0.54,
+      "localMs": 3.83,
+      "medianSeconds": 13.2,
+      "meanSeconds": 14.89,
+      "retries": 0,
+      "completeCalculations": 23,
+      "correctCalculatorValues": 17,
+      "abstentions": 33,
+      "uncachedInput": 10563.7,
+      "exactPairedAgainstSelective": {
+        "n": 56,
+        "changePP": 0.0,
+        "intervalPP": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 56,
+        "changePP": 0.0,
+        "intervalPP": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "160/luna/selective": {
+      "n": 28,
+      "exact": 8,
+      "supported": 6,
+      "sourceTokens": 159.57,
+      "finalSource": 105.14,
+      "previewTokens": 54.43,
+      "input_tokens": 21354.43,
+      "cached_input_tokens": 13257.14,
+      "output_tokens": 163.82,
+      "modelSessions": 1.79,
+      "calls": 0.46,
+      "localMs": 3.84,
+      "medianSeconds": 13.78,
+      "meanSeconds": 16.21,
+      "retries": 0,
+      "completeCalculations": 11,
+      "correctCalculatorValues": 6,
+      "abstentions": 16,
+      "uncachedInput": 8097.29,
+      "exactPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 0.0,
+        "intervalPP": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 0.0,
+        "intervalPP": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "160/both/ordinary": {
+      "n": 56,
+      "exact": 10,
+      "supported": 9,
+      "sourceTokens": 159.61,
+      "finalSource": 159.61,
+      "previewTokens": 0,
+      "input_tokens": 12659.36,
+      "cached_input_tokens": 8365.71,
+      "output_tokens": 106.04,
+      "modelSessions": 1,
+      "calls": 0,
+      "localMs": 3.51,
+      "medianSeconds": 6.75,
+      "meanSeconds": 8.67,
+      "retries": 0,
+      "completeCalculations": 0,
+      "correctCalculatorValues": 0,
+      "abstentions": 41,
+      "uncachedInput": 4293.64,
+      "exactPairedAgainstSelective": {
+        "n": 56,
+        "changePP": 16.07,
+        "intervalPP": [
+          1.79,
+          30.36
+        ],
+        "wins": 11,
+        "losses": 2
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 56,
+        "changePP": 14.29,
+        "intervalPP": [
+          3.57,
+          26.79
+        ],
+        "wins": 9,
+        "losses": 1
+      }
+    },
+    "160/luna/ordinary": {
+      "n": 28,
+      "exact": 4,
+      "supported": 3,
+      "sourceTokens": 159.61,
+      "finalSource": 159.61,
+      "previewTokens": 0,
+      "input_tokens": 11630.36,
+      "cached_input_tokens": 8246.86,
+      "output_tokens": 111.25,
+      "modelSessions": 1,
+      "calls": 0,
+      "localMs": 3.51,
+      "medianSeconds": 6.26,
+      "meanSeconds": 8.25,
+      "retries": 0,
+      "completeCalculations": 0,
+      "correctCalculatorValues": 0,
+      "abstentions": 20,
+      "uncachedInput": 3383.5,
+      "exactPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 14.29,
+        "intervalPP": [
+          0.0,
+          32.14
+        ],
+        "wins": 5,
+        "losses": 1
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 10.71,
+        "intervalPP": [
+          0.0,
+          25.0
+        ],
+        "wins": 3,
+        "losses": 0
+      }
+    },
+    "160/both/full": {
+      "n": 56,
+      "exact": 23,
+      "supported": 17,
+      "sourceTokens": 159.77,
+      "finalSource": 90.52,
+      "previewTokens": 69.25,
+      "input_tokens": 25754.84,
+      "cached_input_tokens": 12480,
+      "output_tokens": 193.54,
+      "modelSessions": 2,
+      "calls": 0.61,
+      "localMs": 3.82,
+      "medianSeconds": 14.36,
+      "meanSeconds": 17.32,
+      "retries": 0,
+      "completeCalculations": 27,
+      "correctCalculatorValues": 21,
+      "abstentions": 29,
+      "uncachedInput": 13274.84,
+      "exactPairedAgainstSelective": {
+        "n": 56,
+        "changePP": -7.14,
+        "intervalPP": [
+          -16.07,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 4
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 56,
+        "changePP": 0.0,
+        "intervalPP": [
+          -12.5,
+          12.5
+        ],
+        "wins": 4,
+        "losses": 4
+      }
+    },
+    "160/luna/full": {
+      "n": 28,
+      "exact": 10,
+      "supported": 6,
+      "sourceTokens": 159.61,
+      "finalSource": 90.36,
+      "previewTokens": 69.25,
+      "input_tokens": 23888.18,
+      "cached_input_tokens": 13362.29,
+      "output_tokens": 179.64,
+      "modelSessions": 2,
+      "calls": 0.5,
+      "localMs": 3.8,
+      "medianSeconds": 15.3,
+      "meanSeconds": 19.39,
+      "retries": 0,
+      "completeCalculations": 12,
+      "correctCalculatorValues": 7,
+      "abstentions": 14,
+      "uncachedInput": 10525.89,
+      "exactPairedAgainstSelective": {
+        "n": 28,
+        "changePP": -7.14,
+        "intervalPP": [
+          -17.86,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 2
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 0.0,
+        "intervalPP": [
+          -14.29,
+          14.29
+        ],
+        "wins": 2,
+        "losses": 2
+      }
+    },
+    "160/both/sameTriggerVisible": {
+      "n": 56,
+      "exact": 9,
+      "supported": 8,
+      "sourceTokens": 159.75,
+      "finalSource": 105.32,
+      "previewTokens": 54.43,
+      "input_tokens": 22995.77,
+      "cached_input_tokens": 13024,
+      "output_tokens": 170.46,
+      "modelSessions": 1.79,
+      "calls": 0.54,
+      "localMs": 3.29,
+      "medianSeconds": 13.23,
+      "meanSeconds": 15.13,
+      "retries": 0,
+      "completeCalculations": 0,
+      "correctCalculatorValues": 6,
+      "abstentions": 41,
+      "uncachedInput": 9971.77,
+      "exactPairedAgainstSelective": {
+        "n": 56,
+        "changePP": 17.86,
+        "intervalPP": [
+          7.14,
+          30.36
+        ],
+        "wins": 10,
+        "losses": 0
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 56,
+        "changePP": 16.07,
+        "intervalPP": [
+          7.14,
+          26.79
+        ],
+        "wins": 9,
+        "losses": 0
+      }
+    },
+    "160/luna/sameTriggerVisible": {
+      "n": 28,
+      "exact": 5,
+      "supported": 4,
+      "sourceTokens": 159.57,
+      "finalSource": 105.14,
+      "previewTokens": 54.43,
+      "input_tokens": 21354.46,
+      "cached_input_tokens": 14349.71,
+      "output_tokens": 165.93,
+      "modelSessions": 1.79,
+      "calls": 0.46,
+      "localMs": 3.24,
+      "medianSeconds": 14.36,
+      "meanSeconds": 16.95,
+      "retries": 0,
+      "completeCalculations": 0,
+      "correctCalculatorValues": 3,
+      "abstentions": 17,
+      "uncachedInput": 7004.75,
+      "exactPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 10.71,
+        "intervalPP": [
+          0.0,
+          21.43
+        ],
+        "wins": 3,
+        "losses": 0
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 7.14,
+        "intervalPP": [
+          0.0,
+          17.86
+        ],
+        "wins": 2,
+        "losses": 0
+      }
+    },
+    "900/both/selective": {
+      "n": 56,
+      "exact": 34,
+      "supported": 32,
+      "sourceTokens": 616.71,
+      "finalSource": 609.25,
+      "previewTokens": 7.46,
+      "input_tokens": 15162.46,
+      "cached_input_tokens": 9760,
+      "output_tokens": 130.2,
+      "modelSessions": 1.14,
+      "calls": 0.07,
+      "localMs": 3.68,
+      "medianSeconds": 7.34,
+      "meanSeconds": 9.04,
+      "retries": 0,
+      "completeCalculations": 3,
+      "correctCalculatorValues": 3,
+      "abstentions": 6,
+      "uncachedInput": 5402.46,
+      "exactPairedAgainstSelective": {
+        "n": 56,
+        "changePP": 0.0,
+        "intervalPP": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 56,
+        "changePP": 0.0,
+        "intervalPP": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "900/luna/selective": {
+      "n": 28,
+      "exact": 12,
+      "supported": 11,
+      "sourceTokens": 616.93,
+      "finalSource": 609.46,
+      "previewTokens": 7.46,
+      "input_tokens": 14196.5,
+      "cached_input_tokens": 10592,
+      "output_tokens": 134.18,
+      "modelSessions": 1.14,
+      "calls": 0.04,
+      "localMs": 3.69,
+      "medianSeconds": 7.13,
+      "meanSeconds": 8.24,
+      "retries": 0,
+      "completeCalculations": 1,
+      "correctCalculatorValues": 1,
+      "abstentions": 4,
+      "uncachedInput": 3604.5,
+      "exactPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 0.0,
+        "intervalPP": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 0.0,
+        "intervalPP": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "900/both/ordinary": {
+      "n": 56,
+      "exact": 32,
+      "supported": 29,
+      "sourceTokens": 616.93,
+      "finalSource": 616.93,
+      "previewTokens": 0,
+      "input_tokens": 13109.71,
+      "cached_input_tokens": 8502.86,
+      "output_tokens": 120.02,
+      "modelSessions": 1,
+      "calls": 0,
+      "localMs": 3.63,
+      "medianSeconds": 7.06,
+      "meanSeconds": 8.17,
+      "retries": 0,
+      "completeCalculations": 0,
+      "correctCalculatorValues": 0,
+      "abstentions": 8,
+      "uncachedInput": 4606.86,
+      "exactPairedAgainstSelective": {
+        "n": 56,
+        "changePP": 3.57,
+        "intervalPP": [
+          0.0,
+          8.93
+        ],
+        "wins": 2,
+        "losses": 0
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 56,
+        "changePP": 5.36,
+        "intervalPP": [
+          0.0,
+          12.5
+        ],
+        "wins": 3,
+        "losses": 0
+      }
+    },
+    "900/luna/ordinary": {
+      "n": 28,
+      "exact": 12,
+      "supported": 10,
+      "sourceTokens": 616.93,
+      "finalSource": 616.93,
+      "previewTokens": 0,
+      "input_tokens": 12080.71,
+      "cached_input_tokens": 9046.86,
+      "output_tokens": 124.43,
+      "modelSessions": 1,
+      "calls": 0,
+      "localMs": 3.63,
+      "medianSeconds": 6.65,
+      "meanSeconds": 7.65,
+      "retries": 0,
+      "completeCalculations": 0,
+      "correctCalculatorValues": 0,
+      "abstentions": 4,
+      "uncachedInput": 3033.86,
+      "exactPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 0.0,
+        "intervalPP": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 3.57,
+        "intervalPP": [
+          0.0,
+          10.71
+        ],
+        "wins": 1,
+        "losses": 0
+      }
+    },
+    "900/both/full": {
+      "n": 56,
+      "exact": 38,
+      "supported": 36,
+      "sourceTokens": 632.89,
+      "finalSource": 563.64,
+      "previewTokens": 69.25,
+      "input_tokens": 26220.79,
+      "cached_input_tokens": 12123.43,
+      "output_tokens": 221.34,
+      "modelSessions": 2,
+      "calls": 0.61,
+      "localMs": 3.58,
+      "medianSeconds": 16.28,
+      "meanSeconds": 18.11,
+      "retries": 0,
+      "completeCalculations": 27,
+      "correctCalculatorValues": 21,
+      "abstentions": 4,
+      "uncachedInput": 14097.36,
+      "exactPairedAgainstSelective": {
+        "n": 56,
+        "changePP": -7.14,
+        "intervalPP": [
+          -16.07,
+          1.79
+        ],
+        "wins": 3,
+        "losses": 7
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 56,
+        "changePP": -7.14,
+        "intervalPP": [
+          -19.64,
+          3.57
+        ],
+        "wins": 4,
+        "losses": 8
+      }
+    },
+    "900/luna/full": {
+      "n": 28,
+      "exact": 13,
+      "supported": 13,
+      "sourceTokens": 630.86,
+      "finalSource": 561.61,
+      "previewTokens": 69.25,
+      "input_tokens": 24352.21,
+      "cached_input_tokens": 13462.86,
+      "output_tokens": 216.89,
+      "modelSessions": 2,
+      "calls": 0.5,
+      "localMs": 3.53,
+      "medianSeconds": 15.02,
+      "meanSeconds": 19.38,
+      "retries": 0,
+      "completeCalculations": 12,
+      "correctCalculatorValues": 7,
+      "abstentions": 3,
+      "uncachedInput": 10889.36,
+      "exactPairedAgainstSelective": {
+        "n": 28,
+        "changePP": -3.57,
+        "intervalPP": [
+          -21.43,
+          14.29
+        ],
+        "wins": 3,
+        "losses": 4
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 28,
+        "changePP": -7.14,
+        "intervalPP": [
+          -25.0,
+          10.71
+        ],
+        "wins": 3,
+        "losses": 5
+      }
+    },
+    "900/both/sameTriggerVisible": {
+      "n": 56,
+      "exact": 31,
+      "supported": 29,
+      "sourceTokens": 616.79,
+      "finalSource": 609.32,
+      "previewTokens": 7.46,
+      "input_tokens": 15162.57,
+      "cached_input_tokens": 9995.43,
+      "output_tokens": 130.52,
+      "modelSessions": 1.14,
+      "calls": 0.07,
+      "localMs": 3.54,
+      "medianSeconds": 7.34,
+      "meanSeconds": 9.13,
+      "retries": 0,
+      "completeCalculations": 0,
+      "correctCalculatorValues": 3,
+      "abstentions": 9,
+      "uncachedInput": 5167.14,
+      "exactPairedAgainstSelective": {
+        "n": 56,
+        "changePP": 5.36,
+        "intervalPP": [
+          0.0,
+          12.5
+        ],
+        "wins": 3,
+        "losses": 0
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 56,
+        "changePP": 5.36,
+        "intervalPP": [
+          0.0,
+          12.5
+        ],
+        "wins": 3,
+        "losses": 0
+      }
+    },
+    "900/luna/sameTriggerVisible": {
+      "n": 28,
+      "exact": 11,
+      "supported": 10,
+      "sourceTokens": 616.93,
+      "finalSource": 609.46,
+      "previewTokens": 7.46,
+      "input_tokens": 14196.5,
+      "cached_input_tokens": 10592,
+      "output_tokens": 136.54,
+      "modelSessions": 1.14,
+      "calls": 0.04,
+      "localMs": 3.46,
+      "medianSeconds": 7.13,
+      "meanSeconds": 8.41,
+      "retries": 0,
+      "completeCalculations": 0,
+      "correctCalculatorValues": 1,
+      "abstentions": 5,
+      "uncachedInput": 3604.5,
+      "exactPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 3.57,
+        "intervalPP": [
+          0.0,
+          10.71
+        ],
+        "wins": 1,
+        "losses": 0
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 3.57,
+        "intervalPP": [
+          0.0,
+          10.71
+        ],
+        "wins": 1,
+        "losses": 0
+      }
+    },
+    "160/sol/selective": {
+      "n": 28,
+      "exact": 11,
+      "supported": 11,
+      "sourceTokens": 159.89,
+      "finalSource": 105.46,
+      "previewTokens": 54.43,
+      "input_tokens": 24636.96,
+      "cached_input_tokens": 11606.86,
+      "output_tokens": 180.29,
+      "modelSessions": 1.79,
+      "calls": 0.61,
+      "localMs": 3.83,
+      "medianSeconds": 12.9,
+      "meanSeconds": 13.58,
+      "retries": 0,
+      "completeCalculations": 12,
+      "correctCalculatorValues": 11,
+      "abstentions": 17,
+      "uncachedInput": 13030.11,
+      "exactPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 0.0,
+        "intervalPP": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 0.0,
+        "intervalPP": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "160/sol/ordinary": {
+      "n": 28,
+      "exact": 6,
+      "supported": 6,
+      "sourceTokens": 159.61,
+      "finalSource": 159.61,
+      "previewTokens": 0,
+      "input_tokens": 13688.36,
+      "cached_input_tokens": 8484.57,
+      "output_tokens": 100.82,
+      "modelSessions": 1,
+      "calls": 0,
+      "localMs": 3.51,
+      "medianSeconds": 6.8,
+      "meanSeconds": 9.08,
+      "retries": 0,
+      "completeCalculations": 0,
+      "correctCalculatorValues": 0,
+      "abstentions": 21,
+      "uncachedInput": 5203.79,
+      "exactPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 17.86,
+        "intervalPP": [
+          0.0,
+          35.71
+        ],
+        "wins": 6,
+        "losses": 1
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 17.86,
+        "intervalPP": [
+          0.0,
+          35.71
+        ],
+        "wins": 6,
+        "losses": 1
+      }
+    },
+    "160/sol/full": {
+      "n": 28,
+      "exact": 13,
+      "supported": 11,
+      "sourceTokens": 159.93,
+      "finalSource": 90.68,
+      "previewTokens": 69.25,
+      "input_tokens": 27621.5,
+      "cached_input_tokens": 11597.71,
+      "output_tokens": 207.43,
+      "modelSessions": 2,
+      "calls": 0.71,
+      "localMs": 3.84,
+      "medianSeconds": 13.24,
+      "meanSeconds": 15.24,
+      "retries": 0,
+      "completeCalculations": 15,
+      "correctCalculatorValues": 14,
+      "abstentions": 15,
+      "uncachedInput": 16023.79,
+      "exactPairedAgainstSelective": {
+        "n": 28,
+        "changePP": -7.14,
+        "intervalPP": [
+          -17.86,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 2
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 0.0,
+        "intervalPP": [
+          -14.29,
+          14.29
+        ],
+        "wins": 2,
+        "losses": 2
+      }
+    },
+    "160/sol/sameTriggerVisible": {
+      "n": 28,
+      "exact": 4,
+      "supported": 4,
+      "sourceTokens": 159.93,
+      "finalSource": 105.5,
+      "previewTokens": 54.43,
+      "input_tokens": 24637.07,
+      "cached_input_tokens": 11698.29,
+      "output_tokens": 175,
+      "modelSessions": 1.79,
+      "calls": 0.61,
+      "localMs": 3.33,
+      "medianSeconds": 12.72,
+      "meanSeconds": 13.32,
+      "retries": 0,
+      "completeCalculations": 0,
+      "correctCalculatorValues": 3,
+      "abstentions": 24,
+      "uncachedInput": 12938.79,
+      "exactPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 25.0,
+        "intervalPP": [
+          10.71,
+          39.29
+        ],
+        "wins": 7,
+        "losses": 0
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 25.0,
+        "intervalPP": [
+          10.71,
+          39.29
+        ],
+        "wins": 7,
+        "losses": 0
+      }
+    },
+    "900/sol/selective": {
+      "n": 28,
+      "exact": 22,
+      "supported": 21,
+      "sourceTokens": 616.5,
+      "finalSource": 609.04,
+      "previewTokens": 7.46,
+      "input_tokens": 16128.43,
+      "cached_input_tokens": 8928,
+      "output_tokens": 126.21,
+      "modelSessions": 1.14,
+      "calls": 0.11,
+      "localMs": 3.66,
+      "medianSeconds": 7.42,
+      "meanSeconds": 9.85,
+      "retries": 0,
+      "completeCalculations": 2,
+      "correctCalculatorValues": 2,
+      "abstentions": 2,
+      "uncachedInput": 7200.43,
+      "exactPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 0.0,
+        "intervalPP": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 0.0,
+        "intervalPP": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "900/sol/ordinary": {
+      "n": 28,
+      "exact": 20,
+      "supported": 19,
+      "sourceTokens": 616.93,
+      "finalSource": 616.93,
+      "previewTokens": 0,
+      "input_tokens": 14138.71,
+      "cached_input_tokens": 7958.86,
+      "output_tokens": 115.61,
+      "modelSessions": 1,
+      "calls": 0,
+      "localMs": 3.63,
+      "medianSeconds": 7.16,
+      "meanSeconds": 8.68,
+      "retries": 0,
+      "completeCalculations": 0,
+      "correctCalculatorValues": 0,
+      "abstentions": 4,
+      "uncachedInput": 6179.86,
+      "exactPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 7.14,
+        "intervalPP": [
+          0.0,
+          17.86
+        ],
+        "wins": 2,
+        "losses": 0
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 7.14,
+        "intervalPP": [
+          0.0,
+          17.86
+        ],
+        "wins": 2,
+        "losses": 0
+      }
+    },
+    "900/sol/full": {
+      "n": 28,
+      "exact": 25,
+      "supported": 23,
+      "sourceTokens": 634.93,
+      "finalSource": 565.68,
+      "previewTokens": 69.25,
+      "input_tokens": 28089.36,
+      "cached_input_tokens": 10784,
+      "output_tokens": 225.79,
+      "modelSessions": 2,
+      "calls": 0.71,
+      "localMs": 3.63,
+      "medianSeconds": 16.29,
+      "meanSeconds": 16.83,
+      "retries": 0,
+      "completeCalculations": 15,
+      "correctCalculatorValues": 14,
+      "abstentions": 1,
+      "uncachedInput": 17305.36,
+      "exactPairedAgainstSelective": {
+        "n": 28,
+        "changePP": -10.71,
+        "intervalPP": [
+          -21.43,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 3
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 28,
+        "changePP": -7.14,
+        "intervalPP": [
+          -21.43,
+          7.14
+        ],
+        "wins": 1,
+        "losses": 3
+      }
+    },
+    "900/sol/sameTriggerVisible": {
+      "n": 28,
+      "exact": 20,
+      "supported": 19,
+      "sourceTokens": 616.64,
+      "finalSource": 609.18,
+      "previewTokens": 7.46,
+      "input_tokens": 16128.64,
+      "cached_input_tokens": 9398.86,
+      "output_tokens": 124.5,
+      "modelSessions": 1.14,
+      "calls": 0.11,
+      "localMs": 3.62,
+      "medianSeconds": 7.42,
+      "meanSeconds": 9.85,
+      "retries": 0,
+      "completeCalculations": 0,
+      "correctCalculatorValues": 2,
+      "abstentions": 4,
+      "uncachedInput": 6729.79,
+      "exactPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 7.14,
+        "intervalPP": [
+          0.0,
+          17.86
+        ],
+        "wins": 2,
+        "losses": 0
+      },
+      "supportedPairedAgainstSelective": {
+        "n": 28,
+        "changePP": 7.14,
+        "intervalPP": [
+          0.0,
+          17.86
+        ],
+        "wins": 2,
+        "losses": 0
+      }
+    }
+  },
+  "completeSupport": true,
+  "totalTrigger": {
+    "160": 22,
+    "900": 4
+  }
+}

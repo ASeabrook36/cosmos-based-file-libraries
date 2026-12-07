@@ -1,0 +1,366 @@
+{
+  "byArm": {
+    "flat": {
+      "evidenceTokensMean": 886.8,
+      "referenceExposure": {
+        "keyedDocumentsExposed": {
+          "yes": 35,
+          "total": 48
+        },
+        "wholeWitnessesExposed": {
+          "yes": 34,
+          "total": 48
+        }
+      },
+      "wholeWitnessesByFamily": {
+        "bridge": [
+          13,
+          24
+        ],
+        "comparison": [
+          21,
+          24
+        ]
+      },
+      "lookupMsP50P95": [
+        9.59,
+        19.9
+      ],
+      "models": {
+        "luna": {
+          "correct": 33,
+          "supported": 16,
+          "n": 48,
+          "meanProviderTokens": {
+            "input_tokens": 12234.9,
+            "cached_input_tokens": 10256.0,
+            "output_tokens": 89.8,
+            "reasoning_output_tokens": 0.0
+          },
+          "meanAnswerSeconds": 38.03,
+          "p50p95AnswerSeconds": [
+            40.92,
+            68.63
+          ],
+          "meanFollowups": 0
+        },
+        "sol": {
+          "correct": 35,
+          "supported": 34,
+          "n": 48,
+          "meanProviderTokens": {
+            "input_tokens": 14284.9,
+            "cached_input_tokens": 11912.0,
+            "output_tokens": 93.0,
+            "reasoning_output_tokens": 1.6
+          },
+          "meanAnswerSeconds": 42.61,
+          "p50p95AnswerSeconds": [
+            42.99,
+            62.76
+          ],
+          "meanFollowups": 0
+        }
+      }
+    },
+    "nearby": {
+      "evidenceTokensMean": 886.1,
+      "referenceExposure": {
+        "keyedDocumentsExposed": {
+          "yes": 36,
+          "total": 48
+        },
+        "wholeWitnessesExposed": {
+          "yes": 34,
+          "total": 48
+        }
+      },
+      "wholeWitnessesByFamily": {
+        "bridge": [
+          13,
+          24
+        ],
+        "comparison": [
+          21,
+          24
+        ]
+      },
+      "lookupMsP50P95": [
+        7.86,
+        21.77
+      ],
+      "models": {
+        "luna": {
+          "correct": 34,
+          "supported": 16,
+          "n": 48,
+          "meanProviderTokens": {
+            "input_tokens": 12234.2,
+            "cached_input_tokens": 10256.0,
+            "output_tokens": 85.2,
+            "reasoning_output_tokens": 0.6
+          },
+          "meanAnswerSeconds": 38.77,
+          "p50p95AnswerSeconds": [
+            37.63,
+            74.73
+          ],
+          "meanFollowups": 0
+        },
+        "sol": {
+          "correct": 35,
+          "supported": 33,
+          "n": 48,
+          "meanProviderTokens": {
+            "input_tokens": 14284.2,
+            "cached_input_tokens": 12069.3,
+            "output_tokens": 93.5,
+            "reasoning_output_tokens": 0.0
+          },
+          "meanAnswerSeconds": 40.24,
+          "p50p95AnswerSeconds": [
+            41.03,
+            69.59
+          ],
+          "meanFollowups": 0
+        }
+      }
+    },
+    "named": {
+      "evidenceTokensMean": 886.9,
+      "referenceExposure": {
+        "keyedDocumentsExposed": {
+          "yes": 37,
+          "total": 48
+        },
+        "wholeWitnessesExposed": {
+          "yes": 37,
+          "total": 48
+        }
+      },
+      "wholeWitnessesByFamily": {
+        "bridge": [
+          13,
+          24
+        ],
+        "comparison": [
+          24,
+          24
+        ]
+      },
+      "lookupMsP50P95": [
+        8.67,
+        14.31
+      ],
+      "models": {
+        "luna": {
+          "correct": 35,
+          "supported": 28,
+          "n": 48,
+          "meanProviderTokens": {
+            "input_tokens": 12235.6,
+            "cached_input_tokens": 10256.0,
+            "output_tokens": 81.0,
+            "reasoning_output_tokens": 0.0
+          },
+          "meanAnswerSeconds": 40.5,
+          "p50p95AnswerSeconds": [
+            40.56,
+            74.46
+          ],
+          "meanFollowups": 0
+        },
+        "sol": {
+          "correct": 39,
+          "supported": 35,
+          "n": 48,
+          "meanProviderTokens": {
+            "input_tokens": 14285.6,
+            "cached_input_tokens": 11952.0,
+            "output_tokens": 94.5,
+            "reasoning_output_tokens": 2.5
+          },
+          "meanAnswerSeconds": 41.94,
+          "p50p95AnswerSeconds": [
+            41.78,
+            64.76
+          ],
+          "meanFollowups": 0
+        }
+      }
+    },
+    "linked": {
+      "evidenceTokensMean": 885.2,
+      "referenceExposure": {
+        "keyedDocumentsExposed": {
+          "yes": 45,
+          "total": 48
+        },
+        "wholeWitnessesExposed": {
+          "yes": 44,
+          "total": 48
+        }
+      },
+      "wholeWitnessesByFamily": {
+        "bridge": [
+          20,
+          24
+        ],
+        "comparison": [
+          24,
+          24
+        ]
+      },
+      "lookupMsP50P95": [
+        10.82,
+        17.07
+      ],
+      "models": {
+        "luna": {
+          "correct": 39,
+          "supported": 35,
+          "n": 48,
+          "meanProviderTokens": {
+            "input_tokens": 12234.6,
+            "cached_input_tokens": 9850.7,
+            "output_tokens": 86.5,
+            "reasoning_output_tokens": 0.0
+          },
+          "meanAnswerSeconds": 37.66,
+          "p50p95AnswerSeconds": [
+            36.34,
+            64.38
+          ],
+          "meanFollowups": 0
+        },
+        "sol": {
+          "correct": 41,
+          "supported": 38,
+          "n": 48,
+          "meanProviderTokens": {
+            "input_tokens": 14284.6,
+            "cached_input_tokens": 12088.0,
+            "output_tokens": 96.6,
+            "reasoning_output_tokens": 0.5
+          },
+          "meanAnswerSeconds": 38.43,
+          "p50p95AnswerSeconds": [
+            41.0,
+            63.94
+          ],
+          "meanFollowups": 0
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "named vs flat": {
+      "wins": 18,
+      "losses": 5,
+      "ties": 73,
+      "gainPP": 13.54,
+      "pairedClusterBootstrap95PP": [
+        4.17,
+        22.92
+      ],
+      "familiesPP": {
+        "bridge": -4.17,
+        "comparison": 31.25
+      },
+      "familyResample95PP": [
+        -4.17,
+        31.25
+      ],
+      "leaveOneFamilyOutPP": {
+        "bridge": 31.25,
+        "comparison": -4.17
+      },
+      "tiersPP": {
+        "luna": 25.0,
+        "sol": 2.08
+      },
+      "clusters": 48
+    },
+    "named vs nearby": {
+      "wins": 16,
+      "losses": 2,
+      "ties": 78,
+      "gainPP": 14.58,
+      "pairedClusterBootstrap95PP": [
+        6.25,
+        22.92
+      ],
+      "familiesPP": {
+        "bridge": 2.08,
+        "comparison": 27.08
+      },
+      "familyResample95PP": [
+        2.08,
+        27.08
+      ],
+      "leaveOneFamilyOutPP": {
+        "bridge": 27.08,
+        "comparison": 2.08
+      },
+      "tiersPP": {
+        "luna": 25.0,
+        "sol": 4.17
+      },
+      "clusters": 48
+    },
+    "linked vs flat": {
+      "wins": 27,
+      "losses": 4,
+      "ties": 65,
+      "gainPP": 23.96,
+      "pairedClusterBootstrap95PP": [
+        12.5,
+        35.42
+      ],
+      "familiesPP": {
+        "bridge": 22.92,
+        "comparison": 25.0
+      },
+      "familyResample95PP": [
+        22.92,
+        25.0
+      ],
+      "leaveOneFamilyOutPP": {
+        "bridge": 25.0,
+        "comparison": 22.92
+      },
+      "tiersPP": {
+        "luna": 39.58,
+        "sol": 8.33
+      },
+      "clusters": 48
+    },
+    "linked vs nearby": {
+      "wins": 27,
+      "losses": 3,
+      "ties": 66,
+      "gainPP": 25.0,
+      "pairedClusterBootstrap95PP": [
+        14.58,
+        36.46
+      ],
+      "familiesPP": {
+        "bridge": 29.17,
+        "comparison": 20.83
+      },
+      "familyResample95PP": [
+        20.83,
+        29.17
+      ],
+      "leaveOneFamilyOutPP": {
+        "bridge": 20.83,
+        "comparison": 29.17
+      },
+      "tiersPP": {
+        "luna": 39.58,
+        "sol": 10.42
+      },
+      "clusters": 48
+    }
+  }
+}

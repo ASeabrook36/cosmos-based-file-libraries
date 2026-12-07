@@ -326,6 +326,7 @@ def tool_definitions(library: Mapping[str, Any]) -> list[dict[str, Any]]:
             "In answers cite the returned citation string. Omit internal "
             "IDs unless asked; when asked, copy each named field and value verbatim. "
             "Use search evidenceIds to expand verified containing source atoms, not guessed character offsets. "
+            "A search hit's authoredSectionSelector reads its immediate authored section, excluding subsections. "
             "If mapping is unavailable, use the outline. DOCX numbering identity/depth is retained but printed "
             "ordinals are unresolved; source coordinates are not printed clause numbers. No rendered pages, "
             "inferred chapters, visual selection or generated summaries are offered by this profile. "
@@ -340,6 +341,11 @@ def tool_definitions(library: Mapping[str, Any]) -> list[dict[str, Any]]:
         )
         properties = read["function"]["parameters"]["properties"]["documents"]["items"]["properties"]
         properties.update(
+            evidenceScope={
+                "type": "string",
+                "enum": ["containing_section"],
+                "description": "From authoredSectionSelector: read each pinned passage's own authored section.",
+            },
             outlineNodeId={
                 "type": "string",
                 "description": "Copy from outlineSelector; outline-only, with snapshot pins.",

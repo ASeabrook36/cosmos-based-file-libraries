@@ -1,0 +1,5 @@
+# Document-wide source maps
+
+Earlier search descriptions were compiled one short neighborhood at a time. This prototype gives the ingestion model an entire document, or a bounded long-document excerpt plus an outline. It asks the model to connect exact original source fragments that explain a subject, distinguish alternatives, establish timeline or scope, or supply a definition and application. The answering model receives only the selected original text. All original revision digests and character offsets must match. Ordinary passage hits remain searchable for details omitted by the map.
+
+Develop on the 36-question mixed library and published panel A. Existing questions never enter an intake prompt. No B/C answering or inspection during development. Use a strong conventional hybrid and neighbor control, including genuine file restriction for explicit named-file queries. Compare both the resulting answer quality and the extra cost per revised document. A local lookup returning a model-generated claim without its underlying source is outside this comparison.

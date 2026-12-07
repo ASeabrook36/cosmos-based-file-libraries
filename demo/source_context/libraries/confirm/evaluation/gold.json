@@ -1,0 +1,693 @@
+[
+  {
+    "id": "H01",
+    "question": "I’m checking the cue decision for TL-183 at Tallowmere Loft. The booth wall read 23:25 local on 11 September 2028 when the administrator read the latest signed card, marked F. The notice set public doors for 00:10 local on 12 September 2028. The installed take was playable and its registered alternate was available. Which ledger impression governed, what did F tell the administrator to do with the take, and where did the alternate go?",
+    "category": "version_clock",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "H01C1",
+        "fact": "The first impression governed TL-183.",
+        "evidence": [
+          {
+            "file": "braid-03.md",
+            "start": 7,
+            "end": 7,
+            "quote": "Choose the impression by the local calendar date of scheduled public doors on the session notice. The date a kit was packed, the date a cue card was signed and the date a copy reached the booth all stay in their own fields. A session whose doors are scheduled before midnight keeps that date if the listening continues the next morning. For an undated slip, fetch the session notice by session number before applying a ledger."
+          },
+          {
+            "file": "braid-03.md",
+            "start": 9,
+            "end": 11,
+            "quote": "| Notice entered | Scheduled doors date | Governing impression | Standing on this sheet |\n| --- | --- | --- | --- |\n| 2 Sep 2028 | 2–12 Sep 2028 inclusive | First impression | Retired for new sessions, filed for the dates shown |"
+          },
+          {
+            "file": "braid-03.md",
+            "start": 22,
+            "end": 24,
+            "quote": "| Session notice | Site | Revision | Local scheduled doors | Notice received at dispatch |\n| --- | --- | --- | --- | --- |\n| TL-183 | Tallowmere Loft | 1 | 12 Sep 2028, 00:10 | 10 Sep, 16:20 |"
+          },
+          {
+            "file": "braid-01.md",
+            "start": 9,
+            "end": 9,
+            "quote": "Make the cue decision 45 minutes before scheduled doors, by the booth wall clock in local time. Count a card handed in at that minute. A replacement take must carry both workshop initials and its spoken station name must agree with the station key. At the decision minute, enter the take actually loaded on the session slip and initial it. File late cards in the next-session pocket. A delayed opening leaves the decision and dispatch times tied to the printed doors time."
+          }
+        ]
+      },
+      {
+        "id": "H01C2",
+        "fact": "The F mark instructed the administrator to hold the installed take.",
+        "evidence": [
+          {
+            "file": "braid-01.md",
+            "start": 11,
+            "end": 11,
+            "quote": "| Card mark | Spoken cue action | Caption handling |"
+          },
+          {
+            "file": "braid-01.md",
+            "start": 13,
+            "end": 13,
+            "quote": "| F | Hold the installed take | Put the registered alternate in the station's leaf pocket |"
+          }
+        ]
+      },
+      {
+        "id": "H01C3",
+        "fact": "The registered alternate went in the station’s leaf pocket.",
+        "evidence": [
+          {
+            "file": "braid-01.md",
+            "start": 11,
+            "end": 11,
+            "quote": "| Card mark | Spoken cue action | Caption handling |"
+          },
+          {
+            "file": "braid-01.md",
+            "start": 13,
+            "end": 13,
+            "quote": "| F | Hold the installed take | Put the registered alternate in the station's leaf pocket |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H02",
+    "question": "I’m reconstructing a Morrowglass Court cue for doors scheduled at 19:00 local on 13 September 2028. the administrator made the decision at 18:28 local that day on the dispatch display. The latest desk-lead-signed card was logged at 18:26 and marked F. Its numbered take passed the playback, initials and spoken-name checks. A rehearsal foldout with an F mark was also on the bench. Which ledger impression governed the public cue, when was that impression issued, and what playback action did it prescribe?",
+    "category": "version_clock",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "H02C1",
+        "fact": "The revised impression governed the cue.",
+        "evidence": [
+          {
+            "file": "braid-03.md",
+            "start": 7,
+            "end": 7,
+            "quote": "Choose the impression by the local calendar date of scheduled public doors on the session notice. The date a kit was packed, the date a cue card was signed and the date a copy reached the booth all stay in their own fields. A session whose doors are scheduled before midnight keeps that date if the listening continues the next morning. For an undated slip, fetch the session notice by session number before applying a ledger."
+          },
+          {
+            "file": "braid-03.md",
+            "start": 9,
+            "end": 12,
+            "quote": "| Notice entered | Scheduled doors date | Governing impression | Standing on this sheet |\n| --- | --- | --- | --- |\n| 2 Sep 2028 | 2–12 Sep 2028 inclusive | First impression | Retired for new sessions, filed for the dates shown |\n| 8 Sep 2028 | 13 Sep 2028 onward | Revised impression | Active |"
+          },
+          {
+            "file": "braid-02.md",
+            "start": 9,
+            "end": 9,
+            "quote": "Decide at 32 minutes before scheduled doors. Use local time on the dispatch clock. A signed card logged in that minute is eligible. Lock the selected take and write its number on the session slip. Keep later cards for their next eligible session. A doors delay leaves the printed schedule in force. A corrected session notice replaces the schedule only if dispatch receives it before the cue decision, using the doors time then on file."
+          },
+          {
+            "file": "braid-06.md",
+            "start": 19,
+            "end": 19,
+            "quote": "These sheets are practice material for the glass bench and have no dispatch authority. Return the marked exercise props to the teaching envelope. If the bench shares a table with dispatch, use the loose practice sheets and leave the numbered session slips in the caller's tray."
+          }
+        ]
+      },
+      {
+        "id": "H02C2",
+        "fact": "The revised impression was issued on 8 September 2028.",
+        "evidence": [
+          {
+            "file": "braid-02.md",
+            "start": 3,
+            "end": 3,
+            "quote": "Revised impression · Issued 8 September 2028 · Edda Pell, sound desk lead"
+          }
+        ]
+      },
+      {
+        "id": "H02C3",
+        "fact": "the administrator was to replace the installed take with the numbered take.",
+        "evidence": [
+          {
+            "file": "braid-02.md",
+            "start": 11,
+            "end": 11,
+            "quote": "| Card mark | Spoken cue action | Caption handling |"
+          },
+          {
+            "file": "braid-02.md",
+            "start": 13,
+            "end": 13,
+            "quote": "| F | Replace with the numbered take | Clip the registered alternate behind the desk copy |"
+          },
+          {
+            "file": "braid-02.md",
+            "start": 17,
+            "end": 17,
+            "quote": "A numbered take needs both workshop initials and the spoken station name from the station key. If it fails either check or fails to play, keep the playable installed take. Use the sealed house introduction when the installed take is unusable. Select captions for the take actually loaded. Keep a matching standard copy in the public clip when the alternate is behind the desk copy. If a required alternate is missing, place the matching standard copy in the public clip and get the desk lead to initial the shortage on the slip. Hold an open slip when a matching standard copy is missing."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H03",
+    "question": "At Morrowglass Court on 14 September 2028, dispatch is checking K-073 for MG-214. Revision 1 set doors at 18:35 local. Revision 2 arrived at 15:05 that day, ahead of the cue decision, and set doors at 18:50 local. The signed local amendment is copied onto the slip sleeve. At 18:20 on the dispatch display, the powered kit reads 72% with the listening lead attached, both earpieces have been checked, both slip entries are closed, and the runner has signed. What release window applies in minutes before scheduled doors, and what is the dispatcher's decision at this checkpoint?",
+    "category": "scope_exception",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "H03C1",
+        "fact": "The release window for MG-214 runs from 30 through 6 minutes before scheduled doors, inclusive.",
+        "evidence": [
+          {
+            "file": "braid-03.md",
+            "start": 18,
+            "end": 20,
+            "quote": "For Morrowglass Court session MG-214 on 14 September 2028, dispatch may release from 30 through 6 minutes before scheduled doors, including both end minutes. This window gives the Court attendant time to set the listening kits before the public latch is opened. Apply the revised impression's other release conditions and its dispatch clock. The amendment covers that session number at Morrowglass Court only.\n\nSigned on 11 September 2028 by Sella Venn, dispatch coordinator, and Hollis Teck, Morrowglass Court site caller. Entered in the desk copy the same afternoon."
+          },
+          {
+            "file": "braid-02.md",
+            "start": 21,
+            "end": 21,
+            "quote": "Release from 24 through 4 minutes before scheduled doors, including both end minutes. The tester must show at least 72% with the kit on and the listening lead attached. Listen on both earpieces, close both slip entries and get the runner's signature before handing over the kit. Follow a signed local release amendment entered on the handover sheet for the named session."
+          }
+        ]
+      },
+      {
+        "id": "H03C2",
+        "fact": "Dispatch releases K-073 at the 18:20 checkpoint.",
+        "evidence": [
+          {
+            "file": "braid-03.md",
+            "start": 9,
+            "end": 12,
+            "quote": "| Notice entered | Scheduled doors date | Governing impression | Standing on this sheet |\n| --- | --- | --- | --- |\n| 2 Sep 2028 | 2–12 Sep 2028 inclusive | First impression | Retired for new sessions, filed for the dates shown |\n| 8 Sep 2028 | 13 Sep 2028 onward | Revised impression | Active |"
+          },
+          {
+            "file": "braid-03.md",
+            "start": 14,
+            "end": 14,
+            "quote": "The revised stacks went out to both sites on 9 September. Leave the first-impression cards and slips in the completed pouch with their original marks visible. The wording in the two ledgers differs even where the card stock looks the same. For a disputed release, match the numbered notice to the slip and read the governing impression before interpreting a mark. If two notices are in the pouch, use the higher revision received before the applicable cue decision. A reprint with the same revision number has the same standing."
+          },
+          {
+            "file": "braid-03.md",
+            "start": 18,
+            "end": 20,
+            "quote": "For Morrowglass Court session MG-214 on 14 September 2028, dispatch may release from 30 through 6 minutes before scheduled doors, including both end minutes. This window gives the Court attendant time to set the listening kits before the public latch is opened. Apply the revised impression's other release conditions and its dispatch clock. The amendment covers that session number at Morrowglass Court only.\n\nSigned on 11 September 2028 by Sella Venn, dispatch coordinator, and Hollis Teck, Morrowglass Court site caller. Entered in the desk copy the same afternoon."
+          },
+          {
+            "file": "braid-03.md",
+            "start": 22,
+            "end": 22,
+            "quote": "| Session notice | Site | Revision | Local scheduled doors | Notice received at dispatch |"
+          },
+          {
+            "file": "braid-03.md",
+            "start": 25,
+            "end": 26,
+            "quote": "| MG-214 | Morrowglass Court | 1 | 14 Sep 2028, 18:35 | 11 Sep, 13:40 |\n| MG-214 | Morrowglass Court | 2 | 14 Sep 2028, 18:50 | 14 Sep, 15:05 |"
+          },
+          {
+            "file": "braid-02.md",
+            "start": 21,
+            "end": 23,
+            "quote": "Release from 24 through 4 minutes before scheduled doors, including both end minutes. The tester must show at least 72% with the kit on and the listening lead attached. Listen on both earpieces, close both slip entries and get the runner's signature before handing over the kit. Follow a signed local release amendment entered on the handover sheet for the named session.\n\nUse the dispatch display for both the cue and release clocks. If it fails, apply the signed shift correction to the booth wall reading. The correction must come from the same shift's paired clock check. Hold the decision or release if that correction is missing. A release still incomplete when its window closes goes on the charging shelf with a held slip."
+          },
+          {
+            "file": "braid-07.md",
+            "start": 9,
+            "end": 9,
+            "quote": "| Session | Kit | Station | Tester | Checkpoint date and time (local) | Clock | Charge (%) | Disposition |"
+          },
+          {
+            "file": "braid-07.md",
+            "start": 12,
+            "end": 12,
+            "quote": "| MG-214 | K-073 | MR7 | MR7 | 14 Sep 2028, 18:20 | Dispatch display | 72 | Released, runner signed |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H04",
+    "question": "For a contingency drill, suppose the dispatch display fails during the 14 September 2028 Tallowmere Loft shift, after the signed 17:20 paired clock check. The dispatcher is releasing a kit for TL-191, whose sole notice sets doors at 19:10 local that day. The booth wall reads 18:44 local. The powered kit reads 73% with its listening lead attached, both earpieces have been checked, both slip entries are closed, and the runner has signed. No local amendment applies. What local time should dispatch use for the checkpoint, and what release decision follows at that time?",
+    "category": "scope_exception",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "H04C1",
+        "fact": "Dispatch should use 18:46 local for the checkpoint.",
+        "evidence": [
+          {
+            "file": "braid-02.md",
+            "start": 23,
+            "end": 23,
+            "quote": "Use the dispatch display for both the cue and release clocks. If it fails, apply the signed shift correction to the booth wall reading. The correction must come from the same shift's paired clock check. Hold the decision or release if that correction is missing. A release still incomplete when its window closes goes on the charging shelf with a held slip."
+          },
+          {
+            "file": "braid-07.md",
+            "start": 20,
+            "end": 20,
+            "quote": "On 14 September at Tallowmere Loft the paired check at 17:20 showed the booth wall at 17:18 and the dispatch display at 17:20. Add two minutes to the booth reading if the display fails during that shift. Signed by Tovin Marr and Sella Venn. Both Tallowmere checkpoint entries that evening were read directly from the display."
+          }
+        ]
+      },
+      {
+        "id": "H04C2",
+        "fact": "The dispatcher can release the kit at that checkpoint.",
+        "evidence": [
+          {
+            "file": "braid-03.md",
+            "start": 9,
+            "end": 12,
+            "quote": "| Notice entered | Scheduled doors date | Governing impression | Standing on this sheet |\n| --- | --- | --- | --- |\n| 2 Sep 2028 | 2–12 Sep 2028 inclusive | First impression | Retired for new sessions, filed for the dates shown |\n| 8 Sep 2028 | 13 Sep 2028 onward | Revised impression | Active |"
+          },
+          {
+            "file": "braid-03.md",
+            "start": 22,
+            "end": 22,
+            "quote": "| Session notice | Site | Revision | Local scheduled doors | Notice received at dispatch |"
+          },
+          {
+            "file": "braid-03.md",
+            "start": 27,
+            "end": 27,
+            "quote": "| TL-191 | Tallowmere Loft | 1 | 14 Sep 2028, 19:10 | 12 Sep, 11:15 |"
+          },
+          {
+            "file": "braid-02.md",
+            "start": 21,
+            "end": 23,
+            "quote": "Release from 24 through 4 minutes before scheduled doors, including both end minutes. The tester must show at least 72% with the kit on and the listening lead attached. Listen on both earpieces, close both slip entries and get the runner's signature before handing over the kit. Follow a signed local release amendment entered on the handover sheet for the named session.\n\nUse the dispatch display for both the cue and release clocks. If it fails, apply the signed shift correction to the booth wall reading. The correction must come from the same shift's paired clock check. Hold the decision or release if that correction is missing. A release still incomplete when its window closes goes on the charging shelf with a held slip."
+          },
+          {
+            "file": "braid-07.md",
+            "start": 20,
+            "end": 20,
+            "quote": "On 14 September at Tallowmere Loft the paired check at 17:20 showed the booth wall at 17:18 and the dispatch display at 17:20. Add two minutes to the booth reading if the display fails during that shift. Signed by Tovin Marr and Sella Venn. Both Tallowmere checkpoint entries that evening were read directly from the display."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H05",
+    "question": "A Tallowmere Loft operator is deciding a cue at 17:28 local on the dispatch display for doors scheduled at 18:00 local on 15 September 2028. The latest card for that session and station was signed by the desk lead, logged at 17:27 and marked F. The numbered replacement plays and has both workshop initials, but it speaks a different station name from the key. Installed take 306 plays. Its matching standard caption is at the desk, and its registered alternate is missing. Which take should the administrator load, which caption goes where for the public, and who must initial the shortage?",
+    "category": "scope_exception",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "H05C1",
+        "fact": "the administrator should keep installed take 306 loaded.",
+        "evidence": [
+          {
+            "file": "braid-03.md",
+            "start": 7,
+            "end": 7,
+            "quote": "Choose the impression by the local calendar date of scheduled public doors on the session notice. The date a kit was packed, the date a cue card was signed and the date a copy reached the booth all stay in their own fields. A session whose doors are scheduled before midnight keeps that date if the listening continues the next morning. For an undated slip, fetch the session notice by session number before applying a ledger."
+          },
+          {
+            "file": "braid-03.md",
+            "start": 9,
+            "end": 12,
+            "quote": "| Notice entered | Scheduled doors date | Governing impression | Standing on this sheet |\n| --- | --- | --- | --- |\n| 2 Sep 2028 | 2–12 Sep 2028 inclusive | First impression | Retired for new sessions, filed for the dates shown |\n| 8 Sep 2028 | 13 Sep 2028 onward | Revised impression | Active |"
+          },
+          {
+            "file": "braid-02.md",
+            "start": 7,
+            "end": 9,
+            "quote": "Open the cue envelope by session and station. Use the latest card signed by the desk lead and check the workshop initials against the numbered take. Read the action mark in the same box as on the first-impression card. The marks in this impression carry the instructions below.\n\nDecide at 32 minutes before scheduled doors. Use local time on the dispatch clock. A signed card logged in that minute is eligible. Lock the selected take and write its number on the session slip. Keep later cards for their next eligible session. A doors delay leaves the printed schedule in force. A corrected session notice replaces the schedule only if dispatch receives it before the cue decision, using the doors time then on file."
+          },
+          {
+            "file": "braid-02.md",
+            "start": 11,
+            "end": 11,
+            "quote": "| Card mark | Spoken cue action | Caption handling |"
+          },
+          {
+            "file": "braid-02.md",
+            "start": 13,
+            "end": 13,
+            "quote": "| F | Replace with the numbered take | Clip the registered alternate behind the desk copy |"
+          },
+          {
+            "file": "braid-02.md",
+            "start": 17,
+            "end": 17,
+            "quote": "A numbered take needs both workshop initials and the spoken station name from the station key. If it fails either check or fails to play, keep the playable installed take. Use the sealed house introduction when the installed take is unusable. Select captions for the take actually loaded. Keep a matching standard copy in the public clip when the alternate is behind the desk copy. If a required alternate is missing, place the matching standard copy in the public clip and get the desk lead to initial the shortage on the slip. Hold an open slip when a matching standard copy is missing."
+          }
+        ]
+      },
+      {
+        "id": "H05C2",
+        "fact": "The matching standard caption for take 306 goes in the public clip.",
+        "evidence": [
+          {
+            "file": "braid-02.md",
+            "start": 11,
+            "end": 11,
+            "quote": "| Card mark | Spoken cue action | Caption handling |"
+          },
+          {
+            "file": "braid-02.md",
+            "start": 13,
+            "end": 13,
+            "quote": "| F | Replace with the numbered take | Clip the registered alternate behind the desk copy |"
+          },
+          {
+            "file": "braid-02.md",
+            "start": 17,
+            "end": 17,
+            "quote": "A numbered take needs both workshop initials and the spoken station name from the station key. If it fails either check or fails to play, keep the playable installed take. Use the sealed house introduction when the installed take is unusable. Select captions for the take actually loaded. Keep a matching standard copy in the public clip when the alternate is behind the desk copy. If a required alternate is missing, place the matching standard copy in the public clip and get the desk lead to initial the shortage on the slip. Hold an open slip when a matching standard copy is missing."
+          }
+        ]
+      },
+      {
+        "id": "H05C3",
+        "fact": "The desk lead must initial the shortage on the slip.",
+        "evidence": [
+          {
+            "file": "braid-02.md",
+            "start": 17,
+            "end": 17,
+            "quote": "A numbered take needs both workshop initials and the spoken station name from the station key. If it fails either check or fails to play, keep the playable installed take. Use the sealed house introduction when the installed take is unusable. Select captions for the take actually loaded. Keep a matching standard copy in the public clip when the alternate is behind the desk copy. If a required alternate is missing, place the matching standard copy in the public clip and get the desk lead to initial the shortage on the slip. Hold an open slip when a matching standard copy is missing."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H06",
+    "question": "I’m reconciling the two dispatch-display checkpoint entries for kit K-084 at Tallowmere Loft on 14 September 2028. The sole notice for TL-191 set doors at 19:10 local that day, with no local release amendment. Why was the kit held at 18:46 local? Give the measured charge and the required minimum, both in percent. What disposition was recorded at 18:55 local?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "H06C1",
+        "fact": "The kit was held at 18:46 because its 71% charge was below the 72% release minimum.",
+        "evidence": [
+          {
+            "file": "braid-03.md",
+            "start": 7,
+            "end": 7,
+            "quote": "Choose the impression by the local calendar date of scheduled public doors on the session notice. The date a kit was packed, the date a cue card was signed and the date a copy reached the booth all stay in their own fields. A session whose doors are scheduled before midnight keeps that date if the listening continues the next morning. For an undated slip, fetch the session notice by session number before applying a ledger."
+          },
+          {
+            "file": "braid-03.md",
+            "start": 9,
+            "end": 12,
+            "quote": "| Notice entered | Scheduled doors date | Governing impression | Standing on this sheet |\n| --- | --- | --- | --- |\n| 2 Sep 2028 | 2–12 Sep 2028 inclusive | First impression | Retired for new sessions, filed for the dates shown |\n| 8 Sep 2028 | 13 Sep 2028 onward | Revised impression | Active |"
+          },
+          {
+            "file": "braid-02.md",
+            "start": 21,
+            "end": 21,
+            "quote": "Release from 24 through 4 minutes before scheduled doors, including both end minutes. The tester must show at least 72% with the kit on and the listening lead attached. Listen on both earpieces, close both slip entries and get the runner's signature before handing over the kit. Follow a signed local release amendment entered on the handover sheet for the named session."
+          },
+          {
+            "file": "braid-07.md",
+            "start": 9,
+            "end": 9,
+            "quote": "| Session | Kit | Station | Tester | Checkpoint date and time (local) | Clock | Charge (%) | Disposition |"
+          },
+          {
+            "file": "braid-07.md",
+            "start": 13,
+            "end": 13,
+            "quote": "| TL-191 | K-084 | CH6 | MR7 | 14 Sep 2028, 18:46 | Dispatch display | 71 | Held on charge |"
+          }
+        ]
+      },
+      {
+        "id": "H06C2",
+        "fact": "The 18:55 disposition was released, runner signed.",
+        "evidence": [
+          {
+            "file": "braid-07.md",
+            "start": 9,
+            "end": 9,
+            "quote": "| Session | Kit | Station | Tester | Checkpoint date and time (local) | Clock | Charge (%) | Disposition |"
+          },
+          {
+            "file": "braid-07.md",
+            "start": 14,
+            "end": 14,
+            "quote": "| TL-191 | K-084 | CH6 | MR7 | 14 Sep 2028, 18:55 | Dispatch display | 73 | Released, runner signed |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H07",
+    "question": "A recording checker is reviewing a take card marked PW4 for Tallowmere Loft. The player says “PW4” aloud. The left initials box is assigned to recording, and the right box is still empty. What exact name should the replacement recording say, and which checker is responsible for the right box before the card goes to the desk lead?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "H07C1",
+        "fact": "The voice should say Pith Window.",
+        "evidence": [
+          {
+            "file": "braid-04.md",
+            "start": 7,
+            "end": 7,
+            "quote": "Print the take number on the leader and read the station name back through the public player. Use the spoken name in the station key. Several cases have room for only the short inventory token and the person making the recording may never have seen the full station name. Play the first and last phrase on both earpieces and check that the loop returns cleanly to the opening breath. The recording checker initials the take line once all three checks are done. A splice gets a fresh take number and a fresh listen, even when the sentence sounds the same at the bench."
+          },
+          {
+            "file": "braid-05.md",
+            "start": 11,
+            "end": 11,
+            "quote": "| Station token | Spoken name | Site | Rail mark | Leaf pocket | Listening lead (m) |"
+          },
+          {
+            "file": "braid-05.md",
+            "start": 30,
+            "end": 30,
+            "quote": "| PW4 | Pith Window | Tallowmere Loft | B08 | L-48 | 2.7 |"
+          }
+        ]
+      },
+      {
+        "id": "H07C2",
+        "fact": "The copy checker initials the right box.",
+        "evidence": [
+          {
+            "file": "braid-04.md",
+            "start": 13,
+            "end": 13,
+            "quote": "| Checker | Where initials go | Material returned to the desk |"
+          },
+          {
+            "file": "braid-04.md",
+            "start": 16,
+            "end": 16,
+            "quote": "| Copy | Right box on take card | Standard copy and available alternate leaf |"
+          },
+          {
+            "file": "braid-04.md",
+            "start": 18,
+            "end": 18,
+            "quote": "Keep partly checked takes in the workshop tray. A card with both initials goes into the desk lead's envelope for the session. the administrator enters the take used and the location of the caption during the session checks."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H08",
+    "question": "On the MG-214 checkpoint entry for K-073 at 18:20 on 14 September, MR7 appears twice side by side. What full station name and what tester name should I carry over from those two fields?",
+    "category": "table_lookup",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "H08C1",
+        "fact": "MR7 in the station field identifies Marrow Reed.",
+        "evidence": [
+          {
+            "file": "braid-07.md",
+            "start": 9,
+            "end": 9,
+            "quote": "| Session | Kit | Station | Tester | Checkpoint date and time (local) | Clock | Charge (%) | Disposition |"
+          },
+          {
+            "file": "braid-07.md",
+            "start": 12,
+            "end": 12,
+            "quote": "| MG-214 | K-073 | MR7 | MR7 | 14 Sep 2028, 18:20 | Dispatch display | 72 | Released, runner signed |"
+          },
+          {
+            "file": "braid-05.md",
+            "start": 36,
+            "end": 36,
+            "quote": "`MR7` in the station column is Marrow Reed, which the bench hands sometimes call Reed. `MR7` in the tester field is the grey draw tester stamped Meter Rack 7 below its battery door. It displays the charge percentage with the player on. The same token on the brass tally in the packing drawer stands for Mat Roll 7, the felt roll used under the spare trays. The tester and roll have their own fields on inventory slips. A bare `MR7` copied into the remarks margin needs its author or the originating register to supply the field before it is posted."
+          }
+        ]
+      },
+      {
+        "id": "H08C2",
+        "fact": "MR7 in the tester field identifies Meter Rack 7.",
+        "evidence": [
+          {
+            "file": "braid-07.md",
+            "start": 9,
+            "end": 9,
+            "quote": "| Session | Kit | Station | Tester | Checkpoint date and time (local) | Clock | Charge (%) | Disposition |"
+          },
+          {
+            "file": "braid-07.md",
+            "start": 12,
+            "end": 12,
+            "quote": "| MG-214 | K-073 | MR7 | MR7 | 14 Sep 2028, 18:20 | Dispatch display | 72 | Released, runner signed |"
+          },
+          {
+            "file": "braid-05.md",
+            "start": 36,
+            "end": 36,
+            "quote": "`MR7` in the station column is Marrow Reed, which the bench hands sometimes call Reed. `MR7` in the tester field is the grey draw tester stamped Meter Rack 7 below its battery door. It displays the charge percentage with the player on. The same token on the brass tally in the packing drawer stands for Mat Roll 7, the felt roll used under the spare trays. The tester and roll have their own fields on inventory slips. A bare `MR7` copied into the remarks margin needs its author or the originating register to supply the field before it is posted."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H09",
+    "question": "The rail plate at Fern Pause in Tallowmere Loft is missing. I’m returning the approved alternate caption and replacing the stand’s listening lead. Which numbered sleeve takes the alternate, and what lead length in metres belongs at that stand?",
+    "category": "table_lookup",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "H09C1",
+        "fact": "The alternate caption goes in leaf pocket L-43.",
+        "evidence": [
+          {
+            "file": "braid-05.md",
+            "start": 7,
+            "end": 7,
+            "quote": "The station field on a cue card takes the short token in the first column. The voice reads the full spoken name. Rail marks appear on the upright beside the listening stand. The leaf pocket is the numbered clear sleeve for an alternate caption. The public clip beside the player takes a standard copy when the ledger calls for one. On each leaf, match the printed take number to the take on the slip as well as checking the sleeve label."
+          },
+          {
+            "file": "braid-05.md",
+            "start": 11,
+            "end": 11,
+            "quote": "| Station token | Spoken name | Site | Rail mark | Leaf pocket | Listening lead (m) |"
+          },
+          {
+            "file": "braid-05.md",
+            "start": 25,
+            "end": 25,
+            "quote": "| FP2 | Fern Pause | Tallowmere Loft | B03 | L-43 | 1.7 |"
+          }
+        ]
+      },
+      {
+        "id": "H09C2",
+        "fact": "The stand takes a 1.7-metre listening lead.",
+        "evidence": [
+          {
+            "file": "braid-05.md",
+            "start": 11,
+            "end": 11,
+            "quote": "| Station token | Spoken name | Site | Rail mark | Leaf pocket | Listening lead (m) |"
+          },
+          {
+            "file": "braid-05.md",
+            "start": 25,
+            "end": 25,
+            "quote": "| FP2 | Fern Pause | Tallowmere Loft | B03 | L-43 | 1.7 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H10",
+    "question": "The recording bench has spliced a take that already passed its checks. The sentence still sounds the same. What does the workshop require for the splice’s take number and listening check?",
+    "category": "detail_control",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "H10C1",
+        "fact": "The splice gets a fresh take number.",
+        "evidence": [
+          {
+            "file": "braid-04.md",
+            "start": 7,
+            "end": 7,
+            "quote": "Print the take number on the leader and read the station name back through the public player. Use the spoken name in the station key. Several cases have room for only the short inventory token and the person making the recording may never have seen the full station name. Play the first and last phrase on both earpieces and check that the loop returns cleanly to the opening breath. The recording checker initials the take line once all three checks are done. A splice gets a fresh take number and a fresh listen, even when the sentence sounds the same at the bench."
+          }
+        ]
+      },
+      {
+        "id": "H10C2",
+        "fact": "The splice gets a fresh listen.",
+        "evidence": [
+          {
+            "file": "braid-04.md",
+            "start": 7,
+            "end": 7,
+            "quote": "Print the take number on the leader and read the station name back through the public player. Use the spoken name in the station key. Several cases have room for only the short inventory token and the person making the recording may never have seen the full station name. Play the first and last phrase on both earpieces and check that the loop returns cleanly to the opening breath. The recording checker initials the take line once all three checks are done. A splice gets a fresh take number and a fresh listen, even when the sentence sounds the same at the bench."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H11",
+    "question": "I’m setting up the glass-bench rehearsal with the empty case pencilled 68%. What should the trainee do aloud with that practice figure, and what should it be copied onto during the exercise?",
+    "category": "detail_control",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "H11C1",
+        "fact": "The trainee reads the pencilled 68% aloud.",
+        "evidence": [
+          {
+            "file": "braid-06.md",
+            "start": 9,
+            "end": 9,
+            "quote": "| Practice prop | Mark on prop | Action during the demonstration |"
+          },
+          {
+            "file": "braid-06.md",
+            "start": 13,
+            "end": 13,
+            "quote": "| Empty case | 68% | Read the pencilled figure aloud |"
+          }
+        ]
+      },
+      {
+        "id": "H11C2",
+        "fact": "The pencilled figure is copied onto scrap paper.",
+        "evidence": [
+          {
+            "file": "braid-06.md",
+            "start": 17,
+            "end": 17,
+            "quote": "Start the kitchen timer at ten minutes and pass the empty case across at the two-minute bell. The transfer gives each trainee time to catch the latch with one hand and steady the sleeve with the other. The pencilled 68% is copied onto scrap paper so the trainer can see where a tester reading would go on a real slip. The empty case has no player battery fitted."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H12",
+    "question": "I’m checking the spare-stock record. What was the charge percentage of spare pack SP-19 when it was moved into the locked loan box?",
+    "category": "missing_answer",
+    "unanswerable": true,
+    "claims": [
+      {
+        "id": "H12C1",
+        "fact": "SP-19’s charge percentage at the time of the move cannot be determined from the records.",
+        "abstention": true,
+        "evidence": [
+          {
+            "file": "braid-07.md",
+            "start": 22,
+            "end": 22,
+            "quote": "The charge of spare pack SP-19 is unavailable. Its inspection tag stayed in the charger tray when the spare was moved into the locked loan box, and the loan box count records the pack by serial only. Leave the charge field blank until it can be read under load. If that spare is fitted to a held kit, enter a fresh checkpoint line and use the reading from the assembled kit. Keep the held row in place so the runner can see when the kit actually became available."
+          }
+        ]
+      }
+    ]
+  }
+]

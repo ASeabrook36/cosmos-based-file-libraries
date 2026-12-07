@@ -1,0 +1,5 @@
+# Example GTFS Feed — calendar_dates.txt
+
+| service_id | date | exception_type |
+| --- | --- | --- |
+| FULLW | 20070604 | 2 |

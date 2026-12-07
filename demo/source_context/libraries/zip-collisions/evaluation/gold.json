@@ -1,0 +1,562 @@
+[
+  {
+    "id": "K01",
+    "question": "For FY2026, I only have ZIP 02554. Can I quote one Meals amount from these ZIP records? If the amount varies, give the different dollar amounts.",
+    "category": "ambiguous_values",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "K01C1",
+        "fact": "The distinct Meals amounts are $80 and $92.",
+        "evidence": [
+          {
+            "file": "zip26.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "| 153 | Nantucket | Nantucket County, MA | Nantucket | MA | 02554 | 2026 | 175 | 175 | 175 | 175 | 175 | 175 | 175 | 175 | 471 | 471 | 471 | 471 | 92 |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "| 156 | Plymouth / Taunton / New Bedford | Plymouth County, MA | Plymouth / Bristol | MA | 02554 | 2026 | 126 | 126 | 126 | 126 | 126 | 126 | 126 | 126 | 126 | 126 | 126 | 126 | 80 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "K02",
+    "question": "What are the distinct April lodging amounts shown for ZIP 37721 in the FY2027 file? I have no county or locality for the trip.",
+    "category": "ambiguous_values",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "K02C1",
+        "fact": "The distinct April lodging amounts are $113 and $129.",
+        "evidence": [
+          {
+            "file": "zip27.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | ZIP | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip27.xlsx.md",
+            "start": 47,
+            "end": 47,
+            "quote": "| 0 | Standard Rate |  |  | TN | 37721 | 2027 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 68 |"
+          },
+          {
+            "file": "zip27.xlsx.md",
+            "start": 48,
+            "end": 48,
+            "quote": "| 338 | Knoxville | Knox County, TN | Knox | TN | 37721 | 2027 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 74 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "K03",
+    "question": "Our form has a single September lodging field for ZIP 27572. Does FY2026 provide just one value for that ZIP? Give the candidate amounts if it does not.",
+    "category": "ambiguous_values",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "K03C1",
+        "fact": "The distinct September lodging amounts are $110 and $121 and $140.",
+        "evidence": [
+          {
+            "file": "zip26.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 30,
+            "end": 30,
+            "quote": "| 0 | Standard Rate |  |  | NC | 27572 | 2026 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 68 |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 31,
+            "end": 31,
+            "quote": "| 218 | Chapel Hill | Orange County, NC | Orange | NC | 27572 | 2026 | 140 | 140 | 140 | 140 | 140 | 140 | 140 | 140 | 140 | 140 | 140 | 140 | 80 |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 32,
+            "end": 32,
+            "quote": "| 221 | Durham | Durham County, NC | Durham | NC | 27572 | 2026 | 121 | 121 | 121 | 121 | 121 | 121 | 121 | 121 | 121 | 121 | 121 | 121 | 74 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "K04",
+    "question": "ZIP 38401, county reported as “Williamson County, TN”. What August lodging amount does FY2027 show for that county?",
+    "category": "resolved_scope",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "K04C1",
+        "fact": "The matching August lodging amount is $135.",
+        "evidence": [
+          {
+            "file": "zip27.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | ZIP | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip27.xlsx.md",
+            "start": 53,
+            "end": 53,
+            "quote": "| 335 | Brentwood / Franklin | Williamson County, TN | Williamson | TN | 38401 | 2027 | 135 | 135 | 135 | 135 | 135 | 135 | 135 | 135 | 135 | 135 | 135 | 135 | 86 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "K05",
+    "question": "For ZIP 15003, use the FY2026 entry named “Pittsburgh”. What is its February lodging amount?",
+    "category": "resolved_scope",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "K05C1",
+        "fact": "The matching February lodging amount is $138.",
+        "evidence": [
+          {
+            "file": "zip26.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 15,
+            "end": 15,
+            "quote": "| 318 | Pittsburgh | Allegheny County, PA | Allegheny | PA | 15003 | 2026 | 138 | 138 | 138 | 138 | 138 | 138 | 138 | 138 | 138 | 138 | 138 | 138 | 80 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "K06",
+    "question": "The destination record for ZIP 95620 has LocationDefined printed as “Yolo”. Which Meals amount goes with that entry in FY2027?",
+    "category": "resolved_scope",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "K06C1",
+        "fact": "The matching Meals amount is $80.",
+        "evidence": [
+          {
+            "file": "zip27.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | ZIP | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip27.xlsx.md",
+            "start": 98,
+            "end": 98,
+            "quote": "| 48 | West Sacramento / Davis | Yolo County, CA | Yolo | CA | 95620 | 2027 | 148 | 148 | 148 | 148 | 148 | 148 | 148 | 148 | 148 | 148 | 148 | 148 | 80 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "K07",
+    "question": "For November in FY2026, our itinerary gives ZIP 97219 and the county “Washington County, OR”. How much lodging is on the matching row?",
+    "category": "resolved_scope",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "K07C1",
+        "fact": "The matching November lodging amount is $132.",
+        "evidence": [
+          {
+            "file": "zip26.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 101,
+            "end": 101,
+            "quote": "| 298 | Beaverton | Washington County, OR | Washington | OR | 97219 | 2026 | 132 | 132 | 132 | 132 | 132 | 132 | 132 | 132 | 132 | 132 | 132 | 132 | 80 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "K08",
+    "question": "For FY2027, do all listed entries for ZIP 24538 agree on the Meals amount? If they do, what amount can I use?",
+    "category": "agreement",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "K08C1",
+        "fact": "The shared Meals amount is $68.",
+        "evidence": [
+          {
+            "file": "zip27.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | ZIP | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip27.xlsx.md",
+            "start": 26,
+            "end": 26,
+            "quote": "| 0 | Standard Rate |  |  | VA | 24538 | 2027 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 68 |"
+          },
+          {
+            "file": "zip27.xlsx.md",
+            "start": 27,
+            "end": 27,
+            "quote": "| 365 | Lynchburg | Campbell County, VA | Campbell / Lynchburg City | VA | 24538 | 2027 | 124 | 124 | 124 | 124 | 124 | 124 | 124 | 124 | 124 | 124 | 124 | 124 | 68 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "K09",
+    "question": "Looking across the FY2026 rows for ZIP 47264, is there a shared March lodging amount? Give that amount if there is.",
+    "category": "agreement",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "K09C1",
+        "fact": "The shared March lodging amount is $110.",
+        "evidence": [
+          {
+            "file": "zip26.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 60,
+            "end": 60,
+            "quote": "| 0 | Standard Rate |  |  | IN | 47264 | 2026 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 68 |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 61,
+            "end": 61,
+            "quote": "| 127 | Bloomington  | Monroe County, IN | Monroe | IN | 47264 | 2026 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 139 | 139 | 139 | 139 | 110 | 74 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "K10",
+    "question": "I need the July lodging amount for ZIP 19041, FY2027. If the listed destinations all have the same amount, just give that figure.",
+    "category": "agreement",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "K10C1",
+        "fact": "The shared July lodging amount is $129.",
+        "evidence": [
+          {
+            "file": "zip27.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | ZIP | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip27.xlsx.md",
+            "start": 21,
+            "end": 21,
+            "quote": "| 309 | Chester / Radnor / Essington | Delaware County, PA | Delaware | PA | 19041 | 2027 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 80 |"
+          },
+          {
+            "file": "zip27.xlsx.md",
+            "start": 22,
+            "end": 22,
+            "quote": "| 435 | Montgomery | Montgomery County, PA | Montgomery | PA | 19041 | 2027 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 80 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "K11",
+    "question": "For ZIP 83716, FY2026, list each distinct destination Name in the ZIP file and the December lodging amount printed for it. I need the name-to-amount matches.",
+    "category": "conditional_list",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "K11C1",
+        "fact": "Standard Rate has a December lodging amount of $110.",
+        "evidence": [
+          {
+            "file": "zip26.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 85,
+            "end": 85,
+            "quote": "| 0 | Standard Rate |  |  | ID | 83716 | 2026 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 110 | 68 |"
+          }
+        ]
+      },
+      {
+        "id": "K11C2",
+        "fact": "Sun Valley / Ketchum has a December lodging amount of $300.",
+        "evidence": [
+          {
+            "file": "zip26.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 86,
+            "end": 86,
+            "quote": "| 122 | Sun Valley / Ketchum | Elmore County, ID | Blaine / Elmore | ID | 83716 | 2026 | 191 | 191 | 300 | 300 | 300 | 300 | 181 | 181 | 295 | 295 | 295 | 295 | 80 |"
+          }
+        ]
+      },
+      {
+        "id": "K11C3",
+        "fact": "Boise has a December lodging amount of $167.",
+        "evidence": [
+          {
+            "file": "zip26.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 87,
+            "end": 87,
+            "quote": "| 495 | Boise | Ada County, ID | Ada | ID | 83716 | 2026 | 191 | 167 | 167 | 167 | 167 | 167 | 167 | 167 | 191 | 191 | 191 | 191 | 86 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "K12",
+    "question": "For ZIP 28787, FY2027, list each distinct destination Name in the ZIP file and the June lodging amount printed for it. I need the name-to-amount matches.",
+    "category": "conditional_list",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "K12C1",
+        "fact": "Standard Rate has a June lodging amount of $113.",
+        "evidence": [
+          {
+            "file": "zip27.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | ZIP | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip27.xlsx.md",
+            "start": 39,
+            "end": 39,
+            "quote": "| 0 | Standard Rate |  |  | NC | 28787 | 2027 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 68 |"
+          }
+        ]
+      },
+      {
+        "id": "K12C2",
+        "fact": "Asheville has a June lodging amount of $125.",
+        "evidence": [
+          {
+            "file": "zip27.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | ZIP | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip27.xlsx.md",
+            "start": 40,
+            "end": 40,
+            "quote": "| 216 | Asheville | Buncombe County, NC | Buncombe | NC | 28787 | 2027 | 145 | 145 | 145 | 125 | 125 | 125 | 125 | 125 | 125 | 125 | 125 | 125 | 80 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "K13",
+    "question": "For ZIP 28382 in the county printed as “Cumberland County, NC”, what May lodging amount do the FY2026 and FY2027 ZIP files each list?",
+    "category": "version_scope",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "K13C1",
+        "fact": "FY2026 shows May lodging of $124.",
+        "evidence": [
+          {
+            "file": "zip26.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 36,
+            "end": 36,
+            "quote": "| 464 | Fayetteville | Cumberland County, NC | Cumberland | NC | 28382 | 2026 | 124 | 124 | 124 | 124 | 124 | 124 | 124 | 124 | 124 | 124 | 124 | 124 | 68 |"
+          }
+        ]
+      },
+      {
+        "id": "K13C2",
+        "fact": "FY2027 shows May lodging of $129.",
+        "evidence": [
+          {
+            "file": "zip27.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | ZIP | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip27.xlsx.md",
+            "start": 36,
+            "end": 36,
+            "quote": "| 464 | Fayetteville | Cumberland County, NC | Cumberland | NC | 28382 | 2027 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 68 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "K14",
+    "question": "For ZIP 93618 without a county condition, list the distinct October lodging dollar amounts in FY2026, then in FY2027. Keep the two editions separate.",
+    "category": "version_scope",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "K14C1",
+        "fact": "The distinct FY2026 October amounts are $129 and $131.",
+        "evidence": [
+          {
+            "file": "zip26.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 93,
+            "end": 93,
+            "quote": "| 21 | Fresno | Fresno County, CA | Fresno | CA | 93618 | 2026 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 129 | 86 |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 94,
+            "end": 94,
+            "quote": "| 47 | Visalia | Tulare County, CA | Tulare | CA | 93618 | 2026 | 131 | 131 | 131 | 131 | 131 | 131 | 131 | 131 | 131 | 131 | 131 | 131 | 80 |"
+          }
+        ]
+      },
+      {
+        "id": "K14C2",
+        "fact": "The distinct FY2027 October amounts are $136.",
+        "evidence": [
+          {
+            "file": "zip27.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | ZIP | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip27.xlsx.md",
+            "start": 93,
+            "end": 93,
+            "quote": "| 21 | Fresno | Fresno County, CA | Fresno | CA | 93618 | 2027 | 136 | 136 | 136 | 136 | 136 | 136 | 136 | 136 | 136 | 136 | 136 | 136 | 86 |"
+          },
+          {
+            "file": "zip27.xlsx.md",
+            "start": 94,
+            "end": 94,
+            "quote": "| 47 | Visalia | Tulare County, CA | Tulare | CA | 93618 | 2027 | 136 | 136 | 136 | 136 | 136 | 136 | 136 | 136 | 136 | 136 | 136 | 136 | 80 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "K15",
+    "question": "What January lodging amount does the FY2026 ZIP file show for 87574?",
+    "category": "detail_control",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "K15C1",
+        "fact": "The January lodging amount is $122.",
+        "evidence": [
+          {
+            "file": "zip26.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 90,
+            "end": 90,
+            "quote": "| 254 | Santa Fe | Santa Fe County, NM | Santa Fe | NM | 87574 | 2026 | 167 | 142 | 142 | 122 | 122 | 167 | 167 | 167 | 167 | 167 | 167 | 167 | 80 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "K16",
+    "question": "What Meals amount does the FY2027 ZIP file show for 73118?",
+    "category": "detail_control",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "K16C1",
+        "fact": "The Meals amount is $80.",
+        "evidence": [
+          {
+            "file": "zip27.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | ZIP | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip27.xlsx.md",
+            "start": 77,
+            "end": 77,
+            "quote": "| 295 | Oklahoma City | Oklahoma County, OK | Oklahoma | OK | 73118 | 2027 | 121 | 121 | 121 | 121 | 121 | 121 | 121 | 121 | 121 | 121 | 121 | 121 | 80 |"
+          }
+        ]
+      }
+    ]
+  }
+]

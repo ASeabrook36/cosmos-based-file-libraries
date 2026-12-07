@@ -1,0 +1,21 @@
+{
+  "machine": "arm64",
+  "os": "Darwin",
+  "python": "3.14.3",
+  "note": "One sequential local run during other study activity, with warm file cache; excludes network/model activity. Peak RSS is the running maximum across children, reported in bytes on macOS.",
+  "complete": [
+    {
+      "operation": "complete-ingest",
+      "wallSeconds": 14.123,
+      "maxObservedChildRSSBytes": 127139840
+    },
+    {
+      "operation": "complete-independent-cell-audit",
+      "wallSeconds": 13.414,
+      "maxObservedChildRSSBytes": 127139840
+    }
+  ],
+  "snapshotsBytes": 12053643,
+  "compressedCoordinateMapBytes": 45500,
+  "originalBytes": 6595757
+}

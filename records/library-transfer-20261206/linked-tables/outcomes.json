@@ -1,0 +1,1584 @@
+{
+  "results": {
+    "supplied/900": {
+      "A": {
+        "methods": {
+          "flat": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 9,
+            "endpoint": 17,
+            "visibleAnswer": 19,
+            "meanSourceTokens": 899.8
+          },
+          "nearby": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 9,
+            "endpoint": 17,
+            "visibleAnswer": 18,
+            "meanSourceTokens": 900
+          },
+          "independent": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 13,
+            "endpoint": 16,
+            "visibleAnswer": 17,
+            "meanSourceTokens": 898.6
+          },
+          "relocated": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 13,
+            "endpoint": 15,
+            "visibleAnswer": 16,
+            "meanSourceTokens": 897.9
+          },
+          "linked": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 22,
+            "endpoint": 22,
+            "visibleAnswer": 22,
+            "meanSourceTokens": 898.9
+          }
+        },
+        "linkedVs": {
+          "flat": {
+            "wins": 15,
+            "losses": 2,
+            "ties": 12,
+            "gainPP": 44.83,
+            "pairedClusterBootstrap95PP": [
+              20.69,
+              65.52
+            ],
+            "familiesPP": {
+              "linked tables": 44.83
+            },
+            "familyResample95PP": [
+              44.83,
+              44.83
+            ],
+            "tiersPP": {
+              "source": 44.83
+            },
+            "clusters": 29
+          },
+          "nearby": {
+            "wins": 15,
+            "losses": 2,
+            "ties": 12,
+            "gainPP": 44.83,
+            "pairedClusterBootstrap95PP": [
+              20.69,
+              65.52
+            ],
+            "familiesPP": {
+              "linked tables": 44.83
+            },
+            "familyResample95PP": [
+              44.83,
+              44.83
+            ],
+            "tiersPP": {
+              "source": 44.83
+            },
+            "clusters": 29
+          },
+          "independent": {
+            "wins": 9,
+            "losses": 0,
+            "ties": 20,
+            "gainPP": 31.03,
+            "pairedClusterBootstrap95PP": [
+              13.79,
+              48.28
+            ],
+            "familiesPP": {
+              "linked tables": 31.03
+            },
+            "familyResample95PP": [
+              31.03,
+              31.03
+            ],
+            "tiersPP": {
+              "source": 31.03
+            },
+            "clusters": 29
+          },
+          "relocated": {
+            "wins": 10,
+            "losses": 1,
+            "ties": 18,
+            "gainPP": 31.03,
+            "pairedClusterBootstrap95PP": [
+              13.79,
+              51.72
+            ],
+            "familiesPP": {
+              "linked tables": 31.03
+            },
+            "familyResample95PP": [
+              31.03,
+              31.03
+            ],
+            "tiersPP": {
+              "source": 31.03
+            },
+            "clusters": 29
+          }
+        },
+        "passesSourceGate": true
+      },
+      "B": {
+        "methods": {
+          "flat": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 13,
+            "endpoint": 27,
+            "visibleAnswer": 27,
+            "meanSourceTokens": 898.1
+          },
+          "nearby": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 9,
+            "endpoint": 20,
+            "visibleAnswer": 22,
+            "meanSourceTokens": 898.3
+          },
+          "independent": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 16,
+            "endpoint": 24,
+            "visibleAnswer": 25,
+            "meanSourceTokens": 898.3
+          },
+          "relocated": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 17,
+            "endpoint": 22,
+            "visibleAnswer": 23,
+            "meanSourceTokens": 898.4
+          },
+          "linked": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 28,
+            "endpoint": 28,
+            "visibleAnswer": 28,
+            "meanSourceTokens": 898.8
+          }
+        },
+        "linkedVs": {
+          "flat": {
+            "wins": 16,
+            "losses": 1,
+            "ties": 15,
+            "gainPP": 46.88,
+            "pairedClusterBootstrap95PP": [
+              28.12,
+              65.62
+            ],
+            "familiesPP": {
+              "linked tables": 46.88
+            },
+            "familyResample95PP": [
+              46.88,
+              46.88
+            ],
+            "tiersPP": {
+              "source": 46.88
+            },
+            "clusters": 32
+          },
+          "nearby": {
+            "wins": 20,
+            "losses": 1,
+            "ties": 11,
+            "gainPP": 59.38,
+            "pairedClusterBootstrap95PP": [
+              40.62,
+              78.12
+            ],
+            "familiesPP": {
+              "linked tables": 59.38
+            },
+            "familyResample95PP": [
+              59.38,
+              59.38
+            ],
+            "tiersPP": {
+              "source": 59.38
+            },
+            "clusters": 32
+          },
+          "independent": {
+            "wins": 12,
+            "losses": 0,
+            "ties": 20,
+            "gainPP": 37.5,
+            "pairedClusterBootstrap95PP": [
+              21.88,
+              53.12
+            ],
+            "familiesPP": {
+              "linked tables": 37.5
+            },
+            "familyResample95PP": [
+              37.5,
+              37.5
+            ],
+            "tiersPP": {
+              "source": 37.5
+            },
+            "clusters": 32
+          },
+          "relocated": {
+            "wins": 11,
+            "losses": 0,
+            "ties": 21,
+            "gainPP": 34.38,
+            "pairedClusterBootstrap95PP": [
+              18.75,
+              50.0
+            ],
+            "familiesPP": {
+              "linked tables": 34.38
+            },
+            "familyResample95PP": [
+              34.38,
+              34.38
+            ],
+            "tiersPP": {
+              "source": 34.38
+            },
+            "clusters": 32
+          }
+        },
+        "passesSourceGate": true
+      },
+      "all": {
+        "methods": {
+          "flat": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 22,
+            "endpoint": 44,
+            "visibleAnswer": 46,
+            "meanSourceTokens": 898.9
+          },
+          "nearby": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 18,
+            "endpoint": 37,
+            "visibleAnswer": 40,
+            "meanSourceTokens": 899.2
+          },
+          "independent": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 29,
+            "endpoint": 40,
+            "visibleAnswer": 42,
+            "meanSourceTokens": 898.4
+          },
+          "relocated": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 30,
+            "endpoint": 37,
+            "visibleAnswer": 39,
+            "meanSourceTokens": 898.2
+          },
+          "linked": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 50,
+            "endpoint": 50,
+            "visibleAnswer": 50,
+            "meanSourceTokens": 898.8
+          }
+        },
+        "linkedVs": {
+          "flat": {
+            "wins": 31,
+            "losses": 3,
+            "ties": 27,
+            "gainPP": 45.9,
+            "pairedClusterBootstrap95PP": [
+              31.15,
+              60.66
+            ],
+            "familiesPP": {
+              "linked tables": 45.9
+            },
+            "familyResample95PP": [
+              45.9,
+              45.9
+            ],
+            "tiersPP": {
+              "source": 45.9
+            },
+            "clusters": 61
+          },
+          "nearby": {
+            "wins": 35,
+            "losses": 3,
+            "ties": 23,
+            "gainPP": 52.46,
+            "pairedClusterBootstrap95PP": [
+              37.7,
+              67.21
+            ],
+            "familiesPP": {
+              "linked tables": 52.46
+            },
+            "familyResample95PP": [
+              52.46,
+              52.46
+            ],
+            "tiersPP": {
+              "source": 52.46
+            },
+            "clusters": 61
+          },
+          "independent": {
+            "wins": 21,
+            "losses": 0,
+            "ties": 40,
+            "gainPP": 34.43,
+            "pairedClusterBootstrap95PP": [
+              22.95,
+              45.9
+            ],
+            "familiesPP": {
+              "linked tables": 34.43
+            },
+            "familyResample95PP": [
+              34.43,
+              34.43
+            ],
+            "tiersPP": {
+              "source": 34.43
+            },
+            "clusters": 61
+          },
+          "relocated": {
+            "wins": 21,
+            "losses": 1,
+            "ties": 39,
+            "gainPP": 32.79,
+            "pairedClusterBootstrap95PP": [
+              19.67,
+              45.9
+            ],
+            "familiesPP": {
+              "linked tables": 32.79
+            },
+            "familyResample95PP": [
+              32.79,
+              32.79
+            ],
+            "tiersPP": {
+              "source": 32.79
+            },
+            "clusters": 61
+          }
+        },
+        "passesSourceGate": true
+      }
+    },
+    "supplied/1900": {
+      "A": {
+        "methods": {
+          "flat": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 19,
+            "endpoint": 24,
+            "visibleAnswer": 24,
+            "meanSourceTokens": 1898.2
+          },
+          "nearby": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 19,
+            "endpoint": 24,
+            "visibleAnswer": 24,
+            "meanSourceTokens": 1898.3
+          },
+          "independent": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 19,
+            "endpoint": 23,
+            "visibleAnswer": 23,
+            "meanSourceTokens": 1898.9
+          },
+          "relocated": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 21,
+            "endpoint": 24,
+            "visibleAnswer": 25,
+            "meanSourceTokens": 1899.3
+          },
+          "linked": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 28,
+            "endpoint": 28,
+            "visibleAnswer": 28,
+            "meanSourceTokens": 1898.7
+          }
+        },
+        "linkedVs": {
+          "flat": {
+            "wins": 9,
+            "losses": 0,
+            "ties": 20,
+            "gainPP": 31.03,
+            "pairedClusterBootstrap95PP": [
+              13.79,
+              48.28
+            ],
+            "familiesPP": {
+              "linked tables": 31.03
+            },
+            "familyResample95PP": [
+              31.03,
+              31.03
+            ],
+            "tiersPP": {
+              "source": 31.03
+            },
+            "clusters": 29
+          },
+          "nearby": {
+            "wins": 9,
+            "losses": 0,
+            "ties": 20,
+            "gainPP": 31.03,
+            "pairedClusterBootstrap95PP": [
+              13.79,
+              48.28
+            ],
+            "familiesPP": {
+              "linked tables": 31.03
+            },
+            "familyResample95PP": [
+              31.03,
+              31.03
+            ],
+            "tiersPP": {
+              "source": 31.03
+            },
+            "clusters": 29
+          },
+          "independent": {
+            "wins": 9,
+            "losses": 0,
+            "ties": 20,
+            "gainPP": 31.03,
+            "pairedClusterBootstrap95PP": [
+              13.79,
+              48.28
+            ],
+            "familiesPP": {
+              "linked tables": 31.03
+            },
+            "familyResample95PP": [
+              31.03,
+              31.03
+            ],
+            "tiersPP": {
+              "source": 31.03
+            },
+            "clusters": 29
+          },
+          "relocated": {
+            "wins": 7,
+            "losses": 0,
+            "ties": 22,
+            "gainPP": 24.14,
+            "pairedClusterBootstrap95PP": [
+              10.34,
+              41.38
+            ],
+            "familiesPP": {
+              "linked tables": 24.14
+            },
+            "familyResample95PP": [
+              24.14,
+              24.14
+            ],
+            "tiersPP": {
+              "source": 24.14
+            },
+            "clusters": 29
+          }
+        },
+        "passesSourceGate": true
+      },
+      "B": {
+        "methods": {
+          "flat": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 17,
+            "endpoint": 30,
+            "visibleAnswer": 30,
+            "meanSourceTokens": 1899.3
+          },
+          "nearby": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 21,
+            "endpoint": 31,
+            "visibleAnswer": 31,
+            "meanSourceTokens": 1897.1
+          },
+          "independent": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 23,
+            "endpoint": 29,
+            "visibleAnswer": 30,
+            "meanSourceTokens": 1898.4
+          },
+          "relocated": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 25,
+            "endpoint": 29,
+            "visibleAnswer": 29,
+            "meanSourceTokens": 1890.9
+          },
+          "linked": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 30,
+            "endpoint": 30,
+            "visibleAnswer": 30,
+            "meanSourceTokens": 1890.2
+          }
+        },
+        "linkedVs": {
+          "flat": {
+            "wins": 14,
+            "losses": 1,
+            "ties": 17,
+            "gainPP": 40.62,
+            "pairedClusterBootstrap95PP": [
+              21.88,
+              59.38
+            ],
+            "familiesPP": {
+              "linked tables": 40.62
+            },
+            "familyResample95PP": [
+              40.62,
+              40.62
+            ],
+            "tiersPP": {
+              "source": 40.62
+            },
+            "clusters": 32
+          },
+          "nearby": {
+            "wins": 10,
+            "losses": 1,
+            "ties": 21,
+            "gainPP": 28.12,
+            "pairedClusterBootstrap95PP": [
+              9.38,
+              46.88
+            ],
+            "familiesPP": {
+              "linked tables": 28.12
+            },
+            "familyResample95PP": [
+              28.12,
+              28.12
+            ],
+            "tiersPP": {
+              "source": 28.12
+            },
+            "clusters": 32
+          },
+          "independent": {
+            "wins": 8,
+            "losses": 1,
+            "ties": 23,
+            "gainPP": 21.88,
+            "pairedClusterBootstrap95PP": [
+              6.25,
+              37.5
+            ],
+            "familiesPP": {
+              "linked tables": 21.88
+            },
+            "familyResample95PP": [
+              21.88,
+              21.88
+            ],
+            "tiersPP": {
+              "source": 21.88
+            },
+            "clusters": 32
+          },
+          "relocated": {
+            "wins": 5,
+            "losses": 0,
+            "ties": 27,
+            "gainPP": 15.62,
+            "pairedClusterBootstrap95PP": [
+              3.12,
+              28.12
+            ],
+            "familiesPP": {
+              "linked tables": 15.62
+            },
+            "familyResample95PP": [
+              15.62,
+              15.62
+            ],
+            "tiersPP": {
+              "source": 15.62
+            },
+            "clusters": 32
+          }
+        },
+        "passesSourceGate": true
+      },
+      "all": {
+        "methods": {
+          "flat": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 36,
+            "endpoint": 54,
+            "visibleAnswer": 54,
+            "meanSourceTokens": 1898.8
+          },
+          "nearby": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 40,
+            "endpoint": 55,
+            "visibleAnswer": 55,
+            "meanSourceTokens": 1897.7
+          },
+          "independent": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 42,
+            "endpoint": 52,
+            "visibleAnswer": 53,
+            "meanSourceTokens": 1898.7
+          },
+          "relocated": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 46,
+            "endpoint": 53,
+            "visibleAnswer": 54,
+            "meanSourceTokens": 1895.1
+          },
+          "linked": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 58,
+            "endpoint": 58,
+            "visibleAnswer": 58,
+            "meanSourceTokens": 1894.5
+          }
+        },
+        "linkedVs": {
+          "flat": {
+            "wins": 23,
+            "losses": 1,
+            "ties": 37,
+            "gainPP": 36.07,
+            "pairedClusterBootstrap95PP": [
+              22.95,
+              49.18
+            ],
+            "familiesPP": {
+              "linked tables": 36.07
+            },
+            "familyResample95PP": [
+              36.07,
+              36.07
+            ],
+            "tiersPP": {
+              "source": 36.07
+            },
+            "clusters": 61
+          },
+          "nearby": {
+            "wins": 19,
+            "losses": 1,
+            "ties": 41,
+            "gainPP": 29.51,
+            "pairedClusterBootstrap95PP": [
+              16.39,
+              42.62
+            ],
+            "familiesPP": {
+              "linked tables": 29.51
+            },
+            "familyResample95PP": [
+              29.51,
+              29.51
+            ],
+            "tiersPP": {
+              "source": 29.51
+            },
+            "clusters": 61
+          },
+          "independent": {
+            "wins": 17,
+            "losses": 1,
+            "ties": 43,
+            "gainPP": 26.23,
+            "pairedClusterBootstrap95PP": [
+              14.75,
+              37.7
+            ],
+            "familiesPP": {
+              "linked tables": 26.23
+            },
+            "familyResample95PP": [
+              26.23,
+              26.23
+            ],
+            "tiersPP": {
+              "source": 26.23
+            },
+            "clusters": 61
+          },
+          "relocated": {
+            "wins": 12,
+            "losses": 0,
+            "ties": 49,
+            "gainPP": 19.67,
+            "pairedClusterBootstrap95PP": [
+              9.84,
+              29.51
+            ],
+            "familiesPP": {
+              "linked tables": 19.67
+            },
+            "familyResample95PP": [
+              19.67,
+              19.67
+            ],
+            "tiersPP": {
+              "source": 19.67
+            },
+            "clusters": 61
+          }
+        },
+        "passesSourceGate": true
+      }
+    },
+    "library/900": {
+      "A": {
+        "methods": {
+          "flat": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 8,
+            "endpoint": 14,
+            "visibleAnswer": 16,
+            "meanSourceTokens": 899.2
+          },
+          "nearby": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 6,
+            "endpoint": 11,
+            "visibleAnswer": 12,
+            "meanSourceTokens": 899.4
+          },
+          "independent": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 10,
+            "endpoint": 13,
+            "visibleAnswer": 15,
+            "meanSourceTokens": 898.3
+          },
+          "relocated": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 10,
+            "endpoint": 14,
+            "visibleAnswer": 15,
+            "meanSourceTokens": 898.8
+          },
+          "linked": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 23,
+            "endpoint": 23,
+            "visibleAnswer": 24,
+            "meanSourceTokens": 897.8
+          }
+        },
+        "linkedVs": {
+          "flat": {
+            "wins": 16,
+            "losses": 1,
+            "ties": 12,
+            "gainPP": 51.72,
+            "pairedClusterBootstrap95PP": [
+              31.03,
+              72.41
+            ],
+            "familiesPP": {
+              "linked tables": 51.72
+            },
+            "familyResample95PP": [
+              51.72,
+              51.72
+            ],
+            "tiersPP": {
+              "source": 51.72
+            },
+            "clusters": 29
+          },
+          "nearby": {
+            "wins": 18,
+            "losses": 1,
+            "ties": 10,
+            "gainPP": 58.62,
+            "pairedClusterBootstrap95PP": [
+              37.93,
+              79.31
+            ],
+            "familiesPP": {
+              "linked tables": 58.62
+            },
+            "familyResample95PP": [
+              58.62,
+              58.62
+            ],
+            "tiersPP": {
+              "source": 58.62
+            },
+            "clusters": 29
+          },
+          "independent": {
+            "wins": 14,
+            "losses": 1,
+            "ties": 14,
+            "gainPP": 44.83,
+            "pairedClusterBootstrap95PP": [
+              24.14,
+              65.52
+            ],
+            "familiesPP": {
+              "linked tables": 44.83
+            },
+            "familyResample95PP": [
+              44.83,
+              44.83
+            ],
+            "tiersPP": {
+              "source": 44.83
+            },
+            "clusters": 29
+          },
+          "relocated": {
+            "wins": 13,
+            "losses": 0,
+            "ties": 16,
+            "gainPP": 44.83,
+            "pairedClusterBootstrap95PP": [
+              27.59,
+              62.07
+            ],
+            "familiesPP": {
+              "linked tables": 44.83
+            },
+            "familyResample95PP": [
+              44.83,
+              44.83
+            ],
+            "tiersPP": {
+              "source": 44.83
+            },
+            "clusters": 29
+          }
+        },
+        "passesSourceGate": true
+      },
+      "B": {
+        "methods": {
+          "flat": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 10,
+            "endpoint": 20,
+            "visibleAnswer": 22,
+            "meanSourceTokens": 899
+          },
+          "nearby": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 12,
+            "endpoint": 21,
+            "visibleAnswer": 23,
+            "meanSourceTokens": 898.8
+          },
+          "independent": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 17,
+            "endpoint": 20,
+            "visibleAnswer": 21,
+            "meanSourceTokens": 898.7
+          },
+          "relocated": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 13,
+            "endpoint": 19,
+            "visibleAnswer": 21,
+            "meanSourceTokens": 897.8
+          },
+          "linked": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 26,
+            "endpoint": 26,
+            "visibleAnswer": 26,
+            "meanSourceTokens": 898.3
+          }
+        },
+        "linkedVs": {
+          "flat": {
+            "wins": 17,
+            "losses": 1,
+            "ties": 14,
+            "gainPP": 50.0,
+            "pairedClusterBootstrap95PP": [
+              31.25,
+              68.75
+            ],
+            "familiesPP": {
+              "linked tables": 50.0
+            },
+            "familyResample95PP": [
+              50.0,
+              50.0
+            ],
+            "tiersPP": {
+              "source": 50.0
+            },
+            "clusters": 32
+          },
+          "nearby": {
+            "wins": 15,
+            "losses": 1,
+            "ties": 16,
+            "gainPP": 43.75,
+            "pairedClusterBootstrap95PP": [
+              25.0,
+              62.5
+            ],
+            "familiesPP": {
+              "linked tables": 43.75
+            },
+            "familyResample95PP": [
+              43.75,
+              43.75
+            ],
+            "tiersPP": {
+              "source": 43.75
+            },
+            "clusters": 32
+          },
+          "independent": {
+            "wins": 9,
+            "losses": 0,
+            "ties": 23,
+            "gainPP": 28.12,
+            "pairedClusterBootstrap95PP": [
+              12.5,
+              43.75
+            ],
+            "familiesPP": {
+              "linked tables": 28.12
+            },
+            "familyResample95PP": [
+              28.12,
+              28.12
+            ],
+            "tiersPP": {
+              "source": 28.12
+            },
+            "clusters": 32
+          },
+          "relocated": {
+            "wins": 13,
+            "losses": 0,
+            "ties": 19,
+            "gainPP": 40.62,
+            "pairedClusterBootstrap95PP": [
+              25.0,
+              59.38
+            ],
+            "familiesPP": {
+              "linked tables": 40.62
+            },
+            "familyResample95PP": [
+              40.62,
+              40.62
+            ],
+            "tiersPP": {
+              "source": 40.62
+            },
+            "clusters": 32
+          }
+        },
+        "passesSourceGate": true
+      },
+      "all": {
+        "methods": {
+          "flat": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 18,
+            "endpoint": 34,
+            "visibleAnswer": 38,
+            "meanSourceTokens": 899.1
+          },
+          "nearby": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 18,
+            "endpoint": 32,
+            "visibleAnswer": 35,
+            "meanSourceTokens": 899.1
+          },
+          "independent": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 27,
+            "endpoint": 33,
+            "visibleAnswer": 36,
+            "meanSourceTokens": 898.5
+          },
+          "relocated": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 23,
+            "endpoint": 33,
+            "visibleAnswer": 36,
+            "meanSourceTokens": 898.3
+          },
+          "linked": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 49,
+            "endpoint": 49,
+            "visibleAnswer": 50,
+            "meanSourceTokens": 898.0
+          }
+        },
+        "linkedVs": {
+          "flat": {
+            "wins": 33,
+            "losses": 2,
+            "ties": 26,
+            "gainPP": 50.82,
+            "pairedClusterBootstrap95PP": [
+              36.07,
+              63.93
+            ],
+            "familiesPP": {
+              "linked tables": 50.82
+            },
+            "familyResample95PP": [
+              50.82,
+              50.82
+            ],
+            "tiersPP": {
+              "source": 50.82
+            },
+            "clusters": 61
+          },
+          "nearby": {
+            "wins": 33,
+            "losses": 2,
+            "ties": 26,
+            "gainPP": 50.82,
+            "pairedClusterBootstrap95PP": [
+              36.07,
+              63.93
+            ],
+            "familiesPP": {
+              "linked tables": 50.82
+            },
+            "familyResample95PP": [
+              50.82,
+              50.82
+            ],
+            "tiersPP": {
+              "source": 50.82
+            },
+            "clusters": 61
+          },
+          "independent": {
+            "wins": 23,
+            "losses": 1,
+            "ties": 37,
+            "gainPP": 36.07,
+            "pairedClusterBootstrap95PP": [
+              22.95,
+              49.18
+            ],
+            "familiesPP": {
+              "linked tables": 36.07
+            },
+            "familyResample95PP": [
+              36.07,
+              36.07
+            ],
+            "tiersPP": {
+              "source": 36.07
+            },
+            "clusters": 61
+          },
+          "relocated": {
+            "wins": 26,
+            "losses": 0,
+            "ties": 35,
+            "gainPP": 42.62,
+            "pairedClusterBootstrap95PP": [
+              31.15,
+              55.74
+            ],
+            "familiesPP": {
+              "linked tables": 42.62
+            },
+            "familyResample95PP": [
+              42.62,
+              42.62
+            ],
+            "tiersPP": {
+              "source": 42.62
+            },
+            "clusters": 61
+          }
+        },
+        "passesSourceGate": true
+      }
+    },
+    "library/1900": {
+      "A": {
+        "methods": {
+          "flat": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 12,
+            "endpoint": 17,
+            "visibleAnswer": 18,
+            "meanSourceTokens": 1899.5
+          },
+          "nearby": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 11,
+            "endpoint": 17,
+            "visibleAnswer": 18,
+            "meanSourceTokens": 1899.4
+          },
+          "independent": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 16,
+            "endpoint": 19,
+            "visibleAnswer": 20,
+            "meanSourceTokens": 1897.2
+          },
+          "relocated": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 15,
+            "endpoint": 18,
+            "visibleAnswer": 19,
+            "meanSourceTokens": 1898.7
+          },
+          "linked": {
+            "n": 32,
+            "traceable": 29,
+            "joined": 27,
+            "endpoint": 27,
+            "visibleAnswer": 28,
+            "meanSourceTokens": 1898.0
+          }
+        },
+        "linkedVs": {
+          "flat": {
+            "wins": 15,
+            "losses": 0,
+            "ties": 14,
+            "gainPP": 51.72,
+            "pairedClusterBootstrap95PP": [
+              34.48,
+              68.97
+            ],
+            "familiesPP": {
+              "linked tables": 51.72
+            },
+            "familyResample95PP": [
+              51.72,
+              51.72
+            ],
+            "tiersPP": {
+              "source": 51.72
+            },
+            "clusters": 29
+          },
+          "nearby": {
+            "wins": 16,
+            "losses": 0,
+            "ties": 13,
+            "gainPP": 55.17,
+            "pairedClusterBootstrap95PP": [
+              37.93,
+              72.41
+            ],
+            "familiesPP": {
+              "linked tables": 55.17
+            },
+            "familyResample95PP": [
+              55.17,
+              55.17
+            ],
+            "tiersPP": {
+              "source": 55.17
+            },
+            "clusters": 29
+          },
+          "independent": {
+            "wins": 11,
+            "losses": 0,
+            "ties": 18,
+            "gainPP": 37.93,
+            "pairedClusterBootstrap95PP": [
+              20.69,
+              55.17
+            ],
+            "familiesPP": {
+              "linked tables": 37.93
+            },
+            "familyResample95PP": [
+              37.93,
+              37.93
+            ],
+            "tiersPP": {
+              "source": 37.93
+            },
+            "clusters": 29
+          },
+          "relocated": {
+            "wins": 12,
+            "losses": 0,
+            "ties": 17,
+            "gainPP": 41.38,
+            "pairedClusterBootstrap95PP": [
+              24.14,
+              58.62
+            ],
+            "familiesPP": {
+              "linked tables": 41.38
+            },
+            "familyResample95PP": [
+              41.38,
+              41.38
+            ],
+            "tiersPP": {
+              "source": 41.38
+            },
+            "clusters": 29
+          }
+        },
+        "passesSourceGate": true
+      },
+      "B": {
+        "methods": {
+          "flat": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 17,
+            "endpoint": 27,
+            "visibleAnswer": 28,
+            "meanSourceTokens": 1899.7
+          },
+          "nearby": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 19,
+            "endpoint": 25,
+            "visibleAnswer": 27,
+            "meanSourceTokens": 1899.1
+          },
+          "independent": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 23,
+            "endpoint": 27,
+            "visibleAnswer": 28,
+            "meanSourceTokens": 1898.8
+          },
+          "relocated": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 22,
+            "endpoint": 25,
+            "visibleAnswer": 26,
+            "meanSourceTokens": 1899.1
+          },
+          "linked": {
+            "n": 32,
+            "traceable": 32,
+            "joined": 27,
+            "endpoint": 27,
+            "visibleAnswer": 27,
+            "meanSourceTokens": 1898.8
+          }
+        },
+        "linkedVs": {
+          "flat": {
+            "wins": 12,
+            "losses": 2,
+            "ties": 18,
+            "gainPP": 31.25,
+            "pairedClusterBootstrap95PP": [
+              12.5,
+              50.0
+            ],
+            "familiesPP": {
+              "linked tables": 31.25
+            },
+            "familyResample95PP": [
+              31.25,
+              31.25
+            ],
+            "tiersPP": {
+              "source": 31.25
+            },
+            "clusters": 32
+          },
+          "nearby": {
+            "wins": 10,
+            "losses": 2,
+            "ties": 20,
+            "gainPP": 25.0,
+            "pairedClusterBootstrap95PP": [
+              6.25,
+              43.75
+            ],
+            "familiesPP": {
+              "linked tables": 25.0
+            },
+            "familyResample95PP": [
+              25.0,
+              25.0
+            ],
+            "tiersPP": {
+              "source": 25.0
+            },
+            "clusters": 32
+          },
+          "independent": {
+            "wins": 6,
+            "losses": 2,
+            "ties": 24,
+            "gainPP": 12.5,
+            "pairedClusterBootstrap95PP": [
+              -3.12,
+              28.12
+            ],
+            "familiesPP": {
+              "linked tables": 12.5
+            },
+            "familyResample95PP": [
+              12.5,
+              12.5
+            ],
+            "tiersPP": {
+              "source": 12.5
+            },
+            "clusters": 32
+          },
+          "relocated": {
+            "wins": 6,
+            "losses": 1,
+            "ties": 25,
+            "gainPP": 15.62,
+            "pairedClusterBootstrap95PP": [
+              0.0,
+              31.25
+            ],
+            "familiesPP": {
+              "linked tables": 15.62
+            },
+            "familyResample95PP": [
+              15.62,
+              15.62
+            ],
+            "tiersPP": {
+              "source": 15.62
+            },
+            "clusters": 32
+          }
+        },
+        "passesSourceGate": true
+      },
+      "all": {
+        "methods": {
+          "flat": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 29,
+            "endpoint": 44,
+            "visibleAnswer": 46,
+            "meanSourceTokens": 1899.6
+          },
+          "nearby": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 30,
+            "endpoint": 42,
+            "visibleAnswer": 45,
+            "meanSourceTokens": 1899.2
+          },
+          "independent": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 39,
+            "endpoint": 46,
+            "visibleAnswer": 48,
+            "meanSourceTokens": 1898.0
+          },
+          "relocated": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 37,
+            "endpoint": 43,
+            "visibleAnswer": 45,
+            "meanSourceTokens": 1898.9
+          },
+          "linked": {
+            "n": 64,
+            "traceable": 61,
+            "joined": 54,
+            "endpoint": 54,
+            "visibleAnswer": 55,
+            "meanSourceTokens": 1898.4
+          }
+        },
+        "linkedVs": {
+          "flat": {
+            "wins": 27,
+            "losses": 2,
+            "ties": 32,
+            "gainPP": 40.98,
+            "pairedClusterBootstrap95PP": [
+              27.87,
+              54.1
+            ],
+            "familiesPP": {
+              "linked tables": 40.98
+            },
+            "familyResample95PP": [
+              40.98,
+              40.98
+            ],
+            "tiersPP": {
+              "source": 40.98
+            },
+            "clusters": 61
+          },
+          "nearby": {
+            "wins": 26,
+            "losses": 2,
+            "ties": 33,
+            "gainPP": 39.34,
+            "pairedClusterBootstrap95PP": [
+              24.59,
+              52.46
+            ],
+            "familiesPP": {
+              "linked tables": 39.34
+            },
+            "familyResample95PP": [
+              39.34,
+              39.34
+            ],
+            "tiersPP": {
+              "source": 39.34
+            },
+            "clusters": 61
+          },
+          "independent": {
+            "wins": 17,
+            "losses": 2,
+            "ties": 42,
+            "gainPP": 24.59,
+            "pairedClusterBootstrap95PP": [
+              13.07,
+              37.7
+            ],
+            "familiesPP": {
+              "linked tables": 24.59
+            },
+            "familyResample95PP": [
+              24.59,
+              24.59
+            ],
+            "tiersPP": {
+              "source": 24.59
+            },
+            "clusters": 61
+          },
+          "relocated": {
+            "wins": 18,
+            "losses": 1,
+            "ties": 42,
+            "gainPP": 27.87,
+            "pairedClusterBootstrap95PP": [
+              16.39,
+              39.34
+            ],
+            "familiesPP": {
+              "linked tables": 27.87
+            },
+            "familyResample95PP": [
+              27.87,
+              27.87
+            ],
+            "tiersPP": {
+              "source": 27.87
+            },
+            "clusters": 61
+          }
+        },
+        "passesSourceGate": true
+      }
+    }
+  }
+}

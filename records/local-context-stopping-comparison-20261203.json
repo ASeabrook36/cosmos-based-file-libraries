@@ -1,0 +1,162 @@
+{
+  "comparison": {
+    "mixed": {
+      "models": {
+        "gpt-6-luna": {
+          "ordinary": {
+            "n": 48,
+            "supported": 30,
+            "strict": 30,
+            "facts": 35,
+            "meanCalls": 1.542,
+            "stoppedAfterFirstSearch": 35,
+            "medianSeconds": 56.23,
+            "providerTokens": {
+              "input_tokens": 1212578,
+              "cached_input_tokens": 864512,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 10003,
+              "reasoning_output_tokens": 1275
+            }
+          },
+          "checked": {
+            "n": 48,
+            "supported": 26,
+            "strict": 26,
+            "facts": 31,
+            "meanCalls": 1.583,
+            "stoppedAfterFirstSearch": 34,
+            "medianSeconds": 25.16,
+            "providerTokens": {
+              "input_tokens": 1362461,
+              "cached_input_tokens": 913792,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 10948,
+              "reasoning_output_tokens": 2270
+            }
+          },
+          "pairedGains": 2,
+          "pairedLosses": 6,
+          "supportedDeltaPP": -8.3
+        },
+        "gpt-6.2-sol": {
+          "ordinary": {
+            "n": 48,
+            "supported": 42,
+            "strict": 40,
+            "facts": 43,
+            "meanCalls": 2.5,
+            "stoppedAfterFirstSearch": 16,
+            "medianSeconds": 120.08,
+            "providerTokens": {
+              "input_tokens": 1957002,
+              "cached_input_tokens": 1278720,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 16171,
+              "reasoning_output_tokens": 2122
+            }
+          },
+          "checked": {
+            "n": 48,
+            "supported": 42,
+            "strict": 37,
+            "facts": 44,
+            "meanCalls": 2.375,
+            "stoppedAfterFirstSearch": 17,
+            "medianSeconds": 37.33,
+            "providerTokens": {
+              "input_tokens": 1859416,
+              "cached_input_tokens": 1176960,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 14541,
+              "reasoning_output_tokens": 1988
+            }
+          },
+          "pairedGains": 2,
+          "pairedLosses": 2,
+          "supportedDeltaPP": 0.0
+        }
+      }
+    },
+    "zip-collisions": {
+      "models": {
+        "gpt-6-luna": {
+          "ordinary": {
+            "n": 32,
+            "supported": 26,
+            "strict": 26,
+            "facts": 28,
+            "meanCalls": 1.5,
+            "stoppedAfterFirstSearch": 22,
+            "medianSeconds": 50.81,
+            "providerTokens": {
+              "input_tokens": 662156,
+              "cached_input_tokens": 413440,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 3299,
+              "reasoning_output_tokens": 0
+            }
+          },
+          "checked": {
+            "n": 32,
+            "supported": 23,
+            "strict": 23,
+            "facts": 27,
+            "meanCalls": 1.312,
+            "stoppedAfterFirstSearch": 23,
+            "medianSeconds": 55.95,
+            "providerTokens": {
+              "input_tokens": 645193,
+              "cached_input_tokens": 443776,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 3402,
+              "reasoning_output_tokens": 169
+            }
+          },
+          "pairedGains": 1,
+          "pairedLosses": 4,
+          "supportedDeltaPP": -9.4
+        },
+        "gpt-6.2-sol": {
+          "ordinary": {
+            "n": 32,
+            "supported": 30,
+            "strict": 28,
+            "facts": 30,
+            "meanCalls": 1.438,
+            "stoppedAfterFirstSearch": 22,
+            "medianSeconds": 56.73,
+            "providerTokens": {
+              "input_tokens": 728209,
+              "cached_input_tokens": 488320,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 4387,
+              "reasoning_output_tokens": 513
+            }
+          },
+          "checked": {
+            "n": 32,
+            "supported": 31,
+            "strict": 28,
+            "facts": 31,
+            "meanCalls": 1.406,
+            "stoppedAfterFirstSearch": 21,
+            "medianSeconds": 48.15,
+            "providerTokens": {
+              "input_tokens": 707698,
+              "cached_input_tokens": 473216,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 3689,
+              "reasoning_output_tokens": 169
+            }
+          },
+          "pairedGains": 1,
+          "pairedLosses": 0,
+          "supportedDeltaPP": 3.1
+        }
+      }
+    }
+  },
+  "firstPacketsByteIdentical": true,
+  "azureSpendUSD": 0
+}

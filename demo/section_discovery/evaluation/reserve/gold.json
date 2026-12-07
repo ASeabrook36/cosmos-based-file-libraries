@@ -1,0 +1,294 @@
+[
+  {
+    "id": "R01",
+    "question": "The automatic conflict resolver has reused an old resolution. I want it reflected in my files but want to inspect the result before it is staged. What option gives me that separation, and how would I stage the reviewed result?",
+    "category": "unnamed_discovery",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "Use --no-rerere-autoupdate to check the reused resolution in the working tree before the index is updated.",
+        "evidence": [
+          {
+            "file": "git-merge.md",
+            "start": 216,
+            "end": 220,
+            "quote": "**--rerere-autoupdate**\n\n**--no-rerere-autoupdate**\n\nAfter the rerere mechanism reuses a recorded resolution on the current conflict to update the files in the working tree, allow it to also update the index with the result of resolution. --no-rerere-autoupdate is a good way to double-check what rerere did and catch potential mismerges, before committing the result to the index with a separate git add."
+          }
+        ],
+        "id": "R01C1"
+      },
+      {
+        "fact": "Use a separate git add after review to update the index.",
+        "evidence": [
+          {
+            "file": "git-cherry-pick.md",
+            "start": 129,
+            "end": 133,
+            "quote": "**--rerere-autoupdate**\n\n**--no-rerere-autoupdate**\n\nAfter the rerere mechanism reuses a recorded resolution on the current conflict to update the files in the working tree, allow it to also update the index with the result of resolution. --no-rerere-autoupdate is a good way to double-check what rerere did and catch potential mismerges, before committing the result to the index with a separate git add."
+          }
+        ],
+        "id": "R01C2"
+      }
+    ]
+  },
+  {
+    "id": "R02",
+    "question": "We are transferring shelved changes to another repository. In a script, how can I create the export chain and obtain its object ID without storing it to a ref? By default does importing it replace or add to the destination’s existing stash list?",
+    "category": "unnamed_discovery",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "git stash export --print creates the chain without storing it to a ref and prints the object ID.",
+        "evidence": [
+          {
+            "file": "git-stash.md",
+            "start": 196,
+            "end": 200,
+            "quote": "**--print**\n\nThis option is only valid for the export command.\n\nCreate the chain of commits representing the exported stashes without storing it anywhere in the ref namespace and print the object ID to standard output. This is designed for scripts."
+          }
+        ],
+        "id": "R02C1"
+      },
+      {
+        "fact": "git stash import adds the imported stashes to the existing list.",
+        "evidence": [
+          {
+            "file": "git-stash.md",
+            "start": 96,
+            "end": 102,
+            "quote": "**export ( --print | --to-ref <ref> ) [<stash>...]**\n\nExport the specified stashes, or all of them if none are specified, to a chain of commits which can be transferred using the normal fetch and push mechanisms, then imported using the import subcommand.\n\n**import <commit>**\n\nImport the specified stashes from the specified commit, which must have been created by export, and add them to the list of stashes. To replace the existing stashes, use clear first."
+          }
+        ],
+        "id": "R02C2"
+      }
+    ]
+  },
+  {
+    "id": "R03",
+    "question": "Two guides describe creating an orphan branch. What happens to tracked paths with git switch, and what index and worktree contents does git checkout prepare when started from a specified commit?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "git switch --orphan removes all tracked files.",
+        "evidence": [
+          {
+            "file": "git-switch.md",
+            "start": 134,
+            "end": 136,
+            "quote": "**--orphan <new-branch>**\n\nCreate a new unborn branch, named <new-branch>. All tracked files are removed."
+          }
+        ],
+        "id": "R03C1"
+      },
+      {
+        "fact": "git checkout --orphan adjusts index and worktree as if the specified start-point had been checked out.",
+        "evidence": [
+          {
+            "file": "git-checkout.md",
+            "start": 161,
+            "end": 165,
+            "quote": "**--orphan <new-branch>**\n\nCreate a new unborn branch, named <new-branch>, started from <start-point> and switch to it. The first commit made on this new branch will have no parents and it will be the root of a new history totally disconnected from all the other branches and commits.\n\nThe index and the working tree are adjusted as if you had previously run git checkout <start-point>. This allows you to start a new history that records a set of paths similar to <start-point> by easily running git commit -a to make the root commit."
+          }
+        ],
+        "id": "R03C2"
+      }
+    ]
+  },
+  {
+    "id": "R04",
+    "question": "I will limit shelving and cleaning to particular paths. When shelving tracked edits, what happens to index and worktree entries outside that path selection? For cleaning with an explicit path selection, does the directory-recursion flag still change which matching untracked paths are considered?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "git stash push with a pathspec rolls back only matching files, leaving nonmatching index/worktree changes intact.",
+        "evidence": [
+          {
+            "file": "git-stash.md",
+            "start": 214,
+            "end": 218,
+            "quote": "**<pathspec>...**\n\nThis option is only valid for push command.\n\nThe new stash entry records the modified states only for the files that match the pathspec. The index entries and working tree files are then rolled back to the state in HEAD only for these files, too, leaving files that do not match the pathspec intact."
+          }
+        ],
+        "id": "R04C1"
+      },
+      {
+        "fact": "With an explicit pathspec the -d flag is irrelevant to which matching untracked paths git clean considers.",
+        "evidence": [
+          {
+            "file": "git-clean.md",
+            "start": 23,
+            "end": 25,
+            "quote": "**-d**\n\nNormally, when no <pathspec> is specified, git clean will not recurse into untracked directories to avoid removing too much. Specify -d to have it recurse into such directories as well. If a <pathspec> is specified, -d is irrelevant; all untracked files matching the specified paths (with exceptions for nested git directories mentioned under --force) will be removed."
+          }
+        ],
+        "id": "R04C2"
+      }
+    ]
+  },
+  {
+    "id": "R05",
+    "question": "When parallel checkout has been enabled, what default minimum file count is used before Git attempts it, and why have a minimum at all?",
+    "category": "detail_control",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "checkout.thresholdForParallelism defaults to 100 files.",
+        "evidence": [
+          {
+            "file": "git-switch.md",
+            "start": 233,
+            "end": 235,
+            "quote": "**checkout.thresholdForParallelism**\n\nWhen running parallel checkout with a small number of files, the cost of subprocess spawning and inter-process communication might outweigh the parallelization gains. This setting allows you to define the minimum number of files for which parallel checkout should be attempted. The default is 100."
+          }
+        ],
+        "id": "R05C1"
+      },
+      {
+        "fact": "With few files, process creation and interprocess communication can exceed the savings.",
+        "evidence": [
+          {
+            "file": "git-switch.md",
+            "start": 233,
+            "end": 235,
+            "quote": "**checkout.thresholdForParallelism**\n\nWhen running parallel checkout with a small number of files, the cost of subprocess spawning and inter-process communication might outweigh the parallelization gains. This setting allows you to define the minimum number of files for which parallel checkout should be attempted. The default is 100."
+          }
+        ],
+        "id": "R05C2"
+      }
+    ]
+  },
+  {
+    "id": "R06",
+    "question": "An expiration pass removes the previous top reflog entry. Which option updates the reference to the new top in this case, and for what kind of reference is that option ignored?",
+    "category": "detail_control",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "Use --updateref.",
+        "evidence": [
+          {
+            "file": "git-reflog.md",
+            "start": 82,
+            "end": 84,
+            "quote": "**--updateref**\n\nUpdate the reference to the value of the top reflog entry (i.e. <ref>@{0}) if the previous top entry was pruned. (This option is ignored for symbolic references.)"
+          }
+        ],
+        "id": "R06C1"
+      },
+      {
+        "fact": "The option is ignored for symbolic references.",
+        "evidence": [
+          {
+            "file": "git-reflog.md",
+            "start": 82,
+            "end": 84,
+            "quote": "**--updateref**\n\nUpdate the reference to the value of the top reflog entry (i.e. <ref>@{0}) if the previous top entry was pruned. (This option is ignored for symbolic references.)"
+          }
+        ],
+        "id": "R06C2"
+      }
+    ]
+  },
+  {
+    "id": "R07",
+    "question": "These manuals mention that rename detection can take a similarity threshold. What exact numeric similarity percentage do they specify when that optional threshold is left out?",
+    "category": "missing_answer",
+    "unanswerable": true,
+    "claims": [
+      {
+        "fact": "Acknowledge the manuals do not state the numeric default similarity percentage.",
+        "evidence": [
+          {
+            "file": "git-merge.md",
+            "start": 452,
+            "end": 454,
+            "quote": "**find-renames[=<n>]**\n\nTurn on rename detection, optionally setting the similarity threshold. This is the default. This overrides the merge.renames configuration variable. See also git-diff(1) --find-renames."
+          }
+        ],
+        "id": "R07C1",
+        "abstention": true
+      }
+    ],
+    "absenceCheck": {
+      "basis": "Reviewed every similarity/threshold occurrence. The merge manual identifies rename detection as on by default and describes an optional threshold; the separate numeric renameLimit is a file count. The git-diff reference guide lies outside the corpus.",
+      "queries": [
+        "similarity",
+        "threshold",
+        "50%",
+        "50 percent",
+        "50 per cent"
+      ],
+      "matches": {
+        "similarity": {
+          "git-merge.md": [
+            454
+          ]
+        },
+        "threshold": {
+          "git-checkout.md": [
+            486,
+            491
+          ],
+          "git-merge.md": [
+            454,
+            456
+          ],
+          "git-switch.md": [
+            228,
+            233
+          ]
+        },
+        "50%": {},
+        "50 percent": {},
+        "50 per cent": {}
+      }
+    }
+  },
+  {
+    "id": "R08",
+    "question": "These manuals say branch names have to pass reference-format checks. What exact numeric range of ASCII control code points do the supplied manuals say that checker rejects?",
+    "category": "missing_answer",
+    "unanswerable": true,
+    "claims": [
+      {
+        "fact": "Acknowledge that the requested numeric ASCII range is unspecified here.",
+        "evidence": [
+          {
+            "file": "git-branch.md",
+            "start": 236,
+            "end": 238,
+            "quote": "**<branch-name>**\n\nThe name of the branch to create or delete. The new branch name must pass all checks defined by git-check-ref-format(1). Some of these checks may restrict the characters allowed in a branch name."
+          }
+        ],
+        "id": "R08C1",
+        "abstention": true
+      }
+    ],
+    "absenceCheck": {
+      "basis": "Branch creation points to the external git-check-ref-format manual. None of the twelve manuals supplies the rejected numeric ASCII range.",
+      "queries": [
+        "check-ref-format",
+        "ASCII",
+        "control character",
+        "0x7f",
+        "0x20",
+        "code point"
+      ],
+      "matches": {
+        "check-ref-format": {
+          "git-branch.md": [
+            238,
+            397
+          ]
+        },
+        "ASCII": {},
+        "control character": {},
+        "0x7f": {},
+        "0x20": {},
+        "code point": {}
+      }
+    }
+  }
+]

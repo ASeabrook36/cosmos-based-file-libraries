@@ -1,0 +1,165 @@
+{
+  "auditPhysical": {
+    "answer": {
+      "input_tokens": 845530,
+      "cached_input_tokens": 290944,
+      "output_tokens": 5882,
+      "attempts": 64,
+      "elapsedMs": 525082.9272019999,
+      "sessions": 64
+    },
+    "review": {
+      "input_tokens": 421214,
+      "cached_input_tokens": 13184,
+      "output_tokens": 7098,
+      "attempts": 25,
+      "elapsedMs": 302596.998125,
+      "sessions": 25
+    }
+  },
+  "groups": {
+    "A": {
+      "n": 32,
+      "exact": 22,
+      "supported": 21,
+      "source": 658,
+      "providerInput": 13158.5625,
+      "cachedInput": 4672,
+      "output": 89.03125,
+      "meanSeconds": 8.616726385260185,
+      "medianSeconds": 6.572096082992596,
+      "minSource": 204,
+      "maxSource": 1979
+    },
+    "B": {
+      "n": 32,
+      "exact": 23,
+      "supported": 23,
+      "source": 771,
+      "providerInput": 13264.25,
+      "cachedInput": 4420,
+      "output": 94.78125,
+      "meanSeconds": 7.793569964646373,
+      "medianSeconds": 6.184326895374999,
+      "minSource": 255,
+      "maxSource": 2575
+    },
+    "all": {
+      "n": 64,
+      "exact": 45,
+      "supported": 44,
+      "source": 714.5,
+      "providerInput": 13211.40625,
+      "cachedInput": 4546,
+      "output": 91.90625,
+      "meanSeconds": 8.205148174953278,
+      "medianSeconds": 6.446598520455624,
+      "minSource": 204,
+      "maxSource": 2575
+    },
+    "luna": {
+      "n": 32,
+      "exact": 17,
+      "supported": 17,
+      "source": 714.5,
+      "providerInput": 12182.40625,
+      "cachedInput": 5212,
+      "output": 90.21875,
+      "meanSeconds": 8.022899226390779,
+      "medianSeconds": 6.04272172832189,
+      "minSource": 204,
+      "maxSource": 2575
+    },
+    "luna/natural": {
+      "n": 16,
+      "exact": 8,
+      "supported": 8,
+      "source": 674.5625,
+      "providerInput": 12142.125,
+      "cachedInput": 5560,
+      "output": 90.6875,
+      "meanSeconds": 8.344164328047466,
+      "medianSeconds": 5.971591937054992,
+      "minSource": 204,
+      "maxSource": 2300
+    },
+    "luna/quantity_wording": {
+      "n": 16,
+      "exact": 9,
+      "supported": 9,
+      "source": 754.4375,
+      "providerInput": 12222.6875,
+      "cachedInput": 4864,
+      "output": 89.75,
+      "meanSeconds": 7.701634124734091,
+      "medianSeconds": 6.635972833400562,
+      "minSource": 233,
+      "maxSource": 2575
+    },
+    "natural": {
+      "n": 32,
+      "exact": 23,
+      "supported": 23,
+      "source": 674.5625,
+      "providerInput": 13171.125,
+      "cachedInput": 4680,
+      "output": 91.65625,
+      "meanSeconds": 8.193798779859966,
+      "medianSeconds": 6.025203687092315,
+      "minSource": 204,
+      "maxSource": 2300
+    },
+    "quantity_wording": {
+      "n": 32,
+      "exact": 22,
+      "supported": 21,
+      "source": 754.4375,
+      "providerInput": 13251.6875,
+      "cachedInput": 4412,
+      "output": 92.15625,
+      "meanSeconds": 8.216497570046592,
+      "medianSeconds": 7.064527167038681,
+      "minSource": 233,
+      "maxSource": 2575
+    },
+    "sol": {
+      "n": 32,
+      "exact": 28,
+      "supported": 27,
+      "source": 714.5,
+      "providerInput": 14240.40625,
+      "cachedInput": 3880,
+      "output": 93.59375,
+      "meanSeconds": 8.387397123515779,
+      "medianSeconds": 6.572096082992596,
+      "minSource": 204,
+      "maxSource": 2575
+    },
+    "sol/natural": {
+      "n": 16,
+      "exact": 15,
+      "supported": 15,
+      "source": 674.5625,
+      "providerInput": 14200.125,
+      "cachedInput": 3800,
+      "output": 92.625,
+      "meanSeconds": 8.043433231672466,
+      "medianSeconds": 6.16381524955548,
+      "minSource": 204,
+      "maxSource": 2300
+    },
+    "sol/quantity_wording": {
+      "n": 16,
+      "exact": 13,
+      "supported": 12,
+      "source": 754.4375,
+      "providerInput": 14280.6875,
+      "cachedInput": 3960,
+      "output": 94.5625,
+      "meanSeconds": 8.731361015359091,
+      "medianSeconds": 7.0910607496400155,
+      "minSource": 233,
+      "maxSource": 2575
+    }
+  }
+}

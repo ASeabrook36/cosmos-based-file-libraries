@@ -1,0 +1,531 @@
+[
+  {
+    "id": "T01",
+    "kind": "table",
+    "category": "table",
+    "expectedAbsence": false,
+    "question": "In the example stop times, when does CITY1 arrive at and depart NADAV?",
+    "answer": "CITY1 arrives at NADAV at 6:12 and departs at 6:14.",
+    "facts": [
+      {
+        "text": "CITY1 arrives at NADAV at 6:12 and departs at 6:14.",
+        "evidence": [
+          {
+            "document": "sample-stop-times.md",
+            "quote": "| CITY1 | 6:12:00 | 6:14:00 | NADAV | 3 |  |  |  |  |"
+          },
+          {
+            "document": "sample-stop-times.md",
+            "quote": "| trip_id | arrival_time | departure_time | stop_id | stop_sequence | stop_headsign | pickup_type | drop_off_time | shape_dist_traveled |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T02",
+    "kind": "table",
+    "category": "table",
+    "expectedAbsence": false,
+    "question": "What latitude and longitude does the sample give for Nye County Airport?",
+    "answer": "Latitude 36.868446 and longitude -116.784582.",
+    "facts": [
+      {
+        "text": "Latitude 36.868446 and longitude -116.784582.",
+        "evidence": [
+          {
+            "document": "sample-stops.md",
+            "quote": "| BEATTY_AIRPORT | Nye County Airport (Demo) |  | 36.868446 | -116.784582 |  |  |"
+          },
+          {
+            "document": "sample-stops.md",
+            "quote": "| stop_id | stop_name | stop_desc | stop_lat | stop_lon | zone_id | stop_url |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T03",
+    "kind": "table",
+    "category": "table",
+    "expectedAbsence": false,
+    "question": "How does CITY2's example headway at 08:30 compare with its headway at 11:30?",
+    "answer": "At 08:30 its headway is 600 seconds (10 minutes). At 11:30 it is 1,800 seconds (30 minutes), three times as long.",
+    "facts": [
+      {
+        "text": "At 08:30 its headway is 600 seconds (10 minutes).",
+        "evidence": [
+          {
+            "document": "sample-frequencies.md",
+            "quote": "| CITY2 | 8:00:00 | 9:59:59 | 600 |"
+          },
+          {
+            "document": "sample-frequencies.md",
+            "quote": "| trip_id | start_time | end_time | headway_secs |"
+          }
+        ]
+      },
+      {
+        "text": "At 11:30 it is 1,800 seconds (30 minutes), three times as long.",
+        "evidence": [
+          {
+            "document": "sample-frequencies.md",
+            "quote": "| CITY2 | 10:00:00 | 15:59:59 | 1800 |"
+          },
+          {
+            "document": "sample-frequencies.md",
+            "quote": "| CITY2 | 8:00:00 | 9:59:59 | 600 |"
+          },
+          {
+            "document": "sample-frequencies.md",
+            "quote": "| trip_id | start_time | end_time | headway_secs |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T04",
+    "kind": "table",
+    "category": "table",
+    "expectedAbsence": false,
+    "question": "For the sample trip AB2, what are its headsign and direction ID?",
+    "answer": "The headsign is \"to Airport\" and the direction ID is 1.",
+    "facts": [
+      {
+        "text": "The headsign is \"to Airport\" and the direction ID is 1.",
+        "evidence": [
+          {
+            "document": "sample-trips.md",
+            "quote": "| AB | FULLW | AB2 | to Airport | 1 | 2 |  |"
+          },
+          {
+            "document": "sample-trips.md",
+            "quote": "| route_id | service_id | trip_id | trip_headsign | direction_id | block_id | shape_id |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T05",
+    "kind": "table",
+    "category": "table",
+    "expectedAbsence": false,
+    "question": "What currency and price does the example use for the fare on route AAMV?",
+    "answer": "Route AAMV uses fare a, priced at 5.25 USD.",
+    "facts": [
+      {
+        "text": "Route AAMV uses fare a, priced at 5.25 USD.",
+        "evidence": [
+          {
+            "document": "sample-fare-attributes.md",
+            "quote": "| a | 5.25 | USD | 0 | 0 |  |"
+          },
+          {
+            "document": "sample-fare-attributes.md",
+            "quote": "| fare_id | price | currency_type | payment_method | transfers | transfer_duration |"
+          },
+          {
+            "document": "sample-fare-rules.md",
+            "quote": "| a | AAMV |  |  |  |"
+          },
+          {
+            "document": "sample-fare-rules.md",
+            "quote": "| fare_id | route_id | origin_id | destination_id | contains_id |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T06",
+    "kind": "table",
+    "category": "table",
+    "expectedAbsence": false,
+    "question": "On which days of the week does the sample calendar schedule service WE, and what are its start and end dates?",
+    "answer": "WE runs Saturdays and Sundays only, from 2007-01-01 through 2010-12-31.",
+    "facts": [
+      {
+        "text": "WE runs Saturdays and Sundays only, from 2007-01-01 through 2010-12-31.",
+        "evidence": [
+          {
+            "document": "sample-calendar.md",
+            "quote": "| WE | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 20070101 | 20101231 |"
+          },
+          {
+            "document": "sample-calendar.md",
+            "quote": "| service_id | monday | tuesday | wednesday | thursday | friday | saturday | sunday | start_date | end_date |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "T07",
+    "kind": "table",
+    "category": "table",
+    "expectedAbsence": false,
+    "question": "What short route number and long route name are listed for STBA in the example?",
+    "answer": "Its short name is 30 and its long name is \"Stagecoach - Airport Shuttle\".",
+    "facts": [
+      {
+        "text": "Its short name is 30 and its long name is \"Stagecoach - Airport Shuttle\".",
+        "evidence": [
+          {
+            "document": "sample-routes.md",
+            "quote": "| STBA | DTA | 30 | Stagecoach - Airport Shuttle |  | 3 |  |  |  |"
+          },
+          {
+            "document": "sample-routes.md",
+            "quote": "| route_id | agency_id | route_short_name | route_long_name | route_desc | route_type | route_url | route_color | route_text_color |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P01",
+    "kind": "prose",
+    "category": "prose",
+    "expectedAbsence": false,
+    "question": "A trip starts at 08:00 Friday and ends at 02:00 Saturday. How can the reference express the end time on Friday’s service day, and why?",
+    "answer": "26:00:00. A service day can extend past 24:00:00 into the following calendar day.",
+    "facts": [
+      {
+        "text": "26:00:00. A service day can extend past 24:00:00 into the following calendar day.",
+        "evidence": [
+          {
+            "document": "gtfs-reference.md",
+            "quote": "* **Service day** - A service day is a time period used to indicate route scheduling. The exact definition of service day varies from agency to agency but service days often do not correspond with calendar days. A service day may exceed 24:00:00 if service begins on one day and ends on a following day. For example, service that runs from 08:00:00 on Friday to 02:00:00 on Saturday, could be denoted as running from 08:00:00 to 26:00:00 on a single service day."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P02",
+    "kind": "prose",
+    "category": "prose",
+    "expectedAbsence": false,
+    "question": "How does the specification recommend restricting feed downloads for licensing reasons while still letting software download automatically?",
+    "answer": "Use API keys for access control.",
+    "facts": [
+      {
+        "text": "Use API keys for access control.",
+        "evidence": [
+          {
+            "document": "gtfs-reference.md",
+            "quote": "* Datasets should be published at a public, permanent URL, including the zip file name. (e.g., www.agency.org/gtfs/gtfs.zip). Ideally, the URL should be directly downloadable without requiring login to access the file, to facilitate download by consuming software applications. While it is recommended (and the most common practice) to make a GTFS dataset openly downloadable, if a data provider does need to control access to GTFS for licensing or other reasons, it is recommended to control access to the GTFS dataset using API keys, which will facilitate automatic downloads."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P03",
+    "kind": "prose",
+    "category": "prose",
+    "expectedAbsence": false,
+    "question": "When a GTFS comma-delimited field contains quotation marks and a comma, how must the publisher encode it?",
+    "answer": "Enclose the entire field in quotation marks and double each embedded quotation mark.",
+    "facts": [
+      {
+        "text": "Enclose the entire field in quotation marks and double each embedded quotation mark.",
+        "evidence": [
+          {
+            "document": "gtfs-reference.md",
+            "quote": "* Field values that contain quotation marks or commas must be enclosed within quotation marks. In addition, each quotation mark in the field value must be preceded with a quotation mark. This is consistent with the manner in which Microsoft Excel outputs comma-delimited (CSV) files. For more information on the CSV file format, see [http://tools.ietf.org/html/rfc4180](http://tools.ietf.org/html/rfc4180)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P04",
+    "kind": "prose",
+    "category": "prose",
+    "expectedAbsence": false,
+    "question": "What minimum period of future validity does the publishing guidance ask for at any time, and how many future days should the feed cover if possible?",
+    "answer": "A published feed should be valid for at least the next 7 days. If possible it should cover at least the next 30 days.",
+    "facts": [
+      {
+        "text": "A published feed should be valid for at least the next 7 days.",
+        "evidence": [
+          {
+            "document": "gtfs-reference.md",
+            "quote": "    * At any time, the published GTFS dataset should be valid for at least the next 7 days, and ideally for as long as the administrator is confident that the schedule will continue to be operated."
+          }
+        ]
+      },
+      {
+        "text": "If possible it should cover at least the next 30 days.",
+        "evidence": [
+          {
+            "document": "gtfs-reference.md",
+            "quote": "    * If possible, the GTFS dataset should cover at least the next 30 days of service."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P05",
+    "kind": "prose",
+    "category": "prose",
+    "expectedAbsence": false,
+    "question": "Which channel does the reference recommend for a service modification taking effect in seven days or fewer?",
+    "answer": "Use a GTFS-realtime feed, such as a service advisory or trip update.",
+    "facts": [
+      {
+        "text": "Use a GTFS-realtime feed, such as a service advisory or trip update.",
+        "evidence": [
+          {
+            "document": "gtfs-reference.md",
+            "quote": " * If a service modification will go into effect in 7 days or fewer, this service change should be expressed through a GTFS-realtime feed (service advisories or trip updates) rather than static GTFS dataset."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P06",
+    "kind": "prose",
+    "category": "prose",
+    "expectedAbsence": false,
+    "question": "What is the rule for case in GTFS file and field names, and why should extra spaces around fields be removed?",
+    "answer": "File and field names are case-sensitive. Parsers may treat extra spaces as part of the value, causing errors.",
+    "facts": [
+      {
+        "text": "File and field names are case-sensitive.",
+        "evidence": [
+          {
+            "document": "gtfs-reference.md",
+            "quote": "* All file and field names are case-sensitive."
+          }
+        ]
+      },
+      {
+        "text": "Parsers may treat extra spaces as part of the value, causing errors.",
+        "evidence": [
+          {
+            "document": "gtfs-reference.md",
+            "quote": "* Extra spaces between fields or field names should be removed. Many parsers consider the spaces to be part of the value, which may cause errors."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P07",
+    "kind": "prose",
+    "category": "prose",
+    "expectedAbsence": false,
+    "question": "What does the reference ask a publisher to consider before omitting a field marked Recommended?",
+    "answer": "Evaluate the best practice carefully and understand the implications of omission.",
+    "facts": [
+      {
+        "text": "Evaluate the best practice carefully and understand the implications of omission.",
+        "evidence": [
+          {
+            "document": "gtfs-reference.md",
+            "quote": "* **Recommended** - The field or file may be omitted from the dataset, but it is a best practice to include it. Before omitting this field or file, the best practice should be carefully evaluated and the full implications of omission should be understood."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M01",
+    "kind": "mixed",
+    "category": "mixed",
+    "expectedAbsence": false,
+    "question": "What timezone does the example agency publish, and how does the reference define the clock origin for service-day times?",
+    "answer": "The agency timezone is America/Los_Angeles. Times are measured from local “noon minus 12h” of the service day, effectively midnight except on daylight-saving transitions.",
+    "facts": [
+      {
+        "text": "The agency timezone is America/Los_Angeles.",
+        "evidence": [
+          {
+            "document": "sample-agency.md",
+            "quote": "| DTA | Demo Transit Authority | http://google.com | America/Los_Angeles |"
+          },
+          {
+            "document": "sample-agency.md",
+            "quote": "| agency_id | agency_name | agency_url | agency_timezone |"
+          }
+        ]
+      },
+      {
+        "text": "Times are measured from local “noon minus 12h” of the service day, effectively midnight except on daylight-saving transitions.",
+        "evidence": [
+          {
+            "document": "gtfs-reference.md",
+            "quote": "- **Time** - Time in the HH:MM:SS format (H:MM:SS is also accepted). The time is measured from \"noon minus 12h\" of the service day (effectively midnight except for days on which daylight savings time changes occur). For times occurring after midnight on the service day, enter the time as a value greater than 24:00:00 in HH:MM:SS. <br> *Example: `14:30:00` for 2:30PM or `25:35:00` for 1:35AM on the next day.*"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M02",
+    "kind": "mixed",
+    "category": "mixed",
+    "expectedAbsence": false,
+    "question": "For fare p in the example, what amount and currency would an app ingest, and why does the reference discourage floating-point processing for fare amounts?",
+    "answer": "Fare p is 1.25 USD. Floating-point calculations can lose or gain money. The recommendation is decimal or an equivalent currency type.",
+    "facts": [
+      {
+        "text": "Fare p is 1.25 USD.",
+        "evidence": [
+          {
+            "document": "sample-fare-attributes.md",
+            "quote": "| fare_id | price | currency_type | payment_method | transfers | transfer_duration |"
+          },
+          {
+            "document": "sample-fare-attributes.md",
+            "quote": "| p | 1.25 | USD | 0 | 0 |  |"
+          }
+        ]
+      },
+      {
+        "text": "Floating-point calculations can lose or gain money. The recommendation is decimal or an equivalent currency type.",
+        "evidence": [
+          {
+            "document": "gtfs-reference.md",
+            "quote": "- **Currency amount** - A decimal value indicating a currency amount. The number of decimal places is specified by [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217#Active_codes) for the accompanying Currency code. All financial calculations should be processed as decimal, currency, or another equivalent type suitable for financial calculations depending on the programming language used to consume data. Processing currency amounts as float is discouraged due to gains or losses of money during calculations."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M03",
+    "kind": "mixed",
+    "category": "mixed",
+    "expectedAbsence": false,
+    "question": "What headway is printed for the example STBA shuttle, and in frequency-based service what is the administrator supposed to keep regular?",
+    "answer": "STBA's headway is 1,800 seconds (30 minutes). the administrator tries to maintain predetermined headways, with no fixed schedule throughout the day.",
+    "facts": [
+      {
+        "text": "STBA's headway is 1,800 seconds (30 minutes).",
+        "evidence": [
+          {
+            "document": "sample-frequencies.md",
+            "quote": "| STBA | 6:00:00 | 22:00:00 | 1800 |"
+          },
+          {
+            "document": "sample-frequencies.md",
+            "quote": "| trip_id | start_time | end_time | headway_secs |"
+          }
+        ]
+      },
+      {
+        "text": "the administrator tries to maintain predetermined headways, with no fixed schedule throughout the day.",
+        "evidence": [
+          {
+            "document": "gtfs-reference.md",
+            "quote": "* Frequency-based service (`exact_times`=`0`) in which service does not follow a fixed schedule throughout the day. Instead, operators attempt to strictly maintain predetermined headways for trips."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M04",
+    "kind": "mixed",
+    "category": "mixed",
+    "expectedAbsence": false,
+    "question": "Which service ID and date appear in the example's calendar exception, and how does the reference recommend representing exceptions to a generally regular weekly calendar?",
+    "answer": "The entry is FULLW on June 4, 2007. Use calendar_dates.txt alongside calendar.txt to record specific exceptions to the regular service pattern.",
+    "facts": [
+      {
+        "text": "The entry is FULLW on June 4, 2007.",
+        "evidence": [
+          {
+            "document": "sample-calendar-dates.md",
+            "quote": "| FULLW | 20070604 | 2 |"
+          },
+          {
+            "document": "sample-calendar-dates.md",
+            "quote": "| service_id | date | exception_type |"
+          }
+        ]
+      },
+      {
+        "text": "Use calendar_dates.txt alongside calendar.txt to record specific exceptions to the regular service pattern.",
+        "evidence": [
+          {
+            "document": "gtfs-reference.md",
+            "quote": "* Recommended: Use [calendar_dates.txt](#calendar_datestxt) in conjunction with [calendar.txt](#calendartxt) to define exceptions to the default service patterns defined in [calendar.txt](#calendartxt). If service is generally regular, with a few changes on explicit dates (for instance, to accommodate special event services, or a school schedule), this is a good approach. In this case `calendar_dates.service_id` is a foreign ID referencing `calendar.service_id`."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M05",
+    "kind": "mixed",
+    "category": "mixed",
+    "expectedAbsence": false,
+    "question": "What is the example stop ID for Furnace Creek Resort, and does the specification intend an ID field to be displayed to riders?",
+    "answer": "The ID is FUR_CREEK_RES. An ID is an internal value and is not intended for display to riders.",
+    "facts": [
+      {
+        "text": "The ID is FUR_CREEK_RES.",
+        "evidence": [
+          {
+            "document": "sample-stops.md",
+            "quote": "| FUR_CREEK_RES | Furnace Creek Resort (Demo) |  | 36.425288 | -117.133162 |  |  |"
+          },
+          {
+            "document": "sample-stops.md",
+            "quote": "| stop_id | stop_name | stop_desc | stop_lat | stop_lon | zone_id | stop_url |"
+          }
+        ]
+      },
+      {
+        "text": "An ID is an internal value and is not intended for display to riders.",
+        "evidence": [
+          {
+            "document": "gtfs-reference.md",
+            "quote": "- **ID** - An ID field value is an internal ID, not intended to be shown to riders, and is a sequence of any UTF-8 characters. Using only printable ASCII characters is recommended. An ID is labeled \"unique ID\" when it must be unique within a file. IDs defined in one .txt file are often referenced in another .txt file. IDs that reference an ID in another table are labeled \"foreign ID\".<br> *Example: The `stop_id` field in [stops.txt](#stopstxt) is a \"unique ID\". The `parent_station` field in [stops.txt](#stopstxt) is a \"foreign ID referencing `stops.stop_id`\".*"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M06",
+    "kind": "mixed",
+    "category": "mixed",
+    "expectedAbsence": false,
+    "question": "What coordinates are presently recorded for Amargosa Valley in the example, and if a publisher corrects those coordinates what happens to the dataset version under the reference's definition?",
+    "answer": "Its latitude is 36.641496 and longitude is -116.40094. Altering the dataset creates a new version of it.",
+    "facts": [
+      {
+        "text": "Its latitude is 36.641496 and longitude is -116.40094.",
+        "evidence": [
+          {
+            "document": "sample-stops.md",
+            "quote": "| AMV | Amargosa Valley (Demo) |  | 36.641496 | -116.40094 |  |  |"
+          },
+          {
+            "document": "sample-stops.md",
+            "quote": "| stop_id | stop_name | stop_desc | stop_lat | stop_lon | zone_id | stop_url |"
+          }
+        ]
+      },
+      {
+        "text": "Altering the dataset creates a new version of it.",
+        "evidence": [
+          {
+            "document": "gtfs-reference.md",
+            "quote": "* **Dataset** - A complete set of files defined by this specification reference. Altering the dataset creates a new version of the dataset. Datasets should be published at a public, permanent URL, including the zip file name. (e.g., https://www.agency.org/gtfs/gtfs.zip)."
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -78,6 +78,12 @@ def add_hints(evidence):
             value["fullSelector"] = {"mode": "full", "documents": [scope]}
         if handle and usable:
             value["readSelector"] = {"mode": "selected", "documents": [{**scope, field: [handle]}]}
+            owner = location.get("nodeId")
+            if granular_passage and isinstance(owner, str) and owner not in ("", "n0"):
+                value["authoredSectionSelector"] = {
+                    "mode": "selected",
+                    "documents": [{**scope, "evidenceIds": [handle], "evidenceScope": "containing_section"}],
+                }
         if node := value.get("navigationNodeId"):
             selected = {**scope, "nodeIds": [node]}
             value["readSelector"] = {

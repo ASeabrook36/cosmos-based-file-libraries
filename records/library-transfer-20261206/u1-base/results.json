@@ -1,0 +1,245 @@
+{
+  "byArm": {
+    "flat": {
+      "evidenceTokensMean": 887.3,
+      "referenceExposure": {
+        "keyedDocumentsExposed": {
+          "yes": 16,
+          "total": 16
+        },
+        "wholeWitnessesExposed": {
+          "yes": 14,
+          "total": 16
+        }
+      },
+      "wholeWitnessesByFamily": {
+        "encyclopedia": [
+          9,
+          11
+        ],
+        "studentaid": [
+          5,
+          5
+        ]
+      },
+      "models": {
+        "luna": {
+          "correct": 22,
+          "supported": 18,
+          "n": 29,
+          "meanProviderTokens": {
+            "input_tokens": 12255.8,
+            "cached_input_tokens": 9878.1,
+            "output_tokens": 106.1,
+            "reasoning_output_tokens": 0.0
+          },
+          "meanAnswerSeconds": 63.57,
+          "p50p95AnswerSeconds": [
+            60.07,
+            138.2
+          ],
+          "meanFollowups": 0
+        },
+        "sol": {
+          "correct": 24,
+          "supported": 22,
+          "n": 29,
+          "meanProviderTokens": {
+            "input_tokens": 14305.8,
+            "cached_input_tokens": 11078.6,
+            "output_tokens": 129.8,
+            "reasoning_output_tokens": 10.3
+          },
+          "meanAnswerSeconds": 70.0,
+          "p50p95AnswerSeconds": [
+            62.37,
+            140.54
+          ],
+          "meanFollowups": 0
+        }
+      }
+    },
+    "nearby": {
+      "evidenceTokensMean": 887,
+      "referenceExposure": {
+        "keyedDocumentsExposed": {
+          "yes": 16,
+          "total": 16
+        },
+        "wholeWitnessesExposed": {
+          "yes": 14,
+          "total": 16
+        }
+      },
+      "wholeWitnessesByFamily": {
+        "encyclopedia": [
+          10,
+          11
+        ],
+        "studentaid": [
+          4,
+          5
+        ]
+      },
+      "models": {
+        "luna": {
+          "correct": 18,
+          "supported": 16,
+          "n": 29,
+          "meanProviderTokens": {
+            "input_tokens": 12255.4,
+            "cached_input_tokens": 10456.3,
+            "output_tokens": 91.0,
+            "reasoning_output_tokens": 0.0
+          },
+          "meanAnswerSeconds": 57.39,
+          "p50p95AnswerSeconds": [
+            51.45,
+            104.77
+          ],
+          "meanFollowups": 0
+        },
+        "sol": {
+          "correct": 22,
+          "supported": 22,
+          "n": 29,
+          "meanProviderTokens": {
+            "input_tokens": 14305.4,
+            "cached_input_tokens": 11339.0,
+            "output_tokens": 133.1,
+            "reasoning_output_tokens": 16.7
+          },
+          "meanAnswerSeconds": 73.75,
+          "p50p95AnswerSeconds": [
+            66.81,
+            138.97
+          ],
+          "meanFollowups": 0
+        }
+      }
+    },
+    "structure": {
+      "evidenceTokensMean": 888.6,
+      "referenceExposure": {
+        "keyedDocumentsExposed": {
+          "yes": 16,
+          "total": 16
+        },
+        "wholeWitnessesExposed": {
+          "yes": 11,
+          "total": 16
+        }
+      },
+      "wholeWitnessesByFamily": {
+        "encyclopedia": [
+          7,
+          11
+        ],
+        "studentaid": [
+          4,
+          5
+        ]
+      },
+      "models": {
+        "luna": {
+          "correct": 19,
+          "supported": 16,
+          "n": 29,
+          "meanProviderTokens": {
+            "input_tokens": 12260.2,
+            "cached_input_tokens": 10262.1,
+            "output_tokens": 100.3,
+            "reasoning_output_tokens": 0.0
+          },
+          "meanAnswerSeconds": 62.62,
+          "p50p95AnswerSeconds": [
+            51.74,
+            131.17
+          ],
+          "meanFollowups": 0
+        },
+        "sol": {
+          "correct": 21,
+          "supported": 21,
+          "n": 29,
+          "meanProviderTokens": {
+            "input_tokens": 14310.2,
+            "cached_input_tokens": 11078.6,
+            "output_tokens": 128.0,
+            "reasoning_output_tokens": 9.3
+          },
+          "meanAnswerSeconds": 67.72,
+          "p50p95AnswerSeconds": [
+            61.68,
+            131.62
+          ],
+          "meanFollowups": 0
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "structure vs flat": {
+      "wins": 5,
+      "losses": 8,
+      "ties": 45,
+      "gainPP": -5.17,
+      "pairedClusterBootstrap95PP": [
+        -17.31,
+        6.9
+      ],
+      "familiesPP": {
+        "encyclopedia": -9.09,
+        "fiction": -4.17,
+        "finance": -50.0,
+        "studentaid": 10.0
+      },
+      "familyResample95PP": [
+        -13.33,
+        3.7
+      ],
+      "leaveOneFamilyOutPP": {
+        "encyclopedia": -2.78,
+        "fiction": -5.88,
+        "finance": -3.57,
+        "studentaid": -8.33
+      },
+      "tiersPP": {
+        "luna": -6.9,
+        "sol": -3.45
+      },
+      "clusters": 21
+    },
+    "structure vs nearby": {
+      "wins": 6,
+      "losses": 7,
+      "ties": 45,
+      "gainPP": -1.72,
+      "pairedClusterBootstrap95PP": [
+        -14.52,
+        12.07
+      ],
+      "familiesPP": {
+        "encyclopedia": 4.55,
+        "fiction": -4.17,
+        "finance": -50.0,
+        "studentaid": 0
+      },
+      "familyResample95PP": [
+        -13.33,
+        3.12
+      ],
+      "leaveOneFamilyOutPP": {
+        "encyclopedia": -5.56,
+        "fiction": 0,
+        "finance": 0,
+        "studentaid": -2.08
+      },
+      "tiersPP": {
+        "luna": 0,
+        "sol": -3.45
+      },
+      "clusters": 21
+    }
+  }
+}

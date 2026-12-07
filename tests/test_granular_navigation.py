@@ -203,7 +203,7 @@ async def test_verified_passage_expands_only_to_its_original_paragraph():
     assert selected["documents"][0]["sections"][0]["location"]["sourceAtomId"] == hit["sourceScope"]["sourceAtomId"]
 
 
-@pytest.mark.parametrize("damage", ["different-existing-atom", "different-coordinate"])
+@pytest.mark.parametrize("damage", ["different-existing-atom", "different-coordinate", "different-owner"])
 async def test_passage_expansion_revalidates_recorded_atom_and_coordinates_before_returning_source(damage):
     env = await ready()
     row = next(row for row in env.s.chunks.items.values() if QUALIFIER in row["text"])
@@ -214,17 +214,24 @@ async def test_passage_expansion_revalidates_recorded_atom_and_coordinates_befor
             if value["location"]["sourceAtomId"] != row["location"]["sourceAtomId"]
         )
         row["location"]["sourceAtomId"] = other["location"]["sourceAtomId"]
+    elif damage == "different-owner":
+        row["location"]["nodeId"] = next(
+            c["location"]["nodeId"]
+            for c in env.s.chunks.items.values()
+            if c["location"]["nodeId"] != row["location"]["nodeId"]
+        )
     else:
         row["location"]["paragraph"] += 1
     env.s.reader.order = [row["id"]]
     hit = env.index.search(env.lib, "reader", "trial exception", document=env.pin)["evidence"]["results"][0]
     assert hit["passageToSourceMapping"] == "recorded_containing_source_atom"
     assert hit["passageMappingVerification"] == "publication_bound; revalidated_on_expansion"
-    result = request(env, hit["readSelector"])
-    assert result.status_code == 409
-    assert result.json()["error"]["code"] == "source_scope_unavailable"
-    assert "sections" not in result.json()
-    assert all(text not in result.text for text in (OPENING, QUALIFIER, CHILD_TEXT, CLOSING))
+    for selector in (hit["readSelector"], hit["authoredSectionSelector"]):
+        result = request(env, selector)
+        assert result.status_code == 409
+        assert result.json()["error"]["code"] == "source_scope_unavailable"
+        assert "sections" not in result.json()
+        assert all(text not in result.text for text in (OPENING, QUALIFIER, CHILD_TEXT, CLOSING))
 
 
 async def test_unavailable_passage_mapping_discloses_outline_recovery_without_guessing_paragraph_scope():
@@ -236,6 +243,7 @@ async def test_unavailable_passage_mapping_discloses_outline_recovery_without_gu
     env.s.reader.order = [row["id"]]
     hit = env.index.search(env.lib, "reader", "trial exception", document=env.pin)["evidence"]["results"][0]
     assert hit["passageToSourceMapping"] == "unavailable"
+    assert "authoredSectionSelector" not in hit
     assert hit["readCapabilities"]["evidenceExpansion"] == "outline_required" and "readSelector" not in hit
     result = request(env, {"mode": "selected", "documents": [{**env.pin, "evidenceIds": [hit["evidenceId"]]}]})
     assert result.status_code == 409 and result.json()["error"]["code"] == "source_scope_unavailable"
@@ -257,6 +265,34 @@ async def test_markdown_authored_hierarchy_remains_selectable_with_exact_source_
     assert limits["parentNodeId"] == findings["navigationNodeId"]
     full = read(env)
     assert "".join(s["text"] for s in full["documents"][0]["sections"]).encode() == source
+
+
+async def test_markdown_section_action_keeps_pins_and_honors_inspection_and_budget():
+    env = await ready(source=b"# Fees\n\nSmall print.\n\n## Exceptions\n\nWaived on request.\n", name="fees.md")
+    row = next(c for c in env.s.chunks.items.values() if "Small print." in c["text"])
+    env.s.reader.order = [row["id"]]
+    hit = env.index.search(env.lib, "reader", "small print")["evidence"]["results"][0]
+    selector = hit["authoredSectionSelector"]
+    inspection = read(env, selector, includeText=False)
+    recovery = inspection["readSelector"]
+    assert recovery["documents"] == selector["documents"] and recovery["includeText"]
+    assert "Small print." not in json.dumps(inspection)
+    result = read(env, recovery)
+    assert "".join(r["text"] for r in result["documents"][0]["sections"]) == "# Fees\n\nSmall print.\n\n"
+    refused = read(env, selector, maxTokens=1)
+    assert refused["disposition"] == "budget_exceeded" and not refused["selectionComplete"]
+    assert "Small print." not in json.dumps(refused)
+    for key in ("generation", "contentRevision"):
+        unpinned = copy.deepcopy(selector)
+        unpinned["documents"][0].pop(key)
+        assert request(env, unpinned).status_code == 400
+    mixed = copy.deepcopy(selector)
+    mixed["documents"][0]["paragraphs"] = [1]
+    assert request(env, mixed).status_code == 400
+    stale = copy.deepcopy(selector)
+    stale["documents"][0]["contentRevision"] += 1
+    rejected = request(env, stale)
+    assert rejected.status_code == 409 and rejected.json()["error"]["code"] == "document_changed"
 
 
 async def test_explicit_markdown_chapter_has_distinct_own_content_and_subtree_selectors():
@@ -310,6 +346,15 @@ async def test_pre_heading_content_discloses_document_root_instead_of_inventing_
     expanded = text_of(read(env, entry["containingSectionSelector"]))
     assert "Authored section text." in expanded and "Prefatory source text." in expanded
     assert expanded == text_of(read(env, document["fullSelector"]))
+
+    row = next(c for c in env.s.chunks.items.values() if "Prefatory source text." in c["text"])
+    env.s.reader.order = [row["id"]]
+    hit = env.index.search(env.lib, "reader", "preface")["evidence"]["results"][0]
+    assert "authoredSectionSelector" not in hit
+    scope = {**env.pin, "evidenceIds": [hit["evidenceId"]], "evidenceScope": "containing_section"}
+    refused = request(env, {"mode": "selected", "documents": [scope]})
+    assert refused.status_code == 409 and refused.json()["error"]["code"] == "source_scope_unavailable"
+    assert "Prefatory source text." not in refused.text
 
 
 async def test_pages_and_unpinned_hierarchy_requests_fail_without_returning_source():

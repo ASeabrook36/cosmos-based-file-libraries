@@ -843,6 +843,8 @@ class Worker:
                 overlap=recipe["chunking"]["overlapTokens"],
             )
             selected_chunker.version += "+granular-source-v1" if granular else "+source-structure-v1"
+            if structure and source["fileType"] == "docx":
+                selected_chunker.version += "+" + structure["adapter"]
         chunking_started = time.perf_counter()
         kind = "email" if source.get("fileType") == "eml" and not controlled else "document"
         pieces = await asyncio.to_thread(selected_chunker.chunk, result.sections, kind)  # CPU-bound tokenizing

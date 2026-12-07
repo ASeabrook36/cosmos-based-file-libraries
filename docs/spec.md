@@ -59,6 +59,15 @@ presentation/navigation change requiring no re-ingestion for existing granular
 artifacts. Its bounded live qualification passed; broader quality, recall and
 efficiency remain unestablished. The granular profile stays opt-in on integration.
 
+With selector handles enabled, a granular search hit inside an authored section
+offers `authoredSectionSelector`. The caller can copy it to the read API to
+receive the section's own source paragraphs, lists and tables, up to the next
+authored boundary. Nested authored sections have their own selectors. The
+navigation presentation exposes the same read as `actions.readSection`.
+The service verifies the passage against its stored generation and original
+coordinates before resolving the section. A hit in an unheaded preamble offers
+the paragraph and outline reads. [Contract and validation](granular-source-navigation.md#opening-an-authored-section-from-a-search-hit)
+
 The File Library Index (the **index**) replaces Azure AI Search as the store and search engine behind the platform's file libraries. It:
 
 - accepts files into libraries, extracts their text and image content, embeds it, and stores it in Azure Cosmos DB;
@@ -137,7 +146,7 @@ All service-to-service calls use managed identity (`DefaultAzureCredential`). No
 |---|---|
 | API and worker (one user-assigned identity is fine) | Cosmos DB Built-in Data Contributor (data-plane role assignment on the account); Storage Blob Data Contributor and Storage Blob Delegator (to issue short-lived read links); Azure Service Bus Data Sender and Data Receiver; Cognitive Services OpenAI User; Cognitive Services User (Document Intelligence) |
 | Platform service principal (production, Phase 5) | The app role `Platform.Caller` on the index's API app registration. Nothing else. The prototype uses the static key instead (§5 rule 1) |
-| Operator (demo only, optional) | The same roles as the API and worker, so `scripts/canary.py` and local runs work under the operator's own sign-in. Granted by `infra/main.bicep` when `operatorPrincipalId` is set; leave it empty in production |
+| Operator (demo only, optional) | The same roles as the API and worker, so `scripts/canary.py` and local runs work under the administrator's own sign-in. Granted by `infra/main.bicep` when `operatorPrincipalId` is set; leave it empty in production |
 
 ## 4. Cosmos data model
 
@@ -563,7 +572,7 @@ Image failure after text publication leaves `status: ready`, `imageStatus: faile
 | File type | Method |
 |---|---|
 | PDF | Protection/metadata inspection via `pypdf`, then Document Intelligence `prebuilt-layout` text, tables, figures and captions, including scanned pages; `PDF_LAYOUT_MAX_PAGES` (default 2,000), checkpointed page batches (default 20) |
-| DOCX | `python-docx`: paragraphs with heading styles as section headings; tables as rows. Embedded images from `word/media/` |
+| DOCX | `python-docx` resolves authored outline levels from paragraph properties, styles and document defaults. Built-in heading names provide a fallback. Tables retain row order. Embedded images come from `word/media/`. |
 | PPTX | `python-pptx`: one section per slide (title as heading), body text and speaker notes. Picture shapes as images, with slide number |
 | XLSX, CSV | `openpyxl` / `csv`: one section per sheet; rows rendered as `Header: value` lines; header row repeated in every chunk |
 | TXT, MD, HTML | Markdown headings / HTML headings as sections |
@@ -637,7 +646,7 @@ resuming a partial pair cannot pick up changed runtime settings. Python workers
 refuse a configured model revision that differs from the generation snapshot;
 remote results must report the snapshotted workflow and model revisions.
 
-The complete-strategy custom slice supports Markdown ATX and DOCX Heading-style ancestry and exact extracted source
+The complete-strategy custom slice supports Markdown ATX and DOCX authored outline ancestry and exact extracted source
 blocks; other formats fail explicitly. Selected reads accept `nodeIds` with an
 outline's generation/contentRevision, expanding complete source subtrees under the
 existing budget/visibility/permission checks. Summaries and summary search remain

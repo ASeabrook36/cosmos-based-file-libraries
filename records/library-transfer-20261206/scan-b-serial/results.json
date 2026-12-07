@@ -1,0 +1,250 @@
+{
+  "byArm": {
+    "flat": {
+      "evidenceTokensMean": 402.6,
+      "models": {
+        "luna": {
+          "correct": 38,
+          "supported": 25,
+          "n": 48,
+          "meanProviderTokens": {
+            "input_tokens": 11754.6,
+            "cached_input_tokens": 10317.3,
+            "output_tokens": 52.2,
+            "reasoning_output_tokens": 2.1
+          },
+          "meanAnswerSeconds": 20.0,
+          "p50p95AnswerSeconds": [
+            17.92,
+            33.41
+          ],
+          "meanFollowups": 0
+        },
+        "sol": {
+          "correct": 43,
+          "supported": 38,
+          "n": 48,
+          "meanProviderTokens": {
+            "input_tokens": 13804.6,
+            "cached_input_tokens": 12088.0,
+            "output_tokens": 95.2,
+            "reasoning_output_tokens": 43.6
+          },
+          "meanAnswerSeconds": 21.78,
+          "p50p95AnswerSeconds": [
+            20.11,
+            34.85
+          ],
+          "meanFollowups": 0
+        }
+      }
+    },
+    "nearby": {
+      "evidenceTokensMean": 401.9,
+      "models": {
+        "luna": {
+          "correct": 38,
+          "supported": 21,
+          "n": 48,
+          "meanProviderTokens": {
+            "input_tokens": 11753.9,
+            "cached_input_tokens": 9848.0,
+            "output_tokens": 49.9,
+            "reasoning_output_tokens": 0.0
+          },
+          "meanAnswerSeconds": 19.55,
+          "p50p95AnswerSeconds": [
+            17.46,
+            31.09
+          ],
+          "meanFollowups": 0
+        },
+        "sol": {
+          "correct": 44,
+          "supported": 41,
+          "n": 48,
+          "meanProviderTokens": {
+            "input_tokens": 13803.9,
+            "cached_input_tokens": 12440.0,
+            "output_tokens": 83.7,
+            "reasoning_output_tokens": 30.7
+          },
+          "meanAnswerSeconds": 20.56,
+          "p50p95AnswerSeconds": [
+            18.69,
+            32.9
+          ],
+          "meanFollowups": 0
+        }
+      }
+    },
+    "serial900": {
+      "evidenceTokensMean": 498.9,
+      "models": {
+        "luna": {
+          "correct": 38,
+          "supported": 35,
+          "n": 48,
+          "meanProviderTokens": {
+            "input_tokens": 11855.5,
+            "cached_input_tokens": 9320.0,
+            "output_tokens": 48.7,
+            "reasoning_output_tokens": 0.0
+          },
+          "meanAnswerSeconds": 14.02,
+          "p50p95AnswerSeconds": [
+            12.34,
+            23.04
+          ],
+          "meanFollowups": 0
+        },
+        "sol": {
+          "correct": 43,
+          "supported": 42,
+          "n": 48,
+          "meanProviderTokens": {
+            "input_tokens": 13905.5,
+            "cached_input_tokens": 11373.3,
+            "output_tokens": 64.6,
+            "reasoning_output_tokens": 13.6
+          },
+          "meanAnswerSeconds": 14.69,
+          "p50p95AnswerSeconds": [
+            12.67,
+            23.95
+          ],
+          "meanFollowups": 0
+        }
+      }
+    },
+    "serial500": {
+      "evidenceTokensMean": 381.9,
+      "models": {
+        "luna": {
+          "correct": 38,
+          "supported": 33,
+          "n": 48,
+          "meanProviderTokens": {
+            "input_tokens": 11739.0,
+            "cached_input_tokens": 9669.3,
+            "output_tokens": 48.0,
+            "reasoning_output_tokens": 1.9
+          },
+          "meanAnswerSeconds": 14.57,
+          "p50p95AnswerSeconds": [
+            13.13,
+            22.95
+          ],
+          "meanFollowups": 0
+        },
+        "sol": {
+          "correct": 43,
+          "supported": 42,
+          "n": 48,
+          "meanProviderTokens": {
+            "input_tokens": 13789.0,
+            "cached_input_tokens": 12245.3,
+            "output_tokens": 57.6,
+            "reasoning_output_tokens": 6.8
+          },
+          "meanAnswerSeconds": 14.35,
+          "p50p95AnswerSeconds": [
+            11.9,
+            22.86
+          ],
+          "meanFollowups": 0
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "serial900 vs flat": {
+      "wins": 15,
+      "losses": 1,
+      "ties": 80,
+      "gainPP": 14.58,
+      "pairedClusterBootstrap95PP": [
+        7.29,
+        22.92
+      ],
+      "familiesPP": {
+        "scanned business and institutional documents": 14.58
+      },
+      "familyResample95PP": [
+        14.58,
+        14.58
+      ],
+      "tiersPP": {
+        "luna": 20.83,
+        "sol": 8.33
+      },
+      "clusters": 48
+    },
+    "serial900 vs nearby": {
+      "wins": 18,
+      "losses": 3,
+      "ties": 75,
+      "gainPP": 15.62,
+      "pairedClusterBootstrap95PP": [
+        7.29,
+        23.96
+      ],
+      "familiesPP": {
+        "scanned business and institutional documents": 15.62
+      },
+      "familyResample95PP": [
+        15.62,
+        15.62
+      ],
+      "tiersPP": {
+        "luna": 29.17,
+        "sol": 2.08
+      },
+      "clusters": 48
+    },
+    "serial500 vs flat": {
+      "wins": 14,
+      "losses": 2,
+      "ties": 80,
+      "gainPP": 12.5,
+      "pairedClusterBootstrap95PP": [
+        4.17,
+        20.83
+      ],
+      "familiesPP": {
+        "scanned business and institutional documents": 12.5
+      },
+      "familyResample95PP": [
+        12.5,
+        12.5
+      ],
+      "tiersPP": {
+        "luna": 16.67,
+        "sol": 8.33
+      },
+      "clusters": 48
+    },
+    "serial500 vs nearby": {
+      "wins": 16,
+      "losses": 3,
+      "ties": 77,
+      "gainPP": 13.54,
+      "pairedClusterBootstrap95PP": [
+        5.21,
+        21.88
+      ],
+      "familiesPP": {
+        "scanned business and institutional documents": 13.54
+      },
+      "familyResample95PP": [
+        13.54,
+        13.54
+      ],
+      "tiersPP": {
+        "luna": 25.0,
+        "sol": 2.08
+      },
+      "clusters": 48
+    }
+  }
+}

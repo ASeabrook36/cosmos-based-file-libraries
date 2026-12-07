@@ -1,0 +1,15 @@
+# Finding the right table before calculating
+
+We removed the active table from 144 original WikiTableQuestions questions and searched a library of 72 tables in each of two disjoint panels. These questions were written by people who could see the intended table. A request such as “what is the name of the circuit listed before portland?” can lose some of its meaning when asked across an entire library. Every method got exactly the same literal question. The search code had access to all original table titles, headers and cell values in its panel. It received no paired source ID, published answer or correct program. [Selection and controls](../../../demo/library_transfer/table_discovery/protocol.md) · [Original Stanford benchmark](https://nlp.stanford.edu/software/sempre/wikitable/)
+
+| Evidence used to find the file | First hit / 144 | Within first three / 144 | First hit on 48 unfiltered questions | First hit on 96 quantity-worded questions |
+|---|---:|---:|---:|---:|
+| Ordinary 190-token hybrid passages | **96** | 120 | **34** | 62 |
+| Ordinary 425-token hybrid passages | 91 | 117 | 32 | 59 |
+| One record of the title and column headings per table | 88 | 110 | 25 | **63** |
+| Short passages combined with title and column-heading search | 92 | **122** | 30 | 62 |
+| Short passages combined with exact field matches and their row or column relationships | 86 | 115 | 30 | 56 |
+
+The row-and-column rule promoted the correct table on eight questions and displaced it on 18, compared with the ordinary short passages. Reassigning cell coordinates within a file changed no top-one successes. Keeping the field values and throwing away the relationship bonus gave the same result. Across the two panels the file-wide field coordinate maps occupied about 140 kB compressed. The separate title-and-column strategy used one additional small vector per table. The trial therefore supports starting the table operation from a conventional passage hit. Users who supply a source file can bypass discovery. All seven rankings, per-source pairs and measured time
+
+We then ran the same automatic calculator on the file each method actually selected, even when it selected the wrong file. On 144 questions, conventional short-passage discovery plus full-table calculation returned 24 published answers from their correct files. Calculation over only the cells in the strongest capped 900-token text reader returned 23 correct answers from the correct files; 18 of those had all source inputs needed by the chosen operation. On the 48 unfiltered questions, both reached 10. The specialized discovery rule also returned 24 correct, fully traced answers. With the target file supplied, the same full-table calculator reached 31/144. These are computed values compared with published answer sets. The tests do not measure a model's final written answer. A valid receipt can still certify a mistaken interpretation of a question. Answers on actually retrieved tables · [Known-table comparison and independent expression callers](../verified-table-operations/readout.md)

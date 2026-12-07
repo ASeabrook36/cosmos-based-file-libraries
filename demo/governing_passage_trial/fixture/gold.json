@@ -1,0 +1,704 @@
+[
+  {
+    "id": "C01",
+    "genre": "contract",
+    "kind": "definition",
+    "question": "Under the Bonterms Cloud Terms, could the provider include the customer's uploaded content in a usage-data benchmark? What must be true before it can send a usage-data benchmark outside the company?",
+    "answer": "Usage Data excludes Customer Data, and materials uploaded to the customer's account are Customer Data; the usage-data permission does not cover the uploaded content. An external usage-data benchmark must both be de-identified so it identifies no customer, user or other person and aggregated across customers.",
+    "facts": [
+      {
+        "text": "Usage Data excludes Customer Data, and materials uploaded to the customer's account are Customer Data; the usage-data permission does not cover the uploaded content.",
+        "evidence": [
+          {
+            "document": "bonterms-cloud.md",
+            "start_line": 261,
+            "end_line": 261,
+            "quote": "“**Usage Data**” means Provider’s technical logs, data and learnings about Customer’s use of the Cloud Service, but excluding Customer Data."
+          },
+          {
+            "document": "bonterms-cloud.md",
+            "start_line": 219,
+            "end_line": 219,
+            "quote": "“**Customer Data**” means any data, content or materials that Customer (including its Users) submits to its Cloud Service accounts, including from Third-Party Platforms."
+          }
+        ]
+      },
+      {
+        "text": "An external usage-data benchmark must both be de-identified so it identifies no customer, user or other person and aggregated across customers.",
+        "evidence": [
+          {
+            "document": "bonterms-cloud.md",
+            "start_line": 19,
+            "end_line": 19,
+            "quote": "**5.4.** Usage Data. Provider may collect Usage Data and use it to operate, improve and support the Cloud Service and for other lawful business purposes, including benchmarking and reports. However, Provider will not disclose Usage Data externally unless it is (a) de-identified so that it does not identify Customer, its Users or any other person and (b) aggregated with data across other customers."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C02",
+    "genre": "contract",
+    "kind": "definition",
+    "question": "In the Bonterms Cloud Terms, a corporation owns exactly half of a subsidiary. Can the subsidiary place its own order with the provider, and would terminating that order terminate the parent's agreement?",
+    "answer": "Exactly 50% ownership meets the control threshold for an Affiliate. The subsidiary may enter its own Order by mutual agreement with the provider. It forms a separate agreement and termination affects only that agreement.",
+    "facts": [
+      {
+        "text": "Exactly 50% ownership meets the control threshold for an Affiliate.",
+        "evidence": [
+          {
+            "document": "bonterms-cloud.md",
+            "start_line": 203,
+            "end_line": 203,
+            "quote": "“**Affiliate**” means an entity controlled, controlling or under common control with a party, where control means at least 50% ownership or power to direct an entity’s management."
+          }
+        ]
+      },
+      {
+        "text": "The subsidiary may enter its own Order by mutual agreement with the provider. It forms a separate agreement and termination affects only that agreement.",
+        "evidence": [
+          {
+            "document": "bonterms-cloud.md",
+            "start_line": 9,
+            "end_line": 9,
+            "quote": "**4. Affiliates**. Customer’s Affiliates may serve as Users under this Agreement. Alternatively, Customer’s Affiliates may enter into their own Orders as mutually agreed with Provider, which creates a separate agreement between each such Affiliate and Provider incorporating this Agreement with the Affiliate treated as “Customer”. Neither Customer nor any Customer Affiliate has any rights under each other’s separate agreement with Provider, and breach or termination of any such separate agreement affects only that agreement."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C03",
+    "genre": "contract",
+    "kind": "definition",
+    "question": "Under Bonterms Professional Services, the cover page designates the work as assigned. Who owns the assigned work itself, what rights does the customer get to incorporated reserved components, and what must the SOW say about those components?",
+    "answer": "The customer owns Assigned Deliverables, whose definition excludes Reserved Materials. Included Reserved Materials are licensed to the customer under the Licensed Deliverables license rather than assigned and must be specifically identified in reasonable detail in the applicable SOW.",
+    "facts": [
+      {
+        "text": "The customer owns Assigned Deliverables, whose definition excludes Reserved Materials.",
+        "evidence": [
+          {
+            "document": "bonterms-services.md",
+            "start_line": 151,
+            "end_line": 151,
+            "quote": "(a)\tAssignment. Assigned Deliverables will be the sole and exclusive property of Customer. Provider will and hereby does irrevocably assign to Customer all right, title and interest in and to Assigned Deliverables and all related Intellectual Property Rights. "
+          },
+          {
+            "document": "bonterms-services.md",
+            "start_line": 15,
+            "end_line": 15,
+            "quote": "2.5.\t“**Assigned Deliverables**” means Deliverables specified by the parties to be assigned by Provider to Customer in accordance with Section 6, but excluding any Third-Party Materials or Reserved Materials."
+          }
+        ]
+      },
+      {
+        "text": "Included Reserved Materials are licensed to the customer under the Licensed Deliverables license rather than assigned and must be specifically identified in reasonable detail in the applicable SOW.",
+        "evidence": [
+          {
+            "document": "bonterms-services.md",
+            "start_line": 157,
+            "end_line": 157,
+            "quote": "(d)\tReserved Materials. Provider will not incorporate into or provide with any Assigned Deliverable any Reserved Materials unless Provider has specifically identified in reasonable detail such Reserved Materials in the applicable SOW. To the extent any Reserved Materials are included in an Assigned Deliverable, such Reserved Materials are hereby licensed by Provider to Customer under the license for Licensed Deliverables in Section 6.2(a). "
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C04",
+    "genre": "contract",
+    "kind": "exception",
+    "question": "Under Bonterms Professional Services, a component's license requires linked code to be made available in source form under that same license. Can the provider include the component in a deliverable if the cover page is silent? Identify the agreement document that can change the default.",
+    "answer": "The requirement in the question fits the agreement's definition of a Copyleft License. The default forbids including it. A provision for that particular deliverable in a SOW may override the default.",
+    "facts": [
+      {
+        "text": "The requirement in the question fits the agreement's definition of a Copyleft License.",
+        "evidence": [
+          {
+            "document": "bonterms-services.md",
+            "start_line": 29,
+            "end_line": 29,
+            "quote": "2.12.\t“**Copyleft License**” means any Open Source license that seeks to require any party that uses, modifies or distributes the licensed code to make such code (or modification or derivative work thereof) or any other code that may be combined with or linked to such code available in source code form under such same license (such as, for example purposes only, any version of the GPL or LGPL, Affero, CPL, Eclipse or Mozilla licenses)."
+          }
+        ]
+      },
+      {
+        "text": "The default forbids including it. A provision for that particular deliverable in a SOW may override the default.",
+        "evidence": [
+          {
+            "document": "bonterms-services.md",
+            "start_line": 137,
+            "end_line": 137,
+            "quote": "(b)\tNo Copyleft. Unless otherwise specified for a particular Deliverable in a SOW (in which case the SOW will control), in no event will Provider incorporate into or include with any Deliverable any Open Source licensed under a Copyleft License. "
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C05",
+    "genre": "contract",
+    "kind": "exception",
+    "question": "Under Bonterms Cloud Terms the provider has received the customer's deletion request after termination. What is the deadline and may the provider keep old backup copies despite it?",
+    "answer": "The deletion deadline is within 60 days of the request. It may retain copies under its standard backup or record retention policies (or as required by law), subject to the security and confidentiality provisions and any DPA.",
+    "facts": [
+      {
+        "text": "The deletion deadline is within 60 days of the request.",
+        "evidence": [
+          {
+            "document": "bonterms-cloud.md",
+            "start_line": 87,
+            "end_line": 87,
+            "quote": "(b) After termination or expiration of this Agreement, within 60 days of request, Provider will delete Customer Data and each party will delete any Confidential Information of the other in its possession or control."
+          }
+        ]
+      },
+      {
+        "text": "It may retain copies under its standard backup or record retention policies (or as required by law), subject to the security and confidentiality provisions and any DPA.",
+        "evidence": [
+          {
+            "document": "bonterms-cloud.md",
+            "start_line": 89,
+            "end_line": 89,
+            "quote": "(c) Nonetheless, the recipient may retain Customer Data or Confidential Information in accordance with its standard backup or record retention policies or as required by Law, subject to Section 5.2 (Security), Section 18 (Confidentiality) and any DPA."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C06",
+    "genre": "contract",
+    "kind": "exception",
+    "question": "Under Bonterms Professional Services, a late project is blamed on an unforeseen utility failure outside the provider's reasonable control. Is that alone enough for force majeure? If it materially disrupts delivery for 16 consecutive days, what can a party terminate and are fees already owed forgiven?",
+    "answer": "The affected party must also take reasonable and customary steps to avoid or mitigate the event’s effects. With the qualifying material impact for at least 15 consecutive days either party may terminate the affected SOW(s) on notice; fees owed by the customer remain payable.",
+    "facts": [
+      {
+        "text": "The affected party must also take reasonable and customary steps to avoid or mitigate the event’s effects.",
+        "evidence": [
+          {
+            "document": "bonterms-services.md",
+            "start_line": 49,
+            "end_line": 49,
+            "quote": "2.22.\t“**Force Majeure**” means an unforeseen event beyond a party’s reasonable control, such as a strike, blockade, war, pandemic, act of terrorism, riot, third-party Internet or utility failure, refusal of government license or natural disaster, where the affected party takes reasonable and customary measures to avoid or mitigate such event’s effects."
+          }
+        ]
+      },
+      {
+        "text": "With the qualifying material impact for at least 15 consecutive days either party may terminate the affected SOW(s) on notice; fees owed by the customer remain payable.",
+        "evidence": [
+          {
+            "document": "bonterms-services.md",
+            "start_line": 325,
+            "end_line": 325,
+            "quote": "17.8.\tForce Majeure. Neither party is liable for a delay or failure to perform this Agreement due to a Force Majeure. If a Force Majeure materially adversely affects delivery of the Services for 15 or more consecutive days, either party may terminate the affected SOW(s) upon notice to the other and Provider will refund to Customer any pre-paid, unused fees for the terminated portion of the SOW Term. However, this Section 17.8 does not limit Customer’s obligations to pay fees owed."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C07",
+    "genre": "contract",
+    "kind": "control",
+    "question": "In Bonterms Cloud Terms, a customer disputes only part of an invoice in good faith. During the discussion period, which amounts must it pay and how long is that period?",
+    "answer": "The discussion period is 15 days. During it the customer need not pay the disputed amount and must timely pay the undisputed amount.",
+    "facts": [
+      {
+        "text": "The discussion period is 15 days. During it the customer need not pay the disputed amount and must timely pay the undisputed amount.",
+        "evidence": [
+          {
+            "document": "bonterms-cloud.md",
+            "start_line": 71,
+            "end_line": 71,
+            "quote": "**12.3.** Payment Disputes. If Customer disputes an invoice in good faith, it will notify Provider within the Payment Period and the parties will seek to resolve the dispute over a 15-day discussion period. Customer is not required to pay disputed amounts during the discussion period, but will timely pay all undisputed amounts. After the discussion period, either party may pursue any available remedies."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C08",
+    "genre": "contract",
+    "kind": "control",
+    "question": "Under the Bonterms Professional Services Agreement who gives whom regular project updates, and are SOW delivery dates part of the update?",
+    "answer": "The provider's project lead updates the customer's project lead regularly on Services and Deliverables, including delivery dates or other timeframes specified in the SOW.",
+    "facts": [
+      {
+        "text": "The provider's project lead updates the customer's project lead regularly on Services and Deliverables, including delivery dates or other timeframes specified in the SOW.",
+        "evidence": [
+          {
+            "document": "bonterms-services.md",
+            "start_line": 123,
+            "end_line": 123,
+            "quote": "4.2.\tProject Updates. Provider’s Project Lead will provide regular updates to Customer’s Project Lead on the status of the Services and Deliverables, including with respect to delivery dates or other timeframes specified in the SOW."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P01",
+    "genre": "policy",
+    "kind": "definition",
+    "question": "For Python contributors, what counts as backwards incompatibility in PEP 387's working sense, and whom should contributors consult if a proposed change cannot raise a deprecation warning?",
+    "answer": "The PEP describes existing code ceasing to function comparably after a change. For changes unable to raise a deprecation warning the steering council should be consulted.",
+    "facts": [
+      {
+        "text": "The PEP describes existing code ceasing to function comparably after a change.",
+        "evidence": [
+          {
+            "document": "pep-0387.md",
+            "start_line": 11,
+            "end_line": 11,
+            "quote": "This PEP takes the perspective that “backwards incompatibility” means preexisting code ceases to comparatively function after a change. It is acknowledged that this is not a concrete definition, but the expectation is people in general understand what is meant by “backwards incompatibility”, and if they are unsure they may ask the Python development team and/or steering council for guidance."
+          }
+        ]
+      },
+      {
+        "text": "For changes unable to raise a deprecation warning the steering council should be consulted.",
+        "evidence": [
+          {
+            "document": "pep-0387.md",
+            "start_line": 55,
+            "end_line": 55,
+            "quote": "For changes that are unable to raise a deprecation warning, consult with the steering council."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P02",
+    "genre": "policy",
+    "kind": "definition",
+    "question": "PEP 387 marks an API as softly deprecated. What does that mean for existing callers and does time spent in that state let the developers skip the regular deprecation process if they later choose removal?",
+    "answer": "Existing code may safely keep using it; use for new code is discouraged. If regular deprecation is later chosen the normal backwards compatibility rules apply, with no exemption for the prior soft deprecation.",
+    "facts": [
+      {
+        "text": "Existing code may safely keep using it; use for new code is discouraged.",
+        "evidence": [
+          {
+            "document": "pep-0387.md",
+            "start_line": 61,
+            "end_line": 61,
+            "quote": "A soft deprecation can be used when using an API which should no longer be used to write new code, but it remains safe to continue using it in existing code. The API remains documented and tested, but will not be developed further (no enhancement)."
+          }
+        ]
+      },
+      {
+        "text": "If regular deprecation is later chosen the normal backwards compatibility rules apply, with no exemption for the prior soft deprecation.",
+        "evidence": [
+          {
+            "document": "pep-0387.md",
+            "start_line": 67,
+            "end_line": 67,
+            "quote": "If the decision is made to deprecate (in the regular sense) a feature that is currently soft deprecated, the deprecation must follow the Backwards Compatibility Rules (i.e., there is no exception because the feature is already soft deprecated)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P03",
+    "genre": "policy",
+    "kind": "definition",
+    "question": "Under Python's governance rules a core developer is still on the list but has moved to inactive status. May they nominate a steering council candidate on that basis, and how could they regain the privilege?",
+    "answer": "No. An inactive core member remains listed but loses active privileges such as nominating council candidates. After resuming contributions they can switch back to active status at will.",
+    "facts": [
+      {
+        "text": "No. An inactive core member remains listed but loses active privileges such as nominating council candidates.",
+        "evidence": [
+          {
+            "document": "pep-0013.md",
+            "start_line": 181,
+            "end_line": 181,
+            "quote": "There’s no time limit on core team membership. However, in order to provide the general public with a reasonable idea of how many people maintain Python, core team members who have stopped contributing are encouraged to declare themselves as “inactive”. Those who haven’t made any non-trivial contribution in two years may be asked to move themselves to this category, and moved there if they don’t respond. To record and honor their contributions, inactive team members will continue to be listed alongside active core team members; and, if they later resume contributing, they can switch back to active status at will. While someone is in inactive status, though, they lose their active privileges like voting or nominating for the steering council, and commit access."
+          }
+        ]
+      },
+      {
+        "text": "After resuming contributions they can switch back to active status at will.",
+        "evidence": [
+          {
+            "document": "pep-0013.md",
+            "start_line": 181,
+            "end_line": 181,
+            "quote": "There’s no time limit on core team membership. However, in order to provide the general public with a reasonable idea of how many people maintain Python, core team members who have stopped contributing are encouraged to declare themselves as “inactive”. Those who haven’t made any non-trivial contribution in two years may be asked to move themselves to this category, and moved there if they don’t respond. To record and honor their contributions, inactive team members will continue to be listed alongside active core team members; and, if they later resume contributing, they can switch back to active status at will. While someone is in inactive status, though, they lose their active privileges like voting or nominating for the steering council, and commit access."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P04",
+    "genre": "policy",
+    "kind": "exception",
+    "question": "Under Python governance, three of five non-abstaining steering council members support a motion. Would that carry an ordinary motion and would the identical tally suffice to eject someone from the core team?",
+    "answer": "Three of five is a strict majority of non-abstaining members and passes an ordinary council motion. Ejection needs at least two thirds: four out of five, so three is insufficient.",
+    "facts": [
+      {
+        "text": "Three of five is a strict majority of non-abstaining members and passes an ordinary council motion.",
+        "evidence": [
+          {
+            "document": "pep-0013.md",
+            "start_line": 65,
+            "end_line": 65,
+            "quote": "To use its powers, the council votes. Every council member must either vote or explicitly abstain. Members with conflicts of interest on a particular vote must abstain. Passing requires a strict majority of non-abstaining council members."
+          }
+        ]
+      },
+      {
+        "text": "Ejection needs at least two thirds: four out of five, so three is insufficient.",
+        "evidence": [
+          {
+            "document": "pep-0013.md",
+            "start_line": 105,
+            "end_line": 105,
+            "quote": "In exceptional circumstances, it may be necessary to remove someone from the core team against their will. (For example: egregious and ongoing code of conduct violations.) This can be accomplished by a steering council vote, but unlike other steering council votes, this requires at least a two-thirds majority. With 5 members voting, this means that a 3:2 vote is insufficient; 4:1 in favor is the minimum required for such a vote to succeed. In addition, this is the one power of the steering council which cannot be delegated, and this power cannot be used while a vote of no confidence is in process."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P05",
+    "genre": "policy",
+    "kind": "exception",
+    "question": "Under Python governance can the 'Current steering council' list be refreshed without a vote, and how would changing the actual governance rules be approved instead?",
+    "answer": "Refreshing the current-members section with current information requires no vote. Substantive changes require at least two-thirds of votes cast in a core team vote that should remain open for two weeks.",
+    "facts": [
+      {
+        "text": "Refreshing the current-members section with current information requires no vote.",
+        "evidence": [
+          {
+            "document": "pep-0013.md",
+            "start_line": 189,
+            "end_line": 189,
+            "quote": "No vote is required to update note blocks and the “Current steering council” and “History of council elections” sections with current information."
+          }
+        ]
+      },
+      {
+        "text": "Substantive changes require at least two-thirds of votes cast in a core team vote that should remain open for two weeks.",
+        "evidence": [
+          {
+            "document": "pep-0013.md",
+            "start_line": 187,
+            "end_line": 187,
+            "quote": "Changes to this document require at least a two-thirds majority of votes cast in a core team vote which should be open for two weeks."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P06",
+    "genre": "policy",
+    "kind": "exception",
+    "question": "Under PEP 387, what is the minimum normal deprecation period and can maintainers shorten it on their own just because few users seem affected?",
+    "answer": "The normal minimum is two years. The steering council may grant a shorter period only in extreme circumstances; a maintainer's impression that few users are affected is not permission.",
+    "facts": [
+      {
+        "text": "The normal minimum is two years.",
+        "evidence": [
+          {
+            "document": "pep-0387.md",
+            "start_line": 51,
+            "end_line": 51,
+            "quote": "Unless it is going through the deprecation process below, the behavior of an API must not change in an incompatible fashion between any two consecutive releases. Python’s yearly release process (PEP 602) means that the deprecation period must last at least two years."
+          }
+        ]
+      },
+      {
+        "text": "The steering council may grant a shorter period only in extreme circumstances; a maintainer's impression that few users are affected is not permission.",
+        "evidence": [
+          {
+            "document": "pep-0387.md",
+            "start_line": 57,
+            "end_line": 57,
+            "quote": "The steering council may grant exceptions to this policy. In particular, they may shorten the required deprecation period for a feature. Exceptions are only granted for extreme situations such as dangerously broken or insecure features or features no one could reasonably be depending on (e.g., support for completely obsolete platforms)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P07",
+    "genre": "policy",
+    "kind": "control",
+    "question": "Under Python governance, if the election software has not resolved a tie between steering council candidates, how can the winner be settled?",
+    "answer": "Tied candidates can settle it by mutual agreement; otherwise the winner is chosen at random.",
+    "facts": [
+      {
+        "text": "Tied candidates can settle it by mutual agreement; otherwise the winner is chosen at random.",
+        "evidence": [
+          {
+            "document": "pep-0013.md",
+            "start_line": 75,
+            "end_line": 75,
+            "quote": "Phase 2: Each core team member can assign zero to five stars to each candidate. Voting is performed anonymously. The outcome of the vote is determined using the STAR voting system, modified to use the Multi-winner Bloc STAR approach. If a tie that is not automatically resolved by the election software occurs, it may be resolved by mutual agreement among the candidates, or else the winner will be chosen at random."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P08",
+    "genre": "policy",
+    "kind": "control",
+    "question": "Under PEP 387, is absence of documentation by itself enough to call a Python API private? What if the API is publicly documented as private?",
+    "answer": "Lack of documentation alone does not automatically make it private. An API publicly documented as private is outside the public API.",
+    "facts": [
+      {
+        "text": "Lack of documentation alone does not automatically make it private. An API publicly documented as private is outside the public API.",
+        "evidence": [
+          {
+            "document": "pep-0387.md",
+            "start_line": 37,
+            "end_line": 37,
+            "quote": "Anything documented publicly as being private. Note that if something is not documented at all, it is not automatically considered private."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "W01",
+    "genre": "wiki",
+    "kind": "definition",
+    "question": "In MediaWiki Help, what normally happens to a reader following a hard redirect, and how can that reader inspect the original redirect page after arriving?",
+    "answer": "A hard redirect takes the reader directly to its target and the target page shows a small notice below the title. The notice provides a link back to view the redirect page.",
+    "facts": [
+      {
+        "text": "A hard redirect takes the reader directly to its target and the target page shows a small notice below the title.",
+        "evidence": [
+          {
+            "document": "help-redirects.md",
+            "start_line": 21,
+            "end_line": 21,
+            "quote": "When a hard redirect is followed, the target page is immediately displayed, with a small notice below the page title to indicate you arrived here indirectly."
+          }
+        ]
+      },
+      {
+        "text": "The notice provides a link back to view the redirect page.",
+        "evidence": [
+          {
+            "document": "help-redirects.md",
+            "start_line": 29,
+            "end_line": 29,
+            "quote": "You can use the link in this notice to view the redirect page. This link adds the &redirect=no URL parameter."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "W02",
+    "genre": "wiki",
+    "kind": "definition",
+    "question": "In MediaWiki, a template alias points to a page which is itself a redirect. What is that arrangement called, and how does including it differ from including a single redirect to a template?",
+    "answer": "A page redirecting to another redirect is a double redirect. A double redirect does not work for inclusion. For a single redirect the target is included with the same parameters and without a redirect message.",
+    "facts": [
+      {
+        "text": "A page redirecting to another redirect is a double redirect.",
+        "evidence": [
+          {
+            "document": "help-redirects.md",
+            "start_line": 107,
+            "end_line": 107,
+            "quote": "A double redirect is a page redirecting to a page which is itself a redirect, and it will not work. Instead, people will be presented with a view of the next redirect page. This is a deliberate restriction, partly to prevent infinite loops, and partly to keep things simple."
+          }
+        ]
+      },
+      {
+        "text": "A double redirect does not work for inclusion. For a single redirect the target is included with the same parameters and without a redirect message.",
+        "evidence": [
+          {
+            "document": "help-redirects.md",
+            "start_line": 135,
+            "end_line": 135,
+            "quote": "When a page called for inclusion is a redirect page, the redirect target is included instead, with the same parameters, without any redirect message. A double redirect does not work."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "W03",
+    "genre": "wiki",
+    "kind": "definition",
+    "question": "In MediaWiki Help, when do the slashes in a title represent a parent/child hierarchy rather than literal punctuation, and which parent pages get automatic breadcrumbs?",
+    "answer": "With subpages enabled in the namespace a slash divides the title into levels; with subpages disabled it is just part of the name. A subpage has breadcrumbs only for parent pages that actually exist; there are no such breadcrumbs if subpages are turned off.",
+    "facts": [
+      {
+        "text": "With subpages enabled in the namespace a slash divides the title into levels; with subpages disabled it is just part of the name.",
+        "evidence": [
+          {
+            "document": "help-subpages.md",
+            "start_line": 7,
+            "end_line": 7,
+            "quote": "By default, MediaWiki's subpage feature is turned off in the main namespace, but can be used on talk pages and user pages. See Help:Namespaces for description of namespaces and $wgNamespacesWithSubpages to learn how to modify this default behavior. In namespaces where the feature is switched off, any forward slashes (/) within a page name are simply part of the page name and do nothing special."
+          },
+          {
+            "document": "help-subpages.md",
+            "start_line": 9,
+            "end_line": 9,
+            "quote": "When subpages are enabled in a namespace, a forward slash in the title of a page always causes the page to be a subpage. If this is not desired, you can #Bypass subpages using alternative characters."
+          }
+        ]
+      },
+      {
+        "text": "A subpage has breadcrumbs only for parent pages that actually exist; there are no such breadcrumbs if subpages are turned off.",
+        "evidence": [
+          {
+            "document": "help-subpages.md",
+            "start_line": 99,
+            "end_line": 99,
+            "quote": "Breadcrumb links will appear automatically at the top of the subpage, linking to each parent page that exists. These links do not appear, however, if the parent pages have not yet been created or if the subpage feature is turned off."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "W04",
+    "genre": "wiki",
+    "kind": "exception",
+    "question": "On a MediaWiki site with $wgDisableHardRedirects enabled, what happens to an attempted hard redirect to a different wiki, and what must the reader do to reach the destination?",
+    "answer": "The attempted cross-wiki hard redirect is automatically softened. On a soft redirect the reader stays on the redirect page and must click the link to reach its target.",
+    "facts": [
+      {
+        "text": "The attempted cross-wiki hard redirect is automatically softened.",
+        "evidence": [
+          {
+            "document": "help-redirects.md",
+            "start_line": 15,
+            "end_line": 15,
+            "quote": "In wikis with $wgDisableHardRedirects enabled (such as most public Wikimedia projects), it's not possible to create a hard redirect to special pages (e.g. Special:MyLanguage) or pages located on another wiki; they will be automatically \"softened\"."
+          }
+        ]
+      },
+      {
+        "text": "On a soft redirect the reader stays on the redirect page and must click the link to reach its target.",
+        "evidence": [
+          {
+            "document": "help-redirects.md",
+            "start_line": 13,
+            "end_line": 13,
+            "quote": "Soft redirection: Readers are left on the redirect page but given the option of clicking the link to the target page. Usually this is achieved via a template; see corresponding article on Meta."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "W05",
+    "genre": "wiki",
+    "kind": "exception",
+    "question": "MediaWiki Help describes using a look-alike slash in a page title. Is this workaround necessary merely to avoid creating a subpage in the default main namespace? If it is used in a namespace with subpages enabled, what extra redirect is needed for finding that page?",
+    "answer": "No. Subpages are disabled by default in the main namespace, where an ordinary slash is literal. For the look-alike slash workaround a redirect from the title with the ordinary slash must be created for linking and search.",
+    "facts": [
+      {
+        "text": "No. Subpages are disabled by default in the main namespace, where an ordinary slash is literal.",
+        "evidence": [
+          {
+            "document": "help-subpages.md",
+            "start_line": 7,
+            "end_line": 7,
+            "quote": "By default, MediaWiki's subpage feature is turned off in the main namespace, but can be used on talk pages and user pages. See Help:Namespaces for description of namespaces and $wgNamespacesWithSubpages to learn how to modify this default behavior. In namespaces where the feature is switched off, any forward slashes (/) within a page name are simply part of the page name and do nothing special."
+          }
+        ]
+      },
+      {
+        "text": "For the look-alike slash workaround a redirect from the title with the ordinary slash must be created for linking and search.",
+        "evidence": [
+          {
+            "document": "help-subpages.md",
+            "start_line": 327,
+            "end_line": 327,
+            "quote": "As a consequence of the forward slash being a reserved character when subpages are enabled, an alternative character might be needed. Back slashes (\\) are treated as normal characters in subpage naming and can be used in place of forward slashes. Additionally, as a crude hack, a character similar to the forward slash or solidus (U+002F) can be used instead, such as the \"big solidus\" (U+29F8), which results in Foo⧸bar (cf. a real slash: Foo/bar), or the fraction slash (U+2044), which results in Foo⁄bar. Three possible technical disadvantages (apart from the visual difference from a real slash) arise from this hack:"
+          },
+          {
+            "document": "help-subpages.md",
+            "start_line": 331,
+            "end_line": 331,
+            "quote": "Redirects from the title with a slash must be created, so that linking and search will work correctly."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "W06",
+    "genre": "wiki",
+    "kind": "exception",
+    "question": "A MediaWiki editor moves a page and wants to move it back over the automatic redirect. When will that redirect simply be overwritten, and who can do the delete-and-move if those conditions fail?",
+    "answer": "To overwrite it without deleting it, the redirect must have only one edit and target the old page name of the page now being moved. If it has more history or points somewhere else, only an administrator can delete-and-move.",
+    "facts": [
+      {
+        "text": "To overwrite it without deleting it, the redirect must have only one edit and target the old page name of the page now being moved.",
+        "evidence": [
+          {
+            "document": "help-redirects.md",
+            "start_line": 99,
+            "end_line": 99,
+            "quote": "If you want to move a page over a redirect that has only one edit in its history and targeted to the old page name, there is no need to delete the redirect: it is overwritten. If the redirect has more than one history entry, or the redirect target is somewhere else, then it can only be deleted-and-moved by an administrator."
+          }
+        ]
+      },
+      {
+        "text": "If it has more history or points somewhere else, only an administrator can delete-and-move.",
+        "evidence": [
+          {
+            "document": "help-redirects.md",
+            "start_line": 99,
+            "end_line": 99,
+            "quote": "If you want to move a page over a redirect that has only one edit in its history and targeted to the old page name, there is no need to delete the redirect: it is overwritten. If the redirect has more than one history entry, or the redirect target is somewhere else, then it can only be deleted-and-moved by an administrator."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "W07",
+    "genre": "wiki",
+    "kind": "control",
+    "question": "According to MediaWiki Help, when renaming a parent page which permission lets a user automatically move its subpages, and how many can it move that way?",
+    "answer": "The move-subpages right provides the option to move up to 100 subpages automatically.",
+    "facts": [
+      {
+        "text": "The move-subpages right provides the option to move up to 100 subpages automatically.",
+        "evidence": [
+          {
+            "document": "help-subpages.md",
+            "start_line": 103,
+            "end_line": 103,
+            "quote": "If you move (rename) a parent page, you will be shown a list of the subpages, and users with the move-subpages user right will have the option to automatically move subpages (up to 100)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "W08",
+    "genre": "wiki",
+    "kind": "control",
+    "question": "According to MediaWiki Help, what happens if a redirect's target does not exist and which special page lists all such redirects?",
+    "answer": "The redirect is broken and does not redirect. Special:BrokenRedirects lists all broken redirects.",
+    "facts": [
+      {
+        "text": "The redirect is broken and does not redirect. Special:BrokenRedirects lists all broken redirects.",
+        "evidence": [
+          {
+            "document": "help-redirects.md",
+            "start_line": 123,
+            "end_line": 123,
+            "quote": "If the target page does not exist, the redirect is broken: redirection will not occur. You may find all broken redirects at Special:BrokenRedirects."
+          }
+        ]
+      }
+    ]
+  }
+]

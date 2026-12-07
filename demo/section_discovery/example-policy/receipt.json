@@ -1,0 +1,153 @@
+{
+  "example": "Fictional Port Juniper Works policy. Demonstration only.",
+  "question": "A duty pump failure has stopped service. Only the maker supplies a replacement cartridge compatible with the installed housing. Can we order from just the maker, what do we need to record, and which role must give final written approval before the order goes out?",
+  "interface": "Codex native MCP client, headings arm",
+  "model": "gpt-6.2-sol",
+  "authentication": "ChatGPT quota",
+  "azureSpendUSD": 0,
+  "versions": {
+    "v1": {
+      "corpusSHA256": {
+        "delegation-register.md": "f84e243c893f8024915adeeda2808bf80549583c64f26dcac26ad7548bade67a",
+        "planned-refits.md": "1fc6ce35da17d721ec3b740f50ebd15f7cf8c05aa2505c7c266ead1c4e53dbfb",
+        "purchasing-rules.md": "74a9d839ff8ac258b9ed6f31027b1f390575042a63e65711109cd2ac4617979f"
+      },
+      "traceSHA256": "39a3643442edb00740cbad2aaf88aa2b4575256a6d94405094e4c271ffddcec9",
+      "answer": "Yes. You can order the cartridge from the maker alone because the pump failure stopped service and only the maker can supply a cartridge compatible with the installed housing. (purchasing-rules.md:L9-L15)\n\nBefore sending the order, record the time service stopped and attach the engineer’s compatibility note. The **East Dock Controller** must give written approval under authority code **R-17** before the order goes out. (purchasing-rules.md:L9-L15; delegation-register.md:L5-L11)",
+      "usage": {
+        "input_tokens": 60503,
+        "cached_input_tokens": 46592,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 397,
+        "reasoning_output_tokens": 0
+      },
+      "calls": [
+        {
+          "tool": "search_passages",
+          "arguments": {
+            "query": "single source procurement emergency compatible original manufacturer final written approval"
+          },
+          "responseSHA256": "a65ef4551570a2800a39f4eef6928a2632a7fa835e762113187e26b8bbc458f1",
+          "deliveredCitations": [
+            "purchasing-rules.md:L9-L15",
+            "delegation-register.md:L5-L11",
+            "purchasing-rules.md:L5-L8"
+          ]
+        },
+        {
+          "tool": "search_passages",
+          "arguments": {
+            "query": "duty pump failure replacement cartridge installed housing only maker service stopped"
+          },
+          "responseSHA256": "d1a22f78a6a2a9dffb34329da153e534fa28125de10a764b4e735caf87b687a9",
+          "deliveredCitations": [
+            "purchasing-rules.md:L9-L15",
+            "planned-refits.md:L5-L9"
+          ]
+        },
+        {
+          "tool": "search_passages",
+          "arguments": {
+            "query": "sole source emergency procurement record final written approval order"
+          },
+          "responseSHA256": "a65ef4551570a2800a39f4eef6928a2632a7fa835e762113187e26b8bbc458f1",
+          "deliveredCitations": [
+            "purchasing-rules.md:L9-L15",
+            "delegation-register.md:L5-L11",
+            "purchasing-rules.md:L5-L8"
+          ]
+        },
+        {
+          "tool": "read_source",
+          "arguments": {
+            "reference": "purchasing-rules.md@74a9d839ff8ac258b9ed6f31027b1f390575042a63e65711109cd2ac4617979f#n3"
+          },
+          "responseSHA256": "44cf483369536c639eaecb15bc2390383e65f17aba95000ff2fe0600d1975ab9",
+          "deliveredCitations": [
+            "purchasing-rules.md:L9-L15"
+          ]
+        },
+        {
+          "tool": "read_source",
+          "arguments": {
+            "reference": "delegation-register.md@f84e243c893f8024915adeeda2808bf80549583c64f26dcac26ad7548bade67a#n2"
+          },
+          "responseSHA256": "fe240771ffb4c40c09812c4f0bf189812273c1722d6b586ffaa1d1b2481ed234",
+          "deliveredCitations": [
+            "delegation-register.md:L5-L11"
+          ]
+        }
+      ]
+    },
+    "v2": {
+      "corpusSHA256": {
+        "delegation-register.md": "df835ac580d697d65056aa1c7b10ec9a67087f1dc0f2fb4d800788e04169bc45",
+        "planned-refits.md": "1fc6ce35da17d721ec3b740f50ebd15f7cf8c05aa2505c7c266ead1c4e53dbfb",
+        "purchasing-rules.md": "74a9d839ff8ac258b9ed6f31027b1f390575042a63e65711109cd2ac4617979f"
+      },
+      "traceSHA256": "d9a8fe8b01e85b100faf2370845d8a392e0c8ab0613ff116eacf08eeac163fef",
+      "answer": "**Yes.** You can order the cartridge from the maker alone because the pump failure stopped service and only the maker can supply a cartridge compatible with the installed housing. (`purchasing-rules.md:L9-L11`)\n\nBefore sending the order, **record the time service stopped** and **attach the engineer’s compatibility note**. (`purchasing-rules.md:L11-L13`)\n\nThe **Works Assurance Lead** must give final written approval under authority code **R-17** before the order goes out. (`purchasing-rules.md:L11-L13`, `delegation-register.md:L7-L9`)",
+      "usage": {
+        "input_tokens": 58578,
+        "cached_input_tokens": 36352,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 437,
+        "reasoning_output_tokens": 0
+      },
+      "calls": [
+        {
+          "tool": "search_passages",
+          "arguments": {
+            "query": "single source sole source emergency procurement compatibility final written approval pump cartridge"
+          },
+          "responseSHA256": "8c3b19b60d4b88c16c4fe31ec2d4e8565048390e29d74b49f2cea584d1d0ba9c",
+          "deliveredCitations": [
+            "purchasing-rules.md:L9-L15",
+            "planned-refits.md:L5-L9",
+            "delegation-register.md:L5-L11"
+          ]
+        },
+        {
+          "tool": "find_sections",
+          "arguments": {
+            "query": "procurement sole source emergency purchase duty pump maker compatible cartridge final written approval"
+          },
+          "responseSHA256": "a703505026e6a7bf64f06a9468adbbb4e0c57d266af16b3178e33212e8f9b710",
+          "deliveredCitations": []
+        },
+        {
+          "tool": "read_source",
+          "arguments": {
+            "reference": "delegation-register.md@df835ac580d697d65056aa1c7b10ec9a67087f1dc0f2fb4d800788e04169bc45#n2"
+          },
+          "responseSHA256": "9101af82ee91165334584d563b7d10e3ddef4951fd5dad46655efa59e281e209",
+          "deliveredCitations": [
+            "delegation-register.md:L5-L11"
+          ]
+        },
+        {
+          "tool": "read_source",
+          "arguments": {
+            "reference": "purchasing-rules.md@74a9d839ff8ac258b9ed6f31027b1f390575042a63e65711109cd2ac4617979f#n3"
+          },
+          "responseSHA256": "44cf483369536c639eaecb15bc2390383e65f17aba95000ff2fe0600d1975ab9",
+          "deliveredCitations": [
+            "purchasing-rules.md:L9-L15"
+          ]
+        },
+        {
+          "tool": "search_passages",
+          "arguments": {
+            "query": "R-17 final written approval before order approval delegation amendment compatibility note outage record"
+          },
+          "responseSHA256": "e55753c89779d1ce9f7738d8554aa3c165dceed19b48ff482bdc79cd880000ad",
+          "deliveredCitations": [
+            "purchasing-rules.md:L9-L15",
+            "delegation-register.md:L5-L11",
+            "purchasing-rules.md:L5-L8"
+          ]
+        }
+      ]
+    }
+  }
+}

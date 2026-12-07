@@ -1,0 +1,5 @@
+# Historical native replay thread
+
+The first 24 native answers ran with the originally sealed reader. During local verification the shared replay lock serialized calls but workers could still hand a SQLite connection to a different thread. Python correctly rejected this. Three answer grades and six independent judge calls had already finished.
+
+The execution adapter dispatches each existing replay operation to a dedicated thread. That thread both opens and queries the original in-memory SQLite connection. It preserves all source code inside the original replay operation, all actual captured sessions, the scheduled jobs and graders, the published native tool modules, prompts and allowance. The adapter is applied in a separate process. Preflight checks all 24 existing traces concurrently and verifies every returned packet against its original source. The amendment records this text and the adapter hashes next to the original unchanged freeze. Subsequent publication and offline replay use the amended entry point.

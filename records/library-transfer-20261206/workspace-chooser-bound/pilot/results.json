@@ -1,0 +1,216 @@
+{
+  "all": {
+    "read": {
+      "n": 24,
+      "supported": 4,
+      "grounded": 6,
+      "assertedErrors": 0,
+      "official": 6,
+      "actions": {
+        "whole": 6,
+        "nearby": 12,
+        "finish": 6
+      },
+      "valid": 24,
+      "meanInput": 1816.125,
+      "meanOutput": 187.58333333333334,
+      "medianSeconds": 10.941304875537753,
+      "meanCalls": 1.75
+    },
+    "source": {
+      "n": 24,
+      "supported": 2,
+      "grounded": 6,
+      "assertedErrors": 0,
+      "official": 6,
+      "actions": {
+        "context": 10,
+        "calculate": 2,
+        "nearby": 6,
+        "null": 5,
+        "whole": 1
+      },
+      "calculationReplay": {
+        "verified": 2
+      },
+      "valid": 19,
+      "meanInput": 1937.7916666666667,
+      "meanOutput": 288.875,
+      "medianSeconds": 13.841065167449415,
+      "meanCalls": 2.0
+    },
+    "paired95PP": [
+      -16.666666666666668,
+      0.0
+    ]
+  },
+  "product_manager": {
+    "read": {
+      "n": 12,
+      "supported": 0,
+      "grounded": 0,
+      "assertedErrors": 0,
+      "official": 0,
+      "actions": {
+        "whole": 1,
+        "nearby": 6,
+        "finish": 5
+      },
+      "valid": 12,
+      "meanInput": 1674.75,
+      "meanOutput": 189.08333333333334,
+      "medianSeconds": 10.941304875537753,
+      "meanCalls": 1.5833333333333333
+    },
+    "source": {
+      "n": 12,
+      "supported": 0,
+      "grounded": 2,
+      "assertedErrors": 0,
+      "official": 2,
+      "actions": {
+        "context": 6,
+        "calculate": 1,
+        "nearby": 4,
+        "null": 1
+      },
+      "calculationReplay": {
+        "verified": 1
+      },
+      "valid": 11,
+      "meanInput": 2010.3333333333333,
+      "meanOutput": 288.25,
+      "medianSeconds": 13.499675854574889,
+      "meanCalls": 2.0
+    },
+    "paired95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  "backend_developer": {
+    "read": {
+      "n": 12,
+      "supported": 4,
+      "grounded": 6,
+      "assertedErrors": 0,
+      "official": 6,
+      "actions": {
+        "whole": 5,
+        "nearby": 6,
+        "finish": 1
+      },
+      "valid": 12,
+      "meanInput": 1957.5,
+      "meanOutput": 186.08333333333334,
+      "medianSeconds": 10.860926041379571,
+      "meanCalls": 1.9166666666666667
+    },
+    "source": {
+      "n": 12,
+      "supported": 2,
+      "grounded": 4,
+      "assertedErrors": 0,
+      "official": 4,
+      "actions": {
+        "context": 4,
+        "null": 4,
+        "nearby": 2,
+        "calculate": 1,
+        "whole": 1
+      },
+      "calculationReplay": {
+        "verified": 1
+      },
+      "valid": 8,
+      "meanInput": 1865.25,
+      "meanOutput": 289.5,
+      "medianSeconds": 13.91520666796714,
+      "meanCalls": 2.0
+    },
+    "paired95PP": [
+      -33.333333333333336,
+      0.0
+    ]
+  },
+  "small": {
+    "read": {
+      "n": 12,
+      "supported": 1,
+      "grounded": 3,
+      "assertedErrors": 0,
+      "official": 3,
+      "actions": {
+        "whole": 6,
+        "finish": 6
+      },
+      "valid": 12,
+      "meanInput": 1514.3333333333333,
+      "meanOutput": 207.16666666666666,
+      "medianSeconds": 3.2820343126077205,
+      "meanCalls": 1.5
+    },
+    "source": {
+      "n": 12,
+      "supported": 2,
+      "grounded": 3,
+      "assertedErrors": 0,
+      "official": 3,
+      "actions": {
+        "context": 10,
+        "null": 1,
+        "whole": 1
+      },
+      "valid": 11,
+      "meanInput": 1837.1666666666667,
+      "meanOutput": 293.3333333333333,
+      "medianSeconds": 7.339328437345102,
+      "meanCalls": 2.0
+    },
+    "paired95PP": [
+      0.0,
+      25.0
+    ]
+  },
+  "large": {
+    "read": {
+      "n": 12,
+      "supported": 3,
+      "grounded": 3,
+      "assertedErrors": 0,
+      "official": 3,
+      "actions": {
+        "nearby": 12
+      },
+      "valid": 12,
+      "meanInput": 2117.9166666666665,
+      "meanOutput": 168.0,
+      "medianSeconds": 15.795569270849228,
+      "meanCalls": 2.0
+    },
+    "source": {
+      "n": 12,
+      "supported": 0,
+      "grounded": 3,
+      "assertedErrors": 0,
+      "official": 3,
+      "actions": {
+        "calculate": 2,
+        "nearby": 6,
+        "null": 4
+      },
+      "calculationReplay": {
+        "verified": 2
+      },
+      "valid": 8,
+      "meanInput": 2038.4166666666667,
+      "meanOutput": 284.4166666666667,
+      "medianSeconds": 25.051597459008917,
+      "meanCalls": 2.0
+    },
+    "paired95PP": [
+      -41.666666666666664,
+      -8.333333333333334
+    ]
+  }
+}

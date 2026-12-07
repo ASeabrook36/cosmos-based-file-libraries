@@ -1,0 +1,183 @@
+{
+  "byCorpus": {
+    "Spider": {
+      "total": 1101,
+      "sourceDatabases": 40,
+      "translated": 262,
+      "returned": 254,
+      "referenceEqual": 254,
+      "distinctSourceKeysReopened": 254,
+      "nonempty": 250,
+      "empty": 4,
+      "rowsAmongSuccessfulMedian": 5.0,
+      "meanResponseTokens": 210.748031496063,
+      "medianResponseTokens": 188.5,
+      "scalar": 59,
+      "eitherExact": 313,
+      "sourceSize": {
+        "900": {
+          "wholeFits": 580,
+          "returnedBeyondWhole": 4,
+          "nonemptyBeyondWhole": 4,
+          "eitherWholeOrProjection": 584
+        },
+        "1900": {
+          "wholeFits": 592,
+          "returnedBeyondWhole": 0,
+          "nonemptyBeyondWhole": 0,
+          "eitherWholeOrProjection": 592
+        },
+        "5000": {
+          "wholeFits": 597,
+          "returnedBeyondWhole": 0,
+          "nonemptyBeyondWhole": 0,
+          "eitherWholeOrProjection": 597
+        }
+      },
+      "tieCut": 5,
+      "refusedAcceptedShape": {
+        "complete result exceeds the row cap": 5,
+        "complete result and receipt exceed the token cap": 3
+      },
+      "missingOrdering": 0
+    },
+    "KaggleDBQA": {
+      "total": 76,
+      "sourceDatabases": 4,
+      "translated": 21,
+      "returned": 15,
+      "referenceEqual": 15,
+      "distinctSourceKeysReopened": 15,
+      "nonempty": 15,
+      "empty": 0,
+      "rowsAmongSuccessfulMedian": 1,
+      "meanResponseTokens": 189.8,
+      "medianResponseTokens": 185,
+      "scalar": 0,
+      "eitherExact": 15,
+      "sourceSize": {
+        "900": {
+          "wholeFits": 5,
+          "returnedBeyondWhole": 12,
+          "nonemptyBeyondWhole": 12,
+          "eitherWholeOrProjection": 17
+        },
+        "1900": {
+          "wholeFits": 5,
+          "returnedBeyondWhole": 12,
+          "nonemptyBeyondWhole": 12,
+          "eitherWholeOrProjection": 17
+        },
+        "5000": {
+          "wholeFits": 5,
+          "returnedBeyondWhole": 12,
+          "nonemptyBeyondWhole": 12,
+          "eitherWholeOrProjection": 17
+        }
+      },
+      "tieCut": 0,
+      "refusedAcceptedShape": {
+        "complete result exceeds the row cap": 6
+      },
+      "missingOrdering": 0
+    }
+  },
+  "planningReserves": {
+    "Spider": {
+      "total": 12,
+      "sourceDatabases": 10,
+      "translated": 12,
+      "returned": 11,
+      "referenceEqual": 11,
+      "distinctSourceKeysReopened": 11,
+      "nonempty": 11,
+      "empty": 0,
+      "rowsAmongSuccessfulMedian": 4,
+      "meanResponseTokens": 238.54545454545453,
+      "medianResponseTokens": 186,
+      "scalar": 0,
+      "eitherExact": 11,
+      "sourceSize": {
+        "900": {
+          "wholeFits": 10,
+          "returnedBeyondWhole": 1,
+          "nonemptyBeyondWhole": 1,
+          "eitherWholeOrProjection": 11
+        },
+        "1900": {
+          "wholeFits": 11,
+          "returnedBeyondWhole": 0,
+          "nonemptyBeyondWhole": 0,
+          "eitherWholeOrProjection": 11
+        },
+        "5000": {
+          "wholeFits": 11,
+          "returnedBeyondWhole": 0,
+          "nonemptyBeyondWhole": 0,
+          "eitherWholeOrProjection": 11
+        }
+      },
+      "tieCut": 0,
+      "refusedAcceptedShape": {
+        "complete result exceeds the row cap": 1
+      },
+      "missingOrdering": 0
+    },
+    "KaggleDBQA": {
+      "total": 12,
+      "sourceDatabases": 4,
+      "translated": 12,
+      "returned": 9,
+      "referenceEqual": 9,
+      "distinctSourceKeysReopened": 9,
+      "nonempty": 9,
+      "empty": 0,
+      "rowsAmongSuccessfulMedian": 1,
+      "meanResponseTokens": 181.66666666666666,
+      "medianResponseTokens": 181,
+      "scalar": 0,
+      "eitherExact": 9,
+      "sourceSize": {
+        "900": {
+          "wholeFits": 2,
+          "returnedBeyondWhole": 7,
+          "nonemptyBeyondWhole": 7,
+          "eitherWholeOrProjection": 9
+        },
+        "1900": {
+          "wholeFits": 2,
+          "returnedBeyondWhole": 7,
+          "nonemptyBeyondWhole": 7,
+          "eitherWholeOrProjection": 9
+        },
+        "5000": {
+          "wholeFits": 2,
+          "returnedBeyondWhole": 7,
+          "nonemptyBeyondWhole": 7,
+          "eitherWholeOrProjection": 9
+        }
+      },
+      "tieCut": 0,
+      "refusedAcceptedShape": {
+        "complete result exceeds the row cap": 3
+      },
+      "missingOrdering": 0
+    }
+  },
+  "wordingAudit": {
+    "Spider": {
+      "decisions": {
+        "ambiguous": 2,
+        "faithful": 4
+      }
+    },
+    "KaggleDBQA": {
+      "decisions": {
+        "ambiguous": 3,
+        "faithful": 1,
+        "conflicts": 2
+      }
+    }
+  },
+  "allProgramsPreserved": true
+}

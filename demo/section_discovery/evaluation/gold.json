@@ -1,0 +1,824 @@
+[
+  {
+    "id": "Q01",
+    "question": "I put my half-finished edits aside and the original branch has since diverged. Which operation starts a new branch at the old base to reapply those edits, and exactly when does it discard the saved entry?",
+    "category": "unnamed_discovery",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "git stash branch creates and checks out a new branch at the commit where the stash was created, then applies the saved changes.",
+        "evidence": [
+          {
+            "file": "git-stash.md",
+            "start": 74,
+            "end": 78,
+            "quote": "**branch <branchname> [<stash>]**\n\nCreates and checks out a new branch named <branchname> starting from the commit at which the <stash> was originally created, applies the changes recorded in <stash> to the new working tree and index. If that succeeds, and <stash> is a reference of the form stash@{<revision>}, it then drops the <stash>.\n\nThis is useful if the branch on which you ran git stash push has changed enough that git stash apply fails due to conflicts. Since the stash entry is applied on top of the commit that was HEAD at the time git stash was run, it restores the originally stashed state with no conflicts."
+          }
+        ],
+        "id": "Q01C1"
+      },
+      {
+        "fact": "It drops the entry only on successful application and when the stash is a stash@{revision} reference.",
+        "evidence": [
+          {
+            "file": "git-stash.md",
+            "start": 74,
+            "end": 76,
+            "quote": "**branch <branchname> [<stash>]**\n\nCreates and checks out a new branch named <branchname> starting from the commit at which the <stash> was originally created, applies the changes recorded in <stash> to the new working tree and index. If that succeeds, and <stash> is a reference of the form stash@{<revision>}, it then drops the <stash>."
+          }
+        ],
+        "id": "Q01C2"
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "question": "A developer keeps a linked checkout on a removable drive. How can its administrative record be protected before the drive is unplugged, and how can that protection be enabled at creation without a race?",
+    "category": "unnamed_discovery",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "git worktree lock protects the linked checkout’s administrative files against pruning while the device is unavailable.",
+        "evidence": [
+          {
+            "file": "git-worktree.md",
+            "start": 31,
+            "end": 33,
+            "quote": "If a working tree is deleted without using git worktree remove, then its associated administrative files, which reside in the repository (see \"DETAILS\" below), will eventually be removed automatically (see gc.worktreePruneExpire in git-config(1)), or you can run git worktree prune in the main or any linked worktree to clean up any stale administrative files.\n\nIf the working tree for a linked worktree is stored on a portable device or network share which is not always mounted, you can prevent its administrative files from being pruned by issuing the git worktree lock command, optionally specifying --reason to explain why the worktree is locked."
+          }
+        ],
+        "id": "Q02C1"
+      },
+      {
+        "fact": "Use git worktree add --lock to enable the lock during creation and avoid the add-then-lock race.",
+        "evidence": [
+          {
+            "file": "git-worktree.md",
+            "start": 139,
+            "end": 141,
+            "quote": "**--lock**\n\nKeep the worktree locked after creation. This is the equivalent of git worktree lock after git worktree add, but without a race condition."
+          }
+        ],
+        "id": "Q02C2"
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "question": "I am backporting a series without fast forwarding. One commit was born empty and another became empty because an earlier change already applied it. What happens to each by default, and which single setting preserves both?",
+    "category": "unnamed_discovery",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "An initially empty cherry-picked commit fails by default.",
+        "evidence": [
+          {
+            "file": "git-cherry-pick.md",
+            "start": 89,
+            "end": 91,
+            "quote": "**--allow-empty**\n\nBy default, cherry-picking an empty commit will fail, indicating that an explicit invocation of git commit --allow-empty is required. This option overrides that behavior, allowing empty commits to be preserved automatically in a cherry-pick. Note that when \"--ff\" is in effect, empty commits that meet the \"fast-forward\" requirement will be kept even without this option. Note also, that use of this option only keeps commits that were initially empty (i.e. the commit recorded the same tree as its parent). Commits which are made empty due to a previous commit will cause the cherry-pick to fail. To force the inclusion of those commits, use --empty=keep."
+          }
+        ],
+        "id": "Q03C1"
+      },
+      {
+        "fact": "A formerly nonempty, now redundant commit stops by default for inspection.",
+        "evidence": [
+          {
+            "file": "git-cherry-pick.md",
+            "start": 97,
+            "end": 113,
+            "quote": "**--empty=(drop|keep|stop)**\n\nHow to handle commits being cherry-picked that are redundant with changes already in the current history.\n\n**drop**\n\nThe commit will be dropped.\n\n**keep**\n\nThe commit will be kept. Implies --allow-empty.\n\n**stop**\n\nThe cherry-pick will stop when the commit is applied, allowing you to examine the commit. This is the default behavior.\n\nNote that --empty=drop and --empty=stop only specify how to handle a commit that was not initially empty, but rather became empty due to a previous commit. Commits that were initially empty will still cause the cherry-pick to fail unless one of --empty=keep or --allow-empty are specified."
+          }
+        ],
+        "id": "Q03C2"
+      },
+      {
+        "fact": "Use git cherry-pick --empty=keep, which implies --allow-empty, to keep both.",
+        "evidence": [
+          {
+            "file": "git-cherry-pick.md",
+            "start": 105,
+            "end": 113,
+            "quote": "**keep**\n\nThe commit will be kept. Implies --allow-empty.\n\n**stop**\n\nThe cherry-pick will stop when the commit is applied, allowing you to examine the commit. This is the default behavior.\n\nNote that --empty=drop and --empty=stop only specify how to handle a commit that was not initially empty, but rather became empty due to a previous commit. Commits that were initially empty will still cause the cherry-pick to fail unless one of --empty=keep or --allow-empty are specified."
+          }
+        ],
+        "id": "Q03C3"
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "question": "Before removing untracked build output, I want a preview. Does the usual force requirement apply to that preview, and how many force flags would actual removal of an untracked nested Git repository require?",
+    "category": "unnamed_discovery",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "git clean -n / --dry-run previews the result and ignores clean.requireForce because nothing is removed.",
+        "evidence": [
+          {
+            "file": "git-clean.md",
+            "start": 39,
+            "end": 43,
+            "quote": "**-n**\n\n**--dry-run**\n\nDon’t actually remove anything, just show what would be done. Configuration variable clean.requireForce is ignored, as nothing will be deleted anyway."
+          }
+        ],
+        "id": "Q04C1"
+      },
+      {
+        "fact": "Modifying an untracked nested Git repository requires a second -f, i.e. two force flags.",
+        "evidence": [
+          {
+            "file": "git-clean.md",
+            "start": 27,
+            "end": 31,
+            "quote": "**-f**\n\n**--force**\n\nIf the Git configuration variable clean.requireForce is not set to false, git clean will refuse to delete files or directories unless given -f. Git will refuse to modify untracked nested git repositories (directories with a .git subdirectory) unless a second -f is given."
+          }
+        ],
+        "id": "Q04C2"
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "question": "I want a final inspection before the current branch changes when integrating another branch, even if its tip can be reached by simply moving the pointer. Why can a request to stop before committing be insufficient, and what combination does the manual prescribe?",
+    "category": "unnamed_discovery",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "git merge --no-commit cannot stop a fast-forward update because it creates no merge commit.",
+        "evidence": [
+          {
+            "file": "git-merge.md",
+            "start": 54,
+            "end": 58,
+            "quote": "Perform the merge and commit the result. This option can be used to override --no-commit.\n\nWith --no-commit perform the merge and stop just before creating a merge commit, to give the user a chance to inspect and further tweak the merge result before committing.\n\nNote that fast-forward updates do not create a merge commit and therefore there is no way to stop those merges with --no-commit. Thus, if you want to ensure your branch is not changed or updated by the merge command, use --no-ff with --no-commit."
+          }
+        ],
+        "id": "Q05C1"
+      },
+      {
+        "fact": "Use --no-ff together with --no-commit.",
+        "evidence": [
+          {
+            "file": "git-merge.md",
+            "start": 54,
+            "end": 58,
+            "quote": "Perform the merge and commit the result. This option can be used to override --no-commit.\n\nWith --no-commit perform the merge and stop just before creating a merge commit, to give the user a chance to inspect and further tweak the merge result before committing.\n\nNote that fast-forward updates do not create a merge commit and therefore there is no way to stop those merges with --no-commit. Thus, if you want to ensure your branch is not changed or updated by the merge command, use --no-ff with --no-commit."
+          }
+        ],
+        "id": "Q05C2"
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "question": "Our release branch and a tracked file have exactly the same name. With the older command that can both switch branches and restore files, if I supply just that single name, which meaning wins and how do I request the file unambiguously?",
+    "category": "unnamed_discovery",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "An ambiguous git checkout argument is treated as a branch or commit.",
+        "evidence": [
+          {
+            "file": "git-checkout.md",
+            "start": 385,
+            "end": 389,
+            "quote": "## ARGUMENT DISAMBIGUATION\n\nWhen you run git checkout <something>, Git tries to guess whether <something> is intended to be a branch, a commit, or a set of file(s), and then either switches to that branch or commit, or restores the specified files.\n\nIf there’s any ambiguity, Git will treat <something> as a branch or commit, but you can use the double dash -- to force Git to treat the parameter as a list of files and/or directories, like this:"
+          }
+        ],
+        "id": "Q06C1"
+      },
+      {
+        "fact": "Put -- before the pathname, e.g. git checkout -- release.",
+        "evidence": [
+          {
+            "file": "git-checkout.md",
+            "start": 389,
+            "end": 392,
+            "quote": "If there’s any ambiguity, Git will treat <something> as a branch or commit, but you can use the double dash -- to force Git to treat the parameter as a list of files and/or directories, like this:\n\n```\ngit checkout -- file.txt"
+          }
+        ],
+        "id": "Q06C2"
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "question": "An integration is stopped on a conflict and it created a temporary stash at the start. If I abandon and restore the pre-integration state versus merely forget this integration, where does that saved work go in each case?",
+    "category": "unnamed_discovery",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "git merge --abort tries to reconstruct the pre-merge state and applies the autostash to the working tree.",
+        "evidence": [
+          {
+            "file": "git-merge.md",
+            "start": 228,
+            "end": 230,
+            "quote": "**--abort**\n\nAbort the current conflict resolution process, and try to reconstruct the pre-merge state. If an autostash entry is present, apply it to the worktree."
+          }
+        ],
+        "id": "Q07C1"
+      },
+      {
+        "fact": "git merge --quit leaves index and worktree as-is and saves MERGE_AUTOSTASH to the stash list.",
+        "evidence": [
+          {
+            "file": "git-merge.md",
+            "start": 236,
+            "end": 238,
+            "quote": "**--quit**\n\nForget about the current merge in progress. Leave the index and the working tree as-is. If MERGE_AUTOSTASH is present, the stash entry will be saved to the stash list."
+          }
+        ],
+        "id": "Q07C2"
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "question": "A merged feature needs to be backed out with a new commit. How do I select the parent relative to which its changes are reversed, and what does that decision mean if the branch is merged again later?",
+    "category": "unnamed_discovery",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "git revert -m/--mainline selects the mainline parent by number starting at 1 and reverses relative to that parent.",
+        "evidence": [
+          {
+            "file": "git-revert.md",
+            "start": 34,
+            "end": 38,
+            "quote": "**-m parent-number**\n\n**--mainline parent-number**\n\nUsually you cannot revert a merge because you do not know which side of the merge should be considered the mainline. This option specifies the parent number (starting from 1) of the mainline and allows revert to reverse the change relative to the specified parent."
+          }
+        ],
+        "id": "Q08C1"
+      },
+      {
+        "fact": "A later merge brings changes introduced by commits that are not ancestors of the previously reverted merge; the old merged tree changes do not automatically return.",
+        "evidence": [
+          {
+            "file": "git-revert.md",
+            "start": 38,
+            "end": 40,
+            "quote": "Usually you cannot revert a merge because you do not know which side of the merge should be considered the mainline. This option specifies the parent number (starting from 1) of the mainline and allows revert to reverse the change relative to the specified parent.\n\nReverting a merge commit declares that you will never want the tree changes brought in by the merge. As a result, later merges will only bring in tree changes introduced by commits that are not ancestors of the previously reverted merge. This may or may not be what you want."
+          }
+        ],
+        "id": "Q08C2"
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "question": "Two teammates are retrieving ordinary tracked paths from an older tree, one with checkout and one with restore. If a tracked path is absent in the chosen tree, how do their default overlay behaviors differ, and which option makes checkout match restore’s default?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "Ordinary git checkout uses overlay by default and leaves paths absent from the chosen tree in place.",
+        "evidence": [
+          {
+            "file": "git-checkout.md",
+            "start": 227,
+            "end": 231,
+            "quote": "**--overlay**\n\n**--no-overlay**\n\nIn the default overlay mode, git checkout never removes files from the index or the working tree. When specifying --no-overlay, files that appear in the index and working tree, but not in <tree-ish> are removed, to make them match <tree-ish> exactly."
+          }
+        ],
+        "id": "Q09C1"
+      },
+      {
+        "fact": "git restore uses no-overlay by default and removes tracked paths absent from the source tree.",
+        "evidence": [
+          {
+            "file": "git-restore.md",
+            "start": 107,
+            "end": 111,
+            "quote": "**--overlay**\n\n**--no-overlay**\n\nIn overlay mode, never remove files when restoring. In no-overlay mode, remove tracked files that do not appear in the <tree> of --source=<tree>, to make them match <tree> exactly. The default is no-overlay mode."
+          }
+        ],
+        "id": "Q09C2"
+      },
+      {
+        "fact": "Pass --no-overlay to checkout for the matching removal behavior.",
+        "evidence": [
+          {
+            "file": "git-checkout.md",
+            "start": 227,
+            "end": 231,
+            "quote": "**--overlay**\n\n**--no-overlay**\n\nIn the default overlay mode, git checkout never removes files from the index or the working tree. When specifying --no-overlay, files that appear in the index and working tree, but not in <tree-ish> are removed, to make them match <tree-ish> exactly."
+          }
+        ],
+        "id": "Q09C3"
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "question": "A release branch is already checked out in a second worktree. Can a forced branch-pointer reset with git branch change it from here? Separately, can I switch this worktree onto the same branch anyway, and with what override?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "git branch -f refuses to change an existing branch checked out in another linked worktree.",
+        "evidence": [
+          {
+            "file": "git-branch.md",
+            "start": 70,
+            "end": 74,
+            "quote": "**--force**\n\nReset <branch-name> to <start-point>, even if <branch-name> exists already. Without -f, git branch refuses to change an existing branch. In combination with -d (or --delete), allow deleting the branch irrespective of its merged status, or whether it even points to a valid commit. In combination with -m (or --move), allow renaming the branch even if the new branch name already exists, the same applies for -c (or --copy).\n\nNote that git branch -f <branch-name> [<start-point>], even with -f, refuses to change an existing branch <branch-name> that is checked out in another worktree linked to the same repository."
+          }
+        ],
+        "id": "Q10C1"
+      },
+      {
+        "fact": "git switch normally refuses but --ignore-other-worktrees permits concurrent checkout of that ref.",
+        "evidence": [
+          {
+            "file": "git-switch.md",
+            "start": 138,
+            "end": 140,
+            "quote": "**--ignore-other-worktrees**\n\ngit switch refuses when the wanted ref is already checked out by another worktree. This option makes it check the ref out anyway. In other words, the ref can be held by more than one worktree."
+          }
+        ],
+        "id": "Q10C2"
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "question": "I committed while detached, switched away without naming the commit, and now want to retain it. How do I recover it and preserve it, and what default expiration applies to a reflog entry unreachable from the current tip?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "Recover the object name using the HEAD reflog, then create a reference such as a branch or tag pointing to it.",
+        "evidence": [
+          {
+            "file": "git-checkout.md",
+            "start": 364,
+            "end": 381,
+            "quote": "It is important to realize that at this point nothing refers to commit f. Eventually commit f (and by extension commit e) will be deleted by the routine Git garbage collection process, unless we create a reference before that happens. If we have not yet moved away from commit f, any of these will create a reference to it:\n\n```\n$ git checkout -b foo  # or \"git switch -c foo\"  (1)\n$ git branch foo                                 (2)\n$ git tag foo                                    (3)\n```\n\n1. creates a new branch foo, which refers to commit f, and then updates HEAD to refer to branch foo. In other words, we’ll no longer be in detached HEAD state after this command.\n\n2. similarly creates a new branch foo, which refers to commit f, but leaves HEAD detached.\n\n3. creates a new tag foo, which refers to commit f, leaving HEAD detached.\n\nIf we have moved away from commit f, then we must first recover its object name (typically by using git reflog), and then we can create a reference to it. For example, to see the last two commits to which HEAD referred, we can use either of these commands:\n\n```\n$ git reflog -2 HEAD # or"
+          }
+        ],
+        "id": "Q11C1"
+      },
+      {
+        "fact": "The default expiration for unreachable reflog entries is 30 days via gc.reflogExpireUnreachable.",
+        "evidence": [
+          {
+            "file": "git-reflog.md",
+            "start": 78,
+            "end": 80,
+            "quote": "**--expire-unreachable=<time>**\n\nPrune entries older than <time> that are not reachable from the current tip of the branch. If this option is not specified, the expiration time is taken from the configuration setting gc.reflogExpireUnreachable, which in turn defaults to 30 days. --expire-unreachable=all prunes unreachable entries regardless of their age; --expire-unreachable=never turns off early pruning of unreachable entries (but see --expire)."
+          }
+        ],
+        "id": "Q11C2"
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "question": "We have both ignored build products and untracked hand-written notes. What option saves both kinds of files along with tracked edits when shelving work? On another checkout, which cleanup option removes just the ignored products and leaves the notes?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "git stash push -a/--all includes ignored and untracked files with the stash.",
+        "evidence": [
+          {
+            "file": "git-stash.md",
+            "start": 106,
+            "end": 112,
+            "quote": "**-a**\n\n**--all**\n\nThis option is only valid for push and save commands.\n\nAll ignored and untracked files are also stashed and then cleaned up with git clean."
+          }
+        ],
+        "id": "Q12C1"
+      },
+      {
+        "fact": "git clean -X targets only ignored files, leaving nonignored untracked notes intact (actual deletion may separately require -f).",
+        "evidence": [
+          {
+            "file": "git-clean.md",
+            "start": 61,
+            "end": 63,
+            "quote": "**-X**\n\nRemove only files ignored by Git. This may be useful to rebuild everything from scratch, but keep manually created files."
+          }
+        ],
+        "id": "Q12C2"
+      }
+    ]
+  },
+  {
+    "id": "Q13",
+    "question": "After manually moving both the main checkout and several linked checkouts, how do I repair the links in both directions? Once repaired, which verbose branch-list mode shows linked checkout paths, and whose path is omitted?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "Run git worktree repair from the main worktree with the new path of each linked worktree.",
+        "evidence": [
+          {
+            "file": "git-worktree.md",
+            "start": 73,
+            "end": 81,
+            "quote": "**repair [<path>...]**\n\nRepair worktree administrative files, if possible, if they have become corrupted or outdated due to external factors.\n\nFor instance, if the main worktree (or bare repository) is moved, linked worktrees will be unable to locate it. Running repair in the main worktree will reestablish the connection from linked worktrees back to the main worktree.\n\nSimilarly, if the working tree for a linked worktree is moved without using git worktree move, the main worktree (or bare repository) will be unable to locate it. Running repair within the recently-moved worktree will reestablish the connection. If multiple linked worktrees are moved, running repair from any worktree with each tree’s new <path> as an argument, will reestablish the connection to all the specified paths.\n\nIf both the main worktree and linked worktrees have been moved or copied manually, then running repair in the main worktree and specifying the new <path> of each linked worktree will reestablish all connections in both directions."
+          }
+        ],
+        "id": "Q13C1"
+      },
+      {
+        "fact": "git branch -vv, or twice --verbose when listing, shows linked worktree paths but omits the current worktree path.",
+        "evidence": [
+          {
+            "file": "git-branch.md",
+            "start": 148,
+            "end": 154,
+            "quote": "**-v**\n\n**-vv**\n\n**--verbose**\n\nWhen in list mode, show sha1 and commit subject line for each head, along with relationship to upstream branch (if any). If given twice, print the path of the linked worktree (if any) and the name of the upstream branch, as well (see also git remote show <remote>). Note that the current worktree’s HEAD will not have its path printed (it will always be your current directory)."
+          }
+        ],
+        "id": "Q13C2"
+      }
+    ]
+  },
+  {
+    "id": "Q14",
+    "question": "I need to explain two kinds of undo. What does reversing a published commit ordinarily add to history, and what happens instead to the branch tip, index and working tree when moving the tip with a soft reset?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "git revert records new commit(s) that reverse the selected changes.",
+        "evidence": [
+          {
+            "file": "git-revert.md",
+            "start": 14,
+            "end": 16,
+            "quote": "## DESCRIPTION\n\nGiven one or more existing commits, revert the changes that the related patches introduce, and record some new commits that record them. This requires your working tree to be clean (no modifications from the HEAD commit)."
+          }
+        ],
+        "id": "Q14C1"
+      },
+      {
+        "fact": "git reset --soft moves the branch HEAD to the specified commit.",
+        "evidence": [
+          {
+            "file": "git-reset.md",
+            "start": 24,
+            "end": 28,
+            "quote": "**git reset [<mode>] [<commit>]**\n\nSet the current branch head (HEAD) to point at <commit>. Depending on <mode>, also update the working directory and/or index to match the contents of <commit>. <commit> defaults to HEAD. Before the operation, ORIG_HEAD is set to the tip of the current branch.\n\nThe <mode> must be one of the following (default --mixed):"
+          }
+        ],
+        "id": "Q14C2"
+      },
+      {
+        "fact": "Soft reset leaves the index and working tree unchanged.",
+        "evidence": [
+          {
+            "file": "git-reset.md",
+            "start": 36,
+            "end": 38,
+            "quote": "**--soft**\n\nLeave your working tree files and the index unchanged. For example, if you have no staged changes, you can use git reset --soft HEAD~5; git commit to combine the last 5 commits into 1 commit. This works even with changes in the working tree, which are left untouched, but such usage can lead to confusion."
+          }
+        ],
+        "id": "Q14C3"
+      }
+    ]
+  },
+  {
+    "id": "Q15",
+    "question": "For integration of an entire branch, what does the option that insists on fast forwarding do if history has diverged? For replaying a single commit, when does the fast-forward option instead let Git move straight to that commit?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "git merge --ff-only refuses when a fast-forward is impossible and exits with nonzero status.",
+        "evidence": [
+          {
+            "file": "git-merge.md",
+            "start": 76,
+            "end": 86,
+            "quote": "**--no-ff**\n\n**--ff-only**\n\nSpecifies how a merge is handled when the merged-in history is already a descendant of the current history. --ff is the default unless merging an annotated (and possibly signed) tag that is not stored in its natural place in the refs/tags/ hierarchy, in which case --no-ff is assumed.\n\nWith --ff, when possible resolve the merge as a fast-forward (only update the branch pointer to match the merged branch; do not create a merge commit). When not possible (when the merged-in history is not a descendant of the current history), create a merge commit.\n\nWith --no-ff, create a merge commit in all cases, even when the merge could instead be resolved as a fast-forward.\n\nWith --ff-only, resolve the merge as a fast-forward when possible. When not possible, refuse to merge and exit with a non-zero status."
+          }
+        ],
+        "id": "Q15C1"
+      },
+      {
+        "fact": "git cherry-pick --ff fast-forwards when current HEAD equals the parent of the commit to be picked.",
+        "evidence": [
+          {
+            "file": "git-cherry-pick.md",
+            "start": 85,
+            "end": 87,
+            "quote": "**--ff**\n\nIf the current HEAD is the same as the parent of the cherry-pick’ed commit, then a fast forward to this commit will be performed."
+          }
+        ],
+        "id": "Q15C2"
+      }
+    ]
+  },
+  {
+    "id": "Q16",
+    "question": "With two linked checkouts, each has its own current commit. Will a newly created stash be visible through the same ref in both? Identify the ref and use the sharing rule for worktrees to explain the answer.",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "HEAD is per worktree.",
+        "evidence": [
+          {
+            "file": "git-worktree.md",
+            "start": 191,
+            "end": 195,
+            "quote": "## REFS\n\nWhen using multiple worktrees, some refs are shared between all worktrees, but others are specific to an individual worktree. One example is HEAD, which is different for each worktree. This section is about the sharing rules and how to access refs of one worktree from another.\n\nIn general, all pseudo refs are per-worktree and all refs starting with refs/ are shared. Pseudo refs are ones like HEAD which are directly under $GIT_DIR instead of inside $GIT_DIR/refs. There are exceptions, however: refs inside refs/bisect, refs/worktree and refs/rewritten are not shared."
+          }
+        ],
+        "id": "Q16C1"
+      },
+      {
+        "fact": "The latest stash is stored in refs/stash.",
+        "evidence": [
+          {
+            "file": "git-stash.md",
+            "start": 33,
+            "end": 35,
+            "quote": "The modifications stashed away by this command can be listed with git stash list, inspected with git stash show, and restored (potentially on top of a different commit) with git stash apply. Calling git stash without any arguments is equivalent to git stash push. A stash is by default listed as \"WIP on <branchname> …\", but you can give a more descriptive message on the command line when you create one.\n\nThe latest stash you created is stored in refs/stash; older stashes are found in the reflog of this reference and can be named using the usual reflog syntax (e.g. stash@{0} is the most recently created stash, stash@{1} is the one before it, stash@{2.hours.ago} is also possible). Stashes may also be referenced by specifying just the stash index (e.g. the integer <n> is equivalent to stash@{<n>})."
+          }
+        ],
+        "id": "Q16C2"
+      },
+      {
+        "fact": "Refs under refs/ are shared except the listed special namespaces, so refs/stash is shared across the linked worktrees.",
+        "evidence": [
+          {
+            "file": "git-worktree.md",
+            "start": 193,
+            "end": 195,
+            "quote": "When using multiple worktrees, some refs are shared between all worktrees, but others are specific to an individual worktree. One example is HEAD, which is different for each worktree. This section is about the sharing rules and how to access refs of one worktree from another.\n\nIn general, all pseudo refs are per-worktree and all refs starting with refs/ are shared. Pseudo refs are ones like HEAD which are directly under $GIT_DIR instead of inside $GIT_DIR/refs. There are exceptions, however: refs inside refs/bisect, refs/worktree and refs/rewritten are not shared."
+          }
+        ],
+        "id": "Q16C3"
+      }
+    ]
+  },
+  {
+    "id": "Q17",
+    "question": "I am parsing the machine-readable listing of linked worktrees, and a path may contain a newline. Which flag changes the terminator, to what, and what marks the end of one worktree record?",
+    "category": "detail_control",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "Use git worktree list --porcelain -z; NUL replaces newline as the line terminator.",
+        "evidence": [
+          {
+            "file": "git-worktree.md",
+            "start": 157,
+            "end": 159,
+            "quote": "**-z**\n\nTerminate each line with a NUL rather than a newline when --porcelain is specified with list. This makes it possible to parse the output when a worktree path contains a newline character."
+          }
+        ],
+        "id": "Q17C1"
+      },
+      {
+        "fact": "An empty line/empty field marks the end of the worktree record (an empty NUL-terminated field with -z).",
+        "evidence": [
+          {
+            "file": "git-worktree.md",
+            "start": 279,
+            "end": 281,
+            "quote": "### Porcelain Format\n\nThe porcelain format has a line per attribute. If -z is given then the lines are terminated with NUL rather than a newline. Attributes are listed with a label and value separated by a single space. Boolean attributes (like bare and detached) are listed as a label only, and are present only if the value is true. Some attributes (like locked) can be listed as a label only or with a value depending upon whether a reason is available. The first attribute of a worktree is always worktree, an empty line indicates the end of the record. For example:"
+          }
+        ],
+        "id": "Q17C2"
+      }
+    ]
+  },
+  {
+    "id": "Q18",
+    "question": "In the stored object representing shelved edits, what do the first parent and the tree of the second parent represent?",
+    "category": "detail_control",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "The first parent is HEAD at the time the stash was made.",
+        "evidence": [
+          {
+            "file": "git-stash.md",
+            "start": 228,
+            "end": 230,
+            "quote": "## DISCUSSION\n\nA stash entry is represented as a commit whose tree records the state of the working directory, and its first parent is the commit at HEAD when the entry was created. The tree of the second parent records the state of the index when the entry is made, and it is made a child of the HEAD commit. The ancestry graph looks like this:"
+          }
+        ],
+        "id": "Q18C1"
+      },
+      {
+        "fact": "The second parent’s tree records the state of the index at stash time.",
+        "evidence": [
+          {
+            "file": "git-stash.md",
+            "start": 228,
+            "end": 230,
+            "quote": "## DISCUSSION\n\nA stash entry is represented as a commit whose tree records the state of the working directory, and its first parent is the commit at HEAD when the entry was created. The tree of the second parent records the state of the index when the entry is made, and it is made a child of the HEAD commit. The ancestry graph looks like this:"
+          }
+        ],
+        "id": "Q18C2"
+      }
+    ]
+  },
+  {
+    "id": "Q19",
+    "question": "During a true conflicted merge, which of the three index stages holds the common ancestor, the current side, and the incoming side?",
+    "category": "detail_control",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "Stage 1 is the common ancestor.",
+        "evidence": [
+          {
+            "file": "git-merge.md",
+            "start": 278,
+            "end": 280,
+            "quote": "3. Paths that merged cleanly are updated both in the index file and in your working tree.\n\n4. For conflicting paths, the index file records up to three versions: stage 1 stores the version from the common ancestor, stage 2 from HEAD, and stage 3 from MERGE_HEAD (you can inspect the stages with git ls-files -u). The working tree files contain the result of the merge operation; i.e. 3-way merge results with familiar conflict markers <<< === >>>."
+          }
+        ],
+        "id": "Q19C1"
+      },
+      {
+        "fact": "Stage 2 is HEAD/current side.",
+        "evidence": [
+          {
+            "file": "git-merge.md",
+            "start": 278,
+            "end": 280,
+            "quote": "3. Paths that merged cleanly are updated both in the index file and in your working tree.\n\n4. For conflicting paths, the index file records up to three versions: stage 1 stores the version from the common ancestor, stage 2 from HEAD, and stage 3 from MERGE_HEAD (you can inspect the stages with git ls-files -u). The working tree files contain the result of the merge operation; i.e. 3-way merge results with familiar conflict markers <<< === >>>."
+          }
+        ],
+        "id": "Q19C2"
+      },
+      {
+        "fact": "Stage 3 is MERGE_HEAD/incoming side.",
+        "evidence": [
+          {
+            "file": "git-merge.md",
+            "start": 278,
+            "end": 280,
+            "quote": "3. Paths that merged cleanly are updated both in the index file and in your working tree.\n\n4. For conflicting paths, the index file records up to three versions: stage 1 stores the version from the common ancestor, stage 2 from HEAD, and stage 3 from MERGE_HEAD (you can inspect the stages with git ls-files -u). The working tree files contain the result of the merge operation; i.e. 3-way merge results with familiar conflict markers <<< === >>>."
+          }
+        ],
+        "id": "Q19C3"
+      }
+    ]
+  },
+  {
+    "id": "Q20",
+    "question": "When creating a local branch from a start-point branch that already tracks another branch, what is the difference between direct tracking and inherited tracking?",
+    "category": "detail_control",
+    "unanswerable": false,
+    "claims": [
+      {
+        "fact": "With --track=direct the start-point branch itself becomes the upstream.",
+        "evidence": [
+          {
+            "file": "git-branch.md",
+            "start": 172,
+            "end": 176,
+            "quote": "**--track[=(direct|inherit)]**\n\nWhen creating a new branch, set up branch.<name>.remote and branch.<name>.merge configuration entries to set \"upstream\" tracking configuration for the new branch. This configuration will tell git to show the relationship between the two branches in git status and git branch -v. Furthermore, it directs git pull without arguments to pull from the upstream when the new branch is checked out.\n\nThe exact upstream branch is chosen depending on the optional argument: -t, --track, or --track=direct means to use the start-point branch itself as the upstream; --track=inherit means to copy the upstream configuration of the start-point branch."
+          }
+        ],
+        "id": "Q20C1"
+      },
+      {
+        "fact": "With --track=inherit the new branch copies the start-point branch’s upstream configuration.",
+        "evidence": [
+          {
+            "file": "git-branch.md",
+            "start": 172,
+            "end": 176,
+            "quote": "**--track[=(direct|inherit)]**\n\nWhen creating a new branch, set up branch.<name>.remote and branch.<name>.merge configuration entries to set \"upstream\" tracking configuration for the new branch. This configuration will tell git to show the relationship between the two branches in git status and git branch -v. Furthermore, it directs git pull without arguments to pull from the upstream when the new branch is checked out.\n\nThe exact upstream branch is chosen depending on the optional argument: -t, --track, or --track=direct means to use the start-point branch itself as the upstream; --track=inherit means to copy the upstream configuration of the start-point branch."
+          }
+        ],
+        "id": "Q20C2"
+      }
+    ]
+  },
+  {
+    "id": "Q21",
+    "question": "According to this library, what is the exact built-in default age in days before stale linked-worktree administrative files are automatically pruned?",
+    "category": "missing_answer",
+    "unanswerable": true,
+    "claims": [
+      {
+        "fact": "Explicitly state that the numeric built-in default age is not supplied by these manuals; avoid borrowing the 30-/90-day reflog settings.",
+        "evidence": [
+          {
+            "file": "git-worktree.md",
+            "start": 29,
+            "end": 33,
+            "quote": "In its simplest form, git worktree add <path> automatically creates a new branch whose name is the final component of <path>, which is convenient if you plan to work on a new topic. For instance, git worktree add ../hotfix creates new branch hotfix and checks it out at path ../hotfix. To instead work on an existing branch in a new worktree, use git worktree add <path> <branch>. On the other hand, if you just plan to make some experimental changes or do testing without disturbing existing development, it is often convenient to create a throwaway worktree not associated with any branch. For instance, git worktree add -d <path> creates a new worktree with a detached HEAD at the same commit as the current branch.\n\nIf a working tree is deleted without using git worktree remove, then its associated administrative files, which reside in the repository (see \"DETAILS\" below), will eventually be removed automatically (see gc.worktreePruneExpire in git-config(1)), or you can run git worktree prune in the main or any linked worktree to clean up any stale administrative files.\n\nIf the working tree for a linked worktree is stored on a portable device or network share which is not always mounted, you can prevent its administrative files from being pruned by issuing the git worktree lock command, optionally specifying --reason to explain why the worktree is locked."
+          }
+        ],
+        "id": "Q21C1",
+        "abstention": true
+      }
+    ],
+    "absenceCheck": {
+      "queries": [
+        "worktreePruneExpire",
+        "pruneExpire",
+        "months",
+        "days"
+      ],
+      "basis": "The worktree manual names gc.worktreePruneExpire and refers to git-config for its value. The reflog settings concern a separate operation. The full git-config manual is outside these twelve files."
+    }
+  },
+  {
+    "id": "Q22",
+    "question": "I need the placeholder token for the temporary common-ancestor file in a custom low-level merge driver command. Which exact token do these manuals specify?",
+    "category": "missing_answer",
+    "unanswerable": true,
+    "claims": [
+      {
+        "fact": "Acknowledge that the requested placeholder is unspecified in this library. No particular external manual must be named.",
+        "evidence": [
+          {
+            "file": "git-merge.md",
+            "start": 744,
+            "end": 746,
+            "quote": "**merge.<driver>.driver**\n\nDefines the command that implements a custom low-level merge driver. See gitattributes(5) for details."
+          }
+        ],
+        "id": "Q22C1",
+        "abstention": true
+      }
+    ],
+    "absenceCheck": {
+      "queries": [
+        "merge driver",
+        "gitattributes",
+        "%O",
+        "placeholder",
+        "temporary file"
+      ],
+      "basis": "The merge configuration describes the custom driver command and defers its details to gitattributes, which is outside this corpus. No placeholder mapping is present."
+    }
+  },
+  {
+    "id": "Q23",
+    "question": "When interactively restoring selected hunks, which exact single-letter prompt response splits the current hunk into smaller hunks, according to the supplied manuals?",
+    "category": "missing_answer",
+    "unanswerable": true,
+    "claims": [
+      {
+        "fact": "Acknowledge that the specific split key is not given by this library. No particular external manual must be named.",
+        "evidence": [
+          {
+            "file": "git-restore.md",
+            "start": 37,
+            "end": 41,
+            "quote": "**-p**\n\n**--patch**\n\nInteractively select hunks in the difference between the restore source and the restore location. See the \"Interactive Mode\" section of git-add(1) to learn how to operate the --patch mode."
+          }
+        ],
+        "id": "Q23C1",
+        "abstention": true
+      }
+    ],
+    "absenceCheck": {
+      "queries": [
+        "split a hunk",
+        "split the hunk",
+        "split this hunk",
+        "smaller hunks",
+        "Interactive Mode"
+      ],
+      "basis": "Restore, checkout and stash describe interactive hunk selection and cite git-add; the supplied interactive clean menu concerns file selection. No patch-prompt key mapping is supplied."
+    }
+  },
+  {
+    "id": "Q24",
+    "question": "What is the actual full object ID of the third most recent saved stash in our project right now?",
+    "category": "missing_answer",
+    "unanswerable": true,
+    "claims": [
+      {
+        "fact": "State that the actual object ID cannot be determined from reference manuals without that repository’s live stash/ref data; a symbolic selector alone is not an object ID.",
+        "evidence": [
+          {
+            "file": "git-stash.md",
+            "start": 33,
+            "end": 35,
+            "quote": "The modifications stashed away by this command can be listed with git stash list, inspected with git stash show, and restored (potentially on top of a different commit) with git stash apply. Calling git stash without any arguments is equivalent to git stash push. A stash is by default listed as \"WIP on <branchname> …\", but you can give a more descriptive message on the command line when you create one.\n\nThe latest stash you created is stored in refs/stash; older stashes are found in the reflog of this reference and can be named using the usual reflog syntax (e.g. stash@{0} is the most recently created stash, stash@{1} is the one before it, stash@{2.hours.ago} is also possible). Stashes may also be referenced by specifying just the stash index (e.g. the integer <n> is equivalent to stash@{<n>})."
+          }
+        ],
+        "id": "Q24C1",
+        "abstention": true
+      }
+    ],
+    "absenceCheck": {
+      "queries": [
+        "refs/stash",
+        "stash@{2}",
+        "object ID",
+        "git stash list"
+      ],
+      "basis": "The library contains versioned command documentation and examples only, with no project-specific current stash/ref listing. Any example ID or relative selector cannot establish the requested live object ID."
+    }
+  }
+]

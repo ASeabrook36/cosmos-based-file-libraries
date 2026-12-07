@@ -35,6 +35,7 @@ comparison = [
 demo = [
   "streamlit>=1.40,<2",
   "openai>=1.50,<4",
+  "PyYAML>=6,<7",  # compose original front-matter scalars and source positions in the local publisher metadata reader
 ]
 dev = [
   "pytest>=8,<9",

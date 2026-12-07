@@ -1,0 +1,8342 @@
+{
+  "groups": {
+    "library/160/all": {
+      "activated": 20,
+      "methods": {
+        "flat": {
+          "n": 190,
+          "located": 114,
+          "scorable": 188,
+          "meanTokens": 159.94736842105263
+        },
+        "nearby": {
+          "n": 190,
+          "located": 110,
+          "scorable": 188,
+          "meanTokens": 159.94736842105263
+        },
+        "wide500": {
+          "n": 190,
+          "located": 115,
+          "scorable": 188,
+          "meanTokens": 159.9157894736842
+        },
+        "wide500Nearby": {
+          "n": 190,
+          "located": 115,
+          "scorable": 188,
+          "meanTokens": 159.9157894736842
+        },
+        "previous": {
+          "n": 190,
+          "located": 116,
+          "scorable": 188,
+          "meanTokens": 159.87894736842105
+        },
+        "moved": {
+          "n": 190,
+          "located": 115,
+          "scorable": 188,
+          "meanTokens": 159.82105263157894
+        },
+        "resolved": {
+          "n": 190,
+          "located": 120,
+          "scorable": 188,
+          "meanTokens": 159.8736842105263
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 6,
+          "losses": 0,
+          "ties": 184,
+          "gainPP": 3.16,
+          "pairedClusterBootstrap95PP": [
+            0.53,
+            6.28
+          ],
+          "familiesPP": {
+            "quoref": 5.32,
+            "squad": 1.04
+          },
+          "familyResample95PP": [
+            1.04,
+            5.32
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 1.04,
+            "squad": 5.32
+          },
+          "tiersPP": {
+            "retrieval": 3.16
+          },
+          "clusters": 96
+        },
+        "nearby": {
+          "wins": 17,
+          "losses": 7,
+          "ties": 166,
+          "gainPP": 5.26,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            10.7
+          ],
+          "familiesPP": {
+            "quoref": 8.51,
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            8.51
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 2.08,
+            "squad": 8.51
+          },
+          "tiersPP": {
+            "retrieval": 5.26
+          },
+          "clusters": 96
+        },
+        "wide500": {
+          "wins": 23,
+          "losses": 18,
+          "ties": 149,
+          "gainPP": 2.63,
+          "pairedClusterBootstrap95PP": [
+            -4.23,
+            9.52
+          ],
+          "familiesPP": {
+            "quoref": -1.06,
+            "squad": 6.25
+          },
+          "familyResample95PP": [
+            -1.06,
+            6.25
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 6.25,
+            "squad": -1.06
+          },
+          "tiersPP": {
+            "retrieval": 2.63
+          },
+          "clusters": 96
+        },
+        "wide500Nearby": {
+          "wins": 23,
+          "losses": 18,
+          "ties": 149,
+          "gainPP": 2.63,
+          "pairedClusterBootstrap95PP": [
+            -4.21,
+            9.52
+          ],
+          "familiesPP": {
+            "quoref": -1.06,
+            "squad": 6.25
+          },
+          "familyResample95PP": [
+            -1.06,
+            6.25
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 6.25,
+            "squad": -1.06
+          },
+          "tiersPP": {
+            "retrieval": 2.63
+          },
+          "clusters": 96
+        },
+        "previous": {
+          "wins": 4,
+          "losses": 0,
+          "ties": 186,
+          "gainPP": 2.11,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            4.76
+          ],
+          "familiesPP": {
+            "quoref": 4.26,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            4.26
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 4.26
+          },
+          "tiersPP": {
+            "retrieval": 2.11
+          },
+          "clusters": 96
+        },
+        "moved": {
+          "wins": 5,
+          "losses": 0,
+          "ties": 185,
+          "gainPP": 2.63,
+          "pairedClusterBootstrap95PP": [
+            0.52,
+            5.35
+          ],
+          "familiesPP": {
+            "quoref": 4.26,
+            "squad": 1.04
+          },
+          "familyResample95PP": [
+            1.04,
+            4.26
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 1.04,
+            "squad": 4.26
+          },
+          "tiersPP": {
+            "retrieval": 2.63
+          },
+          "clusters": 96
+        }
+      }
+    },
+    "library/160/A": {
+      "activated": 12,
+      "methods": {
+        "flat": {
+          "n": 94,
+          "located": 54,
+          "scorable": 93,
+          "meanTokens": 159.96808510638297
+        },
+        "nearby": {
+          "n": 94,
+          "located": 51,
+          "scorable": 93,
+          "meanTokens": 159.96808510638297
+        },
+        "wide500": {
+          "n": 94,
+          "located": 58,
+          "scorable": 93,
+          "meanTokens": 159.9255319148936
+        },
+        "wide500Nearby": {
+          "n": 94,
+          "located": 58,
+          "scorable": 93,
+          "meanTokens": 159.9255319148936
+        },
+        "previous": {
+          "n": 94,
+          "located": 56,
+          "scorable": 93,
+          "meanTokens": 159.9255319148936
+        },
+        "moved": {
+          "n": 94,
+          "located": 54,
+          "scorable": 93,
+          "meanTokens": 159.7127659574468
+        },
+        "resolved": {
+          "n": 94,
+          "located": 57,
+          "scorable": 93,
+          "meanTokens": 159.81914893617022
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 3,
+          "losses": 0,
+          "ties": 91,
+          "gainPP": 3.19,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            7.37
+          ],
+          "familiesPP": {
+            "quoref": 4.35,
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            4.35
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 2.08,
+            "squad": 4.35
+          },
+          "tiersPP": {
+            "retrieval": 3.19
+          },
+          "clusters": 48
+        },
+        "nearby": {
+          "wins": 9,
+          "losses": 3,
+          "ties": 82,
+          "gainPP": 6.38,
+          "pairedClusterBootstrap95PP": [
+            -1.06,
+            13.98
+          ],
+          "familiesPP": {
+            "quoref": 10.87,
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            10.87
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 2.08,
+            "squad": 10.87
+          },
+          "tiersPP": {
+            "retrieval": 6.38
+          },
+          "clusters": 48
+        },
+        "wide500": {
+          "wins": 8,
+          "losses": 9,
+          "ties": 77,
+          "gainPP": -1.06,
+          "pairedClusterBootstrap95PP": [
+            -9.68,
+            7.53
+          ],
+          "familiesPP": {
+            "quoref": -4.35,
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            -4.35,
+            2.08
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 2.08,
+            "squad": -4.35
+          },
+          "tiersPP": {
+            "retrieval": -1.06
+          },
+          "clusters": 48
+        },
+        "wide500Nearby": {
+          "wins": 8,
+          "losses": 9,
+          "ties": 77,
+          "gainPP": -1.06,
+          "pairedClusterBootstrap95PP": [
+            -9.68,
+            7.53
+          ],
+          "familiesPP": {
+            "quoref": -4.35,
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            -4.35,
+            2.08
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 2.08,
+            "squad": -4.35
+          },
+          "tiersPP": {
+            "retrieval": -1.06
+          },
+          "clusters": 48
+        },
+        "previous": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 93,
+          "gainPP": 1.06,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            3.23
+          ],
+          "familiesPP": {
+            "quoref": 2.17,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            2.17
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 2.17
+          },
+          "tiersPP": {
+            "retrieval": 1.06
+          },
+          "clusters": 48
+        },
+        "moved": {
+          "wins": 3,
+          "losses": 0,
+          "ties": 91,
+          "gainPP": 3.19,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            7.37
+          ],
+          "familiesPP": {
+            "quoref": 4.35,
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            4.35
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 2.08,
+            "squad": 4.35
+          },
+          "tiersPP": {
+            "retrieval": 3.19
+          },
+          "clusters": 48
+        }
+      }
+    },
+    "library/160/quoref": {
+      "activated": 13,
+      "methods": {
+        "flat": {
+          "n": 94,
+          "located": 47,
+          "scorable": 92,
+          "meanTokens": 159.96808510638297
+        },
+        "nearby": {
+          "n": 94,
+          "located": 44,
+          "scorable": 92,
+          "meanTokens": 159.96808510638297
+        },
+        "wide500": {
+          "n": 94,
+          "located": 53,
+          "scorable": 92,
+          "meanTokens": 159.93617021276594
+        },
+        "wide500Nearby": {
+          "n": 94,
+          "located": 53,
+          "scorable": 92,
+          "meanTokens": 159.93617021276594
+        },
+        "previous": {
+          "n": 94,
+          "located": 48,
+          "scorable": 92,
+          "meanTokens": 159.87234042553192
+        },
+        "moved": {
+          "n": 94,
+          "located": 48,
+          "scorable": 92,
+          "meanTokens": 159.86170212765958
+        },
+        "resolved": {
+          "n": 94,
+          "located": 52,
+          "scorable": 92,
+          "meanTokens": 159.85106382978722
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 5,
+          "losses": 0,
+          "ties": 89,
+          "gainPP": 5.32,
+          "pairedClusterBootstrap95PP": [
+            1.05,
+            10.87
+          ],
+          "familiesPP": {
+            "quoref": 5.32
+          },
+          "familyResample95PP": [
+            5.32,
+            5.32
+          ],
+          "tiersPP": {
+            "retrieval": 5.32
+          },
+          "clusters": 48
+        },
+        "nearby": {
+          "wins": 13,
+          "losses": 5,
+          "ties": 76,
+          "gainPP": 8.51,
+          "pairedClusterBootstrap95PP": [
+            -1.05,
+            18.28
+          ],
+          "familiesPP": {
+            "quoref": 8.51
+          },
+          "familyResample95PP": [
+            8.51,
+            8.51
+          ],
+          "tiersPP": {
+            "retrieval": 8.51
+          },
+          "clusters": 48
+        },
+        "wide500": {
+          "wins": 14,
+          "losses": 15,
+          "ties": 65,
+          "gainPP": -1.06,
+          "pairedClusterBootstrap95PP": [
+            -12.63,
+            10.64
+          ],
+          "familiesPP": {
+            "quoref": -1.06
+          },
+          "familyResample95PP": [
+            -1.06,
+            -1.06
+          ],
+          "tiersPP": {
+            "retrieval": -1.06
+          },
+          "clusters": 48
+        },
+        "wide500Nearby": {
+          "wins": 14,
+          "losses": 15,
+          "ties": 65,
+          "gainPP": -1.06,
+          "pairedClusterBootstrap95PP": [
+            -12.77,
+            10.64
+          ],
+          "familiesPP": {
+            "quoref": -1.06
+          },
+          "familyResample95PP": [
+            -1.06,
+            -1.06
+          ],
+          "tiersPP": {
+            "retrieval": -1.06
+          },
+          "clusters": 48
+        },
+        "previous": {
+          "wins": 4,
+          "losses": 0,
+          "ties": 90,
+          "gainPP": 4.26,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            9.68
+          ],
+          "familiesPP": {
+            "quoref": 4.26
+          },
+          "familyResample95PP": [
+            4.26,
+            4.26
+          ],
+          "tiersPP": {
+            "retrieval": 4.26
+          },
+          "clusters": 48
+        },
+        "moved": {
+          "wins": 4,
+          "losses": 0,
+          "ties": 90,
+          "gainPP": 4.26,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            9.68
+          ],
+          "familiesPP": {
+            "quoref": 4.26
+          },
+          "familyResample95PP": [
+            4.26,
+            4.26
+          ],
+          "tiersPP": {
+            "retrieval": 4.26
+          },
+          "clusters": 48
+        }
+      }
+    },
+    "library/160/A-quoref": {
+      "activated": 7,
+      "methods": {
+        "flat": {
+          "n": 46,
+          "located": 25,
+          "scorable": 45,
+          "meanTokens": 159.93478260869566
+        },
+        "nearby": {
+          "n": 46,
+          "located": 22,
+          "scorable": 45,
+          "meanTokens": 159.93478260869566
+        },
+        "wide500": {
+          "n": 46,
+          "located": 29,
+          "scorable": 45,
+          "meanTokens": 160
+        },
+        "wide500Nearby": {
+          "n": 46,
+          "located": 29,
+          "scorable": 45,
+          "meanTokens": 160
+        },
+        "previous": {
+          "n": 46,
+          "located": 26,
+          "scorable": 45,
+          "meanTokens": 159.93478260869566
+        },
+        "moved": {
+          "n": 46,
+          "located": 25,
+          "scorable": 45,
+          "meanTokens": 159.7173913043478
+        },
+        "resolved": {
+          "n": 46,
+          "located": 27,
+          "scorable": 45,
+          "meanTokens": 159.69565217391303
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 44,
+          "gainPP": 4.35,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            10.87
+          ],
+          "familiesPP": {
+            "quoref": 4.35
+          },
+          "familyResample95PP": [
+            4.35,
+            4.35
+          ],
+          "tiersPP": {
+            "retrieval": 4.35
+          },
+          "clusters": 24
+        },
+        "nearby": {
+          "wins": 7,
+          "losses": 2,
+          "ties": 37,
+          "gainPP": 10.87,
+          "pairedClusterBootstrap95PP": [
+            -2.17,
+            24.44
+          ],
+          "familiesPP": {
+            "quoref": 10.87
+          },
+          "familyResample95PP": [
+            10.87,
+            10.87
+          ],
+          "tiersPP": {
+            "retrieval": 10.87
+          },
+          "clusters": 24
+        },
+        "wide500": {
+          "wins": 5,
+          "losses": 7,
+          "ties": 34,
+          "gainPP": -4.35,
+          "pairedClusterBootstrap95PP": [
+            -20.45,
+            10.87
+          ],
+          "familiesPP": {
+            "quoref": -4.35
+          },
+          "familyResample95PP": [
+            -4.35,
+            -4.35
+          ],
+          "tiersPP": {
+            "retrieval": -4.35
+          },
+          "clusters": 24
+        },
+        "wide500Nearby": {
+          "wins": 5,
+          "losses": 7,
+          "ties": 34,
+          "gainPP": -4.35,
+          "pairedClusterBootstrap95PP": [
+            -20.45,
+            10.87
+          ],
+          "familiesPP": {
+            "quoref": -4.35
+          },
+          "familyResample95PP": [
+            -4.35,
+            -4.35
+          ],
+          "tiersPP": {
+            "retrieval": -4.35
+          },
+          "clusters": 24
+        },
+        "previous": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 45,
+          "gainPP": 2.17,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            6.67
+          ],
+          "familiesPP": {
+            "quoref": 2.17
+          },
+          "familyResample95PP": [
+            2.17,
+            2.17
+          ],
+          "tiersPP": {
+            "retrieval": 2.17
+          },
+          "clusters": 24
+        },
+        "moved": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 44,
+          "gainPP": 4.35,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            10.87
+          ],
+          "familiesPP": {
+            "quoref": 4.35
+          },
+          "familyResample95PP": [
+            4.35,
+            4.35
+          ],
+          "tiersPP": {
+            "retrieval": 4.35
+          },
+          "clusters": 24
+        }
+      }
+    },
+    "library/160/fallback": {
+      "activated": 0,
+      "methods": {
+        "flat": {
+          "n": 170,
+          "located": 107,
+          "scorable": 169,
+          "meanTokens": 159.94117647058823
+        },
+        "nearby": {
+          "n": 170,
+          "located": 103,
+          "scorable": 169,
+          "meanTokens": 159.94117647058823
+        },
+        "wide500": {
+          "n": 170,
+          "located": 105,
+          "scorable": 169,
+          "meanTokens": 159.90588235294118
+        },
+        "wide500Nearby": {
+          "n": 170,
+          "located": 105,
+          "scorable": 169,
+          "meanTokens": 159.90588235294118
+        },
+        "previous": {
+          "n": 170,
+          "located": 107,
+          "scorable": 169,
+          "meanTokens": 159.94117647058823
+        },
+        "moved": {
+          "n": 170,
+          "located": 107,
+          "scorable": 169,
+          "meanTokens": 159.94117647058823
+        },
+        "resolved": {
+          "n": 170,
+          "located": 107,
+          "scorable": 169,
+          "meanTokens": 159.94117647058823
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 170,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 93
+        },
+        "nearby": {
+          "wins": 11,
+          "losses": 7,
+          "ties": 152,
+          "gainPP": 2.35,
+          "pairedClusterBootstrap95PP": [
+            -2.42,
+            7.6
+          ],
+          "familiesPP": {
+            "quoref": 3.7,
+            "squad": 1.12
+          },
+          "familyResample95PP": [
+            1.12,
+            3.7
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 1.12,
+            "squad": 3.7
+          },
+          "tiersPP": {
+            "retrieval": 2.35
+          },
+          "clusters": 93
+        },
+        "wide500": {
+          "wins": 18,
+          "losses": 16,
+          "ties": 136,
+          "gainPP": 1.18,
+          "pairedClusterBootstrap95PP": [
+            -5.2,
+            7.69
+          ],
+          "familiesPP": {
+            "quoref": -4.94,
+            "squad": 6.74
+          },
+          "familyResample95PP": [
+            -4.94,
+            6.74
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 6.74,
+            "squad": -4.94
+          },
+          "tiersPP": {
+            "retrieval": 1.18
+          },
+          "clusters": 93
+        },
+        "wide500Nearby": {
+          "wins": 18,
+          "losses": 16,
+          "ties": 136,
+          "gainPP": 1.18,
+          "pairedClusterBootstrap95PP": [
+            -5.2,
+            7.65
+          ],
+          "familiesPP": {
+            "quoref": -4.94,
+            "squad": 6.74
+          },
+          "familyResample95PP": [
+            -4.94,
+            6.74
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 6.74,
+            "squad": -4.94
+          },
+          "tiersPP": {
+            "retrieval": 1.18
+          },
+          "clusters": 93
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 170,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 93
+        },
+        "moved": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 170,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 93
+        }
+      }
+    },
+    "library/500/all": {
+      "activated": 14,
+      "methods": {
+        "flat": {
+          "n": 190,
+          "located": 155,
+          "scorable": 188,
+          "meanTokens": 499.7526315789474
+        },
+        "nearby": {
+          "n": 190,
+          "located": 157,
+          "scorable": 188,
+          "meanTokens": 499.55263157894734
+        },
+        "wide500": {
+          "n": 190,
+          "located": 150,
+          "scorable": 188,
+          "meanTokens": 499.9789473684211
+        },
+        "wide500Nearby": {
+          "n": 190,
+          "located": 147,
+          "scorable": 188,
+          "meanTokens": 499.9947368421053
+        },
+        "previous": {
+          "n": 190,
+          "located": 156,
+          "scorable": 188,
+          "meanTokens": 499.7526315789474
+        },
+        "moved": {
+          "n": 190,
+          "located": 156,
+          "scorable": 188,
+          "meanTokens": 499.7526315789474
+        },
+        "resolved": {
+          "n": 190,
+          "located": 158,
+          "scorable": 188,
+          "meanTokens": 499.7526315789474
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 3,
+          "losses": 0,
+          "ties": 187,
+          "gainPP": 1.58,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            3.65
+          ],
+          "familiesPP": {
+            "quoref": 3.19,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            3.19
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 3.19
+          },
+          "tiersPP": {
+            "retrieval": 1.58
+          },
+          "clusters": 96
+        },
+        "nearby": {
+          "wins": 7,
+          "losses": 6,
+          "ties": 177,
+          "gainPP": 0.53,
+          "pairedClusterBootstrap95PP": [
+            -3.17,
+            4.21
+          ],
+          "familiesPP": {
+            "quoref": 2.13,
+            "squad": -1.04
+          },
+          "familyResample95PP": [
+            -1.04,
+            2.13
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": -1.04,
+            "squad": 2.13
+          },
+          "tiersPP": {
+            "retrieval": 0.53
+          },
+          "clusters": 96
+        },
+        "wide500": {
+          "wins": 25,
+          "losses": 17,
+          "ties": 148,
+          "gainPP": 4.21,
+          "pairedClusterBootstrap95PP": [
+            -2.65,
+            11.58
+          ],
+          "familiesPP": {
+            "quoref": -2.13,
+            "squad": 10.42
+          },
+          "familyResample95PP": [
+            -2.13,
+            10.42
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 10.42,
+            "squad": -2.13
+          },
+          "tiersPP": {
+            "retrieval": 4.21
+          },
+          "clusters": 96
+        },
+        "wide500Nearby": {
+          "wins": 28,
+          "losses": 17,
+          "ties": 145,
+          "gainPP": 5.79,
+          "pairedClusterBootstrap95PP": [
+            -1.56,
+            13.09
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 11.46
+          },
+          "familyResample95PP": [
+            0.0,
+            11.46
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 11.46,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 5.79
+          },
+          "clusters": 96
+        },
+        "previous": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 188,
+          "gainPP": 1.05,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            2.63
+          ],
+          "familiesPP": {
+            "quoref": 2.13,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            2.13
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 2.13
+          },
+          "tiersPP": {
+            "retrieval": 1.05
+          },
+          "clusters": 96
+        },
+        "moved": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 188,
+          "gainPP": 1.05,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            2.63
+          ],
+          "familiesPP": {
+            "quoref": 2.13,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            2.13
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 2.13
+          },
+          "tiersPP": {
+            "retrieval": 1.05
+          },
+          "clusters": 96
+        }
+      }
+    },
+    "library/500/A": {
+      "activated": 10,
+      "methods": {
+        "flat": {
+          "n": 94,
+          "located": 78,
+          "scorable": 93,
+          "meanTokens": 499.82978723404256
+        },
+        "nearby": {
+          "n": 94,
+          "located": 79,
+          "scorable": 93,
+          "meanTokens": 499.5531914893617
+        },
+        "wide500": {
+          "n": 94,
+          "located": 74,
+          "scorable": 93,
+          "meanTokens": 499.9574468085106
+        },
+        "wide500Nearby": {
+          "n": 94,
+          "located": 72,
+          "scorable": 93,
+          "meanTokens": 499.98936170212767
+        },
+        "previous": {
+          "n": 94,
+          "located": 79,
+          "scorable": 93,
+          "meanTokens": 499.82978723404256
+        },
+        "moved": {
+          "n": 94,
+          "located": 78,
+          "scorable": 93,
+          "meanTokens": 499.82978723404256
+        },
+        "resolved": {
+          "n": 94,
+          "located": 79,
+          "scorable": 93,
+          "meanTokens": 499.82978723404256
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 93,
+          "gainPP": 1.06,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            3.26
+          ],
+          "familiesPP": {
+            "quoref": 2.17,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            2.17
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 2.17
+          },
+          "tiersPP": {
+            "retrieval": 1.06
+          },
+          "clusters": 48
+        },
+        "nearby": {
+          "wins": 3,
+          "losses": 3,
+          "ties": 88,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -5.32,
+            5.26
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        },
+        "wide500": {
+          "wins": 13,
+          "losses": 8,
+          "ties": 73,
+          "gainPP": 5.32,
+          "pairedClusterBootstrap95PP": [
+            -4.26,
+            15.05
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 10.42
+          },
+          "familyResample95PP": [
+            0.0,
+            10.42
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 10.42,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 5.32
+          },
+          "clusters": 48
+        },
+        "wide500Nearby": {
+          "wins": 15,
+          "losses": 8,
+          "ties": 71,
+          "gainPP": 7.45,
+          "pairedClusterBootstrap95PP": [
+            -3.12,
+            17.39
+          ],
+          "familiesPP": {
+            "quoref": 2.17,
+            "squad": 12.5
+          },
+          "familyResample95PP": [
+            2.17,
+            12.5
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 12.5,
+            "squad": 2.17
+          },
+          "tiersPP": {
+            "retrieval": 7.45
+          },
+          "clusters": 48
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 94,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        },
+        "moved": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 93,
+          "gainPP": 1.06,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            3.26
+          ],
+          "familiesPP": {
+            "quoref": 2.17,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            2.17
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 2.17
+          },
+          "tiersPP": {
+            "retrieval": 1.06
+          },
+          "clusters": 48
+        }
+      }
+    },
+    "library/500/quoref": {
+      "activated": 9,
+      "methods": {
+        "flat": {
+          "n": 94,
+          "located": 69,
+          "scorable": 92,
+          "meanTokens": 499.8404255319149
+        },
+        "nearby": {
+          "n": 94,
+          "located": 70,
+          "scorable": 92,
+          "meanTokens": 499.75531914893617
+        },
+        "wide500": {
+          "n": 94,
+          "located": 74,
+          "scorable": 92,
+          "meanTokens": 500
+        },
+        "wide500Nearby": {
+          "n": 94,
+          "located": 72,
+          "scorable": 92,
+          "meanTokens": 500
+        },
+        "previous": {
+          "n": 94,
+          "located": 70,
+          "scorable": 92,
+          "meanTokens": 499.8404255319149
+        },
+        "moved": {
+          "n": 94,
+          "located": 70,
+          "scorable": 92,
+          "meanTokens": 499.8404255319149
+        },
+        "resolved": {
+          "n": 94,
+          "located": 72,
+          "scorable": 92,
+          "meanTokens": 499.8404255319149
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 3,
+          "losses": 0,
+          "ties": 91,
+          "gainPP": 3.19,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            7.29
+          ],
+          "familiesPP": {
+            "quoref": 3.19
+          },
+          "familyResample95PP": [
+            3.19,
+            3.19
+          ],
+          "tiersPP": {
+            "retrieval": 3.19
+          },
+          "clusters": 48
+        },
+        "nearby": {
+          "wins": 5,
+          "losses": 3,
+          "ties": 86,
+          "gainPP": 2.13,
+          "pairedClusterBootstrap95PP": [
+            -4.17,
+            7.69
+          ],
+          "familiesPP": {
+            "quoref": 2.13
+          },
+          "familyResample95PP": [
+            2.13,
+            2.13
+          ],
+          "tiersPP": {
+            "retrieval": 2.13
+          },
+          "clusters": 48
+        },
+        "wide500": {
+          "wins": 10,
+          "losses": 12,
+          "ties": 72,
+          "gainPP": -2.13,
+          "pairedClusterBootstrap95PP": [
+            -12.63,
+            8.7
+          ],
+          "familiesPP": {
+            "quoref": -2.13
+          },
+          "familyResample95PP": [
+            -2.13,
+            -2.13
+          ],
+          "tiersPP": {
+            "retrieval": -2.13
+          },
+          "clusters": 48
+        },
+        "wide500Nearby": {
+          "wins": 11,
+          "losses": 11,
+          "ties": 72,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -10.64,
+            10.75
+          ],
+          "familiesPP": {
+            "quoref": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        },
+        "previous": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 92,
+          "gainPP": 2.13,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            5.32
+          ],
+          "familiesPP": {
+            "quoref": 2.13
+          },
+          "familyResample95PP": [
+            2.13,
+            2.13
+          ],
+          "tiersPP": {
+            "retrieval": 2.13
+          },
+          "clusters": 48
+        },
+        "moved": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 92,
+          "gainPP": 2.13,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            5.32
+          ],
+          "familiesPP": {
+            "quoref": 2.13
+          },
+          "familyResample95PP": [
+            2.13,
+            2.13
+          ],
+          "tiersPP": {
+            "retrieval": 2.13
+          },
+          "clusters": 48
+        }
+      }
+    },
+    "library/500/A-quoref": {
+      "activated": 6,
+      "methods": {
+        "flat": {
+          "n": 46,
+          "located": 37,
+          "scorable": 45,
+          "meanTokens": 499.8478260869565
+        },
+        "nearby": {
+          "n": 46,
+          "located": 38,
+          "scorable": 45,
+          "meanTokens": 499.67391304347825
+        },
+        "wide500": {
+          "n": 46,
+          "located": 38,
+          "scorable": 45,
+          "meanTokens": 500
+        },
+        "wide500Nearby": {
+          "n": 46,
+          "located": 37,
+          "scorable": 45,
+          "meanTokens": 500
+        },
+        "previous": {
+          "n": 46,
+          "located": 38,
+          "scorable": 45,
+          "meanTokens": 499.8478260869565
+        },
+        "moved": {
+          "n": 46,
+          "located": 37,
+          "scorable": 45,
+          "meanTokens": 499.8478260869565
+        },
+        "resolved": {
+          "n": 46,
+          "located": 38,
+          "scorable": 45,
+          "meanTokens": 499.8478260869565
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 45,
+          "gainPP": 2.17,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            6.82
+          ],
+          "familiesPP": {
+            "quoref": 2.17
+          },
+          "familyResample95PP": [
+            2.17,
+            2.17
+          ],
+          "tiersPP": {
+            "retrieval": 2.17
+          },
+          "clusters": 24
+        },
+        "nearby": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 44,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -6.38,
+            6.38
+          ],
+          "familiesPP": {
+            "quoref": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "wide500": {
+          "wins": 4,
+          "losses": 4,
+          "ties": 38,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -13.04,
+            13.33
+          ],
+          "familiesPP": {
+            "quoref": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "wide500Nearby": {
+          "wins": 5,
+          "losses": 4,
+          "ties": 37,
+          "gainPP": 2.17,
+          "pairedClusterBootstrap95PP": [
+            -12.5,
+            15.91
+          ],
+          "familiesPP": {
+            "quoref": 2.17
+          },
+          "familyResample95PP": [
+            2.17,
+            2.17
+          ],
+          "tiersPP": {
+            "retrieval": 2.17
+          },
+          "clusters": 24
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 46,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "moved": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 45,
+          "gainPP": 2.17,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            6.82
+          ],
+          "familiesPP": {
+            "quoref": 2.17
+          },
+          "familyResample95PP": [
+            2.17,
+            2.17
+          ],
+          "tiersPP": {
+            "retrieval": 2.17
+          },
+          "clusters": 24
+        }
+      }
+    },
+    "library/500/fallback": {
+      "activated": 0,
+      "methods": {
+        "flat": {
+          "n": 176,
+          "located": 147,
+          "scorable": 175,
+          "meanTokens": 499.73295454545456
+        },
+        "nearby": {
+          "n": 176,
+          "located": 148,
+          "scorable": 175,
+          "meanTokens": 499.5625
+        },
+        "wide500": {
+          "n": 176,
+          "located": 140,
+          "scorable": 175,
+          "meanTokens": 499.97727272727275
+        },
+        "wide500Nearby": {
+          "n": 176,
+          "located": 139,
+          "scorable": 175,
+          "meanTokens": 499.9943181818182
+        },
+        "previous": {
+          "n": 176,
+          "located": 147,
+          "scorable": 175,
+          "meanTokens": 499.73295454545456
+        },
+        "moved": {
+          "n": 176,
+          "located": 147,
+          "scorable": 175,
+          "meanTokens": 499.73295454545456
+        },
+        "resolved": {
+          "n": 176,
+          "located": 147,
+          "scorable": 175,
+          "meanTokens": 499.73295454545456
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 176,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 94
+        },
+        "nearby": {
+          "wins": 5,
+          "losses": 6,
+          "ties": 165,
+          "gainPP": -0.57,
+          "pairedClusterBootstrap95PP": [
+            -4.49,
+            3.33
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": -1.1
+          },
+          "familyResample95PP": [
+            -1.1,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": -1.1,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": -0.57
+          },
+          "clusters": 94
+        },
+        "wide500": {
+          "wins": 23,
+          "losses": 16,
+          "ties": 137,
+          "gainPP": 3.98,
+          "pairedClusterBootstrap95PP": [
+            -2.89,
+            11.24
+          ],
+          "familiesPP": {
+            "quoref": -2.35,
+            "squad": 9.89
+          },
+          "familyResample95PP": [
+            -2.35,
+            9.89
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 9.89,
+            "squad": -2.35
+          },
+          "tiersPP": {
+            "retrieval": 3.98
+          },
+          "clusters": 94
+        },
+        "wide500Nearby": {
+          "wins": 24,
+          "losses": 16,
+          "ties": 136,
+          "gainPP": 4.55,
+          "pairedClusterBootstrap95PP": [
+            -2.29,
+            11.67
+          ],
+          "familiesPP": {
+            "quoref": -1.18,
+            "squad": 9.89
+          },
+          "familyResample95PP": [
+            -1.18,
+            9.89
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 9.89,
+            "squad": -1.18
+          },
+          "tiersPP": {
+            "retrieval": 4.55
+          },
+          "clusters": 94
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 176,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 94
+        },
+        "moved": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 176,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 94
+        }
+      }
+    },
+    "file/160/all": {
+      "activated": 17,
+      "methods": {
+        "flat": {
+          "n": 190,
+          "located": 129,
+          "scorable": 188,
+          "meanTokens": 159.89473684210526
+        },
+        "nearby": {
+          "n": 190,
+          "located": 133,
+          "scorable": 188,
+          "meanTokens": 159.89473684210526
+        },
+        "wide500": {
+          "n": 190,
+          "located": 135,
+          "scorable": 188,
+          "meanTokens": 157.59473684210528
+        },
+        "wide500Nearby": {
+          "n": 190,
+          "located": 135,
+          "scorable": 188,
+          "meanTokens": 157.59473684210528
+        },
+        "previous": {
+          "n": 190,
+          "located": 130,
+          "scorable": 188,
+          "meanTokens": 159.8684210526316
+        },
+        "moved": {
+          "n": 190,
+          "located": 128,
+          "scorable": 188,
+          "meanTokens": 159.76842105263157
+        },
+        "resolved": {
+          "n": 190,
+          "located": 132,
+          "scorable": 188,
+          "meanTokens": 159.8
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 4,
+          "losses": 1,
+          "ties": 185,
+          "gainPP": 1.58,
+          "pairedClusterBootstrap95PP": [
+            -0.53,
+            3.74
+          ],
+          "familiesPP": {
+            "quoref": 3.19,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            3.19
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 3.19
+          },
+          "tiersPP": {
+            "retrieval": 1.58
+          },
+          "clusters": 96
+        },
+        "nearby": {
+          "wins": 8,
+          "losses": 9,
+          "ties": 173,
+          "gainPP": -0.53,
+          "pairedClusterBootstrap95PP": [
+            -4.79,
+            3.66
+          ],
+          "familiesPP": {
+            "quoref": 1.06,
+            "squad": -2.08
+          },
+          "familyResample95PP": [
+            -2.08,
+            1.06
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": -2.08,
+            "squad": 1.06
+          },
+          "tiersPP": {
+            "retrieval": -0.53
+          },
+          "clusters": 96
+        },
+        "wide500": {
+          "wins": 15,
+          "losses": 18,
+          "ties": 157,
+          "gainPP": -1.58,
+          "pairedClusterBootstrap95PP": [
+            -8.11,
+            5.24
+          ],
+          "familiesPP": {
+            "quoref": -3.19,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            -3.19,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": -3.19
+          },
+          "tiersPP": {
+            "retrieval": -1.58
+          },
+          "clusters": 96
+        },
+        "wide500Nearby": {
+          "wins": 15,
+          "losses": 18,
+          "ties": 157,
+          "gainPP": -1.58,
+          "pairedClusterBootstrap95PP": [
+            -8.11,
+            5.24
+          ],
+          "familiesPP": {
+            "quoref": -3.19,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            -3.19,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": -3.19
+          },
+          "tiersPP": {
+            "retrieval": -1.58
+          },
+          "clusters": 96
+        },
+        "previous": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 188,
+          "gainPP": 1.05,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            2.63
+          ],
+          "familiesPP": {
+            "quoref": 2.13,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            2.13
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 2.13
+          },
+          "tiersPP": {
+            "retrieval": 1.05
+          },
+          "clusters": 96
+        },
+        "moved": {
+          "wins": 4,
+          "losses": 0,
+          "ties": 186,
+          "gainPP": 2.11,
+          "pairedClusterBootstrap95PP": [
+            0.52,
+            4.23
+          ],
+          "familiesPP": {
+            "quoref": 3.19,
+            "squad": 1.04
+          },
+          "familyResample95PP": [
+            1.04,
+            3.19
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 1.04,
+            "squad": 3.19
+          },
+          "tiersPP": {
+            "retrieval": 2.11
+          },
+          "clusters": 96
+        }
+      }
+    },
+    "file/160/A": {
+      "activated": 10,
+      "methods": {
+        "flat": {
+          "n": 94,
+          "located": 64,
+          "scorable": 93,
+          "meanTokens": 159.86170212765958
+        },
+        "nearby": {
+          "n": 94,
+          "located": 65,
+          "scorable": 93,
+          "meanTokens": 159.95744680851064
+        },
+        "wide500": {
+          "n": 94,
+          "located": 68,
+          "scorable": 93,
+          "meanTokens": 157.8404255319149
+        },
+        "wide500Nearby": {
+          "n": 94,
+          "located": 68,
+          "scorable": 93,
+          "meanTokens": 157.8404255319149
+        },
+        "previous": {
+          "n": 94,
+          "located": 66,
+          "scorable": 93,
+          "meanTokens": 159.82978723404256
+        },
+        "moved": {
+          "n": 94,
+          "located": 64,
+          "scorable": 93,
+          "meanTokens": 159.60638297872342
+        },
+        "resolved": {
+          "n": 94,
+          "located": 67,
+          "scorable": 93,
+          "meanTokens": 159.77659574468086
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 3,
+          "losses": 0,
+          "ties": 91,
+          "gainPP": 3.19,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            7.37
+          ],
+          "familiesPP": {
+            "quoref": 4.35,
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            4.35
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 2.08,
+            "squad": 4.35
+          },
+          "tiersPP": {
+            "retrieval": 3.19
+          },
+          "clusters": 48
+        },
+        "nearby": {
+          "wins": 6,
+          "losses": 4,
+          "ties": 84,
+          "gainPP": 2.13,
+          "pairedClusterBootstrap95PP": [
+            -5.32,
+            8.7
+          ],
+          "familiesPP": {
+            "quoref": 6.52,
+            "squad": -2.08
+          },
+          "familyResample95PP": [
+            -2.08,
+            6.52
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": -2.08,
+            "squad": 6.52
+          },
+          "tiersPP": {
+            "retrieval": 2.13
+          },
+          "clusters": 48
+        },
+        "wide500": {
+          "wins": 9,
+          "losses": 10,
+          "ties": 75,
+          "gainPP": -1.06,
+          "pairedClusterBootstrap95PP": [
+            -11.12,
+            9.38
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": -2.08
+          },
+          "familyResample95PP": [
+            -2.08,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": -2.08,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": -1.06
+          },
+          "clusters": 48
+        },
+        "wide500Nearby": {
+          "wins": 9,
+          "losses": 10,
+          "ties": 75,
+          "gainPP": -1.06,
+          "pairedClusterBootstrap95PP": [
+            -11.12,
+            9.38
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": -2.08
+          },
+          "familyResample95PP": [
+            -2.08,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": -2.08,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": -1.06
+          },
+          "clusters": 48
+        },
+        "previous": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 93,
+          "gainPP": 1.06,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            3.23
+          ],
+          "familiesPP": {
+            "quoref": 2.17,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            2.17
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 2.17
+          },
+          "tiersPP": {
+            "retrieval": 1.06
+          },
+          "clusters": 48
+        },
+        "moved": {
+          "wins": 3,
+          "losses": 0,
+          "ties": 91,
+          "gainPP": 3.19,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            7.37
+          ],
+          "familiesPP": {
+            "quoref": 4.35,
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            4.35
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 2.08,
+            "squad": 4.35
+          },
+          "tiersPP": {
+            "retrieval": 3.19
+          },
+          "clusters": 48
+        }
+      }
+    },
+    "file/160/quoref": {
+      "activated": 9,
+      "methods": {
+        "flat": {
+          "n": 94,
+          "located": 58,
+          "scorable": 92,
+          "meanTokens": 159.86170212765958
+        },
+        "nearby": {
+          "n": 94,
+          "located": 60,
+          "scorable": 92,
+          "meanTokens": 159.87234042553192
+        },
+        "wide500": {
+          "n": 94,
+          "located": 64,
+          "scorable": 92,
+          "meanTokens": 155.2659574468085
+        },
+        "wide500Nearby": {
+          "n": 94,
+          "located": 64,
+          "scorable": 92,
+          "meanTokens": 155.2659574468085
+        },
+        "previous": {
+          "n": 94,
+          "located": 59,
+          "scorable": 92,
+          "meanTokens": 159.8404255319149
+        },
+        "moved": {
+          "n": 94,
+          "located": 58,
+          "scorable": 92,
+          "meanTokens": 159.75531914893617
+        },
+        "resolved": {
+          "n": 94,
+          "located": 61,
+          "scorable": 92,
+          "meanTokens": 159.70212765957447
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 3,
+          "losses": 0,
+          "ties": 91,
+          "gainPP": 3.19,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            7.37
+          ],
+          "familiesPP": {
+            "quoref": 3.19
+          },
+          "familyResample95PP": [
+            3.19,
+            3.19
+          ],
+          "tiersPP": {
+            "retrieval": 3.19
+          },
+          "clusters": 48
+        },
+        "nearby": {
+          "wins": 6,
+          "losses": 5,
+          "ties": 83,
+          "gainPP": 1.06,
+          "pairedClusterBootstrap95PP": [
+            -6.45,
+            8.42
+          ],
+          "familiesPP": {
+            "quoref": 1.06
+          },
+          "familyResample95PP": [
+            1.06,
+            1.06
+          ],
+          "tiersPP": {
+            "retrieval": 1.06
+          },
+          "clusters": 48
+        },
+        "wide500": {
+          "wins": 7,
+          "losses": 10,
+          "ties": 77,
+          "gainPP": -3.19,
+          "pairedClusterBootstrap95PP": [
+            -12.9,
+            6.45
+          ],
+          "familiesPP": {
+            "quoref": -3.19
+          },
+          "familyResample95PP": [
+            -3.19,
+            -3.19
+          ],
+          "tiersPP": {
+            "retrieval": -3.19
+          },
+          "clusters": 48
+        },
+        "wide500Nearby": {
+          "wins": 7,
+          "losses": 10,
+          "ties": 77,
+          "gainPP": -3.19,
+          "pairedClusterBootstrap95PP": [
+            -12.9,
+            6.45
+          ],
+          "familiesPP": {
+            "quoref": -3.19
+          },
+          "familyResample95PP": [
+            -3.19,
+            -3.19
+          ],
+          "tiersPP": {
+            "retrieval": -3.19
+          },
+          "clusters": 48
+        },
+        "previous": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 92,
+          "gainPP": 2.13,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            5.32
+          ],
+          "familiesPP": {
+            "quoref": 2.13
+          },
+          "familyResample95PP": [
+            2.13,
+            2.13
+          ],
+          "tiersPP": {
+            "retrieval": 2.13
+          },
+          "clusters": 48
+        },
+        "moved": {
+          "wins": 3,
+          "losses": 0,
+          "ties": 91,
+          "gainPP": 3.19,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            7.37
+          ],
+          "familiesPP": {
+            "quoref": 3.19
+          },
+          "familyResample95PP": [
+            3.19,
+            3.19
+          ],
+          "tiersPP": {
+            "retrieval": 3.19
+          },
+          "clusters": 48
+        }
+      }
+    },
+    "file/160/A-quoref": {
+      "activated": 5,
+      "methods": {
+        "flat": {
+          "n": 46,
+          "located": 31,
+          "scorable": 45,
+          "meanTokens": 159.7173913043478
+        },
+        "nearby": {
+          "n": 46,
+          "located": 30,
+          "scorable": 45,
+          "meanTokens": 159.93478260869566
+        },
+        "wide500": {
+          "n": 46,
+          "located": 33,
+          "scorable": 45,
+          "meanTokens": 155.7826086956522
+        },
+        "wide500Nearby": {
+          "n": 46,
+          "located": 33,
+          "scorable": 45,
+          "meanTokens": 155.7826086956522
+        },
+        "previous": {
+          "n": 46,
+          "located": 32,
+          "scorable": 45,
+          "meanTokens": 159.7173913043478
+        },
+        "moved": {
+          "n": 46,
+          "located": 31,
+          "scorable": 45,
+          "meanTokens": 159.5
+        },
+        "resolved": {
+          "n": 46,
+          "located": 33,
+          "scorable": 45,
+          "meanTokens": 159.6086956521739
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 44,
+          "gainPP": 4.35,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            10.87
+          ],
+          "familiesPP": {
+            "quoref": 4.35
+          },
+          "familyResample95PP": [
+            4.35,
+            4.35
+          ],
+          "tiersPP": {
+            "retrieval": 4.35
+          },
+          "clusters": 24
+        },
+        "nearby": {
+          "wins": 5,
+          "losses": 2,
+          "ties": 39,
+          "gainPP": 6.52,
+          "pairedClusterBootstrap95PP": [
+            -6.67,
+            18.18
+          ],
+          "familiesPP": {
+            "quoref": 6.52
+          },
+          "familyResample95PP": [
+            6.52,
+            6.52
+          ],
+          "tiersPP": {
+            "retrieval": 6.52
+          },
+          "clusters": 24
+        },
+        "wide500": {
+          "wins": 5,
+          "losses": 5,
+          "ties": 36,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -15.22,
+            14.58
+          ],
+          "familiesPP": {
+            "quoref": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "wide500Nearby": {
+          "wins": 5,
+          "losses": 5,
+          "ties": 36,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -15.22,
+            14.58
+          ],
+          "familiesPP": {
+            "quoref": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "previous": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 45,
+          "gainPP": 2.17,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            6.67
+          ],
+          "familiesPP": {
+            "quoref": 2.17
+          },
+          "familyResample95PP": [
+            2.17,
+            2.17
+          ],
+          "tiersPP": {
+            "retrieval": 2.17
+          },
+          "clusters": 24
+        },
+        "moved": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 44,
+          "gainPP": 4.35,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            10.87
+          ],
+          "familiesPP": {
+            "quoref": 4.35
+          },
+          "familyResample95PP": [
+            4.35,
+            4.35
+          ],
+          "tiersPP": {
+            "retrieval": 4.35
+          },
+          "clusters": 24
+        }
+      }
+    },
+    "file/160/fallback": {
+      "activated": 0,
+      "methods": {
+        "flat": {
+          "n": 173,
+          "located": 121,
+          "scorable": 172,
+          "meanTokens": 159.88439306358381
+        },
+        "nearby": {
+          "n": 173,
+          "located": 126,
+          "scorable": 172,
+          "meanTokens": 159.88439306358381
+        },
+        "wide500": {
+          "n": 173,
+          "located": 123,
+          "scorable": 172,
+          "meanTokens": 158.23699421965318
+        },
+        "wide500Nearby": {
+          "n": 173,
+          "located": 123,
+          "scorable": 172,
+          "meanTokens": 158.23699421965318
+        },
+        "previous": {
+          "n": 173,
+          "located": 121,
+          "scorable": 172,
+          "meanTokens": 159.88439306358381
+        },
+        "moved": {
+          "n": 173,
+          "located": 121,
+          "scorable": 172,
+          "meanTokens": 159.88439306358381
+        },
+        "resolved": {
+          "n": 173,
+          "located": 121,
+          "scorable": 172,
+          "meanTokens": 159.88439306358381
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 173,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 95
+        },
+        "nearby": {
+          "wins": 4,
+          "losses": 9,
+          "ties": 160,
+          "gainPP": -2.89,
+          "pairedClusterBootstrap95PP": [
+            -7.06,
+            1.14
+          ],
+          "familiesPP": {
+            "quoref": -2.35,
+            "squad": -3.41
+          },
+          "familyResample95PP": [
+            -3.41,
+            -2.35
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": -3.41,
+            "squad": -2.35
+          },
+          "tiersPP": {
+            "retrieval": -2.89
+          },
+          "clusters": 95
+        },
+        "wide500": {
+          "wins": 13,
+          "losses": 15,
+          "ties": 145,
+          "gainPP": -1.16,
+          "pairedClusterBootstrap95PP": [
+            -7.47,
+            5.33
+          ],
+          "familiesPP": {
+            "quoref": -4.71,
+            "squad": 2.27
+          },
+          "familyResample95PP": [
+            -4.71,
+            2.27
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 2.27,
+            "squad": -4.71
+          },
+          "tiersPP": {
+            "retrieval": -1.16
+          },
+          "clusters": 95
+        },
+        "wide500Nearby": {
+          "wins": 13,
+          "losses": 15,
+          "ties": 145,
+          "gainPP": -1.16,
+          "pairedClusterBootstrap95PP": [
+            -7.47,
+            5.33
+          ],
+          "familiesPP": {
+            "quoref": -4.71,
+            "squad": 2.27
+          },
+          "familyResample95PP": [
+            -4.71,
+            2.27
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 2.27,
+            "squad": -4.71
+          },
+          "tiersPP": {
+            "retrieval": -1.16
+          },
+          "clusters": 95
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 173,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 95
+        },
+        "moved": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 173,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 95
+        }
+      }
+    },
+    "file/500/all": {
+      "activated": 5,
+      "methods": {
+        "flat": {
+          "n": 190,
+          "located": 168,
+          "scorable": 188,
+          "meanTokens": 461.2263157894737
+        },
+        "nearby": {
+          "n": 190,
+          "located": 172,
+          "scorable": 188,
+          "meanTokens": 461.07894736842104
+        },
+        "wide500": {
+          "n": 190,
+          "located": 161,
+          "scorable": 188,
+          "meanTokens": 449.6684210526316
+        },
+        "wide500Nearby": {
+          "n": 190,
+          "located": 163,
+          "scorable": 188,
+          "meanTokens": 449.6684210526316
+        },
+        "previous": {
+          "n": 190,
+          "located": 168,
+          "scorable": 188,
+          "meanTokens": 461.2263157894737
+        },
+        "moved": {
+          "n": 190,
+          "located": 168,
+          "scorable": 188,
+          "meanTokens": 461.2263157894737
+        },
+        "resolved": {
+          "n": 190,
+          "located": 168,
+          "scorable": 188,
+          "meanTokens": 461.22105263157897
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 190,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 96
+        },
+        "nearby": {
+          "wins": 3,
+          "losses": 7,
+          "ties": 180,
+          "gainPP": -2.11,
+          "pairedClusterBootstrap95PP": [
+            -5.76,
+            1.06
+          ],
+          "familiesPP": {
+            "quoref": 2.13,
+            "squad": -6.25
+          },
+          "familyResample95PP": [
+            -6.25,
+            2.13
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": -6.25,
+            "squad": 2.13
+          },
+          "tiersPP": {
+            "retrieval": -2.11
+          },
+          "clusters": 96
+        },
+        "wide500": {
+          "wins": 16,
+          "losses": 9,
+          "ties": 165,
+          "gainPP": 3.68,
+          "pairedClusterBootstrap95PP": [
+            -1.57,
+            9.04
+          ],
+          "familiesPP": {
+            "quoref": 1.06,
+            "squad": 6.25
+          },
+          "familyResample95PP": [
+            1.06,
+            6.25
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 6.25,
+            "squad": 1.06
+          },
+          "tiersPP": {
+            "retrieval": 3.68
+          },
+          "clusters": 96
+        },
+        "wide500Nearby": {
+          "wins": 16,
+          "losses": 11,
+          "ties": 163,
+          "gainPP": 2.63,
+          "pairedClusterBootstrap95PP": [
+            -2.66,
+            8.42
+          ],
+          "familiesPP": {
+            "quoref": 1.06,
+            "squad": 4.17
+          },
+          "familyResample95PP": [
+            1.06,
+            4.17
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 4.17,
+            "squad": 1.06
+          },
+          "tiersPP": {
+            "retrieval": 2.63
+          },
+          "clusters": 96
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 190,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 96
+        },
+        "moved": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 190,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 96
+        }
+      }
+    },
+    "file/500/A": {
+      "activated": 4,
+      "methods": {
+        "flat": {
+          "n": 94,
+          "located": 84,
+          "scorable": 93,
+          "meanTokens": 459.1276595744681
+        },
+        "nearby": {
+          "n": 94,
+          "located": 87,
+          "scorable": 93,
+          "meanTokens": 458.9255319148936
+        },
+        "wide500": {
+          "n": 94,
+          "located": 80,
+          "scorable": 93,
+          "meanTokens": 446.6170212765957
+        },
+        "wide500Nearby": {
+          "n": 94,
+          "located": 81,
+          "scorable": 93,
+          "meanTokens": 446.6170212765957
+        },
+        "previous": {
+          "n": 94,
+          "located": 84,
+          "scorable": 93,
+          "meanTokens": 459.1276595744681
+        },
+        "moved": {
+          "n": 94,
+          "located": 84,
+          "scorable": 93,
+          "meanTokens": 459.1276595744681
+        },
+        "resolved": {
+          "n": 94,
+          "located": 84,
+          "scorable": 93,
+          "meanTokens": 459.1170212765957
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 94,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        },
+        "nearby": {
+          "wins": 1,
+          "losses": 4,
+          "ties": 89,
+          "gainPP": -3.19,
+          "pairedClusterBootstrap95PP": [
+            -7.61,
+            1.06
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": -6.25
+          },
+          "familyResample95PP": [
+            -6.25,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": -6.25,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": -3.19
+          },
+          "clusters": 48
+        },
+        "wide500": {
+          "wins": 8,
+          "losses": 4,
+          "ties": 82,
+          "gainPP": 4.26,
+          "pairedClusterBootstrap95PP": [
+            -2.15,
+            11.7
+          ],
+          "familiesPP": {
+            "quoref": 6.52,
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            6.52
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 2.08,
+            "squad": 6.52
+          },
+          "tiersPP": {
+            "retrieval": 4.26
+          },
+          "clusters": 48
+        },
+        "wide500Nearby": {
+          "wins": 8,
+          "losses": 5,
+          "ties": 81,
+          "gainPP": 3.19,
+          "pairedClusterBootstrap95PP": [
+            -3.3,
+            10.75
+          ],
+          "familiesPP": {
+            "quoref": 6.52,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            6.52
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 6.52
+          },
+          "tiersPP": {
+            "retrieval": 3.19
+          },
+          "clusters": 48
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 94,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        },
+        "moved": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 94,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        }
+      }
+    },
+    "file/500/quoref": {
+      "activated": 1,
+      "methods": {
+        "flat": {
+          "n": 94,
+          "located": 85,
+          "scorable": 92,
+          "meanTokens": 422.3829787234043
+        },
+        "nearby": {
+          "n": 94,
+          "located": 83,
+          "scorable": 92,
+          "meanTokens": 422.36170212765956
+        },
+        "wide500": {
+          "n": 94,
+          "located": 84,
+          "scorable": 92,
+          "meanTokens": 398.2659574468085
+        },
+        "wide500Nearby": {
+          "n": 94,
+          "located": 84,
+          "scorable": 92,
+          "meanTokens": 398.2659574468085
+        },
+        "previous": {
+          "n": 94,
+          "located": 85,
+          "scorable": 92,
+          "meanTokens": 422.3829787234043
+        },
+        "moved": {
+          "n": 94,
+          "located": 85,
+          "scorable": 92,
+          "meanTokens": 422.3829787234043
+        },
+        "resolved": {
+          "n": 94,
+          "located": 85,
+          "scorable": 92,
+          "meanTokens": 422.3723404255319
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 94,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        },
+        "nearby": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 92,
+          "gainPP": 2.13,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            5.32
+          ],
+          "familiesPP": {
+            "quoref": 2.13
+          },
+          "familyResample95PP": [
+            2.13,
+            2.13
+          ],
+          "tiersPP": {
+            "retrieval": 2.13
+          },
+          "clusters": 48
+        },
+        "wide500": {
+          "wins": 4,
+          "losses": 3,
+          "ties": 87,
+          "gainPP": 1.06,
+          "pairedClusterBootstrap95PP": [
+            -4.3,
+            6.38
+          ],
+          "familiesPP": {
+            "quoref": 1.06
+          },
+          "familyResample95PP": [
+            1.06,
+            1.06
+          ],
+          "tiersPP": {
+            "retrieval": 1.06
+          },
+          "clusters": 48
+        },
+        "wide500Nearby": {
+          "wins": 4,
+          "losses": 3,
+          "ties": 87,
+          "gainPP": 1.06,
+          "pairedClusterBootstrap95PP": [
+            -4.3,
+            6.38
+          ],
+          "familiesPP": {
+            "quoref": 1.06
+          },
+          "familyResample95PP": [
+            1.06,
+            1.06
+          ],
+          "tiersPP": {
+            "retrieval": 1.06
+          },
+          "clusters": 48
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 94,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        },
+        "moved": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 94,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        }
+      }
+    },
+    "file/500/A-quoref": {
+      "activated": 1,
+      "methods": {
+        "flat": {
+          "n": 46,
+          "located": 44,
+          "scorable": 45,
+          "meanTokens": 416.9130434782609
+        },
+        "nearby": {
+          "n": 46,
+          "located": 44,
+          "scorable": 45,
+          "meanTokens": 416.95652173913044
+        },
+        "wide500": {
+          "n": 46,
+          "located": 41,
+          "scorable": 45,
+          "meanTokens": 390.9130434782609
+        },
+        "wide500Nearby": {
+          "n": 46,
+          "located": 41,
+          "scorable": 45,
+          "meanTokens": 390.9130434782609
+        },
+        "previous": {
+          "n": 46,
+          "located": 44,
+          "scorable": 45,
+          "meanTokens": 416.9130434782609
+        },
+        "moved": {
+          "n": 46,
+          "located": 44,
+          "scorable": 45,
+          "meanTokens": 416.9130434782609
+        },
+        "resolved": {
+          "n": 46,
+          "located": 44,
+          "scorable": 45,
+          "meanTokens": 416.89130434782606
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 46,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "nearby": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 46,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "wide500": {
+          "wins": 3,
+          "losses": 0,
+          "ties": 43,
+          "gainPP": 6.52,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            13.64
+          ],
+          "familiesPP": {
+            "quoref": 6.52
+          },
+          "familyResample95PP": [
+            6.52,
+            6.52
+          ],
+          "tiersPP": {
+            "retrieval": 6.52
+          },
+          "clusters": 24
+        },
+        "wide500Nearby": {
+          "wins": 3,
+          "losses": 0,
+          "ties": 43,
+          "gainPP": 6.52,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            13.64
+          ],
+          "familiesPP": {
+            "quoref": 6.52
+          },
+          "familyResample95PP": [
+            6.52,
+            6.52
+          ],
+          "tiersPP": {
+            "retrieval": 6.52
+          },
+          "clusters": 24
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 46,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "moved": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 46,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        }
+      }
+    },
+    "file/500/fallback": {
+      "activated": 0,
+      "methods": {
+        "flat": {
+          "n": 185,
+          "located": 164,
+          "scorable": 183,
+          "meanTokens": 460.1783783783784
+        },
+        "nearby": {
+          "n": 185,
+          "located": 168,
+          "scorable": 183,
+          "meanTokens": 460.03783783783786
+        },
+        "wide500": {
+          "n": 185,
+          "located": 158,
+          "scorable": 183,
+          "meanTokens": 448.3081081081081
+        },
+        "wide500Nearby": {
+          "n": 185,
+          "located": 160,
+          "scorable": 183,
+          "meanTokens": 448.3081081081081
+        },
+        "previous": {
+          "n": 185,
+          "located": 164,
+          "scorable": 183,
+          "meanTokens": 460.1783783783784
+        },
+        "moved": {
+          "n": 185,
+          "located": 164,
+          "scorable": 183,
+          "meanTokens": 460.1783783783784
+        },
+        "resolved": {
+          "n": 185,
+          "located": 164,
+          "scorable": 183,
+          "meanTokens": 460.1783783783784
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 185,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 96
+        },
+        "nearby": {
+          "wins": 3,
+          "losses": 7,
+          "ties": 175,
+          "gainPP": -2.16,
+          "pairedClusterBootstrap95PP": [
+            -5.91,
+            1.09
+          ],
+          "familiesPP": {
+            "quoref": 2.15,
+            "squad": -6.52
+          },
+          "familyResample95PP": [
+            -6.52,
+            2.15
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": -6.52,
+            "squad": 2.15
+          },
+          "tiersPP": {
+            "retrieval": -2.16
+          },
+          "clusters": 96
+        },
+        "wide500": {
+          "wins": 15,
+          "losses": 9,
+          "ties": 161,
+          "gainPP": 3.24,
+          "pairedClusterBootstrap95PP": [
+            -2.15,
+            8.7
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 6.52
+          },
+          "familyResample95PP": [
+            0.0,
+            6.52
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 6.52,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 3.24
+          },
+          "clusters": 96
+        },
+        "wide500Nearby": {
+          "wins": 15,
+          "losses": 11,
+          "ties": 159,
+          "gainPP": 2.16,
+          "pairedClusterBootstrap95PP": [
+            -3.26,
+            7.98
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 4.35
+          },
+          "familyResample95PP": [
+            0.0,
+            4.35
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 4.35,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 2.16
+          },
+          "clusters": 96
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 185,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 96
+        },
+        "moved": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 185,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 96
+        }
+      }
+    },
+    "library/160/activated": {
+      "activated": 20,
+      "methods": {
+        "flat": {
+          "n": 20,
+          "located": 7,
+          "scorable": 19,
+          "meanTokens": 160
+        },
+        "nearby": {
+          "n": 20,
+          "located": 7,
+          "scorable": 19,
+          "meanTokens": 160
+        },
+        "wide500": {
+          "n": 20,
+          "located": 10,
+          "scorable": 19,
+          "meanTokens": 160
+        },
+        "wide500Nearby": {
+          "n": 20,
+          "located": 10,
+          "scorable": 19,
+          "meanTokens": 160
+        },
+        "previous": {
+          "n": 20,
+          "located": 9,
+          "scorable": 19,
+          "meanTokens": 159.35
+        },
+        "moved": {
+          "n": 20,
+          "located": 8,
+          "scorable": 19,
+          "meanTokens": 158.8
+        },
+        "resolved": {
+          "n": 20,
+          "located": 13,
+          "scorable": 19,
+          "meanTokens": 159.3
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 6,
+          "losses": 0,
+          "ties": 14,
+          "gainPP": 30.0,
+          "pairedClusterBootstrap95PP": [
+            10.53,
+            50.0
+          ],
+          "familiesPP": {
+            "quoref": 38.46,
+            "squad": 14.29
+          },
+          "familyResample95PP": [
+            14.29,
+            38.46
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 14.29,
+            "squad": 38.46
+          },
+          "tiersPP": {
+            "retrieval": 30.0
+          },
+          "clusters": 18
+        },
+        "nearby": {
+          "wins": 6,
+          "losses": 0,
+          "ties": 14,
+          "gainPP": 30.0,
+          "pairedClusterBootstrap95PP": [
+            10.53,
+            50.0
+          ],
+          "familiesPP": {
+            "quoref": 38.46,
+            "squad": 14.29
+          },
+          "familyResample95PP": [
+            14.29,
+            38.46
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 14.29,
+            "squad": 38.46
+          },
+          "tiersPP": {
+            "retrieval": 30.0
+          },
+          "clusters": 18
+        },
+        "wide500": {
+          "wins": 5,
+          "losses": 2,
+          "ties": 13,
+          "gainPP": 15.0,
+          "pairedClusterBootstrap95PP": [
+            -11.11,
+            40.0
+          ],
+          "familiesPP": {
+            "quoref": 23.08,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            23.08
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 23.08
+          },
+          "tiersPP": {
+            "retrieval": 15.0
+          },
+          "clusters": 18
+        },
+        "wide500Nearby": {
+          "wins": 5,
+          "losses": 2,
+          "ties": 13,
+          "gainPP": 15.0,
+          "pairedClusterBootstrap95PP": [
+            -11.11,
+            40.0
+          ],
+          "familiesPP": {
+            "quoref": 23.08,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            23.08
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 23.08
+          },
+          "tiersPP": {
+            "retrieval": 15.0
+          },
+          "clusters": 18
+        },
+        "previous": {
+          "wins": 4,
+          "losses": 0,
+          "ties": 16,
+          "gainPP": 20.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            40.0
+          ],
+          "familiesPP": {
+            "quoref": 30.77,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            30.77
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 30.77
+          },
+          "tiersPP": {
+            "retrieval": 20.0
+          },
+          "clusters": 18
+        },
+        "moved": {
+          "wins": 5,
+          "losses": 0,
+          "ties": 15,
+          "gainPP": 25.0,
+          "pairedClusterBootstrap95PP": [
+            5.56,
+            45.45
+          ],
+          "familiesPP": {
+            "quoref": 30.77,
+            "squad": 14.29
+          },
+          "familyResample95PP": [
+            14.29,
+            30.77
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 14.29,
+            "squad": 30.77
+          },
+          "tiersPP": {
+            "retrieval": 25.0
+          },
+          "clusters": 18
+        }
+      }
+    },
+    "file/160/activated": {
+      "activated": 17,
+      "methods": {
+        "flat": {
+          "n": 17,
+          "located": 8,
+          "scorable": 16,
+          "meanTokens": 160
+        },
+        "nearby": {
+          "n": 17,
+          "located": 7,
+          "scorable": 16,
+          "meanTokens": 160
+        },
+        "wide500": {
+          "n": 17,
+          "located": 12,
+          "scorable": 16,
+          "meanTokens": 151.05882352941177
+        },
+        "wide500Nearby": {
+          "n": 17,
+          "located": 12,
+          "scorable": 16,
+          "meanTokens": 151.05882352941177
+        },
+        "previous": {
+          "n": 17,
+          "located": 9,
+          "scorable": 16,
+          "meanTokens": 159.7058823529412
+        },
+        "moved": {
+          "n": 17,
+          "located": 7,
+          "scorable": 16,
+          "meanTokens": 158.58823529411765
+        },
+        "resolved": {
+          "n": 17,
+          "located": 11,
+          "scorable": 16,
+          "meanTokens": 158.94117647058823
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 4,
+          "losses": 1,
+          "ties": 12,
+          "gainPP": 17.65,
+          "pairedClusterBootstrap95PP": [
+            -6.25,
+            38.89
+          ],
+          "familiesPP": {
+            "quoref": 33.33,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            33.33
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 33.33
+          },
+          "tiersPP": {
+            "retrieval": 17.65
+          },
+          "clusters": 16
+        },
+        "nearby": {
+          "wins": 4,
+          "losses": 0,
+          "ties": 13,
+          "gainPP": 23.53,
+          "pairedClusterBootstrap95PP": [
+            6.25,
+            42.11
+          ],
+          "familiesPP": {
+            "quoref": 33.33,
+            "squad": 12.5
+          },
+          "familyResample95PP": [
+            12.5,
+            33.33
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 12.5,
+            "squad": 33.33
+          },
+          "tiersPP": {
+            "retrieval": 23.53
+          },
+          "clusters": 16
+        },
+        "wide500": {
+          "wins": 2,
+          "losses": 3,
+          "ties": 12,
+          "gainPP": -5.88,
+          "pairedClusterBootstrap95PP": [
+            -31.25,
+            17.65
+          ],
+          "familiesPP": {
+            "quoref": 11.11,
+            "squad": -25.0
+          },
+          "familyResample95PP": [
+            -25.0,
+            11.11
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": -25.0,
+            "squad": 11.11
+          },
+          "tiersPP": {
+            "retrieval": -5.88
+          },
+          "clusters": 16
+        },
+        "wide500Nearby": {
+          "wins": 2,
+          "losses": 3,
+          "ties": 12,
+          "gainPP": -5.88,
+          "pairedClusterBootstrap95PP": [
+            -31.25,
+            17.65
+          ],
+          "familiesPP": {
+            "quoref": 11.11,
+            "squad": -25.0
+          },
+          "familyResample95PP": [
+            -25.0,
+            11.11
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": -25.0,
+            "squad": 11.11
+          },
+          "tiersPP": {
+            "retrieval": -5.88
+          },
+          "clusters": 16
+        },
+        "previous": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 15,
+          "gainPP": 11.76,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            27.78
+          ],
+          "familiesPP": {
+            "quoref": 22.22,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            22.22
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 22.22
+          },
+          "tiersPP": {
+            "retrieval": 11.76
+          },
+          "clusters": 16
+        },
+        "moved": {
+          "wins": 4,
+          "losses": 0,
+          "ties": 13,
+          "gainPP": 23.53,
+          "pairedClusterBootstrap95PP": [
+            6.25,
+            42.11
+          ],
+          "familiesPP": {
+            "quoref": 33.33,
+            "squad": 12.5
+          },
+          "familyResample95PP": [
+            12.5,
+            33.33
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 12.5,
+            "squad": 33.33
+          },
+          "tiersPP": {
+            "retrieval": 23.53
+          },
+          "clusters": 16
+        }
+      }
+    },
+    "library/500/activated": {
+      "activated": 14,
+      "methods": {
+        "flat": {
+          "n": 14,
+          "located": 8,
+          "scorable": 13,
+          "meanTokens": 500
+        },
+        "nearby": {
+          "n": 14,
+          "located": 9,
+          "scorable": 13,
+          "meanTokens": 499.42857142857144
+        },
+        "wide500": {
+          "n": 14,
+          "located": 10,
+          "scorable": 13,
+          "meanTokens": 500
+        },
+        "wide500Nearby": {
+          "n": 14,
+          "located": 8,
+          "scorable": 13,
+          "meanTokens": 500
+        },
+        "previous": {
+          "n": 14,
+          "located": 9,
+          "scorable": 13,
+          "meanTokens": 500
+        },
+        "moved": {
+          "n": 14,
+          "located": 9,
+          "scorable": 13,
+          "meanTokens": 500
+        },
+        "resolved": {
+          "n": 14,
+          "located": 11,
+          "scorable": 13,
+          "meanTokens": 500
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 3,
+          "losses": 0,
+          "ties": 11,
+          "gainPP": 21.43,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            42.86
+          ],
+          "familiesPP": {
+            "quoref": 33.33,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            33.33
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 33.33
+          },
+          "tiersPP": {
+            "retrieval": 21.43
+          },
+          "clusters": 13
+        },
+        "nearby": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 14.29,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            33.33
+          ],
+          "familiesPP": {
+            "quoref": 22.22,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            22.22
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 22.22
+          },
+          "tiersPP": {
+            "retrieval": 14.29
+          },
+          "clusters": 13
+        },
+        "wide500": {
+          "wins": 2,
+          "losses": 1,
+          "ties": 11,
+          "gainPP": 7.14,
+          "pairedClusterBootstrap95PP": [
+            -15.38,
+            30.77
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 20.0
+          },
+          "familyResample95PP": [
+            0.0,
+            20.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 20.0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 7.14
+          },
+          "clusters": 13
+        },
+        "wide500Nearby": {
+          "wins": 4,
+          "losses": 1,
+          "ties": 9,
+          "gainPP": 21.43,
+          "pairedClusterBootstrap95PP": [
+            -7.14,
+            53.33
+          ],
+          "familiesPP": {
+            "quoref": 11.11,
+            "squad": 40.0
+          },
+          "familyResample95PP": [
+            11.11,
+            40.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 40.0,
+            "squad": 11.11
+          },
+          "tiersPP": {
+            "retrieval": 21.43
+          },
+          "clusters": 13
+        },
+        "previous": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 14.29,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            33.33
+          ],
+          "familiesPP": {
+            "quoref": 22.22,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            22.22
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 22.22
+          },
+          "tiersPP": {
+            "retrieval": 14.29
+          },
+          "clusters": 13
+        },
+        "moved": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 14.29,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            33.33
+          ],
+          "familiesPP": {
+            "quoref": 22.22,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            22.22
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 22.22
+          },
+          "tiersPP": {
+            "retrieval": 14.29
+          },
+          "clusters": 13
+        }
+      }
+    },
+    "file/500/activated": {
+      "activated": 5,
+      "methods": {
+        "flat": {
+          "n": 5,
+          "located": 4,
+          "scorable": 5,
+          "meanTokens": 500
+        },
+        "nearby": {
+          "n": 5,
+          "located": 4,
+          "scorable": 5,
+          "meanTokens": 499.6
+        },
+        "wide500": {
+          "n": 5,
+          "located": 3,
+          "scorable": 5,
+          "meanTokens": 500
+        },
+        "wide500Nearby": {
+          "n": 5,
+          "located": 3,
+          "scorable": 5,
+          "meanTokens": 500
+        },
+        "previous": {
+          "n": 5,
+          "located": 4,
+          "scorable": 5,
+          "meanTokens": 500
+        },
+        "moved": {
+          "n": 5,
+          "located": 4,
+          "scorable": 5,
+          "meanTokens": 500
+        },
+        "resolved": {
+          "n": 5,
+          "located": 4,
+          "scorable": 5,
+          "meanTokens": 499.8
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 5,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 5
+        },
+        "nearby": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 5,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 5
+        },
+        "wide500": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 4,
+          "gainPP": 20.0,
+          "pairedClusterBootstrap95PP": [
+            20.0,
+            20.0
+          ],
+          "familiesPP": {
+            "quoref": 100,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            100.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 100
+          },
+          "tiersPP": {
+            "retrieval": 20.0
+          },
+          "clusters": 5
+        },
+        "wide500Nearby": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 4,
+          "gainPP": 20.0,
+          "pairedClusterBootstrap95PP": [
+            20.0,
+            20.0
+          ],
+          "familiesPP": {
+            "quoref": 100,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            100.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 100
+          },
+          "tiersPP": {
+            "retrieval": 20.0
+          },
+          "clusters": 5
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 5,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 5
+        },
+        "moved": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 5,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 5
+        }
+      }
+    },
+    "library/160/squad": {
+      "activated": 7,
+      "methods": {
+        "flat": {
+          "n": 96,
+          "located": 67,
+          "scorable": 96,
+          "meanTokens": 159.92708333333334
+        },
+        "nearby": {
+          "n": 96,
+          "located": 66,
+          "scorable": 96,
+          "meanTokens": 159.92708333333334
+        },
+        "wide500": {
+          "n": 96,
+          "located": 62,
+          "scorable": 96,
+          "meanTokens": 159.89583333333334
+        },
+        "wide500Nearby": {
+          "n": 96,
+          "located": 62,
+          "scorable": 96,
+          "meanTokens": 159.89583333333334
+        },
+        "previous": {
+          "n": 96,
+          "located": 68,
+          "scorable": 96,
+          "meanTokens": 159.88541666666666
+        },
+        "moved": {
+          "n": 96,
+          "located": 67,
+          "scorable": 96,
+          "meanTokens": 159.78125
+        },
+        "resolved": {
+          "n": 96,
+          "located": 68,
+          "scorable": 96,
+          "meanTokens": 159.89583333333334
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 95,
+          "gainPP": 1.04,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            3.12
+          ],
+          "familiesPP": {
+            "squad": 1.04
+          },
+          "familyResample95PP": [
+            1.04,
+            1.04
+          ],
+          "tiersPP": {
+            "retrieval": 1.04
+          },
+          "clusters": 48
+        },
+        "nearby": {
+          "wins": 4,
+          "losses": 2,
+          "ties": 90,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            -3.12,
+            7.29
+          ],
+          "familiesPP": {
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            2.08
+          ],
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 48
+        },
+        "wide500": {
+          "wins": 9,
+          "losses": 3,
+          "ties": 84,
+          "gainPP": 6.25,
+          "pairedClusterBootstrap95PP": [
+            -1.04,
+            13.54
+          ],
+          "familiesPP": {
+            "squad": 6.25
+          },
+          "familyResample95PP": [
+            6.25,
+            6.25
+          ],
+          "tiersPP": {
+            "retrieval": 6.25
+          },
+          "clusters": 48
+        },
+        "wide500Nearby": {
+          "wins": 9,
+          "losses": 3,
+          "ties": 84,
+          "gainPP": 6.25,
+          "pairedClusterBootstrap95PP": [
+            -1.04,
+            13.54
+          ],
+          "familiesPP": {
+            "squad": 6.25
+          },
+          "familyResample95PP": [
+            6.25,
+            6.25
+          ],
+          "tiersPP": {
+            "retrieval": 6.25
+          },
+          "clusters": 48
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 96,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        },
+        "moved": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 95,
+          "gainPP": 1.04,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            3.12
+          ],
+          "familiesPP": {
+            "squad": 1.04
+          },
+          "familyResample95PP": [
+            1.04,
+            1.04
+          ],
+          "tiersPP": {
+            "retrieval": 1.04
+          },
+          "clusters": 48
+        }
+      }
+    },
+    "library/160/A-squad": {
+      "activated": 5,
+      "methods": {
+        "flat": {
+          "n": 48,
+          "located": 29,
+          "scorable": 48,
+          "meanTokens": 160
+        },
+        "nearby": {
+          "n": 48,
+          "located": 29,
+          "scorable": 48,
+          "meanTokens": 160
+        },
+        "wide500": {
+          "n": 48,
+          "located": 29,
+          "scorable": 48,
+          "meanTokens": 159.85416666666666
+        },
+        "wide500Nearby": {
+          "n": 48,
+          "located": 29,
+          "scorable": 48,
+          "meanTokens": 159.85416666666666
+        },
+        "previous": {
+          "n": 48,
+          "located": 30,
+          "scorable": 48,
+          "meanTokens": 159.91666666666666
+        },
+        "moved": {
+          "n": 48,
+          "located": 29,
+          "scorable": 48,
+          "meanTokens": 159.70833333333334
+        },
+        "resolved": {
+          "n": 48,
+          "located": 30,
+          "scorable": 48,
+          "meanTokens": 159.9375
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 47,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            6.25
+          ],
+          "familiesPP": {
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            2.08
+          ],
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 24
+        },
+        "nearby": {
+          "wins": 2,
+          "losses": 1,
+          "ties": 45,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            -4.17,
+            10.42
+          ],
+          "familiesPP": {
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            2.08
+          ],
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 24
+        },
+        "wide500": {
+          "wins": 3,
+          "losses": 2,
+          "ties": 43,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            -6.25,
+            10.42
+          ],
+          "familiesPP": {
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            2.08
+          ],
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 24
+        },
+        "wide500Nearby": {
+          "wins": 3,
+          "losses": 2,
+          "ties": 43,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            -6.25,
+            10.42
+          ],
+          "familiesPP": {
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            2.08
+          ],
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 24
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "moved": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 47,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            6.25
+          ],
+          "familiesPP": {
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            2.08
+          ],
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 24
+        }
+      }
+    },
+    "library/500/squad": {
+      "activated": 5,
+      "methods": {
+        "flat": {
+          "n": 96,
+          "located": 86,
+          "scorable": 96,
+          "meanTokens": 499.6666666666667
+        },
+        "nearby": {
+          "n": 96,
+          "located": 87,
+          "scorable": 96,
+          "meanTokens": 499.3541666666667
+        },
+        "wide500": {
+          "n": 96,
+          "located": 76,
+          "scorable": 96,
+          "meanTokens": 499.9583333333333
+        },
+        "wide500Nearby": {
+          "n": 96,
+          "located": 75,
+          "scorable": 96,
+          "meanTokens": 499.9895833333333
+        },
+        "previous": {
+          "n": 96,
+          "located": 86,
+          "scorable": 96,
+          "meanTokens": 499.6666666666667
+        },
+        "moved": {
+          "n": 96,
+          "located": 86,
+          "scorable": 96,
+          "meanTokens": 499.6666666666667
+        },
+        "resolved": {
+          "n": 96,
+          "located": 86,
+          "scorable": 96,
+          "meanTokens": 499.6666666666667
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 96,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        },
+        "nearby": {
+          "wins": 2,
+          "losses": 3,
+          "ties": 91,
+          "gainPP": -1.04,
+          "pairedClusterBootstrap95PP": [
+            -5.21,
+            3.12
+          ],
+          "familiesPP": {
+            "squad": -1.04
+          },
+          "familyResample95PP": [
+            -1.04,
+            -1.04
+          ],
+          "tiersPP": {
+            "retrieval": -1.04
+          },
+          "clusters": 48
+        },
+        "wide500": {
+          "wins": 15,
+          "losses": 5,
+          "ties": 76,
+          "gainPP": 10.42,
+          "pairedClusterBootstrap95PP": [
+            1.04,
+            19.79
+          ],
+          "familiesPP": {
+            "squad": 10.42
+          },
+          "familyResample95PP": [
+            10.42,
+            10.42
+          ],
+          "tiersPP": {
+            "retrieval": 10.42
+          },
+          "clusters": 48
+        },
+        "wide500Nearby": {
+          "wins": 17,
+          "losses": 6,
+          "ties": 73,
+          "gainPP": 11.46,
+          "pairedClusterBootstrap95PP": [
+            2.08,
+            20.83
+          ],
+          "familiesPP": {
+            "squad": 11.46
+          },
+          "familyResample95PP": [
+            11.46,
+            11.46
+          ],
+          "tiersPP": {
+            "retrieval": 11.46
+          },
+          "clusters": 48
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 96,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        },
+        "moved": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 96,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        }
+      }
+    },
+    "library/500/A-squad": {
+      "activated": 4,
+      "methods": {
+        "flat": {
+          "n": 48,
+          "located": 41,
+          "scorable": 48,
+          "meanTokens": 499.8125
+        },
+        "nearby": {
+          "n": 48,
+          "located": 41,
+          "scorable": 48,
+          "meanTokens": 499.4375
+        },
+        "wide500": {
+          "n": 48,
+          "located": 36,
+          "scorable": 48,
+          "meanTokens": 499.9166666666667
+        },
+        "wide500Nearby": {
+          "n": 48,
+          "located": 35,
+          "scorable": 48,
+          "meanTokens": 499.9791666666667
+        },
+        "previous": {
+          "n": 48,
+          "located": 41,
+          "scorable": 48,
+          "meanTokens": 499.8125
+        },
+        "moved": {
+          "n": 48,
+          "located": 41,
+          "scorable": 48,
+          "meanTokens": 499.8125
+        },
+        "resolved": {
+          "n": 48,
+          "located": 41,
+          "scorable": 48,
+          "meanTokens": 499.8125
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "nearby": {
+          "wins": 2,
+          "losses": 2,
+          "ties": 44,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -8.33,
+            8.33
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "wide500": {
+          "wins": 9,
+          "losses": 4,
+          "ties": 35,
+          "gainPP": 10.42,
+          "pairedClusterBootstrap95PP": [
+            -2.08,
+            25.0
+          ],
+          "familiesPP": {
+            "squad": 10.42
+          },
+          "familyResample95PP": [
+            10.42,
+            10.42
+          ],
+          "tiersPP": {
+            "retrieval": 10.42
+          },
+          "clusters": 24
+        },
+        "wide500Nearby": {
+          "wins": 10,
+          "losses": 4,
+          "ties": 34,
+          "gainPP": 12.5,
+          "pairedClusterBootstrap95PP": [
+            -2.08,
+            27.08
+          ],
+          "familiesPP": {
+            "squad": 12.5
+          },
+          "familyResample95PP": [
+            12.5,
+            12.5
+          ],
+          "tiersPP": {
+            "retrieval": 12.5
+          },
+          "clusters": 24
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "moved": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        }
+      }
+    },
+    "file/160/squad": {
+      "activated": 8,
+      "methods": {
+        "flat": {
+          "n": 96,
+          "located": 71,
+          "scorable": 96,
+          "meanTokens": 159.92708333333334
+        },
+        "nearby": {
+          "n": 96,
+          "located": 73,
+          "scorable": 96,
+          "meanTokens": 159.91666666666666
+        },
+        "wide500": {
+          "n": 96,
+          "located": 71,
+          "scorable": 96,
+          "meanTokens": 159.875
+        },
+        "wide500Nearby": {
+          "n": 96,
+          "located": 71,
+          "scorable": 96,
+          "meanTokens": 159.875
+        },
+        "previous": {
+          "n": 96,
+          "located": 71,
+          "scorable": 96,
+          "meanTokens": 159.89583333333334
+        },
+        "moved": {
+          "n": 96,
+          "located": 70,
+          "scorable": 96,
+          "meanTokens": 159.78125
+        },
+        "resolved": {
+          "n": 96,
+          "located": 71,
+          "scorable": 96,
+          "meanTokens": 159.89583333333334
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 94,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -3.12,
+            3.12
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        },
+        "nearby": {
+          "wins": 2,
+          "losses": 4,
+          "ties": 90,
+          "gainPP": -2.08,
+          "pairedClusterBootstrap95PP": [
+            -6.25,
+            2.08
+          ],
+          "familiesPP": {
+            "squad": -2.08
+          },
+          "familyResample95PP": [
+            -2.08,
+            -2.08
+          ],
+          "tiersPP": {
+            "retrieval": -2.08
+          },
+          "clusters": 48
+        },
+        "wide500": {
+          "wins": 8,
+          "losses": 8,
+          "ties": 80,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -9.38,
+            9.38
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        },
+        "wide500Nearby": {
+          "wins": 8,
+          "losses": 8,
+          "ties": 80,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -9.38,
+            9.38
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 96,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        },
+        "moved": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 95,
+          "gainPP": 1.04,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            3.12
+          ],
+          "familiesPP": {
+            "squad": 1.04
+          },
+          "familyResample95PP": [
+            1.04,
+            1.04
+          ],
+          "tiersPP": {
+            "retrieval": 1.04
+          },
+          "clusters": 48
+        }
+      }
+    },
+    "file/160/A-squad": {
+      "activated": 5,
+      "methods": {
+        "flat": {
+          "n": 48,
+          "located": 33,
+          "scorable": 48,
+          "meanTokens": 160
+        },
+        "nearby": {
+          "n": 48,
+          "located": 35,
+          "scorable": 48,
+          "meanTokens": 159.97916666666666
+        },
+        "wide500": {
+          "n": 48,
+          "located": 35,
+          "scorable": 48,
+          "meanTokens": 159.8125
+        },
+        "wide500Nearby": {
+          "n": 48,
+          "located": 35,
+          "scorable": 48,
+          "meanTokens": 159.8125
+        },
+        "previous": {
+          "n": 48,
+          "located": 34,
+          "scorable": 48,
+          "meanTokens": 159.9375
+        },
+        "moved": {
+          "n": 48,
+          "located": 33,
+          "scorable": 48,
+          "meanTokens": 159.70833333333334
+        },
+        "resolved": {
+          "n": 48,
+          "located": 34,
+          "scorable": 48,
+          "meanTokens": 159.9375
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 47,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            6.25
+          ],
+          "familiesPP": {
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            2.08
+          ],
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 24
+        },
+        "nearby": {
+          "wins": 1,
+          "losses": 2,
+          "ties": 45,
+          "gainPP": -2.08,
+          "pairedClusterBootstrap95PP": [
+            -8.33,
+            4.17
+          ],
+          "familiesPP": {
+            "squad": -2.08
+          },
+          "familyResample95PP": [
+            -2.08,
+            -2.08
+          ],
+          "tiersPP": {
+            "retrieval": -2.08
+          },
+          "clusters": 24
+        },
+        "wide500": {
+          "wins": 4,
+          "losses": 5,
+          "ties": 39,
+          "gainPP": -2.08,
+          "pairedClusterBootstrap95PP": [
+            -16.67,
+            12.5
+          ],
+          "familiesPP": {
+            "squad": -2.08
+          },
+          "familyResample95PP": [
+            -2.08,
+            -2.08
+          ],
+          "tiersPP": {
+            "retrieval": -2.08
+          },
+          "clusters": 24
+        },
+        "wide500Nearby": {
+          "wins": 4,
+          "losses": 5,
+          "ties": 39,
+          "gainPP": -2.08,
+          "pairedClusterBootstrap95PP": [
+            -16.67,
+            12.5
+          ],
+          "familiesPP": {
+            "squad": -2.08
+          },
+          "familyResample95PP": [
+            -2.08,
+            -2.08
+          ],
+          "tiersPP": {
+            "retrieval": -2.08
+          },
+          "clusters": 24
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "moved": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 47,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            6.25
+          ],
+          "familiesPP": {
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            2.08
+          ],
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 24
+        }
+      }
+    },
+    "file/500/squad": {
+      "activated": 4,
+      "methods": {
+        "flat": {
+          "n": 96,
+          "located": 83,
+          "scorable": 96,
+          "meanTokens": 499.2604166666667
+        },
+        "nearby": {
+          "n": 96,
+          "located": 89,
+          "scorable": 96,
+          "meanTokens": 498.9895833333333
+        },
+        "wide500": {
+          "n": 96,
+          "located": 77,
+          "scorable": 96,
+          "meanTokens": 500
+        },
+        "wide500Nearby": {
+          "n": 96,
+          "located": 79,
+          "scorable": 96,
+          "meanTokens": 500
+        },
+        "previous": {
+          "n": 96,
+          "located": 83,
+          "scorable": 96,
+          "meanTokens": 499.2604166666667
+        },
+        "moved": {
+          "n": 96,
+          "located": 83,
+          "scorable": 96,
+          "meanTokens": 499.2604166666667
+        },
+        "resolved": {
+          "n": 96,
+          "located": 83,
+          "scorable": 96,
+          "meanTokens": 499.2604166666667
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 96,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        },
+        "nearby": {
+          "wins": 1,
+          "losses": 7,
+          "ties": 88,
+          "gainPP": -6.25,
+          "pairedClusterBootstrap95PP": [
+            -12.5,
+            -1.04
+          ],
+          "familiesPP": {
+            "squad": -6.25
+          },
+          "familyResample95PP": [
+            -6.25,
+            -6.25
+          ],
+          "tiersPP": {
+            "retrieval": -6.25
+          },
+          "clusters": 48
+        },
+        "wide500": {
+          "wins": 12,
+          "losses": 6,
+          "ties": 78,
+          "gainPP": 6.25,
+          "pairedClusterBootstrap95PP": [
+            -2.08,
+            15.62
+          ],
+          "familiesPP": {
+            "squad": 6.25
+          },
+          "familyResample95PP": [
+            6.25,
+            6.25
+          ],
+          "tiersPP": {
+            "retrieval": 6.25
+          },
+          "clusters": 48
+        },
+        "wide500Nearby": {
+          "wins": 12,
+          "losses": 8,
+          "ties": 76,
+          "gainPP": 4.17,
+          "pairedClusterBootstrap95PP": [
+            -5.21,
+            13.54
+          ],
+          "familiesPP": {
+            "squad": 4.17
+          },
+          "familyResample95PP": [
+            4.17,
+            4.17
+          ],
+          "tiersPP": {
+            "retrieval": 4.17
+          },
+          "clusters": 48
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 96,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        },
+        "moved": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 96,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        }
+      }
+    },
+    "file/500/A-squad": {
+      "activated": 3,
+      "methods": {
+        "flat": {
+          "n": 48,
+          "located": 40,
+          "scorable": 48,
+          "meanTokens": 499.5833333333333
+        },
+        "nearby": {
+          "n": 48,
+          "located": 43,
+          "scorable": 48,
+          "meanTokens": 499.1458333333333
+        },
+        "wide500": {
+          "n": 48,
+          "located": 39,
+          "scorable": 48,
+          "meanTokens": 500
+        },
+        "wide500Nearby": {
+          "n": 48,
+          "located": 40,
+          "scorable": 48,
+          "meanTokens": 500
+        },
+        "previous": {
+          "n": 48,
+          "located": 40,
+          "scorable": 48,
+          "meanTokens": 499.5833333333333
+        },
+        "moved": {
+          "n": 48,
+          "located": 40,
+          "scorable": 48,
+          "meanTokens": 499.5833333333333
+        },
+        "resolved": {
+          "n": 48,
+          "located": 40,
+          "scorable": 48,
+          "meanTokens": 499.5833333333333
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "nearby": {
+          "wins": 1,
+          "losses": 4,
+          "ties": 43,
+          "gainPP": -6.25,
+          "pairedClusterBootstrap95PP": [
+            -14.58,
+            2.08
+          ],
+          "familiesPP": {
+            "squad": -6.25
+          },
+          "familyResample95PP": [
+            -6.25,
+            -6.25
+          ],
+          "tiersPP": {
+            "retrieval": -6.25
+          },
+          "clusters": 24
+        },
+        "wide500": {
+          "wins": 5,
+          "losses": 4,
+          "ties": 39,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            -8.33,
+            14.58
+          ],
+          "familiesPP": {
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            2.08
+          ],
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 24
+        },
+        "wide500Nearby": {
+          "wins": 5,
+          "losses": 5,
+          "ties": 38,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -12.5,
+            12.5
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "moved": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        }
+      }
+    },
+    "library/160/B": {
+      "activated": 8,
+      "methods": {
+        "flat": {
+          "n": 96,
+          "located": 60,
+          "scorable": 95,
+          "meanTokens": 159.92708333333334
+        },
+        "nearby": {
+          "n": 96,
+          "located": 59,
+          "scorable": 95,
+          "meanTokens": 159.92708333333334
+        },
+        "wide500": {
+          "n": 96,
+          "located": 57,
+          "scorable": 95,
+          "meanTokens": 159.90625
+        },
+        "wide500Nearby": {
+          "n": 96,
+          "located": 57,
+          "scorable": 95,
+          "meanTokens": 159.90625
+        },
+        "previous": {
+          "n": 96,
+          "located": 60,
+          "scorable": 95,
+          "meanTokens": 159.83333333333334
+        },
+        "moved": {
+          "n": 96,
+          "located": 61,
+          "scorable": 95,
+          "meanTokens": 159.92708333333334
+        },
+        "resolved": {
+          "n": 96,
+          "located": 63,
+          "scorable": 95,
+          "meanTokens": 159.92708333333334
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 3,
+          "losses": 0,
+          "ties": 93,
+          "gainPP": 3.12,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            8.33
+          ],
+          "familiesPP": {
+            "quoref": 6.25,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            6.25
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 6.25
+          },
+          "tiersPP": {
+            "retrieval": 3.12
+          },
+          "clusters": 48
+        },
+        "nearby": {
+          "wins": 8,
+          "losses": 4,
+          "ties": 84,
+          "gainPP": 4.17,
+          "pairedClusterBootstrap95PP": [
+            -3.12,
+            12.5
+          ],
+          "familiesPP": {
+            "quoref": 6.25,
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            6.25
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 2.08,
+            "squad": 6.25
+          },
+          "tiersPP": {
+            "retrieval": 4.17
+          },
+          "clusters": 48
+        },
+        "wide500": {
+          "wins": 15,
+          "losses": 9,
+          "ties": 72,
+          "gainPP": 6.25,
+          "pairedClusterBootstrap95PP": [
+            -4.17,
+            16.67
+          ],
+          "familiesPP": {
+            "quoref": 2.08,
+            "squad": 10.42
+          },
+          "familyResample95PP": [
+            2.08,
+            10.42
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 10.42,
+            "squad": 2.08
+          },
+          "tiersPP": {
+            "retrieval": 6.25
+          },
+          "clusters": 48
+        },
+        "wide500Nearby": {
+          "wins": 15,
+          "losses": 9,
+          "ties": 72,
+          "gainPP": 6.25,
+          "pairedClusterBootstrap95PP": [
+            -4.17,
+            16.67
+          ],
+          "familiesPP": {
+            "quoref": 2.08,
+            "squad": 10.42
+          },
+          "familyResample95PP": [
+            2.08,
+            10.42
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 10.42,
+            "squad": 2.08
+          },
+          "tiersPP": {
+            "retrieval": 6.25
+          },
+          "clusters": 48
+        },
+        "previous": {
+          "wins": 3,
+          "losses": 0,
+          "ties": 93,
+          "gainPP": 3.12,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            8.33
+          ],
+          "familiesPP": {
+            "quoref": 6.25,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            6.25
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 6.25
+          },
+          "tiersPP": {
+            "retrieval": 3.12
+          },
+          "clusters": 48
+        },
+        "moved": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 94,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            6.25
+          ],
+          "familiesPP": {
+            "quoref": 4.17,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            4.17
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 4.17
+          },
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 48
+        }
+      }
+    },
+    "library/160/B-quoref": {
+      "activated": 6,
+      "methods": {
+        "flat": {
+          "n": 48,
+          "located": 22,
+          "scorable": 47,
+          "meanTokens": 160
+        },
+        "nearby": {
+          "n": 48,
+          "located": 22,
+          "scorable": 47,
+          "meanTokens": 160
+        },
+        "wide500": {
+          "n": 48,
+          "located": 24,
+          "scorable": 47,
+          "meanTokens": 159.875
+        },
+        "wide500Nearby": {
+          "n": 48,
+          "located": 24,
+          "scorable": 47,
+          "meanTokens": 159.875
+        },
+        "previous": {
+          "n": 48,
+          "located": 22,
+          "scorable": 47,
+          "meanTokens": 159.8125
+        },
+        "moved": {
+          "n": 48,
+          "located": 23,
+          "scorable": 47,
+          "meanTokens": 160
+        },
+        "resolved": {
+          "n": 48,
+          "located": 25,
+          "scorable": 47,
+          "meanTokens": 160
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 3,
+          "losses": 0,
+          "ties": 45,
+          "gainPP": 6.25,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            16.67
+          ],
+          "familiesPP": {
+            "quoref": 6.25
+          },
+          "familyResample95PP": [
+            6.25,
+            6.25
+          ],
+          "tiersPP": {
+            "retrieval": 6.25
+          },
+          "clusters": 24
+        },
+        "nearby": {
+          "wins": 6,
+          "losses": 3,
+          "ties": 39,
+          "gainPP": 6.25,
+          "pairedClusterBootstrap95PP": [
+            -6.25,
+            20.83
+          ],
+          "familiesPP": {
+            "quoref": 6.25
+          },
+          "familyResample95PP": [
+            6.25,
+            6.25
+          ],
+          "tiersPP": {
+            "retrieval": 6.25
+          },
+          "clusters": 24
+        },
+        "wide500": {
+          "wins": 9,
+          "losses": 8,
+          "ties": 31,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            -14.58,
+            18.75
+          ],
+          "familiesPP": {
+            "quoref": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            2.08
+          ],
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 24
+        },
+        "wide500Nearby": {
+          "wins": 9,
+          "losses": 8,
+          "ties": 31,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            -14.58,
+            18.75
+          ],
+          "familiesPP": {
+            "quoref": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            2.08
+          ],
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 24
+        },
+        "previous": {
+          "wins": 3,
+          "losses": 0,
+          "ties": 45,
+          "gainPP": 6.25,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            16.67
+          ],
+          "familiesPP": {
+            "quoref": 6.25
+          },
+          "familyResample95PP": [
+            6.25,
+            6.25
+          ],
+          "tiersPP": {
+            "retrieval": 6.25
+          },
+          "clusters": 24
+        },
+        "moved": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 46,
+          "gainPP": 4.17,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            12.5
+          ],
+          "familiesPP": {
+            "quoref": 4.17
+          },
+          "familyResample95PP": [
+            4.17,
+            4.17
+          ],
+          "tiersPP": {
+            "retrieval": 4.17
+          },
+          "clusters": 24
+        }
+      }
+    },
+    "library/500/B": {
+      "activated": 4,
+      "methods": {
+        "flat": {
+          "n": 96,
+          "located": 77,
+          "scorable": 95,
+          "meanTokens": 499.6770833333333
+        },
+        "nearby": {
+          "n": 96,
+          "located": 78,
+          "scorable": 95,
+          "meanTokens": 499.5520833333333
+        },
+        "wide500": {
+          "n": 96,
+          "located": 76,
+          "scorable": 95,
+          "meanTokens": 500
+        },
+        "wide500Nearby": {
+          "n": 96,
+          "located": 75,
+          "scorable": 95,
+          "meanTokens": 500
+        },
+        "previous": {
+          "n": 96,
+          "located": 77,
+          "scorable": 95,
+          "meanTokens": 499.6770833333333
+        },
+        "moved": {
+          "n": 96,
+          "located": 78,
+          "scorable": 95,
+          "meanTokens": 499.6770833333333
+        },
+        "resolved": {
+          "n": 96,
+          "located": 79,
+          "scorable": 95,
+          "meanTokens": 499.6770833333333
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 94,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            5.21
+          ],
+          "familiesPP": {
+            "quoref": 4.17,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            4.17
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 4.17
+          },
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 48
+        },
+        "nearby": {
+          "wins": 4,
+          "losses": 3,
+          "ties": 89,
+          "gainPP": 1.04,
+          "pairedClusterBootstrap95PP": [
+            -4.17,
+            6.25
+          ],
+          "familiesPP": {
+            "quoref": 4.17,
+            "squad": -2.08
+          },
+          "familyResample95PP": [
+            -2.08,
+            4.17
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": -2.08,
+            "squad": 4.17
+          },
+          "tiersPP": {
+            "retrieval": 1.04
+          },
+          "clusters": 48
+        },
+        "wide500": {
+          "wins": 12,
+          "losses": 9,
+          "ties": 75,
+          "gainPP": 3.12,
+          "pairedClusterBootstrap95PP": [
+            -6.25,
+            13.54
+          ],
+          "familiesPP": {
+            "quoref": -4.17,
+            "squad": 10.42
+          },
+          "familyResample95PP": [
+            -4.17,
+            10.42
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 10.42,
+            "squad": -4.17
+          },
+          "tiersPP": {
+            "retrieval": 3.12
+          },
+          "clusters": 48
+        },
+        "wide500Nearby": {
+          "wins": 13,
+          "losses": 9,
+          "ties": 74,
+          "gainPP": 4.17,
+          "pairedClusterBootstrap95PP": [
+            -5.21,
+            14.58
+          ],
+          "familiesPP": {
+            "quoref": -2.08,
+            "squad": 10.42
+          },
+          "familyResample95PP": [
+            -2.08,
+            10.42
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 10.42,
+            "squad": -2.08
+          },
+          "tiersPP": {
+            "retrieval": 4.17
+          },
+          "clusters": 48
+        },
+        "previous": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 94,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            5.21
+          ],
+          "familiesPP": {
+            "quoref": 4.17,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            4.17
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 4.17
+          },
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 48
+        },
+        "moved": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 95,
+          "gainPP": 1.04,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            3.12
+          ],
+          "familiesPP": {
+            "quoref": 2.08,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            2.08
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 2.08
+          },
+          "tiersPP": {
+            "retrieval": 1.04
+          },
+          "clusters": 48
+        }
+      }
+    },
+    "library/500/B-quoref": {
+      "activated": 3,
+      "methods": {
+        "flat": {
+          "n": 48,
+          "located": 32,
+          "scorable": 47,
+          "meanTokens": 499.8333333333333
+        },
+        "nearby": {
+          "n": 48,
+          "located": 32,
+          "scorable": 47,
+          "meanTokens": 499.8333333333333
+        },
+        "wide500": {
+          "n": 48,
+          "located": 36,
+          "scorable": 47,
+          "meanTokens": 500
+        },
+        "wide500Nearby": {
+          "n": 48,
+          "located": 35,
+          "scorable": 47,
+          "meanTokens": 500
+        },
+        "previous": {
+          "n": 48,
+          "located": 32,
+          "scorable": 47,
+          "meanTokens": 499.8333333333333
+        },
+        "moved": {
+          "n": 48,
+          "located": 33,
+          "scorable": 47,
+          "meanTokens": 499.8333333333333
+        },
+        "resolved": {
+          "n": 48,
+          "located": 34,
+          "scorable": 47,
+          "meanTokens": 499.8333333333333
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 46,
+          "gainPP": 4.17,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            10.42
+          ],
+          "familiesPP": {
+            "quoref": 4.17
+          },
+          "familyResample95PP": [
+            4.17,
+            4.17
+          ],
+          "tiersPP": {
+            "retrieval": 4.17
+          },
+          "clusters": 24
+        },
+        "nearby": {
+          "wins": 4,
+          "losses": 2,
+          "ties": 42,
+          "gainPP": 4.17,
+          "pairedClusterBootstrap95PP": [
+            -6.25,
+            14.58
+          ],
+          "familiesPP": {
+            "quoref": 4.17
+          },
+          "familyResample95PP": [
+            4.17,
+            4.17
+          ],
+          "tiersPP": {
+            "retrieval": 4.17
+          },
+          "clusters": 24
+        },
+        "wide500": {
+          "wins": 6,
+          "losses": 8,
+          "ties": 34,
+          "gainPP": -4.17,
+          "pairedClusterBootstrap95PP": [
+            -18.75,
+            12.5
+          ],
+          "familiesPP": {
+            "quoref": -4.17
+          },
+          "familyResample95PP": [
+            -4.17,
+            -4.17
+          ],
+          "tiersPP": {
+            "retrieval": -4.17
+          },
+          "clusters": 24
+        },
+        "wide500Nearby": {
+          "wins": 6,
+          "losses": 7,
+          "ties": 35,
+          "gainPP": -2.08,
+          "pairedClusterBootstrap95PP": [
+            -16.67,
+            14.58
+          ],
+          "familiesPP": {
+            "quoref": -2.08
+          },
+          "familyResample95PP": [
+            -2.08,
+            -2.08
+          ],
+          "tiersPP": {
+            "retrieval": -2.08
+          },
+          "clusters": 24
+        },
+        "previous": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 46,
+          "gainPP": 4.17,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            10.42
+          ],
+          "familiesPP": {
+            "quoref": 4.17
+          },
+          "familyResample95PP": [
+            4.17,
+            4.17
+          ],
+          "tiersPP": {
+            "retrieval": 4.17
+          },
+          "clusters": 24
+        },
+        "moved": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 47,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            6.25
+          ],
+          "familiesPP": {
+            "quoref": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            2.08
+          ],
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 24
+        }
+      }
+    },
+    "file/160/B": {
+      "activated": 7,
+      "methods": {
+        "flat": {
+          "n": 96,
+          "located": 65,
+          "scorable": 95,
+          "meanTokens": 159.92708333333334
+        },
+        "nearby": {
+          "n": 96,
+          "located": 68,
+          "scorable": 95,
+          "meanTokens": 159.83333333333334
+        },
+        "wide500": {
+          "n": 96,
+          "located": 67,
+          "scorable": 95,
+          "meanTokens": 157.35416666666666
+        },
+        "wide500Nearby": {
+          "n": 96,
+          "located": 67,
+          "scorable": 95,
+          "meanTokens": 157.35416666666666
+        },
+        "previous": {
+          "n": 96,
+          "located": 64,
+          "scorable": 95,
+          "meanTokens": 159.90625
+        },
+        "moved": {
+          "n": 96,
+          "located": 64,
+          "scorable": 95,
+          "meanTokens": 159.92708333333334
+        },
+        "resolved": {
+          "n": 96,
+          "located": 65,
+          "scorable": 95,
+          "meanTokens": 159.82291666666666
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 94,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -3.12,
+            3.12
+          ],
+          "familiesPP": {
+            "quoref": 2.08,
+            "squad": -2.08
+          },
+          "familyResample95PP": [
+            -2.08,
+            2.08
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": -2.08,
+            "squad": 2.08
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        },
+        "nearby": {
+          "wins": 2,
+          "losses": 5,
+          "ties": 89,
+          "gainPP": -3.12,
+          "pairedClusterBootstrap95PP": [
+            -8.33,
+            1.04
+          ],
+          "familiesPP": {
+            "quoref": -4.17,
+            "squad": -2.08
+          },
+          "familyResample95PP": [
+            -4.17,
+            -2.08
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": -2.08,
+            "squad": -4.17
+          },
+          "tiersPP": {
+            "retrieval": -3.12
+          },
+          "clusters": 48
+        },
+        "wide500": {
+          "wins": 6,
+          "losses": 8,
+          "ties": 82,
+          "gainPP": -2.08,
+          "pairedClusterBootstrap95PP": [
+            -10.42,
+            7.29
+          ],
+          "familiesPP": {
+            "quoref": -6.25,
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            -6.25,
+            2.08
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 2.08,
+            "squad": -6.25
+          },
+          "tiersPP": {
+            "retrieval": -2.08
+          },
+          "clusters": 48
+        },
+        "wide500Nearby": {
+          "wins": 6,
+          "losses": 8,
+          "ties": 82,
+          "gainPP": -2.08,
+          "pairedClusterBootstrap95PP": [
+            -10.42,
+            7.29
+          ],
+          "familiesPP": {
+            "quoref": -6.25,
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            -6.25,
+            2.08
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 2.08,
+            "squad": -6.25
+          },
+          "tiersPP": {
+            "retrieval": -2.08
+          },
+          "clusters": 48
+        },
+        "previous": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 95,
+          "gainPP": 1.04,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            3.12
+          ],
+          "familiesPP": {
+            "quoref": 2.08,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            2.08
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 2.08
+          },
+          "tiersPP": {
+            "retrieval": 1.04
+          },
+          "clusters": 48
+        },
+        "moved": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 95,
+          "gainPP": 1.04,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            3.12
+          ],
+          "familiesPP": {
+            "quoref": 2.08,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            2.08
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 2.08
+          },
+          "tiersPP": {
+            "retrieval": 1.04
+          },
+          "clusters": 48
+        }
+      }
+    },
+    "file/160/B-quoref": {
+      "activated": 4,
+      "methods": {
+        "flat": {
+          "n": 48,
+          "located": 27,
+          "scorable": 47,
+          "meanTokens": 160
+        },
+        "nearby": {
+          "n": 48,
+          "located": 30,
+          "scorable": 47,
+          "meanTokens": 159.8125
+        },
+        "wide500": {
+          "n": 48,
+          "located": 31,
+          "scorable": 47,
+          "meanTokens": 154.77083333333334
+        },
+        "wide500Nearby": {
+          "n": 48,
+          "located": 31,
+          "scorable": 47,
+          "meanTokens": 154.77083333333334
+        },
+        "previous": {
+          "n": 48,
+          "located": 27,
+          "scorable": 47,
+          "meanTokens": 159.95833333333334
+        },
+        "moved": {
+          "n": 48,
+          "located": 27,
+          "scorable": 47,
+          "meanTokens": 160
+        },
+        "resolved": {
+          "n": 48,
+          "located": 28,
+          "scorable": 47,
+          "meanTokens": 159.79166666666666
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 47,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            6.25
+          ],
+          "familiesPP": {
+            "quoref": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            2.08
+          ],
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 24
+        },
+        "nearby": {
+          "wins": 1,
+          "losses": 3,
+          "ties": 44,
+          "gainPP": -4.17,
+          "pairedClusterBootstrap95PP": [
+            -12.5,
+            4.17
+          ],
+          "familiesPP": {
+            "quoref": -4.17
+          },
+          "familyResample95PP": [
+            -4.17,
+            -4.17
+          ],
+          "tiersPP": {
+            "retrieval": -4.17
+          },
+          "clusters": 24
+        },
+        "wide500": {
+          "wins": 2,
+          "losses": 5,
+          "ties": 41,
+          "gainPP": -6.25,
+          "pairedClusterBootstrap95PP": [
+            -18.75,
+            6.25
+          ],
+          "familiesPP": {
+            "quoref": -6.25
+          },
+          "familyResample95PP": [
+            -6.25,
+            -6.25
+          ],
+          "tiersPP": {
+            "retrieval": -6.25
+          },
+          "clusters": 24
+        },
+        "wide500Nearby": {
+          "wins": 2,
+          "losses": 5,
+          "ties": 41,
+          "gainPP": -6.25,
+          "pairedClusterBootstrap95PP": [
+            -18.75,
+            6.25
+          ],
+          "familiesPP": {
+            "quoref": -6.25
+          },
+          "familyResample95PP": [
+            -6.25,
+            -6.25
+          ],
+          "tiersPP": {
+            "retrieval": -6.25
+          },
+          "clusters": 24
+        },
+        "previous": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 47,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            6.25
+          ],
+          "familiesPP": {
+            "quoref": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            2.08
+          ],
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 24
+        },
+        "moved": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 47,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            6.25
+          ],
+          "familiesPP": {
+            "quoref": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            2.08
+          ],
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 24
+        }
+      }
+    },
+    "file/500/B": {
+      "activated": 1,
+      "methods": {
+        "flat": {
+          "n": 96,
+          "located": 84,
+          "scorable": 95,
+          "meanTokens": 463.28125
+        },
+        "nearby": {
+          "n": 96,
+          "located": 85,
+          "scorable": 95,
+          "meanTokens": 463.1875
+        },
+        "wide500": {
+          "n": 96,
+          "located": 81,
+          "scorable": 95,
+          "meanTokens": 452.65625
+        },
+        "wide500Nearby": {
+          "n": 96,
+          "located": 82,
+          "scorable": 95,
+          "meanTokens": 452.65625
+        },
+        "previous": {
+          "n": 96,
+          "located": 84,
+          "scorable": 95,
+          "meanTokens": 463.28125
+        },
+        "moved": {
+          "n": 96,
+          "located": 84,
+          "scorable": 95,
+          "meanTokens": 463.28125
+        },
+        "resolved": {
+          "n": 96,
+          "located": 84,
+          "scorable": 95,
+          "meanTokens": 463.28125
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 96,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        },
+        "nearby": {
+          "wins": 2,
+          "losses": 3,
+          "ties": 91,
+          "gainPP": -1.04,
+          "pairedClusterBootstrap95PP": [
+            -6.25,
+            4.17
+          ],
+          "familiesPP": {
+            "quoref": 4.17,
+            "squad": -6.25
+          },
+          "familyResample95PP": [
+            -6.25,
+            4.17
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": -6.25,
+            "squad": 4.17
+          },
+          "tiersPP": {
+            "retrieval": -1.04
+          },
+          "clusters": 48
+        },
+        "wide500": {
+          "wins": 8,
+          "losses": 5,
+          "ties": 83,
+          "gainPP": 3.12,
+          "pairedClusterBootstrap95PP": [
+            -4.17,
+            10.42
+          ],
+          "familiesPP": {
+            "quoref": -4.17,
+            "squad": 10.42
+          },
+          "familyResample95PP": [
+            -4.17,
+            10.42
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 10.42,
+            "squad": -4.17
+          },
+          "tiersPP": {
+            "retrieval": 3.12
+          },
+          "clusters": 48
+        },
+        "wide500Nearby": {
+          "wins": 8,
+          "losses": 6,
+          "ties": 82,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            -6.25,
+            10.42
+          ],
+          "familiesPP": {
+            "quoref": -4.17,
+            "squad": 8.33
+          },
+          "familyResample95PP": [
+            -4.17,
+            8.33
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 8.33,
+            "squad": -4.17
+          },
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 48
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 96,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        },
+        "moved": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 96,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "quoref": 0,
+            "squad": 0
+          },
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 48
+        }
+      }
+    },
+    "file/500/B-quoref": {
+      "activated": 0,
+      "methods": {
+        "flat": {
+          "n": 48,
+          "located": 41,
+          "scorable": 47,
+          "meanTokens": 427.625
+        },
+        "nearby": {
+          "n": 48,
+          "located": 39,
+          "scorable": 47,
+          "meanTokens": 427.5416666666667
+        },
+        "wide500": {
+          "n": 48,
+          "located": 43,
+          "scorable": 47,
+          "meanTokens": 405.3125
+        },
+        "wide500Nearby": {
+          "n": 48,
+          "located": 43,
+          "scorable": 47,
+          "meanTokens": 405.3125
+        },
+        "previous": {
+          "n": 48,
+          "located": 41,
+          "scorable": 47,
+          "meanTokens": 427.625
+        },
+        "moved": {
+          "n": 48,
+          "located": 41,
+          "scorable": 47,
+          "meanTokens": 427.625
+        },
+        "resolved": {
+          "n": 48,
+          "located": 41,
+          "scorable": 47,
+          "meanTokens": 427.625
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "nearby": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 46,
+          "gainPP": 4.17,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            10.42
+          ],
+          "familiesPP": {
+            "quoref": 4.17
+          },
+          "familyResample95PP": [
+            4.17,
+            4.17
+          ],
+          "tiersPP": {
+            "retrieval": 4.17
+          },
+          "clusters": 24
+        },
+        "wide500": {
+          "wins": 1,
+          "losses": 3,
+          "ties": 44,
+          "gainPP": -4.17,
+          "pairedClusterBootstrap95PP": [
+            -12.5,
+            4.17
+          ],
+          "familiesPP": {
+            "quoref": -4.17
+          },
+          "familyResample95PP": [
+            -4.17,
+            -4.17
+          ],
+          "tiersPP": {
+            "retrieval": -4.17
+          },
+          "clusters": 24
+        },
+        "wide500Nearby": {
+          "wins": 1,
+          "losses": 3,
+          "ties": 44,
+          "gainPP": -4.17,
+          "pairedClusterBootstrap95PP": [
+            -12.5,
+            4.17
+          ],
+          "familiesPP": {
+            "quoref": -4.17
+          },
+          "familyResample95PP": [
+            -4.17,
+            -4.17
+          ],
+          "tiersPP": {
+            "retrieval": -4.17
+          },
+          "clusters": 24
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "moved": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "quoref": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        }
+      }
+    },
+    "library/160/B-squad": {
+      "activated": 2,
+      "methods": {
+        "flat": {
+          "n": 48,
+          "located": 38,
+          "scorable": 48,
+          "meanTokens": 159.85416666666666
+        },
+        "nearby": {
+          "n": 48,
+          "located": 37,
+          "scorable": 48,
+          "meanTokens": 159.85416666666666
+        },
+        "wide500": {
+          "n": 48,
+          "located": 33,
+          "scorable": 48,
+          "meanTokens": 159.9375
+        },
+        "wide500Nearby": {
+          "n": 48,
+          "located": 33,
+          "scorable": 48,
+          "meanTokens": 159.9375
+        },
+        "previous": {
+          "n": 48,
+          "located": 38,
+          "scorable": 48,
+          "meanTokens": 159.85416666666666
+        },
+        "moved": {
+          "n": 48,
+          "located": 38,
+          "scorable": 48,
+          "meanTokens": 159.85416666666666
+        },
+        "resolved": {
+          "n": 48,
+          "located": 38,
+          "scorable": 48,
+          "meanTokens": 159.85416666666666
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "nearby": {
+          "wins": 2,
+          "losses": 1,
+          "ties": 45,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            -4.17,
+            8.33
+          ],
+          "familiesPP": {
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            2.08
+          ],
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 24
+        },
+        "wide500": {
+          "wins": 6,
+          "losses": 1,
+          "ties": 41,
+          "gainPP": 10.42,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            22.92
+          ],
+          "familiesPP": {
+            "squad": 10.42
+          },
+          "familyResample95PP": [
+            10.42,
+            10.42
+          ],
+          "tiersPP": {
+            "retrieval": 10.42
+          },
+          "clusters": 24
+        },
+        "wide500Nearby": {
+          "wins": 6,
+          "losses": 1,
+          "ties": 41,
+          "gainPP": 10.42,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            22.92
+          ],
+          "familiesPP": {
+            "squad": 10.42
+          },
+          "familyResample95PP": [
+            10.42,
+            10.42
+          ],
+          "tiersPP": {
+            "retrieval": 10.42
+          },
+          "clusters": 24
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "moved": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        }
+      }
+    },
+    "library/500/B-squad": {
+      "activated": 1,
+      "methods": {
+        "flat": {
+          "n": 48,
+          "located": 45,
+          "scorable": 48,
+          "meanTokens": 499.5208333333333
+        },
+        "nearby": {
+          "n": 48,
+          "located": 46,
+          "scorable": 48,
+          "meanTokens": 499.2708333333333
+        },
+        "wide500": {
+          "n": 48,
+          "located": 40,
+          "scorable": 48,
+          "meanTokens": 500
+        },
+        "wide500Nearby": {
+          "n": 48,
+          "located": 40,
+          "scorable": 48,
+          "meanTokens": 500
+        },
+        "previous": {
+          "n": 48,
+          "located": 45,
+          "scorable": 48,
+          "meanTokens": 499.5208333333333
+        },
+        "moved": {
+          "n": 48,
+          "located": 45,
+          "scorable": 48,
+          "meanTokens": 499.5208333333333
+        },
+        "resolved": {
+          "n": 48,
+          "located": 45,
+          "scorable": 48,
+          "meanTokens": 499.5208333333333
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "nearby": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 47,
+          "gainPP": -2.08,
+          "pairedClusterBootstrap95PP": [
+            -6.25,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": -2.08
+          },
+          "familyResample95PP": [
+            -2.08,
+            -2.08
+          ],
+          "tiersPP": {
+            "retrieval": -2.08
+          },
+          "clusters": 24
+        },
+        "wide500": {
+          "wins": 6,
+          "losses": 1,
+          "ties": 41,
+          "gainPP": 10.42,
+          "pairedClusterBootstrap95PP": [
+            -2.08,
+            25.0
+          ],
+          "familiesPP": {
+            "squad": 10.42
+          },
+          "familyResample95PP": [
+            10.42,
+            10.42
+          ],
+          "tiersPP": {
+            "retrieval": 10.42
+          },
+          "clusters": 24
+        },
+        "wide500Nearby": {
+          "wins": 7,
+          "losses": 2,
+          "ties": 39,
+          "gainPP": 10.42,
+          "pairedClusterBootstrap95PP": [
+            -2.08,
+            22.92
+          ],
+          "familiesPP": {
+            "squad": 10.42
+          },
+          "familyResample95PP": [
+            10.42,
+            10.42
+          ],
+          "tiersPP": {
+            "retrieval": 10.42
+          },
+          "clusters": 24
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "moved": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        }
+      }
+    },
+    "file/160/B-squad": {
+      "activated": 3,
+      "methods": {
+        "flat": {
+          "n": 48,
+          "located": 38,
+          "scorable": 48,
+          "meanTokens": 159.85416666666666
+        },
+        "nearby": {
+          "n": 48,
+          "located": 38,
+          "scorable": 48,
+          "meanTokens": 159.85416666666666
+        },
+        "wide500": {
+          "n": 48,
+          "located": 36,
+          "scorable": 48,
+          "meanTokens": 159.9375
+        },
+        "wide500Nearby": {
+          "n": 48,
+          "located": 36,
+          "scorable": 48,
+          "meanTokens": 159.9375
+        },
+        "previous": {
+          "n": 48,
+          "located": 37,
+          "scorable": 48,
+          "meanTokens": 159.85416666666666
+        },
+        "moved": {
+          "n": 48,
+          "located": 37,
+          "scorable": 48,
+          "meanTokens": 159.85416666666666
+        },
+        "resolved": {
+          "n": 48,
+          "located": 37,
+          "scorable": 48,
+          "meanTokens": 159.85416666666666
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 47,
+          "gainPP": -2.08,
+          "pairedClusterBootstrap95PP": [
+            -6.25,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": -2.08
+          },
+          "familyResample95PP": [
+            -2.08,
+            -2.08
+          ],
+          "tiersPP": {
+            "retrieval": -2.08
+          },
+          "clusters": 24
+        },
+        "nearby": {
+          "wins": 1,
+          "losses": 2,
+          "ties": 45,
+          "gainPP": -2.08,
+          "pairedClusterBootstrap95PP": [
+            -6.25,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": -2.08
+          },
+          "familyResample95PP": [
+            -2.08,
+            -2.08
+          ],
+          "tiersPP": {
+            "retrieval": -2.08
+          },
+          "clusters": 24
+        },
+        "wide500": {
+          "wins": 4,
+          "losses": 3,
+          "ties": 41,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            -8.33,
+            14.58
+          ],
+          "familiesPP": {
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            2.08
+          ],
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 24
+        },
+        "wide500Nearby": {
+          "wins": 4,
+          "losses": 3,
+          "ties": 41,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            -8.33,
+            14.58
+          ],
+          "familiesPP": {
+            "squad": 2.08
+          },
+          "familyResample95PP": [
+            2.08,
+            2.08
+          ],
+          "tiersPP": {
+            "retrieval": 2.08
+          },
+          "clusters": 24
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "moved": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        }
+      }
+    },
+    "file/500/B-squad": {
+      "activated": 1,
+      "methods": {
+        "flat": {
+          "n": 48,
+          "located": 43,
+          "scorable": 48,
+          "meanTokens": 498.9375
+        },
+        "nearby": {
+          "n": 48,
+          "located": 46,
+          "scorable": 48,
+          "meanTokens": 498.8333333333333
+        },
+        "wide500": {
+          "n": 48,
+          "located": 38,
+          "scorable": 48,
+          "meanTokens": 500
+        },
+        "wide500Nearby": {
+          "n": 48,
+          "located": 39,
+          "scorable": 48,
+          "meanTokens": 500
+        },
+        "previous": {
+          "n": 48,
+          "located": 43,
+          "scorable": 48,
+          "meanTokens": 498.9375
+        },
+        "moved": {
+          "n": 48,
+          "located": 43,
+          "scorable": 48,
+          "meanTokens": 498.9375
+        },
+        "resolved": {
+          "n": 48,
+          "located": 43,
+          "scorable": 48,
+          "meanTokens": 498.9375
+        }
+      },
+      "vs": {
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "nearby": {
+          "wins": 0,
+          "losses": 3,
+          "ties": 45,
+          "gainPP": -6.25,
+          "pairedClusterBootstrap95PP": [
+            -16.67,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": -6.25
+          },
+          "familyResample95PP": [
+            -6.25,
+            -6.25
+          ],
+          "tiersPP": {
+            "retrieval": -6.25
+          },
+          "clusters": 24
+        },
+        "wide500": {
+          "wins": 7,
+          "losses": 2,
+          "ties": 39,
+          "gainPP": 10.42,
+          "pairedClusterBootstrap95PP": [
+            -2.08,
+            25.0
+          ],
+          "familiesPP": {
+            "squad": 10.42
+          },
+          "familyResample95PP": [
+            10.42,
+            10.42
+          ],
+          "tiersPP": {
+            "retrieval": 10.42
+          },
+          "clusters": 24
+        },
+        "wide500Nearby": {
+          "wins": 7,
+          "losses": 3,
+          "ties": 38,
+          "gainPP": 8.33,
+          "pairedClusterBootstrap95PP": [
+            -4.17,
+            22.92
+          ],
+          "familiesPP": {
+            "squad": 8.33
+          },
+          "familyResample95PP": [
+            8.33,
+            8.33
+          ],
+          "tiersPP": {
+            "retrieval": 8.33
+          },
+          "clusters": 24
+        },
+        "previous": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        },
+        "moved": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 48,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "squad": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "retrieval": 0
+          },
+          "clusters": 24
+        }
+      }
+    }
+  },
+  "costs": {
+    "A": {
+      "ingestion": {
+        "links": 453,
+        "seconds": 1315.3320290478878,
+        "loadSeconds": 13.270873832982033
+      },
+      "sourceCharacters": 711124,
+      "ordinaryTwoGranularityIndexBuildMs": 412740.7994167879,
+      "storedInferredFilesBytes": 113704,
+      "medianLocalMs": {
+        "queryMs": 7.407958619296551,
+        "rankMs": 0.8217289578169584,
+        "flatRenderMs": 1.0112079326063395,
+        "conditionalAndControlsMs": 0.03300001844763756
+      }
+    },
+    "B": {
+      "ingestion": {
+        "links": 468,
+        "seconds": 1236.2413067063317,
+        "loadSeconds": 10.49345379229635
+      },
+      "sourceCharacters": 694799,
+      "ordinaryTwoGranularityIndexBuildMs": 143441.69408315793,
+      "storedInferredFilesBytes": 114742,
+      "medianLocalMs": {
+        "queryMs": 7.593666668981314,
+        "rankMs": 0.9606245439499617,
+        "flatRenderMs": 0.9391664061695337,
+        "conditionalAndControlsMs": 0.035854522138834
+      }
+    }
+  },
+  "nativeGate": {
+    "file": false,
+    "library": true
+  }
+}

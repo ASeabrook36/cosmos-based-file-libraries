@@ -1,0 +1,52 @@
+{
+  "freeze": {
+    "manifest": {
+      "categoryCounts": {
+        "edition_comparison": 4,
+        "near_neighbour": 3,
+        "ordinary_lookup": 2,
+        "cross_record": 1,
+        "ambiguous_input": 2
+      },
+      "requiredFacts": 24
+    },
+    "maxSuccessfulCalls": 4,
+    "repeats": 2
+  },
+  "byConfig": {
+    "ordinary": {
+      "sessions": 24,
+      "strict": 16,
+      "factual": 24,
+      "usedResultHandle": 0,
+      "handlesCited": 0,
+      "citationErrors": 0,
+      "usedComputation": 20,
+      "medianSeconds": 34.8265,
+      "toolCalls": 40,
+      "visiblePacketTokens": 69647,
+      "providerTokens": {
+        "input_tokens": 940259,
+        "cached_input_tokens": 691328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5750,
+        "reasoning_output_tokens": 85
+      }
+    }
+  },
+  "verifiedBlindJudgeReceipts": {
+    "successfulCalls": 104,
+    "uniqueEphemeralSessions": 104,
+    "attemptedCalls": 104,
+    "transportFailures": 0,
+    "usage": {
+      "input_tokens": 1504778,
+      "cached_input_tokens": 1140992,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 32795,
+      "reasoning_output_tokens": 7177
+    },
+    "cumulativeModelSeconds": 1915.474
+  },
+  "azureSpendUSD": 0
+}

@@ -96,6 +96,31 @@ def test_pdf_primitives_cannot_be_promoted_to_page_images():
         collect_visuals(vector_pdf(), "outlook.pdf")
 
 
+def test_docx_figure_keeps_owning_outline_even_after_a_styled_table_cell():
+    from docx import Document
+    from docx.enum.style import WD_STYLE_TYPE
+
+    doc = Document()
+    clause = doc.styles.add_style("Contract clause", WD_STYLE_TYPE.PARAGRAPH)
+    clause.base_style = doc.styles["Heading 2"]
+    doc.add_paragraph("Exit Plan", clause)
+    cell = doc.add_table(rows=1, cols=1).cell(0, 0).paragraphs[0]
+    cell.style = clause
+    cell.add_run("Steering committee")
+    doc.add_picture(io.BytesIO(picture()))
+    doc.add_paragraph("Figure 1: Escalation process.")
+    out = io.BytesIO()
+    doc.save(out)
+
+    [visual], skipped = collect_visuals(out.getvalue(), "contract.docx", min_bytes=0)
+    assert not skipped
+    assert (visual.heading, visual.location, visual.caption_location) == (
+        "Exit Plan",
+        {"paragraph": 3},
+        [{"paragraph": 4}],
+    )
+
+
 def test_skip_rules_cap_and_unsupported_media_are_counted():
     assert collect_visuals(picture(), "chart.png")[1] == 0  # compression does not discard a readable chart
     assert collect_visuals(picture(), "chart.png", min_bytes=10240)[1] == 1  # explicit operator override

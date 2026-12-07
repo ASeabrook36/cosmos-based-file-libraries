@@ -1,0 +1,892 @@
+{
+  "summary": {
+    "tables": {
+      "passages": {
+        "n": 10,
+        "allGoldQuotes": 3,
+        "correctWithGoldEvidence": 3,
+        "goldFacts": 3,
+        "goldCount": 15,
+        "correct": 7,
+        "supported": 2,
+        "packetTokens": 13104,
+        "inputTokens": 124938,
+        "cachedInputTokens": 65280,
+        "outputTokens": 740,
+        "providerTokens": 125678,
+        "answerMs": 55383.332419,
+        "combinedMs": 55385.408752999996,
+        "searchMsP50": 0.2080835,
+        "searchMsP95": 0.2561811,
+        "combinedMsP50": 5588.000042,
+        "combinedMsP95": 6102.0567708,
+        "paired": {
+          "nearby": {
+            "correct": {
+              "greater": 0,
+              "equal": 8,
+              "smaller": 2,
+              "medianDifference": 0.0
+            },
+            "supported": {
+              "greater": 0,
+              "equal": 9,
+              "smaller": 1,
+              "medianDifference": 0.0
+            },
+            "allGoldQuotes": {
+              "greater": 0,
+              "equal": 9,
+              "smaller": 1,
+              "medianDifference": 0.0
+            },
+            "correctWithGoldEvidence": {
+              "greater": 0,
+              "equal": 9,
+              "smaller": 1,
+              "medianDifference": 0.0
+            },
+            "combinedMs": {
+              "greater": 6,
+              "equal": 0,
+              "smaller": 4,
+              "medianDifference": 120.15724950000049
+            },
+            "providerTokens": {
+              "greater": 0,
+              "equal": 0,
+              "smaller": 10,
+              "medianDifference": -90.0
+            }
+          },
+          "structure": {
+            "correct": {
+              "greater": 0,
+              "equal": 9,
+              "smaller": 1,
+              "medianDifference": 0.0
+            },
+            "supported": {
+              "greater": 1,
+              "equal": 8,
+              "smaller": 1,
+              "medianDifference": 0.0
+            },
+            "allGoldQuotes": {
+              "greater": 0,
+              "equal": 5,
+              "smaller": 5,
+              "medianDifference": -0.5
+            },
+            "correctWithGoldEvidence": {
+              "greater": 0,
+              "equal": 5,
+              "smaller": 5,
+              "medianDifference": -0.5
+            },
+            "combinedMs": {
+              "greater": 4,
+              "equal": 0,
+              "smaller": 6,
+              "medianDifference": -140.34216650000008
+            },
+            "providerTokens": {
+              "greater": 0,
+              "equal": 0,
+              "smaller": 10,
+              "medianDifference": -102.5
+            }
+          }
+        }
+      },
+      "nearby": {
+        "n": 10,
+        "allGoldQuotes": 4,
+        "correctWithGoldEvidence": 4,
+        "goldFacts": 4,
+        "goldCount": 15,
+        "correct": 9,
+        "supported": 3,
+        "packetTokens": 13833,
+        "inputTokens": 125668,
+        "cachedInputTokens": 65280,
+        "outputTokens": 791,
+        "providerTokens": 126459,
+        "answerMs": 56827.583791,
+        "combinedMs": 56830.10671,
+        "searchMsP50": 0.2497085,
+        "searchMsP95": 0.3057272,
+        "combinedMsP50": 5496.2049795,
+        "combinedMsP95": 6605.623446199999,
+        "paired": {
+          "passages": {
+            "correct": {
+              "greater": 2,
+              "equal": 8,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "supported": {
+              "greater": 1,
+              "equal": 9,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "allGoldQuotes": {
+              "greater": 1,
+              "equal": 9,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "correctWithGoldEvidence": {
+              "greater": 1,
+              "equal": 9,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "combinedMs": {
+              "greater": 4,
+              "equal": 0,
+              "smaller": 6,
+              "medianDifference": -120.15724950000049
+            },
+            "providerTokens": {
+              "greater": 10,
+              "equal": 0,
+              "smaller": 0,
+              "medianDifference": 90.0
+            }
+          },
+          "structure": {
+            "correct": {
+              "greater": 1,
+              "equal": 9,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "supported": {
+              "greater": 1,
+              "equal": 9,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "allGoldQuotes": {
+              "greater": 0,
+              "equal": 6,
+              "smaller": 4,
+              "medianDifference": 0.0
+            },
+            "correctWithGoldEvidence": {
+              "greater": 0,
+              "equal": 6,
+              "smaller": 4,
+              "medianDifference": 0.0
+            },
+            "combinedMs": {
+              "greater": 8,
+              "equal": 0,
+              "smaller": 2,
+              "medianDifference": 378.08033250000017
+            },
+            "providerTokens": {
+              "greater": 3,
+              "equal": 0,
+              "smaller": 7,
+              "medianDifference": -21.5
+            }
+          }
+        }
+      },
+      "structure": {
+        "n": 10,
+        "allGoldQuotes": 8,
+        "correctWithGoldEvidence": 8,
+        "goldFacts": 13,
+        "goldCount": 15,
+        "correct": 8,
+        "supported": 2,
+        "packetTokens": 14018,
+        "inputTokens": 125852,
+        "cachedInputTokens": 54400,
+        "outputTokens": 753,
+        "providerTokens": 126605,
+        "answerMs": 54495.297791000005,
+        "combinedMs": 54500.650919,
+        "searchMsP50": 0.5371875,
+        "searchMsP95": 0.67337325,
+        "combinedMsP50": 5409.0964795,
+        "combinedMsP95": 6345.465445899999,
+        "paired": {
+          "passages": {
+            "correct": {
+              "greater": 1,
+              "equal": 9,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "supported": {
+              "greater": 1,
+              "equal": 8,
+              "smaller": 1,
+              "medianDifference": 0.0
+            },
+            "allGoldQuotes": {
+              "greater": 5,
+              "equal": 5,
+              "smaller": 0,
+              "medianDifference": 0.5
+            },
+            "correctWithGoldEvidence": {
+              "greater": 5,
+              "equal": 5,
+              "smaller": 0,
+              "medianDifference": 0.5
+            },
+            "combinedMs": {
+              "greater": 6,
+              "equal": 0,
+              "smaller": 4,
+              "medianDifference": 140.34216650000008
+            },
+            "providerTokens": {
+              "greater": 10,
+              "equal": 0,
+              "smaller": 0,
+              "medianDifference": 102.5
+            }
+          },
+          "nearby": {
+            "correct": {
+              "greater": 0,
+              "equal": 9,
+              "smaller": 1,
+              "medianDifference": 0.0
+            },
+            "supported": {
+              "greater": 0,
+              "equal": 9,
+              "smaller": 1,
+              "medianDifference": 0.0
+            },
+            "allGoldQuotes": {
+              "greater": 4,
+              "equal": 6,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "correctWithGoldEvidence": {
+              "greater": 4,
+              "equal": 6,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "combinedMs": {
+              "greater": 2,
+              "equal": 0,
+              "smaller": 8,
+              "medianDifference": -378.08033250000017
+            },
+            "providerTokens": {
+              "greater": 7,
+              "equal": 0,
+              "smaller": 3,
+              "medianDifference": 21.5
+            }
+          }
+        }
+      }
+    },
+    "both": {
+      "passages": {
+        "n": 20,
+        "allGoldQuotes": 11,
+        "correctWithGoldEvidence": 11,
+        "goldFacts": 21,
+        "goldCount": 36,
+        "correct": 15,
+        "supported": 8,
+        "packetTokens": 18710,
+        "inputTokens": 242277,
+        "cachedInputTokens": 119680,
+        "outputTokens": 1664,
+        "providerTokens": 243941,
+        "answerMs": 115061.668379,
+        "combinedMs": 115066.145922,
+        "searchMsP50": 0.2123335,
+        "searchMsP95": 0.30208605,
+        "combinedMsP50": 5648.9788965,
+        "combinedMsP95": 6702.436690500001,
+        "paired": {
+          "nearby": {
+            "correct": {
+              "greater": 0,
+              "equal": 18,
+              "smaller": 2,
+              "medianDifference": 0.0
+            },
+            "supported": {
+              "greater": 0,
+              "equal": 19,
+              "smaller": 1,
+              "medianDifference": 0.0
+            },
+            "allGoldQuotes": {
+              "greater": 0,
+              "equal": 19,
+              "smaller": 1,
+              "medianDifference": 0.0
+            },
+            "correctWithGoldEvidence": {
+              "greater": 0,
+              "equal": 19,
+              "smaller": 1,
+              "medianDifference": 0.0
+            },
+            "combinedMs": {
+              "greater": 14,
+              "equal": 0,
+              "smaller": 6,
+              "medianDifference": 228.4811254999995
+            },
+            "providerTokens": {
+              "greater": 0,
+              "equal": 0,
+              "smaller": 20,
+              "medianDifference": -99.0
+            }
+          },
+          "structure": {
+            "correct": {
+              "greater": 0,
+              "equal": 19,
+              "smaller": 1,
+              "medianDifference": 0.0
+            },
+            "supported": {
+              "greater": 1,
+              "equal": 18,
+              "smaller": 1,
+              "medianDifference": 0.0
+            },
+            "allGoldQuotes": {
+              "greater": 0,
+              "equal": 15,
+              "smaller": 5,
+              "medianDifference": 0.0
+            },
+            "correctWithGoldEvidence": {
+              "greater": 0,
+              "equal": 15,
+              "smaller": 5,
+              "medianDifference": 0.0
+            },
+            "combinedMs": {
+              "greater": 12,
+              "equal": 0,
+              "smaller": 8,
+              "medianDifference": 222.26675000000023
+            },
+            "providerTokens": {
+              "greater": 0,
+              "equal": 0,
+              "smaller": 20,
+              "medianDifference": -107.5
+            }
+          }
+        }
+      },
+      "nearby": {
+        "n": 20,
+        "allGoldQuotes": 12,
+        "correctWithGoldEvidence": 12,
+        "goldFacts": 22,
+        "goldCount": 36,
+        "correct": 17,
+        "supported": 9,
+        "packetTokens": 20707,
+        "inputTokens": 244225,
+        "cachedInputTokens": 127872,
+        "outputTokens": 1583,
+        "providerTokens": 245808,
+        "answerMs": 114131.210791,
+        "combinedMs": 114136.662502,
+        "searchMsP50": 0.263167,
+        "searchMsP95": 0.35799585,
+        "combinedMsP50": 5465.137896,
+        "combinedMsP95": 6723.00013395,
+        "paired": {
+          "passages": {
+            "correct": {
+              "greater": 2,
+              "equal": 18,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "supported": {
+              "greater": 1,
+              "equal": 19,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "allGoldQuotes": {
+              "greater": 1,
+              "equal": 19,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "correctWithGoldEvidence": {
+              "greater": 1,
+              "equal": 19,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "combinedMs": {
+              "greater": 6,
+              "equal": 0,
+              "smaller": 14,
+              "medianDifference": -228.4811254999995
+            },
+            "providerTokens": {
+              "greater": 20,
+              "equal": 0,
+              "smaller": 0,
+              "medianDifference": 99.0
+            }
+          },
+          "structure": {
+            "correct": {
+              "greater": 1,
+              "equal": 19,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "supported": {
+              "greater": 1,
+              "equal": 19,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "allGoldQuotes": {
+              "greater": 0,
+              "equal": 16,
+              "smaller": 4,
+              "medianDifference": 0.0
+            },
+            "correctWithGoldEvidence": {
+              "greater": 0,
+              "equal": 16,
+              "smaller": 4,
+              "medianDifference": 0.0
+            },
+            "combinedMs": {
+              "greater": 15,
+              "equal": 0,
+              "smaller": 5,
+              "medianDifference": 264.6842080000001
+            },
+            "providerTokens": {
+              "greater": 8,
+              "equal": 0,
+              "smaller": 12,
+              "medianDifference": -10.0
+            }
+          }
+        }
+      },
+      "structure": {
+        "n": 20,
+        "allGoldQuotes": 16,
+        "correctWithGoldEvidence": 16,
+        "goldFacts": 31,
+        "goldCount": 36,
+        "correct": 16,
+        "supported": 8,
+        "packetTokens": 20854,
+        "inputTokens": 244372,
+        "cachedInputTokens": 130560,
+        "outputTokens": 1555,
+        "providerTokens": 245927,
+        "answerMs": 109422.752666,
+        "combinedMs": 109436.82663,
+        "searchMsP50": 0.6728545,
+        "searchMsP95": 1.0701465000000001,
+        "combinedMsP50": 5514.1818745,
+        "combinedMsP95": 6082.7522369,
+        "paired": {
+          "passages": {
+            "correct": {
+              "greater": 1,
+              "equal": 19,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "supported": {
+              "greater": 1,
+              "equal": 18,
+              "smaller": 1,
+              "medianDifference": 0.0
+            },
+            "allGoldQuotes": {
+              "greater": 5,
+              "equal": 15,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "correctWithGoldEvidence": {
+              "greater": 5,
+              "equal": 15,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "combinedMs": {
+              "greater": 8,
+              "equal": 0,
+              "smaller": 12,
+              "medianDifference": -222.26675000000023
+            },
+            "providerTokens": {
+              "greater": 20,
+              "equal": 0,
+              "smaller": 0,
+              "medianDifference": 107.5
+            }
+          },
+          "nearby": {
+            "correct": {
+              "greater": 0,
+              "equal": 19,
+              "smaller": 1,
+              "medianDifference": 0.0
+            },
+            "supported": {
+              "greater": 0,
+              "equal": 19,
+              "smaller": 1,
+              "medianDifference": 0.0
+            },
+            "allGoldQuotes": {
+              "greater": 4,
+              "equal": 16,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "correctWithGoldEvidence": {
+              "greater": 4,
+              "equal": 16,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "combinedMs": {
+              "greater": 5,
+              "equal": 0,
+              "smaller": 15,
+              "medianDifference": -264.6842080000001
+            },
+            "providerTokens": {
+              "greater": 12,
+              "equal": 0,
+              "smaller": 8,
+              "medianDifference": 10.0
+            }
+          }
+        }
+      }
+    },
+    "prose": {
+      "passages": {
+        "n": 10,
+        "allGoldQuotes": 8,
+        "correctWithGoldEvidence": 8,
+        "goldFacts": 18,
+        "goldCount": 21,
+        "correct": 8,
+        "supported": 6,
+        "packetTokens": 5606,
+        "inputTokens": 117339,
+        "cachedInputTokens": 54400,
+        "outputTokens": 924,
+        "providerTokens": 118263,
+        "answerMs": 59678.33596,
+        "combinedMs": 59680.737169,
+        "searchMsP50": 0.22862500000000002,
+        "searchMsP95": 0.30960655,
+        "combinedMsP50": 5678.3034175,
+        "combinedMsP95": 7311.7835854999985,
+        "paired": {
+          "nearby": {
+            "correct": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "supported": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "allGoldQuotes": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "correctWithGoldEvidence": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "combinedMs": {
+              "greater": 8,
+              "equal": 0,
+              "smaller": 2,
+              "medianDifference": 280.9746460000006
+            },
+            "providerTokens": {
+              "greater": 0,
+              "equal": 0,
+              "smaller": 10,
+              "medianDifference": -113.5
+            }
+          },
+          "structure": {
+            "correct": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "supported": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "allGoldQuotes": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "correctWithGoldEvidence": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "combinedMs": {
+              "greater": 8,
+              "equal": 0,
+              "smaller": 2,
+              "medianDifference": 260.2300420000006
+            },
+            "providerTokens": {
+              "greater": 0,
+              "equal": 0,
+              "smaller": 10,
+              "medianDifference": -111.0
+            }
+          }
+        }
+      },
+      "nearby": {
+        "n": 10,
+        "allGoldQuotes": 8,
+        "correctWithGoldEvidence": 8,
+        "goldFacts": 18,
+        "goldCount": 21,
+        "correct": 8,
+        "supported": 6,
+        "packetTokens": 6874,
+        "inputTokens": 118557,
+        "cachedInputTokens": 62592,
+        "outputTokens": 792,
+        "providerTokens": 119349,
+        "answerMs": 57303.627,
+        "combinedMs": 57306.555792,
+        "searchMsP50": 0.26891699999999996,
+        "searchMsP95": 0.36170435,
+        "combinedMsP50": 5448.026854,
+        "combinedMsP95": 6802.2773458,
+        "paired": {
+          "passages": {
+            "correct": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "supported": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "allGoldQuotes": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "correctWithGoldEvidence": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "combinedMs": {
+              "greater": 2,
+              "equal": 0,
+              "smaller": 8,
+              "medianDifference": -280.9746460000006
+            },
+            "providerTokens": {
+              "greater": 10,
+              "equal": 0,
+              "smaller": 0,
+              "medianDifference": 113.5
+            }
+          },
+          "structure": {
+            "correct": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "supported": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "allGoldQuotes": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "correctWithGoldEvidence": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "combinedMs": {
+              "greater": 7,
+              "equal": 0,
+              "smaller": 3,
+              "medianDifference": 60.33202000000074
+            },
+            "providerTokens": {
+              "greater": 5,
+              "equal": 0,
+              "smaller": 5,
+              "medianDifference": 4.5
+            }
+          }
+        }
+      },
+      "structure": {
+        "n": 10,
+        "allGoldQuotes": 8,
+        "correctWithGoldEvidence": 8,
+        "goldFacts": 18,
+        "goldCount": 21,
+        "correct": 8,
+        "supported": 6,
+        "packetTokens": 6836,
+        "inputTokens": 118520,
+        "cachedInputTokens": 76160,
+        "outputTokens": 802,
+        "providerTokens": 119322,
+        "answerMs": 54927.454874999996,
+        "combinedMs": 54936.175710999996,
+        "searchMsP50": 0.9146455,
+        "searchMsP95": 1.0757715,
+        "combinedMsP50": 5514.1818745,
+        "combinedMsP95": 5775.85771035,
+        "paired": {
+          "passages": {
+            "correct": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "supported": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "allGoldQuotes": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "correctWithGoldEvidence": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "combinedMs": {
+              "greater": 2,
+              "equal": 0,
+              "smaller": 8,
+              "medianDifference": -260.2300420000006
+            },
+            "providerTokens": {
+              "greater": 10,
+              "equal": 0,
+              "smaller": 0,
+              "medianDifference": 111.0
+            }
+          },
+          "nearby": {
+            "correct": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "supported": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "allGoldQuotes": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "correctWithGoldEvidence": {
+              "greater": 0,
+              "equal": 10,
+              "smaller": 0,
+              "medianDifference": 0.0
+            },
+            "combinedMs": {
+              "greater": 3,
+              "equal": 0,
+              "smaller": 7,
+              "medianDifference": -60.33202000000074
+            },
+            "providerTokens": {
+              "greater": 5,
+              "equal": 0,
+              "smaller": 5,
+              "medianDifference": -4.5
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,487 @@
+{
+  "stats": {
+    "flatPassages": 387,
+    "structuralUnits": 963,
+    "sections": 294,
+    "aliases": 0,
+    "flatBuildMs": 12711.511875037104,
+    "additionalStructureMs": 43699.66270914301,
+    "additionalAliasesMs": 0.020165927708148956
+  },
+  "summary": {
+    "450/nearby": {
+      "full": 18,
+      "factsExposed": 26,
+      "factsTotal": 52,
+      "split": 0,
+      "evidenceTokensMean": 438.25,
+      "msMedian": 13.549437513574958,
+      "msP95": 78.7529582157731,
+      "searchInputTokensMean": 30.52777777777778,
+      "meanQueries": 1
+    },
+    "450/structure": {
+      "full": 19,
+      "factsExposed": 30,
+      "factsTotal": 52,
+      "split": 0,
+      "evidenceTokensMean": 439.30555555555554,
+      "msMedian": 18.496104050427675,
+      "msP95": 90.89795779436827,
+      "searchInputTokensMean": 30.52777777777778,
+      "meanQueries": 1
+    },
+    "450/aspect-structure": {
+      "full": 19,
+      "factsExposed": 29,
+      "factsTotal": 52,
+      "split": 25,
+      "evidenceTokensMean": 436.44444444444446,
+      "msMedian": 31.774958362802863,
+      "msP95": 118.36666706949472,
+      "searchInputTokensMean": 51.55555555555556,
+      "meanQueries": 2.5
+    },
+    "450/flat": {
+      "full": 20,
+      "factsExposed": 29,
+      "factsTotal": 52,
+      "split": 0,
+      "evidenceTokensMean": 437.27777777777777,
+      "msMedian": 15.083999838680029,
+      "msP95": 86.59020811319351,
+      "searchInputTokensMean": 30.52777777777778,
+      "meanQueries": 1
+    },
+    "450/aspect-nearby": {
+      "full": 17,
+      "factsExposed": 25,
+      "factsTotal": 52,
+      "split": 25,
+      "evidenceTokensMean": 436.72222222222223,
+      "msMedian": 30.099895549938083,
+      "msP95": 184.34670893475413,
+      "searchInputTokensMean": 51.55555555555556,
+      "meanQueries": 2.5
+    },
+    "450/aspect-flat": {
+      "full": 20,
+      "factsExposed": 28,
+      "factsTotal": 52,
+      "split": 25,
+      "evidenceTokensMean": 436.5,
+      "msMedian": 23.662916617468,
+      "msP95": 103.94433280453086,
+      "searchInputTokensMean": 51.55555555555556,
+      "meanQueries": 2.5
+    },
+    "900/structure": {
+      "full": 27,
+      "factsExposed": 42,
+      "factsTotal": 52,
+      "split": 0,
+      "evidenceTokensMean": 888.8055555555555,
+      "msMedian": 19.858604297041893,
+      "msP95": 105.50312465056777,
+      "searchInputTokensMean": 30.52777777777778,
+      "meanQueries": 1
+    },
+    "900/aspect-structure": {
+      "full": 23,
+      "factsExposed": 35,
+      "factsTotal": 52,
+      "split": 25,
+      "evidenceTokensMean": 889.1111111111111,
+      "msMedian": 41.79768776521087,
+      "msP95": 167.2237920574844,
+      "searchInputTokensMean": 51.55555555555556,
+      "meanQueries": 2.5
+    },
+    "900/aspect-flat": {
+      "full": 23,
+      "factsExposed": 34,
+      "factsTotal": 52,
+      "split": 25,
+      "evidenceTokensMean": 889.1666666666666,
+      "msMedian": 30.327479355037212,
+      "msP95": 143.82279105484486,
+      "searchInputTokensMean": 51.55555555555556,
+      "meanQueries": 2.5
+    },
+    "900/nearby": {
+      "full": 24,
+      "factsExposed": 38,
+      "factsTotal": 52,
+      "split": 0,
+      "evidenceTokensMean": 888,
+      "msMedian": 13.586208457127213,
+      "msP95": 70.8219581283629,
+      "searchInputTokensMean": 30.52777777777778,
+      "meanQueries": 1
+    },
+    "900/aspect-nearby": {
+      "full": 25,
+      "factsExposed": 36,
+      "factsTotal": 52,
+      "split": 25,
+      "evidenceTokensMean": 888.5277777777778,
+      "msMedian": 29.820832889527082,
+      "msP95": 84.84791591763496,
+      "searchInputTokensMean": 51.55555555555556,
+      "meanQueries": 2.5
+    },
+    "900/flat": {
+      "full": 24,
+      "factsExposed": 38,
+      "factsTotal": 52,
+      "split": 0,
+      "evidenceTokensMean": 888.4444444444445,
+      "msMedian": 13.471416663378477,
+      "msP95": 42.93212480843067,
+      "searchInputTokensMean": 30.52777777777778,
+      "meanQueries": 1
+    }
+  },
+  "comparisons": {
+    "450/aspect-structure vs flat": {
+      "byGenre": {
+        "incident": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "application": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        },
+        "guide": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "policy": {
+          "n": 6,
+          "wins": 1,
+          "losses": 0
+        },
+        "economics": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "fiction": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        }
+      }
+    },
+    "450/aspect-structure vs nearby": {
+      "byGenre": {
+        "incident": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        },
+        "application": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "guide": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "policy": {
+          "n": 6,
+          "wins": 2,
+          "losses": 0
+        },
+        "economics": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "fiction": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    "450/aspect-structure vs structure": {
+      "byGenre": {
+        "incident": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        },
+        "application": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        },
+        "guide": {
+          "n": 6,
+          "wins": 1,
+          "losses": 0
+        },
+        "policy": {
+          "n": 6,
+          "wins": 1,
+          "losses": 1
+        },
+        "economics": {
+          "n": 6,
+          "wins": 1,
+          "losses": 0
+        },
+        "fiction": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    "450/aspect-structure vs aspect-flat": {
+      "byGenre": {
+        "incident": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "application": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        },
+        "guide": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        },
+        "policy": {
+          "n": 6,
+          "wins": 2,
+          "losses": 0
+        },
+        "economics": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "fiction": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        }
+      }
+    },
+    "450/aspect-structure vs aspect-nearby": {
+      "byGenre": {
+        "incident": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "application": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "guide": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "policy": {
+          "n": 6,
+          "wins": 2,
+          "losses": 0
+        },
+        "economics": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "fiction": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    "900/aspect-structure vs flat": {
+      "byGenre": {
+        "incident": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        },
+        "application": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "guide": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "policy": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "economics": {
+          "n": 6,
+          "wins": 1,
+          "losses": 0
+        },
+        "fiction": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        }
+      }
+    },
+    "900/aspect-structure vs nearby": {
+      "byGenre": {
+        "incident": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        },
+        "application": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "guide": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "policy": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "economics": {
+          "n": 6,
+          "wins": 1,
+          "losses": 0
+        },
+        "fiction": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        }
+      }
+    },
+    "900/aspect-structure vs structure": {
+      "byGenre": {
+        "incident": {
+          "n": 6,
+          "wins": 0,
+          "losses": 3
+        },
+        "application": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "guide": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "policy": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "economics": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        },
+        "fiction": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    "900/aspect-structure vs aspect-flat": {
+      "byGenre": {
+        "incident": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        },
+        "application": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "guide": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "policy": {
+          "n": 6,
+          "wins": 1,
+          "losses": 0
+        },
+        "economics": {
+          "n": 6,
+          "wins": 1,
+          "losses": 0
+        },
+        "fiction": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        }
+      }
+    },
+    "900/aspect-structure vs aspect-nearby": {
+      "byGenre": {
+        "incident": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        },
+        "application": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "guide": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "policy": {
+          "n": 6,
+          "wins": 0,
+          "losses": 0
+        },
+        "economics": {
+          "n": 6,
+          "wins": 1,
+          "losses": 1
+        },
+        "fiction": {
+          "n": 6,
+          "wins": 0,
+          "losses": 1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "Q01",
+    "question": "I put my half-finished edits aside and the original branch has since diverged. Which operation starts a new branch at the old base to reapply those edits, and exactly when does it discard the saved entry?"
+  },
+  {
+    "id": "Q02",
+    "question": "A developer keeps a linked checkout on a removable drive. How can its administrative record be protected before the drive is unplugged, and how can that protection be enabled at creation without a race?"
+  },
+  {
+    "id": "Q03",
+    "question": "I am backporting a series without fast forwarding. One commit was born empty and another became empty because an earlier change already applied it. What happens to each by default, and which single setting preserves both?"
+  },
+  {
+    "id": "Q04",
+    "question": "Before removing untracked build output, I want a preview. Does the usual force requirement apply to that preview, and how many force flags would actual removal of an untracked nested Git repository require?"
+  },
+  {
+    "id": "Q05",
+    "question": "I want a final inspection before the current branch changes when integrating another branch, even if its tip can be reached by simply moving the pointer. Why can a request to stop before committing be insufficient, and what combination does the manual prescribe?"
+  },
+  {
+    "id": "Q06",
+    "question": "Our release branch and a tracked file have exactly the same name. With the older command that can both switch branches and restore files, if I supply just that single name, which meaning wins and how do I request the file unambiguously?"
+  },
+  {
+    "id": "Q07",
+    "question": "An integration is stopped on a conflict and it created a temporary stash at the start. If I abandon and restore the pre-integration state versus merely forget this integration, where does that saved work go in each case?"
+  },
+  {
+    "id": "Q08",
+    "question": "A merged feature needs to be backed out with a new commit. How do I select the parent relative to which its changes are reversed, and what does that decision mean if the branch is merged again later?"
+  },
+  {
+    "id": "Q09",
+    "question": "Two teammates are retrieving ordinary tracked paths from an older tree, one with checkout and one with restore. If a tracked path is absent in the chosen tree, how do their default overlay behaviors differ, and which option makes checkout match restore’s default?"
+  },
+  {
+    "id": "Q10",
+    "question": "A release branch is already checked out in a second worktree. Can a forced branch-pointer reset with git branch change it from here? Separately, can I switch this worktree onto the same branch anyway, and with what override?"
+  },
+  {
+    "id": "Q11",
+    "question": "I committed while detached, switched away without naming the commit, and now want to retain it. How do I recover it and preserve it, and what default expiration applies to a reflog entry unreachable from the current tip?"
+  },
+  {
+    "id": "Q12",
+    "question": "We have both ignored build products and untracked hand-written notes. What option saves both kinds of files along with tracked edits when shelving work? On another checkout, which cleanup option removes just the ignored products and leaves the notes?"
+  },
+  {
+    "id": "Q13",
+    "question": "After manually moving both the main checkout and several linked checkouts, how do I repair the links in both directions? Once repaired, which verbose branch-list mode shows linked checkout paths, and whose path is omitted?"
+  },
+  {
+    "id": "Q14",
+    "question": "I need to explain two kinds of undo. What does reversing a published commit ordinarily add to history, and what happens instead to the branch tip, index and working tree when moving the tip with a soft reset?"
+  },
+  {
+    "id": "Q15",
+    "question": "For integration of an entire branch, what does the option that insists on fast forwarding do if history has diverged? For replaying a single commit, when does the fast-forward option instead let Git move straight to that commit?"
+  },
+  {
+    "id": "Q16",
+    "question": "With two linked checkouts, each has its own current commit. Will a newly created stash be visible through the same ref in both? Identify the ref and use the sharing rule for worktrees to explain the answer."
+  },
+  {
+    "id": "Q17",
+    "question": "I am parsing the machine-readable listing of linked worktrees, and a path may contain a newline. Which flag changes the terminator, to what, and what marks the end of one worktree record?"
+  },
+  {
+    "id": "Q18",
+    "question": "In the stored object representing shelved edits, what do the first parent and the tree of the second parent represent?"
+  },
+  {
+    "id": "Q19",
+    "question": "During a true conflicted merge, which of the three index stages holds the common ancestor, the current side, and the incoming side?"
+  },
+  {
+    "id": "Q20",
+    "question": "When creating a local branch from a start-point branch that already tracks another branch, what is the difference between direct tracking and inherited tracking?"
+  },
+  {
+    "id": "Q21",
+    "question": "According to this library, what is the exact built-in default age in days before stale linked-worktree administrative files are automatically pruned?"
+  },
+  {
+    "id": "Q22",
+    "question": "I need the placeholder token for the temporary common-ancestor file in a custom low-level merge driver command. Which exact token do these manuals specify?"
+  },
+  {
+    "id": "Q23",
+    "question": "When interactively restoring selected hunks, which exact single-letter prompt response splits the current hunk into smaller hunks, according to the supplied manuals?"
+  },
+  {
+    "id": "Q24",
+    "question": "What is the actual full object ID of the third most recent saved stash in our project right now?"
+  }
+]

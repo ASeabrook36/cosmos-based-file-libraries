@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>File library retrieval comparison</title>
+<style>INLINE_STYLE_HERE</style></head><body><main>
+<header><h1>How file libraries answer</h1><p class="intro">Compare the answers an assistant gave with different retrieval methods. Open a citation to see the original text and, for Office files, its native location.</p><nav id="examples" aria-label="Example comparisons"></nav></header>
+<div class="controls">
+<label><span>Library and test</span><select id="panel"></select></label>
+<label><span>Answering model</span><select id="model"></select></label></div>
+<section class="section" aria-labelledby="score-heading"><div class="row"><h2 id="score-heading">Results</h2><a id="receipt" class="subtle">Open the verified scorecard</a></div>
+<p class="subtle" id="denominator"></p><div class="sheet"><table><thead><tr><th>Retrieval method</th><th>Fully supported</th><th>All requested facts correct</th><th>Median seconds</th><th>Tool calls / answer</th><th>Input tokens / answer</th><th>Uncached input / answer</th><th>Output tokens / answer</th></tr></thead><tbody id="scores"></tbody></table></div></section>
+<section class="section"><h2>Compare two methods</h2><div class="question-tools"><div class="compare-controls">
+<label><span>First method</span><select id="left"></select></label><label><span>Second method</span><select id="right"></select></label><label><span>Attempt</span><select id="repeat"></select></label></div>
+<p class="summary-text" id="comparison"></p><p id="choices" class="subtle"></p>
+<label><span>Question</span><select id="question"></select></label><div class="shortcuts">
+<button id="rescue" class="soft">Show a correction</button><button id="loss" class="soft">Show a regression</button><button id="fewer" class="soft">Show fewer calls</button>
+<button id="section" class="soft" hidden>Show a section opened</button>
+<button id="governing" class="soft" hidden>Show a register lookup</button>
+</div></div><p id="qtext" aria-live="polite" class="question-text"></p><div id="answers" class="duo"></div></section>
+<details class="notes"><summary>How to read these tests</summary><p id="method-note"></p><p>Full support requires every requested fact to be correct and supported by delivered original evidence. A material unsupported addition fails the answer. Independent reviews used the same strong model and a separate adjudication when they disagreed. A search can return a correct value before it returns the label or edition needed to support that value.</p>
+<p>Token averages use sessions with a provider usage receipt. A timed-out attempt stays in the accuracy denominator. Uncached input subtracts reported cache hits. Local evidence-token estimates use a separate tokenizer. Time includes model service and transport under concurrent load. All model calls used the included allowance. Database request units and cloud prices were outside this local test.</p></details>
+</main><dialog id="reader"><div class="dialog-head"><div><h3 id="source-title"></h3><span id="native-location"></span><span id="delivery"></span></div><button id="close" class="soft">Close</button></div><div id="source-lines"></div></dialog>
+<script type="application/json" id="study-data">STUDY_RECORD_HERE</script>
+<script>INLINE_SCRIPT_HERE</script>
+</body></html>

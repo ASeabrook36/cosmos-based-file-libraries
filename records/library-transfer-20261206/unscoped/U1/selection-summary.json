@@ -1,0 +1,77 @@
+{
+  "included": 29,
+  "candidates": 78,
+  "words": 182020,
+  "uniqueSourcesAnswering": 21,
+  "family": {
+    "encyclopedia": {
+      "candidates": 16,
+      "scopePassed": 13,
+      "twoGatePassed": 11,
+      "accepted": 11
+    },
+    "studentaid": {
+      "candidates": 9,
+      "scopePassed": 7,
+      "twoGatePassed": 5,
+      "accepted": 5
+    },
+    "finance": {
+      "candidates": 16,
+      "scopePassed": 8,
+      "twoGatePassed": 8,
+      "accepted": 1
+    },
+    "research": {
+      "candidates": 13,
+      "scopePassed": 4,
+      "twoGatePassed": 2,
+      "accepted": 0
+    },
+    "fiction": {
+      "candidates": 16,
+      "scopePassed": 12,
+      "twoGatePassed": 12,
+      "accepted": 12
+    },
+    "dmv": {
+      "candidates": 8,
+      "scopePassed": 6,
+      "twoGatePassed": 3,
+      "accepted": 0
+    }
+  },
+  "samplingRoles": {
+    "encyclopedia": {
+      "target": 8,
+      "distractor": 4
+    },
+    "fiction": {
+      "distractor": 4,
+      "target": 8
+    },
+    "studentaid": {
+      "target": 8,
+      "distractor": 4
+    },
+    "research": {
+      "distractor": 4,
+      "target": 8
+    },
+    "finance": {
+      "target": 8,
+      "distractor": 4
+    },
+    "dmv": {
+      "distractor": 4,
+      "target": 8
+    }
+  },
+  "exclusionReasons": {
+    "source/invalid_key": 9,
+    "scope/audited_unstated_referent": 12,
+    "scope/underspecified": 19,
+    "scope/unresolved": 1,
+    "scope/ambiguous": 8
+  }
+}

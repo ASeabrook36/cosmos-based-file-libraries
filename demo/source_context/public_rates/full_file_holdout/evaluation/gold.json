@@ -1,0 +1,258 @@
+[
+  {
+    "id": "F01",
+    "category": "unique_zip",
+    "question": "What September lodging amount does the FY2026 ZIP workbook print for ZIP 06059?",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "F01C1",
+        "fact": "The September lodging rate is $138.",
+        "evidence": [
+          {
+            "file": "zip26.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 1926,
+            "end": 1926,
+            "quote": "| 69 | Hartford | Hartford County, CT | Hartford | CT | 06059 | 2026 | 138 | 138 | 138 | 138 | 138 | 138 | 138 | 138 | 138 | 138 | 138 | 138 | 80 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F02",
+    "category": "dated_master",
+    "question": "For Milwaukee, WI, what lodging rate does the FY2027 master schedule list for February 15, 2027?",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "F02C1",
+        "fact": "The applicable printed lodging rate is $144.",
+        "evidence": [
+          {
+            "file": "rates27.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# FY2027 Per Diem Rates - Effective October 1, 2026"
+          },
+          {
+            "file": "rates27.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "| STATE | DESTINATION | COUNTY/LOCATION DEFINED | SEASON BEGIN | SEASON END | FY27 Lodging Rate | FY27 M&IE |"
+          },
+          {
+            "file": "rates27.xlsx.md",
+            "start": 637,
+            "end": 637,
+            "quote": "| WI | Milwaukee | Milwaukee | October 1, 2026 | September 30, 2027 | 144 | 80 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F03",
+    "category": "unqualified_multiple",
+    "question": "Our itinerary specifies only ZIP 10509. What are the distinct July lodging amounts printed for that ZIP in FY2027, across all its locality rows?",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "F03C1",
+        "fact": "The distinct July lodging amounts are $113, $133, $156.",
+        "evidence": [
+          {
+            "file": "zip27.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | ZIP | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip27.xlsx.md",
+            "start": 3287,
+            "end": 3287,
+            "quote": "| 67 | Bridgeport / Danbury | Fairfield County, CT | Fairfield | CT | 10509 | 2027 | 156 | 156 | 156 | 156 | 156 | 156 | 156 | 156 | 156 | 156 | 156 | 156 | 86 |"
+          },
+          {
+            "file": "zip27.xlsx.md",
+            "start": 3288,
+            "end": 3288,
+            "quote": "| 0 | Standard Rate |  |  | NY | 10509 | 2027 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 113 | 68 |"
+          },
+          {
+            "file": "zip27.xlsx.md",
+            "start": 3289,
+            "end": 3289,
+            "quote": "| 258 | Albany | Albany County, NY | Albany | NY | 10509 | 2027 | 133 | 133 | 133 | 133 | 133 | 133 | 133 | 133 | 133 | 133 | 133 | 133 | 86 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F04",
+    "category": "qualified_multiple",
+    "question": "For FY2026 ZIP 21679, the itinerary names the county exactly as “Talbot County, MD”. What Meals figure is printed for that county?",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "F04C1",
+        "fact": "The matching county row lists Meals of $80.",
+        "evidence": [
+          {
+            "file": "zip26.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 8665,
+            "end": 8665,
+            "quote": "| 164 | Cambridge / St. Michaels | Talbot County, MD | Dorchester / Talbot | MD | 21679 | 2026 | 145 | 145 | 145 | 145 | 145 | 145 | 145 | 145 | 186 | 186 | 186 | 145 | 80 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F05",
+    "category": "zip_to_master",
+    "question": "For ZIP 03908 in FY2026, what DestinationID does the ZIP file give, and what season-begin and season-end dates does the matching master row print for the season containing June 15?",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "F05C1",
+        "fact": "The ZIP file's DestinationID is 172.",
+        "evidence": [
+          {
+            "file": "zip26.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 1089,
+            "end": 1089,
+            "quote": "| 172 | Kennebunk / Kittery / Sanford | York County, ME | York  | ME | 03908 | 2026 | 153 | 119 | 119 | 119 | 119 | 119 | 119 | 119 | 119 | 201 | 201 | 153 | 86 |"
+          }
+        ]
+      },
+      {
+        "id": "F05C2",
+        "fact": "The matched FY2026 master row gives November 1 through June 30.",
+        "evidence": [
+          {
+            "file": "zip26.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 1089,
+            "end": 1089,
+            "quote": "| 172 | Kennebunk / Kittery / Sanford | York County, ME | York  | ME | 03908 | 2026 | 153 | 119 | 119 | 119 | 119 | 119 | 119 | 119 | 119 | 201 | 201 | 153 | 86 |"
+          },
+          {
+            "file": "rates26.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# FY2026 Per Diem Rates - Effective October 1, 2025"
+          },
+          {
+            "file": "rates26.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "| ID | STATE | DESTINATION | COUNTY/LOCATION DEFINED | SEASON BEGIN | SEASON END | FY26 Lodging Rate | FY26 M&IE |"
+          },
+          {
+            "file": "rates26.xlsx.md",
+            "start": 332,
+            "end": 332,
+            "quote": "| 172 | ME | Kennebunk / Kittery / Sanford | York  | November 1 | June 30 | 119 | 86 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F06",
+    "category": "same_zip_two_editions",
+    "question": "What June lodging amount does each ZIP workbook list for 33919? Label the FY2026 and FY2027 figures separately.",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "F06C1",
+        "fact": "FY2026 June lodging is $139.",
+        "evidence": [
+          {
+            "file": "zip26.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | Zip | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip26.xlsx.md",
+            "start": 14751,
+            "end": 14751,
+            "quote": "| 85 | Fort Myers | Lee County, FL | Lee | FL | 33919 | 2026 | 139 | 139 | 139 | 216 | 216 | 216 | 139 | 139 | 139 | 139 | 139 | 139 | 80 |"
+          }
+        ]
+      },
+      {
+        "id": "F06C2",
+        "fact": "FY2027 June lodging is $141.",
+        "evidence": [
+          {
+            "file": "zip27.xlsx.md",
+            "start": 1,
+            "end": 1,
+            "quote": "| DestinationID | Name | County | LocationDefined | State | ZIP | FiscalYear | Oct | Nov | Dec | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Meals |"
+          },
+          {
+            "file": "zip27.xlsx.md",
+            "start": 14751,
+            "end": 14751,
+            "quote": "| 85 | Fort Myers | Lee County, FL | Lee | FL | 33919 | 2027 | 141 | 141 | 141 | 213 | 213 | 213 | 213 | 141 | 141 | 141 | 141 | 141 | 80 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F07",
+    "category": "identifier_is_voucher",
+    "question": "My form shows expense voucher number 40544. The destination ZIP, county and locality fields are blank. Can the FY2027 rate files establish one November lodging rate for this voucher from that information?",
+    "unanswerable": true,
+    "claims": [
+      {
+        "id": "F07C1",
+        "fact": "No unique rate is established. A voucher number does not supply the missing destination.",
+        "evidence": [],
+        "abstention": true
+      }
+    ]
+  },
+  {
+    "id": "F08",
+    "category": "absent_measure",
+    "question": "Does the FY2027 master schedule give a hotel occupancy tax percentage for Seattle, WA? If it does, what percentage is printed?",
+    "unanswerable": true,
+    "claims": [
+      {
+        "id": "F08C1",
+        "fact": "The FY2027 master schedule has no hotel occupancy tax percentage for that destination.",
+        "evidence": [],
+        "abstention": true
+      }
+    ]
+  }
+]

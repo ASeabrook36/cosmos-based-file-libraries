@@ -1,0 +1,4696 @@
+{
+  "metrics": {
+    "human": {
+      "both": {
+        "arms": {
+          "static": {
+            "n": 64,
+            "correct": 47,
+            "supported": 41,
+            "successfulTypes": {
+              "nearby": 57,
+              "section": 21
+            },
+            "sessionsWithNoRead": 4,
+            "failedCalls": 11,
+            "attemptedCalls": 89,
+            "whollyRepeatedOpens": 4,
+            "meanOriginalTokens": 439.0,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 643.1,
+            "medianLocalMs": 13.28,
+            "medianSeconds": 31.14,
+            "medianSuccessfulAttemptSeconds": 31.14,
+            "providerAttempts": 70,
+            "casesWithRetries": 4,
+            "meanSeconds": 90.16,
+            "meanInput": 44255.2,
+            "meanCachedInput": 38464,
+            "meanOutput": 227.5,
+            "meanProviderTokens": 44482.7
+          },
+          "verified": {
+            "n": 64,
+            "correct": 47,
+            "supported": 39,
+            "successfulTypes": {
+              "nearby": 59,
+              "section": 26
+            },
+            "sessionsWithNoRead": 2,
+            "failedCalls": 2,
+            "attemptedCalls": 87,
+            "whollyRepeatedOpens": 3,
+            "meanOriginalTokens": 501.9,
+            "meanMenuTokens": 84.5,
+            "meanApplicationTokens": 734.4,
+            "medianLocalMs": 13.28,
+            "medianSeconds": 26.77,
+            "medianSuccessfulAttemptSeconds": 26.77,
+            "providerAttempts": 67,
+            "casesWithRetries": 3,
+            "meanSeconds": 66.8,
+            "meanInput": 44203.8,
+            "meanCachedInput": 38050,
+            "meanOutput": 228.0,
+            "meanProviderTokens": 44431.8
+          },
+          "flat": {
+            "n": 64,
+            "correct": 48,
+            "supported": 36,
+            "sessionsWithNoRead": 64,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1035.4,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1159.6,
+            "medianLocalMs": 21.33,
+            "medianSeconds": 23.3,
+            "medianSuccessfulAttemptSeconds": 23.3,
+            "providerAttempts": 66,
+            "casesWithRetries": 2,
+            "meanSeconds": 57.54,
+            "meanInput": 13439.4,
+            "meanCachedInput": 9686,
+            "meanOutput": 259.4,
+            "meanProviderTokens": 13698.8
+          },
+          "nearby": {
+            "n": 64,
+            "correct": 47,
+            "supported": 43,
+            "sessionsWithNoRead": 64,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1035.8,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1159.9,
+            "medianLocalMs": 21.33,
+            "medianSeconds": 29.57,
+            "medianSuccessfulAttemptSeconds": 27.12,
+            "providerAttempts": 75,
+            "casesWithRetries": 9,
+            "meanSeconds": 85.16,
+            "meanInput": 13439.6,
+            "meanCachedInput": 9036,
+            "meanOutput": 256.0,
+            "meanProviderTokens": 13695.6
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 4,
+            "losses": 6,
+            "ties": 54,
+            "gainPP": -3.12,
+            "pairedClusterBootstrap95PP": [
+              -12.5,
+              6.25
+            ],
+            "familiesPP": {
+              "privacy": -6.25,
+              "government": 0
+            },
+            "familyResample95PP": [
+              -6.25,
+              0.0
+            ],
+            "leaveOneFamilyOutPP": {
+              "privacy": 0,
+              "government": -6.25
+            },
+            "tiersPP": {
+              "luna": -9.38,
+              "sol": 3.12
+            },
+            "clusters": 32
+          },
+          "flat": {
+            "wins": 11,
+            "losses": 8,
+            "ties": 45,
+            "gainPP": 4.69,
+            "pairedClusterBootstrap95PP": [
+              -9.38,
+              18.75
+            ],
+            "familiesPP": {
+              "privacy": 0,
+              "government": 9.38
+            },
+            "familyResample95PP": [
+              0.0,
+              9.38
+            ],
+            "leaveOneFamilyOutPP": {
+              "privacy": 9.38,
+              "government": 0
+            },
+            "tiersPP": {
+              "luna": 15.62,
+              "sol": -6.25
+            },
+            "clusters": 32
+          },
+          "nearby": {
+            "wins": 5,
+            "losses": 9,
+            "ties": 50,
+            "gainPP": -6.25,
+            "pairedClusterBootstrap95PP": [
+              -17.19,
+              3.12
+            ],
+            "familiesPP": {
+              "privacy": -3.12,
+              "government": -9.38
+            },
+            "familyResample95PP": [
+              -9.38,
+              -3.12
+            ],
+            "leaveOneFamilyOutPP": {
+              "privacy": -9.38,
+              "government": -3.12
+            },
+            "tiersPP": {
+              "luna": -3.12,
+              "sol": -9.38
+            },
+            "clusters": 32
+          }
+        }
+      },
+      "luna": {
+        "arms": {
+          "static": {
+            "n": 32,
+            "correct": 22,
+            "supported": 19,
+            "successfulTypes": {
+              "nearby": 17,
+              "section": 12
+            },
+            "sessionsWithNoRead": 4,
+            "failedCalls": 5,
+            "attemptedCalls": 34,
+            "whollyRepeatedOpens": 2,
+            "meanOriginalTokens": 393.3,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 597.3,
+            "medianLocalMs": 13.28,
+            "medianSeconds": 107.78,
+            "medianSuccessfulAttemptSeconds": 68.83,
+            "providerAttempts": 38,
+            "casesWithRetries": 4,
+            "meanSeconds": 161.69,
+            "meanInput": 35605.7,
+            "meanCachedInput": 30100,
+            "meanOutput": 200.0,
+            "meanProviderTokens": 35805.7
+          },
+          "verified": {
+            "n": 32,
+            "correct": 22,
+            "supported": 16,
+            "successfulTypes": {
+              "nearby": 18,
+              "section": 14
+            },
+            "sessionsWithNoRead": 2,
+            "failedCalls": 1,
+            "attemptedCalls": 33,
+            "whollyRepeatedOpens": 2,
+            "meanOriginalTokens": 422.7,
+            "meanMenuTokens": 84.5,
+            "meanApplicationTokens": 655.2,
+            "medianLocalMs": 13.28,
+            "medianSeconds": 61.65,
+            "medianSuccessfulAttemptSeconds": 61.2,
+            "providerAttempts": 35,
+            "casesWithRetries": 3,
+            "meanSeconds": 114.04,
+            "meanInput": 35752.5,
+            "meanCachedInput": 30336,
+            "meanOutput": 180.8,
+            "meanProviderTokens": 35933.3
+          },
+          "flat": {
+            "n": 32,
+            "correct": 22,
+            "supported": 11,
+            "sessionsWithNoRead": 32,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1035.4,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1159.6,
+            "medianLocalMs": 21.33,
+            "medianSeconds": 60.99,
+            "medianSuccessfulAttemptSeconds": 60.81,
+            "providerAttempts": 34,
+            "casesWithRetries": 2,
+            "meanSeconds": 100.33,
+            "meanInput": 12414.4,
+            "meanCachedInput": 8684,
+            "meanOutput": 212.4,
+            "meanProviderTokens": 12626.8
+          },
+          "nearby": {
+            "n": 32,
+            "correct": 21,
+            "supported": 17,
+            "sessionsWithNoRead": 32,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1035.8,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1159.9,
+            "medianLocalMs": 21.33,
+            "medianSeconds": 116.35,
+            "medianSuccessfulAttemptSeconds": 64.42,
+            "providerAttempts": 43,
+            "casesWithRetries": 9,
+            "meanSeconds": 155.32,
+            "meanInput": 12414.6,
+            "meanCachedInput": 8768,
+            "meanOutput": 204.2,
+            "meanProviderTokens": 12618.8
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 1,
+            "losses": 4,
+            "ties": 27,
+            "gainPP": -9.38,
+            "pairedClusterBootstrap95PP": [
+              -21.88,
+              3.12
+            ],
+            "familiesPP": {
+              "privacy": -12.5,
+              "government": -6.25
+            },
+            "familyResample95PP": [
+              -12.5,
+              -6.25
+            ],
+            "leaveOneFamilyOutPP": {
+              "privacy": -6.25,
+              "government": -12.5
+            },
+            "tiersPP": {
+              "luna": -9.38
+            },
+            "clusters": 32
+          },
+          "flat": {
+            "wins": 9,
+            "losses": 4,
+            "ties": 19,
+            "gainPP": 15.62,
+            "pairedClusterBootstrap95PP": [
+              -6.25,
+              37.5
+            ],
+            "familiesPP": {
+              "privacy": 6.25,
+              "government": 25.0
+            },
+            "familyResample95PP": [
+              6.25,
+              25.0
+            ],
+            "leaveOneFamilyOutPP": {
+              "privacy": 25.0,
+              "government": 6.25
+            },
+            "tiersPP": {
+              "luna": 15.62
+            },
+            "clusters": 32
+          },
+          "nearby": {
+            "wins": 4,
+            "losses": 5,
+            "ties": 23,
+            "gainPP": -3.12,
+            "pairedClusterBootstrap95PP": [
+              -21.88,
+              15.62
+            ],
+            "familiesPP": {
+              "privacy": 0,
+              "government": -6.25
+            },
+            "familyResample95PP": [
+              -6.25,
+              0.0
+            ],
+            "leaveOneFamilyOutPP": {
+              "privacy": -6.25,
+              "government": 0
+            },
+            "tiersPP": {
+              "luna": -3.12
+            },
+            "clusters": 32
+          }
+        }
+      },
+      "sol": {
+        "arms": {
+          "static": {
+            "n": 32,
+            "correct": 25,
+            "supported": 22,
+            "successfulTypes": {
+              "nearby": 40,
+              "section": 9
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 6,
+            "attemptedCalls": 55,
+            "whollyRepeatedOpens": 2,
+            "meanOriginalTokens": 484.8,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 688.8,
+            "medianLocalMs": 13.28,
+            "medianSeconds": 17.71,
+            "medianSuccessfulAttemptSeconds": 17.71,
+            "providerAttempts": 32,
+            "casesWithRetries": 0,
+            "meanSeconds": 18.63,
+            "meanInput": 52904.8,
+            "meanCachedInput": 46828,
+            "meanOutput": 255,
+            "meanProviderTokens": 53159.8
+          },
+          "verified": {
+            "n": 32,
+            "correct": 25,
+            "supported": 23,
+            "successfulTypes": {
+              "nearby": 41,
+              "section": 12
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 1,
+            "attemptedCalls": 54,
+            "whollyRepeatedOpens": 1,
+            "meanOriginalTokens": 581.1,
+            "meanMenuTokens": 84.5,
+            "meanApplicationTokens": 813.6,
+            "medianLocalMs": 13.28,
+            "medianSeconds": 17.89,
+            "medianSuccessfulAttemptSeconds": 17.89,
+            "providerAttempts": 32,
+            "casesWithRetries": 0,
+            "meanSeconds": 19.56,
+            "meanInput": 52655.1,
+            "meanCachedInput": 45764,
+            "meanOutput": 275.3,
+            "meanProviderTokens": 52930.4
+          },
+          "flat": {
+            "n": 32,
+            "correct": 26,
+            "supported": 25,
+            "sessionsWithNoRead": 32,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1035.4,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1159.6,
+            "medianLocalMs": 21.33,
+            "medianSeconds": 14.33,
+            "medianSuccessfulAttemptSeconds": 14.33,
+            "providerAttempts": 32,
+            "casesWithRetries": 0,
+            "meanSeconds": 14.74,
+            "meanInput": 14464.4,
+            "meanCachedInput": 10688,
+            "meanOutput": 306.4,
+            "meanProviderTokens": 14770.8
+          },
+          "nearby": {
+            "n": 32,
+            "correct": 26,
+            "supported": 26,
+            "sessionsWithNoRead": 32,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1035.8,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1159.9,
+            "medianLocalMs": 21.33,
+            "medianSeconds": 14.62,
+            "medianSuccessfulAttemptSeconds": 14.62,
+            "providerAttempts": 32,
+            "casesWithRetries": 0,
+            "meanSeconds": 15.01,
+            "meanInput": 14464.6,
+            "meanCachedInput": 9304,
+            "meanOutput": 307.8,
+            "meanProviderTokens": 14772.4
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 3,
+            "losses": 2,
+            "ties": 27,
+            "gainPP": 3.12,
+            "pairedClusterBootstrap95PP": [
+              -9.38,
+              15.62
+            ],
+            "familiesPP": {
+              "privacy": 0,
+              "government": 6.25
+            },
+            "familyResample95PP": [
+              0.0,
+              6.25
+            ],
+            "leaveOneFamilyOutPP": {
+              "privacy": 6.25,
+              "government": 0
+            },
+            "tiersPP": {
+              "sol": 3.12
+            },
+            "clusters": 32
+          },
+          "flat": {
+            "wins": 2,
+            "losses": 4,
+            "ties": 26,
+            "gainPP": -6.25,
+            "pairedClusterBootstrap95PP": [
+              -21.88,
+              9.38
+            ],
+            "familiesPP": {
+              "privacy": -6.25,
+              "government": -6.25
+            },
+            "familyResample95PP": [
+              -6.25,
+              -6.25
+            ],
+            "leaveOneFamilyOutPP": {
+              "privacy": -6.25,
+              "government": -6.25
+            },
+            "tiersPP": {
+              "sol": -6.25
+            },
+            "clusters": 32
+          },
+          "nearby": {
+            "wins": 1,
+            "losses": 4,
+            "ties": 27,
+            "gainPP": -9.38,
+            "pairedClusterBootstrap95PP": [
+              -21.88,
+              3.12
+            ],
+            "familiesPP": {
+              "privacy": -6.25,
+              "government": -12.5
+            },
+            "familyResample95PP": [
+              -12.5,
+              -6.25
+            ],
+            "leaveOneFamilyOutPP": {
+              "privacy": -12.5,
+              "government": -6.25
+            },
+            "tiersPP": {
+              "sol": -9.38
+            },
+            "clusters": 32
+          }
+        }
+      }
+    },
+    "all": {
+      "both": {
+        "arms": {
+          "static": {
+            "n": 80,
+            "correct": 52,
+            "supported": 45,
+            "successfulTypes": {
+              "nearby": 75,
+              "section": 21
+            },
+            "sessionsWithNoRead": 5,
+            "failedCalls": 17,
+            "attemptedCalls": 113,
+            "whollyRepeatedOpens": 4,
+            "meanOriginalTokens": 473.8,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 683.6,
+            "medianLocalMs": 13.28,
+            "medianSeconds": 31.14,
+            "medianSuccessfulAttemptSeconds": 31.14,
+            "providerAttempts": 86,
+            "casesWithRetries": 4,
+            "meanSeconds": 87.13,
+            "meanInput": 44569.1,
+            "meanCachedInput": 38904,
+            "meanOutput": 224.4,
+            "meanProviderTokens": 44793.5
+          },
+          "verified": {
+            "n": 80,
+            "correct": 54,
+            "supported": 44,
+            "successfulTypes": {
+              "nearby": 79,
+              "section": 26
+            },
+            "sessionsWithNoRead": 2,
+            "failedCalls": 4,
+            "attemptedCalls": 109,
+            "whollyRepeatedOpens": 3,
+            "meanOriginalTokens": 535.7,
+            "meanMenuTokens": 83.2,
+            "meanApplicationTokens": 772.8,
+            "medianLocalMs": 13.28,
+            "medianSeconds": 25.8,
+            "medianSuccessfulAttemptSeconds": 25.8,
+            "providerAttempts": 83,
+            "casesWithRetries": 3,
+            "meanSeconds": 69.02,
+            "meanInput": 44361.0,
+            "meanCachedInput": 38291.2,
+            "meanOutput": 220.1,
+            "meanProviderTokens": 44581.0
+          },
+          "flat": {
+            "n": 80,
+            "correct": 56,
+            "supported": 44,
+            "sessionsWithNoRead": 80,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1043.8,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1173.7,
+            "medianLocalMs": 22.97,
+            "medianSeconds": 23.3,
+            "medianSuccessfulAttemptSeconds": 23.3,
+            "providerAttempts": 84,
+            "casesWithRetries": 4,
+            "meanSeconds": 63.98,
+            "meanInput": 13451.8,
+            "meanCachedInput": 9595.2,
+            "meanOutput": 224.1,
+            "meanProviderTokens": 13675.9
+          },
+          "nearby": {
+            "n": 80,
+            "correct": 56,
+            "supported": 52,
+            "sessionsWithNoRead": 80,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1044.1,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1174,
+            "medianLocalMs": 22.97,
+            "medianSeconds": 28.76,
+            "medianSuccessfulAttemptSeconds": 26.77,
+            "providerAttempts": 93,
+            "casesWithRetries": 11,
+            "meanSeconds": 84.74,
+            "meanInput": 13451.8,
+            "meanCachedInput": 9108.8,
+            "meanOutput": 223.5,
+            "meanProviderTokens": 13675.3
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 5,
+            "losses": 6,
+            "ties": 69,
+            "gainPP": -1.25,
+            "pairedClusterBootstrap95PP": [
+              -8.75,
+              6.25
+            ],
+            "familiesPP": {
+              "contract": 6.25,
+              "privacy": -6.25,
+              "government": 0
+            },
+            "familyResample95PP": [
+              -6.25,
+              6.25
+            ],
+            "leaveOneFamilyOutPP": {
+              "contract": -3.12,
+              "privacy": 2.08,
+              "government": -2.08
+            },
+            "tiersPP": {
+              "luna": -7.5,
+              "sol": 5.0
+            },
+            "clusters": 40
+          },
+          "flat": {
+            "wins": 11,
+            "losses": 11,
+            "ties": 58,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              -12.5,
+              11.25
+            ],
+            "familiesPP": {
+              "contract": -18.75,
+              "privacy": 0,
+              "government": 9.38
+            },
+            "familyResample95PP": [
+              -18.75,
+              9.38
+            ],
+            "leaveOneFamilyOutPP": {
+              "contract": 4.69,
+              "privacy": 0,
+              "government": -6.25
+            },
+            "tiersPP": {
+              "luna": 10.0,
+              "sol": -10.0
+            },
+            "clusters": 40
+          },
+          "nearby": {
+            "wins": 5,
+            "losses": 13,
+            "ties": 62,
+            "gainPP": -10.0,
+            "pairedClusterBootstrap95PP": [
+              -20.0,
+              -1.25
+            ],
+            "familiesPP": {
+              "contract": -25.0,
+              "privacy": -3.12,
+              "government": -9.38
+            },
+            "familyResample95PP": [
+              -25.0,
+              -3.12
+            ],
+            "leaveOneFamilyOutPP": {
+              "contract": -6.25,
+              "privacy": -14.58,
+              "government": -10.42
+            },
+            "tiersPP": {
+              "luna": -7.5,
+              "sol": -12.5
+            },
+            "clusters": 40
+          }
+        }
+      },
+      "luna": {
+        "arms": {
+          "static": {
+            "n": 40,
+            "correct": 26,
+            "supported": 22,
+            "successfulTypes": {
+              "nearby": 24,
+              "section": 12
+            },
+            "sessionsWithNoRead": 5,
+            "failedCalls": 7,
+            "attemptedCalls": 43,
+            "whollyRepeatedOpens": 2,
+            "meanOriginalTokens": 419.4,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 629.2,
+            "medianLocalMs": 13.28,
+            "medianSeconds": 116.65,
+            "medianSuccessfulAttemptSeconds": 88.21,
+            "providerAttempts": 46,
+            "casesWithRetries": 4,
+            "meanSeconds": 156.28,
+            "meanInput": 35730.2,
+            "meanCachedInput": 30326.4,
+            "meanOutput": 200.3,
+            "meanProviderTokens": 35930.4
+          },
+          "verified": {
+            "n": 40,
+            "correct": 27,
+            "supported": 19,
+            "successfulTypes": {
+              "nearby": 26,
+              "section": 14
+            },
+            "sessionsWithNoRead": 2,
+            "failedCalls": 3,
+            "attemptedCalls": 43,
+            "whollyRepeatedOpens": 2,
+            "meanOriginalTokens": 456.9,
+            "meanMenuTokens": 83.2,
+            "meanApplicationTokens": 694,
+            "medianLocalMs": 13.28,
+            "medianSeconds": 71.65,
+            "medianSuccessfulAttemptSeconds": 63.96,
+            "providerAttempts": 43,
+            "casesWithRetries": 3,
+            "meanSeconds": 119.44,
+            "meanInput": 36547.5,
+            "meanCachedInput": 30518.4,
+            "meanOutput": 181.6,
+            "meanProviderTokens": 36729.0
+          },
+          "flat": {
+            "n": 40,
+            "correct": 26,
+            "supported": 15,
+            "sessionsWithNoRead": 40,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1043.8,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1173.7,
+            "medianLocalMs": 22.97,
+            "medianSeconds": 107.59,
+            "medianSuccessfulAttemptSeconds": 62.56,
+            "providerAttempts": 44,
+            "casesWithRetries": 4,
+            "meanSeconds": 114.26,
+            "meanInput": 12426.8,
+            "meanCachedInput": 8614.4,
+            "meanOutput": 185.8,
+            "meanProviderTokens": 12612.6
+          },
+          "nearby": {
+            "n": 40,
+            "correct": 26,
+            "supported": 22,
+            "sessionsWithNoRead": 40,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1044.1,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1174,
+            "medianLocalMs": 22.97,
+            "medianSeconds": 116.35,
+            "medianSuccessfulAttemptSeconds": 67.53,
+            "providerAttempts": 53,
+            "casesWithRetries": 11,
+            "meanSeconds": 155.61,
+            "meanInput": 12426.8,
+            "meanCachedInput": 8889.6,
+            "meanOutput": 180.1,
+            "meanProviderTokens": 12606.9
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 1,
+            "losses": 4,
+            "ties": 35,
+            "gainPP": -7.5,
+            "pairedClusterBootstrap95PP": [
+              -17.5,
+              2.5
+            ],
+            "familiesPP": {
+              "contract": 0,
+              "privacy": -12.5,
+              "government": -6.25
+            },
+            "familyResample95PP": [
+              -12.5,
+              0.0
+            ],
+            "leaveOneFamilyOutPP": {
+              "contract": -9.38,
+              "privacy": -4.17,
+              "government": -8.33
+            },
+            "tiersPP": {
+              "luna": -7.5
+            },
+            "clusters": 40
+          },
+          "flat": {
+            "wins": 9,
+            "losses": 5,
+            "ties": 26,
+            "gainPP": 10.0,
+            "pairedClusterBootstrap95PP": [
+              -7.5,
+              27.5
+            ],
+            "familiesPP": {
+              "contract": -12.5,
+              "privacy": 6.25,
+              "government": 25.0
+            },
+            "familyResample95PP": [
+              -12.5,
+              25.0
+            ],
+            "leaveOneFamilyOutPP": {
+              "contract": 15.62,
+              "privacy": 12.5,
+              "government": 0
+            },
+            "tiersPP": {
+              "luna": 10.0
+            },
+            "clusters": 40
+          },
+          "nearby": {
+            "wins": 4,
+            "losses": 7,
+            "ties": 29,
+            "gainPP": -7.5,
+            "pairedClusterBootstrap95PP": [
+              -22.5,
+              7.5
+            ],
+            "familiesPP": {
+              "contract": -25.0,
+              "privacy": 0,
+              "government": -6.25
+            },
+            "familyResample95PP": [
+              -25.0,
+              0.0
+            ],
+            "leaveOneFamilyOutPP": {
+              "contract": -3.12,
+              "privacy": -12.5,
+              "government": -8.33
+            },
+            "tiersPP": {
+              "luna": -7.5
+            },
+            "clusters": 40
+          }
+        }
+      },
+      "sol": {
+        "arms": {
+          "static": {
+            "n": 40,
+            "correct": 26,
+            "supported": 23,
+            "successfulTypes": {
+              "nearby": 51,
+              "section": 9
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 10,
+            "attemptedCalls": 70,
+            "whollyRepeatedOpens": 2,
+            "meanOriginalTokens": 528.2,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 738.0,
+            "medianLocalMs": 13.28,
+            "medianSeconds": 17.5,
+            "medianSuccessfulAttemptSeconds": 17.5,
+            "providerAttempts": 40,
+            "casesWithRetries": 0,
+            "meanSeconds": 17.97,
+            "meanInput": 53408.1,
+            "meanCachedInput": 47481.6,
+            "meanOutput": 248.6,
+            "meanProviderTokens": 53656.6
+          },
+          "verified": {
+            "n": 40,
+            "correct": 27,
+            "supported": 25,
+            "successfulTypes": {
+              "nearby": 53,
+              "section": 12
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 1,
+            "attemptedCalls": 66,
+            "whollyRepeatedOpens": 1,
+            "meanOriginalTokens": 614.5,
+            "meanMenuTokens": 83.2,
+            "meanApplicationTokens": 851.5,
+            "medianLocalMs": 13.28,
+            "medianSeconds": 17.14,
+            "medianSuccessfulAttemptSeconds": 17.14,
+            "providerAttempts": 40,
+            "casesWithRetries": 0,
+            "meanSeconds": 18.59,
+            "meanInput": 52174.4,
+            "meanCachedInput": 46064,
+            "meanOutput": 258.6,
+            "meanProviderTokens": 52433
+          },
+          "flat": {
+            "n": 40,
+            "correct": 30,
+            "supported": 29,
+            "sessionsWithNoRead": 40,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1043.8,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1173.7,
+            "medianLocalMs": 22.97,
+            "medianSeconds": 13.27,
+            "medianSuccessfulAttemptSeconds": 13.27,
+            "providerAttempts": 40,
+            "casesWithRetries": 0,
+            "meanSeconds": 13.69,
+            "meanInput": 14476.8,
+            "meanCachedInput": 10576,
+            "meanOutput": 262.4,
+            "meanProviderTokens": 14739.1
+          },
+          "nearby": {
+            "n": 40,
+            "correct": 30,
+            "supported": 30,
+            "sessionsWithNoRead": 40,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1044.1,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1174,
+            "medianLocalMs": 22.97,
+            "medianSeconds": 13.63,
+            "medianSuccessfulAttemptSeconds": 13.63,
+            "providerAttempts": 40,
+            "casesWithRetries": 0,
+            "meanSeconds": 13.87,
+            "meanInput": 14476.8,
+            "meanCachedInput": 9328,
+            "meanOutput": 266.9,
+            "meanProviderTokens": 14743.7
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 4,
+            "losses": 2,
+            "ties": 34,
+            "gainPP": 5.0,
+            "pairedClusterBootstrap95PP": [
+              -5.0,
+              17.5
+            ],
+            "familiesPP": {
+              "contract": 12.5,
+              "privacy": 0,
+              "government": 6.25
+            },
+            "familyResample95PP": [
+              0.0,
+              12.5
+            ],
+            "leaveOneFamilyOutPP": {
+              "contract": 3.12,
+              "privacy": 8.33,
+              "government": 4.17
+            },
+            "tiersPP": {
+              "sol": 5.0
+            },
+            "clusters": 40
+          },
+          "flat": {
+            "wins": 2,
+            "losses": 6,
+            "ties": 32,
+            "gainPP": -10.0,
+            "pairedClusterBootstrap95PP": [
+              -22.5,
+              2.5
+            ],
+            "familiesPP": {
+              "contract": -25.0,
+              "privacy": -6.25,
+              "government": -6.25
+            },
+            "familyResample95PP": [
+              -25.0,
+              -6.25
+            ],
+            "leaveOneFamilyOutPP": {
+              "contract": -6.25,
+              "privacy": -12.5,
+              "government": -12.5
+            },
+            "tiersPP": {
+              "sol": -10.0
+            },
+            "clusters": 40
+          },
+          "nearby": {
+            "wins": 1,
+            "losses": 6,
+            "ties": 33,
+            "gainPP": -12.5,
+            "pairedClusterBootstrap95PP": [
+              -25.0,
+              0.0
+            ],
+            "familiesPP": {
+              "contract": -25.0,
+              "privacy": -6.25,
+              "government": -12.5
+            },
+            "familyResample95PP": [
+              -25.0,
+              -6.25
+            ],
+            "leaveOneFamilyOutPP": {
+              "contract": -9.38,
+              "privacy": -16.67,
+              "government": -12.5
+            },
+            "tiersPP": {
+              "sol": -12.5
+            },
+            "clusters": 40
+          }
+        }
+      }
+    },
+    "privacy": {
+      "both": {
+        "arms": {
+          "static": {
+            "n": 32,
+            "correct": 21,
+            "supported": 18,
+            "successfulTypes": {
+              "nearby": 36
+            },
+            "sessionsWithNoRead": 1,
+            "failedCalls": 10,
+            "attemptedCalls": 46,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 429.2,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 629.7,
+            "medianLocalMs": 13.73,
+            "medianSeconds": 34.59,
+            "medianSuccessfulAttemptSeconds": 34.59,
+            "providerAttempts": 32,
+            "casesWithRetries": 0,
+            "meanSeconds": 62.48,
+            "meanInput": 45071.8,
+            "meanCachedInput": 38576,
+            "meanOutput": 201.6,
+            "meanProviderTokens": 45273.4
+          },
+          "verified": {
+            "n": 32,
+            "correct": 20,
+            "supported": 16,
+            "successfulTypes": {
+              "nearby": 42
+            },
+            "sessionsWithNoRead": 2,
+            "failedCalls": 2,
+            "attemptedCalls": 44,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 475.1,
+            "meanMenuTokens": 78.5,
+            "meanApplicationTokens": 698.2,
+            "medianLocalMs": 13.73,
+            "medianSeconds": 32.63,
+            "medianSuccessfulAttemptSeconds": 32.63,
+            "providerAttempts": 34,
+            "casesWithRetries": 2,
+            "meanSeconds": 72.49,
+            "meanInput": 43980.2,
+            "meanCachedInput": 38248,
+            "meanOutput": 194.2,
+            "meanProviderTokens": 44174.3
+          },
+          "flat": {
+            "n": 32,
+            "correct": 18,
+            "supported": 16,
+            "sessionsWithNoRead": 32,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1130.1,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1250.7,
+            "medianLocalMs": 25.85,
+            "medianSeconds": 20.9,
+            "medianSuccessfulAttemptSeconds": 20.9,
+            "providerAttempts": 32,
+            "casesWithRetries": 0,
+            "meanSeconds": 47.09,
+            "meanInput": 13532.4,
+            "meanCachedInput": 9552,
+            "meanOutput": 206.1,
+            "meanProviderTokens": 13738.5
+          },
+          "nearby": {
+            "n": 32,
+            "correct": 18,
+            "supported": 17,
+            "sessionsWithNoRead": 32,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1130.8,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1251.4,
+            "medianLocalMs": 25.85,
+            "medianSeconds": 38.27,
+            "medianSuccessfulAttemptSeconds": 23.83,
+            "providerAttempts": 37,
+            "casesWithRetries": 5,
+            "meanSeconds": 80.74,
+            "meanInput": 13532.9,
+            "meanCachedInput": 8728,
+            "meanOutput": 198.2,
+            "meanProviderTokens": 13731.1
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 1,
+            "losses": 3,
+            "ties": 28,
+            "gainPP": -6.25,
+            "pairedClusterBootstrap95PP": [
+              -18.75,
+              6.25
+            ],
+            "familiesPP": {
+              "privacy": -6.25
+            },
+            "familyResample95PP": [
+              -6.25,
+              -6.25
+            ],
+            "tiersPP": {
+              "luna": -12.5,
+              "sol": 0
+            },
+            "clusters": 16
+          },
+          "flat": {
+            "wins": 4,
+            "losses": 4,
+            "ties": 24,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              -18.75,
+              18.75
+            ],
+            "familiesPP": {
+              "privacy": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "luna": 6.25,
+              "sol": -6.25
+            },
+            "clusters": 16
+          },
+          "nearby": {
+            "wins": 3,
+            "losses": 4,
+            "ties": 25,
+            "gainPP": -3.12,
+            "pairedClusterBootstrap95PP": [
+              -21.88,
+              12.5
+            ],
+            "familiesPP": {
+              "privacy": -3.12
+            },
+            "familyResample95PP": [
+              -3.12,
+              -3.12
+            ],
+            "tiersPP": {
+              "luna": 0,
+              "sol": -6.25
+            },
+            "clusters": 16
+          }
+        }
+      },
+      "luna": {
+        "arms": {
+          "static": {
+            "n": 16,
+            "correct": 10,
+            "supported": 9,
+            "successfulTypes": {
+              "nearby": 15
+            },
+            "sessionsWithNoRead": 1,
+            "failedCalls": 4,
+            "attemptedCalls": 19,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 386.5,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 587.1,
+            "medianLocalMs": 13.73,
+            "medianSeconds": 85.18,
+            "medianSuccessfulAttemptSeconds": 85.18,
+            "providerAttempts": 16,
+            "casesWithRetries": 0,
+            "meanSeconds": 105.14,
+            "meanInput": 37505.2,
+            "meanCachedInput": 31632,
+            "meanOutput": 189.7,
+            "meanProviderTokens": 37694.9
+          },
+          "verified": {
+            "n": 16,
+            "correct": 10,
+            "supported": 7,
+            "successfulTypes": {
+              "nearby": 15
+            },
+            "sessionsWithNoRead": 2,
+            "failedCalls": 1,
+            "attemptedCalls": 16,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 396.8,
+            "meanMenuTokens": 78.5,
+            "meanApplicationTokens": 619.8,
+            "medianLocalMs": 13.73,
+            "medianSeconds": 70.43,
+            "medianSuccessfulAttemptSeconds": 62.28,
+            "providerAttempts": 18,
+            "casesWithRetries": 2,
+            "meanSeconds": 124.7,
+            "meanInput": 34579.9,
+            "meanCachedInput": 29568,
+            "meanOutput": 158.2,
+            "meanProviderTokens": 34738.2
+          },
+          "flat": {
+            "n": 16,
+            "correct": 8,
+            "supported": 6,
+            "sessionsWithNoRead": 16,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1130.1,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1250.7,
+            "medianLocalMs": 25.85,
+            "medianSeconds": 60.34,
+            "medianSuccessfulAttemptSeconds": 60.34,
+            "providerAttempts": 16,
+            "casesWithRetries": 0,
+            "meanSeconds": 80.04,
+            "meanInput": 12507.4,
+            "meanCachedInput": 8856,
+            "meanOutput": 170.6,
+            "meanProviderTokens": 12678
+          },
+          "nearby": {
+            "n": 16,
+            "correct": 8,
+            "supported": 7,
+            "sessionsWithNoRead": 16,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1130.8,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1251.4,
+            "medianLocalMs": 25.85,
+            "medianSeconds": 116.47,
+            "medianSuccessfulAttemptSeconds": 61.93,
+            "providerAttempts": 21,
+            "casesWithRetries": 5,
+            "meanSeconds": 147.43,
+            "meanInput": 12507.9,
+            "meanCachedInput": 8328,
+            "meanOutput": 164.3,
+            "meanProviderTokens": 12672.2
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 0,
+            "losses": 2,
+            "ties": 14,
+            "gainPP": -12.5,
+            "pairedClusterBootstrap95PP": [
+              -31.25,
+              0.0
+            ],
+            "familiesPP": {
+              "privacy": -12.5
+            },
+            "familyResample95PP": [
+              -12.5,
+              -12.5
+            ],
+            "tiersPP": {
+              "luna": -12.5
+            },
+            "clusters": 16
+          },
+          "flat": {
+            "wins": 3,
+            "losses": 2,
+            "ties": 11,
+            "gainPP": 6.25,
+            "pairedClusterBootstrap95PP": [
+              -18.75,
+              31.25
+            ],
+            "familiesPP": {
+              "privacy": 6.25
+            },
+            "familyResample95PP": [
+              6.25,
+              6.25
+            ],
+            "tiersPP": {
+              "luna": 6.25
+            },
+            "clusters": 16
+          },
+          "nearby": {
+            "wins": 2,
+            "losses": 2,
+            "ties": 12,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              -25.0,
+              25.0
+            ],
+            "familiesPP": {
+              "privacy": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "luna": 0
+            },
+            "clusters": 16
+          }
+        }
+      },
+      "sol": {
+        "arms": {
+          "static": {
+            "n": 16,
+            "correct": 11,
+            "supported": 9,
+            "successfulTypes": {
+              "nearby": 21
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 6,
+            "attemptedCalls": 27,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 471.8,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 672.4,
+            "medianLocalMs": 13.73,
+            "medianSeconds": 19.03,
+            "medianSuccessfulAttemptSeconds": 19.03,
+            "providerAttempts": 16,
+            "casesWithRetries": 0,
+            "meanSeconds": 19.82,
+            "meanInput": 52638.4,
+            "meanCachedInput": 45520,
+            "meanOutput": 213.6,
+            "meanProviderTokens": 52852
+          },
+          "verified": {
+            "n": 16,
+            "correct": 10,
+            "supported": 9,
+            "successfulTypes": {
+              "nearby": 27
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 1,
+            "attemptedCalls": 28,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 553.5,
+            "meanMenuTokens": 78.5,
+            "meanApplicationTokens": 776.6,
+            "medianLocalMs": 13.73,
+            "medianSeconds": 18.54,
+            "medianSuccessfulAttemptSeconds": 18.54,
+            "providerAttempts": 16,
+            "casesWithRetries": 0,
+            "meanSeconds": 20.29,
+            "meanInput": 53380.4,
+            "meanCachedInput": 46928,
+            "meanOutput": 230.1,
+            "meanProviderTokens": 53610.5
+          },
+          "flat": {
+            "n": 16,
+            "correct": 10,
+            "supported": 10,
+            "sessionsWithNoRead": 16,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1130.1,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1250.7,
+            "medianLocalMs": 25.85,
+            "medianSeconds": 14.33,
+            "medianSuccessfulAttemptSeconds": 14.33,
+            "providerAttempts": 16,
+            "casesWithRetries": 0,
+            "meanSeconds": 14.14,
+            "meanInput": 14557.4,
+            "meanCachedInput": 10248,
+            "meanOutput": 241.6,
+            "meanProviderTokens": 14799.1
+          },
+          "nearby": {
+            "n": 16,
+            "correct": 10,
+            "supported": 10,
+            "sessionsWithNoRead": 16,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1130.8,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1251.4,
+            "medianLocalMs": 25.85,
+            "medianSeconds": 14.36,
+            "medianSuccessfulAttemptSeconds": 14.36,
+            "providerAttempts": 16,
+            "casesWithRetries": 0,
+            "meanSeconds": 14.06,
+            "meanInput": 14557.9,
+            "meanCachedInput": 9128,
+            "meanOutput": 232.1,
+            "meanProviderTokens": 14790
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 14,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              -18.75,
+              18.75
+            ],
+            "familiesPP": {
+              "privacy": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "sol": 0
+            },
+            "clusters": 16
+          },
+          "flat": {
+            "wins": 1,
+            "losses": 2,
+            "ties": 13,
+            "gainPP": -6.25,
+            "pairedClusterBootstrap95PP": [
+              -25.0,
+              12.5
+            ],
+            "familiesPP": {
+              "privacy": -6.25
+            },
+            "familyResample95PP": [
+              -6.25,
+              -6.25
+            ],
+            "tiersPP": {
+              "sol": -6.25
+            },
+            "clusters": 16
+          },
+          "nearby": {
+            "wins": 1,
+            "losses": 2,
+            "ties": 13,
+            "gainPP": -6.25,
+            "pairedClusterBootstrap95PP": [
+              -25.0,
+              12.5
+            ],
+            "familiesPP": {
+              "privacy": -6.25
+            },
+            "familyResample95PP": [
+              -6.25,
+              -6.25
+            ],
+            "tiersPP": {
+              "sol": -6.25
+            },
+            "clusters": 16
+          }
+        }
+      }
+    },
+    "government": {
+      "both": {
+        "arms": {
+          "static": {
+            "n": 32,
+            "correct": 26,
+            "supported": 23,
+            "successfulTypes": {
+              "section": 21,
+              "nearby": 21
+            },
+            "sessionsWithNoRead": 3,
+            "failedCalls": 1,
+            "attemptedCalls": 43,
+            "whollyRepeatedOpens": 4,
+            "meanOriginalTokens": 448.9,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 656.4,
+            "medianLocalMs": 13.28,
+            "medianSeconds": 25.88,
+            "medianSuccessfulAttemptSeconds": 25.88,
+            "providerAttempts": 38,
+            "casesWithRetries": 4,
+            "meanSeconds": 117.84,
+            "meanInput": 43438.6,
+            "meanCachedInput": 38352,
+            "meanOutput": 253.4,
+            "meanProviderTokens": 43692.0
+          },
+          "verified": {
+            "n": 32,
+            "correct": 27,
+            "supported": 23,
+            "successfulTypes": {
+              "section": 26,
+              "nearby": 17
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 0,
+            "attemptedCalls": 43,
+            "whollyRepeatedOpens": 3,
+            "meanOriginalTokens": 528.7,
+            "meanMenuTokens": 90.4,
+            "meanApplicationTokens": 770.7,
+            "medianLocalMs": 13.28,
+            "medianSeconds": 22.45,
+            "medianSuccessfulAttemptSeconds": 22.45,
+            "providerAttempts": 33,
+            "casesWithRetries": 1,
+            "meanSeconds": 61.1,
+            "meanInput": 44427.5,
+            "meanCachedInput": 37852,
+            "meanOutput": 261.9,
+            "meanProviderTokens": 44689.3
+          },
+          "flat": {
+            "n": 32,
+            "correct": 30,
+            "supported": 20,
+            "sessionsWithNoRead": 32,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 940.8,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1068.4,
+            "medianLocalMs": 14.87,
+            "medianSeconds": 41.07,
+            "medianSuccessfulAttemptSeconds": 26.91,
+            "providerAttempts": 34,
+            "casesWithRetries": 2,
+            "meanSeconds": 67.99,
+            "meanInput": 13346.4,
+            "meanCachedInput": 9820,
+            "meanOutput": 312.7,
+            "meanProviderTokens": 13659.1
+          },
+          "nearby": {
+            "n": 32,
+            "correct": 29,
+            "supported": 26,
+            "sessionsWithNoRead": 32,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 940.8,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1068.4,
+            "medianLocalMs": 14.87,
+            "medianSeconds": 29.57,
+            "medianSuccessfulAttemptSeconds": 29.1,
+            "providerAttempts": 38,
+            "casesWithRetries": 4,
+            "meanSeconds": 89.58,
+            "meanInput": 13346.3,
+            "meanCachedInput": 9344,
+            "meanOutput": 313.8,
+            "meanProviderTokens": 13660.1
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 3,
+            "losses": 3,
+            "ties": 26,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              -15.62,
+              15.62
+            ],
+            "familiesPP": {
+              "government": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "luna": -6.25,
+              "sol": 6.25
+            },
+            "clusters": 16
+          },
+          "flat": {
+            "wins": 7,
+            "losses": 4,
+            "ties": 21,
+            "gainPP": 9.38,
+            "pairedClusterBootstrap95PP": [
+              -9.38,
+              28.12
+            ],
+            "familiesPP": {
+              "government": 9.38
+            },
+            "familyResample95PP": [
+              9.38,
+              9.38
+            ],
+            "tiersPP": {
+              "luna": 25.0,
+              "sol": -6.25
+            },
+            "clusters": 16
+          },
+          "nearby": {
+            "wins": 2,
+            "losses": 5,
+            "ties": 25,
+            "gainPP": -9.38,
+            "pairedClusterBootstrap95PP": [
+              -21.88,
+              3.12
+            ],
+            "familiesPP": {
+              "government": -9.38
+            },
+            "familyResample95PP": [
+              -9.38,
+              -9.38
+            ],
+            "tiersPP": {
+              "luna": -6.25,
+              "sol": -12.5
+            },
+            "clusters": 16
+          }
+        }
+      },
+      "luna": {
+        "arms": {
+          "static": {
+            "n": 16,
+            "correct": 12,
+            "supported": 10,
+            "successfulTypes": {
+              "section": 12,
+              "nearby": 2
+            },
+            "sessionsWithNoRead": 3,
+            "failedCalls": 1,
+            "attemptedCalls": 15,
+            "whollyRepeatedOpens": 2,
+            "meanOriginalTokens": 400.1,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 607.6,
+            "medianLocalMs": 13.28,
+            "medianSeconds": 145.47,
+            "medianSuccessfulAttemptSeconds": 68.83,
+            "providerAttempts": 22,
+            "casesWithRetries": 4,
+            "meanSeconds": 218.24,
+            "meanInput": 33706.2,
+            "meanCachedInput": 28568,
+            "meanOutput": 210.4,
+            "meanProviderTokens": 33916.6
+          },
+          "verified": {
+            "n": 16,
+            "correct": 12,
+            "supported": 9,
+            "successfulTypes": {
+              "section": 14,
+              "nearby": 3
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 0,
+            "attemptedCalls": 17,
+            "whollyRepeatedOpens": 2,
+            "meanOriginalTokens": 448.7,
+            "meanMenuTokens": 90.4,
+            "meanApplicationTokens": 690.7,
+            "medianLocalMs": 13.28,
+            "medianSeconds": 59.91,
+            "medianSuccessfulAttemptSeconds": 59.91,
+            "providerAttempts": 17,
+            "casesWithRetries": 1,
+            "meanSeconds": 103.37,
+            "meanInput": 36925.1,
+            "meanCachedInput": 31104,
+            "meanOutput": 203.2,
+            "meanProviderTokens": 37128.4
+          },
+          "flat": {
+            "n": 16,
+            "correct": 14,
+            "supported": 5,
+            "sessionsWithNoRead": 16,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 940.8,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1068.4,
+            "medianLocalMs": 14.87,
+            "medianSeconds": 117.51,
+            "medianSuccessfulAttemptSeconds": 81.82,
+            "providerAttempts": 18,
+            "casesWithRetries": 2,
+            "meanSeconds": 120.63,
+            "meanInput": 12321.4,
+            "meanCachedInput": 8512,
+            "meanOutput": 254.3,
+            "meanProviderTokens": 12575.7
+          },
+          "nearby": {
+            "n": 16,
+            "correct": 13,
+            "supported": 10,
+            "sessionsWithNoRead": 16,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 940.8,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1068.4,
+            "medianLocalMs": 14.87,
+            "medianSeconds": 111.82,
+            "medianSuccessfulAttemptSeconds": 76.85,
+            "providerAttempts": 22,
+            "casesWithRetries": 4,
+            "meanSeconds": 163.2,
+            "meanInput": 12321.3,
+            "meanCachedInput": 9208,
+            "meanOutput": 244.2,
+            "meanProviderTokens": 12565.5
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 1,
+            "losses": 2,
+            "ties": 13,
+            "gainPP": -6.25,
+            "pairedClusterBootstrap95PP": [
+              -25.0,
+              12.5
+            ],
+            "familiesPP": {
+              "government": -6.25
+            },
+            "familyResample95PP": [
+              -6.25,
+              -6.25
+            ],
+            "tiersPP": {
+              "luna": -6.25
+            },
+            "clusters": 16
+          },
+          "flat": {
+            "wins": 6,
+            "losses": 2,
+            "ties": 8,
+            "gainPP": 25.0,
+            "pairedClusterBootstrap95PP": [
+              -6.25,
+              56.25
+            ],
+            "familiesPP": {
+              "government": 25.0
+            },
+            "familyResample95PP": [
+              25.0,
+              25.0
+            ],
+            "tiersPP": {
+              "luna": 25.0
+            },
+            "clusters": 16
+          },
+          "nearby": {
+            "wins": 2,
+            "losses": 3,
+            "ties": 11,
+            "gainPP": -6.25,
+            "pairedClusterBootstrap95PP": [
+              -31.25,
+              18.75
+            ],
+            "familiesPP": {
+              "government": -6.25
+            },
+            "familyResample95PP": [
+              -6.25,
+              -6.25
+            ],
+            "tiersPP": {
+              "luna": -6.25
+            },
+            "clusters": 16
+          }
+        }
+      },
+      "sol": {
+        "arms": {
+          "static": {
+            "n": 16,
+            "correct": 14,
+            "supported": 13,
+            "successfulTypes": {
+              "nearby": 19,
+              "section": 9
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 0,
+            "attemptedCalls": 28,
+            "whollyRepeatedOpens": 2,
+            "meanOriginalTokens": 497.7,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 705.2,
+            "medianLocalMs": 13.28,
+            "medianSeconds": 16.66,
+            "medianSuccessfulAttemptSeconds": 16.66,
+            "providerAttempts": 16,
+            "casesWithRetries": 0,
+            "meanSeconds": 17.45,
+            "meanInput": 53171.1,
+            "meanCachedInput": 48136,
+            "meanOutput": 296.4,
+            "meanProviderTokens": 53467.5
+          },
+          "verified": {
+            "n": 16,
+            "correct": 15,
+            "supported": 14,
+            "successfulTypes": {
+              "section": 12,
+              "nearby": 14
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 0,
+            "attemptedCalls": 26,
+            "whollyRepeatedOpens": 1,
+            "meanOriginalTokens": 608.6,
+            "meanMenuTokens": 90.4,
+            "meanApplicationTokens": 850.6,
+            "medianLocalMs": 13.28,
+            "medianSeconds": 16.83,
+            "medianSuccessfulAttemptSeconds": 16.83,
+            "providerAttempts": 16,
+            "casesWithRetries": 0,
+            "meanSeconds": 18.83,
+            "meanInput": 51929.8,
+            "meanCachedInput": 44600,
+            "meanOutput": 320.5,
+            "meanProviderTokens": 52250.3
+          },
+          "flat": {
+            "n": 16,
+            "correct": 16,
+            "supported": 15,
+            "sessionsWithNoRead": 16,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 940.8,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1068.4,
+            "medianLocalMs": 14.87,
+            "medianSeconds": 14.99,
+            "medianSuccessfulAttemptSeconds": 14.99,
+            "providerAttempts": 16,
+            "casesWithRetries": 0,
+            "meanSeconds": 15.35,
+            "meanInput": 14371.4,
+            "meanCachedInput": 11128,
+            "meanOutput": 371.1,
+            "meanProviderTokens": 14742.5
+          },
+          "nearby": {
+            "n": 16,
+            "correct": 16,
+            "supported": 16,
+            "sessionsWithNoRead": 16,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 940.8,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1068.4,
+            "medianLocalMs": 14.87,
+            "medianSeconds": 15.35,
+            "medianSuccessfulAttemptSeconds": 15.35,
+            "providerAttempts": 16,
+            "casesWithRetries": 0,
+            "meanSeconds": 15.95,
+            "meanInput": 14371.3,
+            "meanCachedInput": 9480,
+            "meanOutput": 383.4,
+            "meanProviderTokens": 14754.8
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 2,
+            "losses": 1,
+            "ties": 13,
+            "gainPP": 6.25,
+            "pairedClusterBootstrap95PP": [
+              -12.5,
+              25.0
+            ],
+            "familiesPP": {
+              "government": 6.25
+            },
+            "familyResample95PP": [
+              6.25,
+              6.25
+            ],
+            "tiersPP": {
+              "sol": 6.25
+            },
+            "clusters": 16
+          },
+          "flat": {
+            "wins": 1,
+            "losses": 2,
+            "ties": 13,
+            "gainPP": -6.25,
+            "pairedClusterBootstrap95PP": [
+              -25.0,
+              12.5
+            ],
+            "familiesPP": {
+              "government": -6.25
+            },
+            "familyResample95PP": [
+              -6.25,
+              -6.25
+            ],
+            "tiersPP": {
+              "sol": -6.25
+            },
+            "clusters": 16
+          },
+          "nearby": {
+            "wins": 0,
+            "losses": 2,
+            "ties": 14,
+            "gainPP": -12.5,
+            "pairedClusterBootstrap95PP": [
+              -31.25,
+              0.0
+            ],
+            "familiesPP": {
+              "government": -12.5
+            },
+            "familyResample95PP": [
+              -12.5,
+              -12.5
+            ],
+            "tiersPP": {
+              "sol": -12.5
+            },
+            "clusters": 16
+          }
+        }
+      }
+    },
+    "contract": {
+      "both": {
+        "arms": {
+          "static": {
+            "n": 16,
+            "correct": 5,
+            "supported": 4,
+            "successfulTypes": {
+              "nearby": 18
+            },
+            "sessionsWithNoRead": 1,
+            "failedCalls": 6,
+            "attemptedCalls": 24,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 612.8,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 845.9,
+            "medianLocalMs": 13.36,
+            "medianSeconds": 40.14,
+            "medianSuccessfulAttemptSeconds": 40.14,
+            "providerAttempts": 16,
+            "casesWithRetries": 0,
+            "meanSeconds": 74.98,
+            "meanInput": 45824.6,
+            "meanCachedInput": 40664,
+            "meanOutput": 212.1,
+            "meanProviderTokens": 46036.8
+          },
+          "verified": {
+            "n": 16,
+            "correct": 7,
+            "supported": 5,
+            "successfulTypes": {
+              "nearby": 20
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 2,
+            "attemptedCalls": 22,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 670.9,
+            "meanMenuTokens": 78,
+            "meanApplicationTokens": 926.1,
+            "medianLocalMs": 13.36,
+            "medianSeconds": 25.77,
+            "medianSuccessfulAttemptSeconds": 25.77,
+            "providerAttempts": 16,
+            "casesWithRetries": 0,
+            "meanSeconds": 77.89,
+            "meanInput": 44989.6,
+            "meanCachedInput": 39256,
+            "meanOutput": 188.1,
+            "meanProviderTokens": 45177.7
+          },
+          "flat": {
+            "n": 16,
+            "correct": 8,
+            "supported": 8,
+            "sessionsWithNoRead": 16,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1077.1,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1230.2,
+            "medianLocalMs": 26.59,
+            "medianSeconds": 36.12,
+            "medianSuccessfulAttemptSeconds": 36.12,
+            "providerAttempts": 18,
+            "casesWithRetries": 2,
+            "meanSeconds": 89.74,
+            "meanInput": 13501.2,
+            "meanCachedInput": 9232,
+            "meanOutput": 82.9,
+            "meanProviderTokens": 13584.1
+          },
+          "nearby": {
+            "n": 16,
+            "correct": 9,
+            "supported": 9,
+            "sessionsWithNoRead": 16,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1077.1,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1230.2,
+            "medianLocalMs": 26.59,
+            "medianSeconds": 20.89,
+            "medianSuccessfulAttemptSeconds": 20.89,
+            "providerAttempts": 18,
+            "casesWithRetries": 2,
+            "meanSeconds": 83.06,
+            "meanInput": 13500.6,
+            "meanCachedInput": 9400,
+            "meanOutput": 93.4,
+            "meanProviderTokens": 13594.1
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 15,
+            "gainPP": 6.25,
+            "pairedClusterBootstrap95PP": [
+              0.0,
+              18.75
+            ],
+            "familiesPP": {
+              "contract": 6.25
+            },
+            "familyResample95PP": [
+              6.25,
+              6.25
+            ],
+            "tiersPP": {
+              "luna": 0,
+              "sol": 12.5
+            },
+            "clusters": 8
+          },
+          "flat": {
+            "wins": 0,
+            "losses": 3,
+            "ties": 13,
+            "gainPP": -18.75,
+            "pairedClusterBootstrap95PP": [
+              -43.75,
+              0.0
+            ],
+            "familiesPP": {
+              "contract": -18.75
+            },
+            "familyResample95PP": [
+              -18.75,
+              -18.75
+            ],
+            "tiersPP": {
+              "luna": -12.5,
+              "sol": -25.0
+            },
+            "clusters": 8
+          },
+          "nearby": {
+            "wins": 0,
+            "losses": 4,
+            "ties": 12,
+            "gainPP": -25.0,
+            "pairedClusterBootstrap95PP": [
+              -50.0,
+              -6.25
+            ],
+            "familiesPP": {
+              "contract": -25.0
+            },
+            "familyResample95PP": [
+              -25.0,
+              -25.0
+            ],
+            "tiersPP": {
+              "luna": -25.0,
+              "sol": -25.0
+            },
+            "clusters": 8
+          }
+        }
+      },
+      "luna": {
+        "arms": {
+          "static": {
+            "n": 8,
+            "correct": 4,
+            "supported": 3,
+            "successfulTypes": {
+              "nearby": 7
+            },
+            "sessionsWithNoRead": 1,
+            "failedCalls": 2,
+            "attemptedCalls": 9,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 523.8,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 756.9,
+            "medianLocalMs": 13.36,
+            "medianSeconds": 118.82,
+            "medianSuccessfulAttemptSeconds": 118.82,
+            "providerAttempts": 8,
+            "casesWithRetries": 0,
+            "meanSeconds": 134.66,
+            "meanInput": 36228,
+            "meanCachedInput": 31232,
+            "meanOutput": 201.4,
+            "meanProviderTokens": 36429.4
+          },
+          "verified": {
+            "n": 8,
+            "correct": 5,
+            "supported": 3,
+            "successfulTypes": {
+              "nearby": 8
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 2,
+            "attemptedCalls": 10,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 593.9,
+            "meanMenuTokens": 78,
+            "meanApplicationTokens": 849,
+            "medianLocalMs": 13.36,
+            "medianSeconds": 126.91,
+            "medianSuccessfulAttemptSeconds": 126.91,
+            "providerAttempts": 8,
+            "casesWithRetries": 0,
+            "meanSeconds": 141.06,
+            "meanInput": 39727.2,
+            "meanCachedInput": 31248,
+            "meanOutput": 184.8,
+            "meanProviderTokens": 39912
+          },
+          "flat": {
+            "n": 8,
+            "correct": 4,
+            "supported": 4,
+            "sessionsWithNoRead": 8,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1077.1,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1230.2,
+            "medianLocalMs": 26.59,
+            "medianSeconds": 120.11,
+            "medianSuccessfulAttemptSeconds": 120.11,
+            "providerAttempts": 10,
+            "casesWithRetries": 2,
+            "meanSeconds": 169.98,
+            "meanInput": 12476.2,
+            "meanCachedInput": 8336,
+            "meanOutput": 79.5,
+            "meanProviderTokens": 12555.8
+          },
+          "nearby": {
+            "n": 8,
+            "correct": 5,
+            "supported": 5,
+            "sessionsWithNoRead": 8,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1077.1,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1230.2,
+            "medianLocalMs": 26.59,
+            "medianSeconds": 134.05,
+            "medianSuccessfulAttemptSeconds": 88.03,
+            "providerAttempts": 10,
+            "casesWithRetries": 2,
+            "meanSeconds": 156.79,
+            "meanInput": 12475.6,
+            "meanCachedInput": 9376,
+            "meanOutput": 83.6,
+            "meanProviderTokens": 12559.2
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 0,
+            "losses": 0,
+            "ties": 8,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              0.0,
+              0.0
+            ],
+            "familiesPP": {
+              "contract": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "luna": 0
+            },
+            "clusters": 8
+          },
+          "flat": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 7,
+            "gainPP": -12.5,
+            "pairedClusterBootstrap95PP": [
+              -37.5,
+              0.0
+            ],
+            "familiesPP": {
+              "contract": -12.5
+            },
+            "familyResample95PP": [
+              -12.5,
+              -12.5
+            ],
+            "tiersPP": {
+              "luna": -12.5
+            },
+            "clusters": 8
+          },
+          "nearby": {
+            "wins": 0,
+            "losses": 2,
+            "ties": 6,
+            "gainPP": -25.0,
+            "pairedClusterBootstrap95PP": [
+              -62.5,
+              0.0
+            ],
+            "familiesPP": {
+              "contract": -25.0
+            },
+            "familyResample95PP": [
+              -25.0,
+              -25.0
+            ],
+            "tiersPP": {
+              "luna": -25.0
+            },
+            "clusters": 8
+          }
+        }
+      },
+      "sol": {
+        "arms": {
+          "static": {
+            "n": 8,
+            "correct": 1,
+            "supported": 1,
+            "successfulTypes": {
+              "nearby": 11
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 4,
+            "attemptedCalls": 15,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 701.9,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 935,
+            "medianLocalMs": 13.36,
+            "medianSeconds": 14.38,
+            "medianSuccessfulAttemptSeconds": 14.38,
+            "providerAttempts": 8,
+            "casesWithRetries": 0,
+            "meanSeconds": 15.3,
+            "meanInput": 55421.2,
+            "meanCachedInput": 50096,
+            "meanOutput": 222.9,
+            "meanProviderTokens": 55644.1
+          },
+          "verified": {
+            "n": 8,
+            "correct": 2,
+            "supported": 2,
+            "successfulTypes": {
+              "nearby": 12
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 0,
+            "attemptedCalls": 12,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 748,
+            "meanMenuTokens": 78,
+            "meanApplicationTokens": 1003.1,
+            "medianLocalMs": 13.36,
+            "medianSeconds": 12.84,
+            "medianSuccessfulAttemptSeconds": 12.84,
+            "providerAttempts": 8,
+            "casesWithRetries": 0,
+            "meanSeconds": 14.73,
+            "meanInput": 50251.9,
+            "meanCachedInput": 47264,
+            "meanOutput": 191.5,
+            "meanProviderTokens": 50443.4
+          },
+          "flat": {
+            "n": 8,
+            "correct": 4,
+            "supported": 4,
+            "sessionsWithNoRead": 8,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1077.1,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1230.2,
+            "medianLocalMs": 26.59,
+            "medianSeconds": 8.62,
+            "medianSuccessfulAttemptSeconds": 8.62,
+            "providerAttempts": 8,
+            "casesWithRetries": 0,
+            "meanSeconds": 9.49,
+            "meanInput": 14526.2,
+            "meanCachedInput": 10128,
+            "meanOutput": 86.2,
+            "meanProviderTokens": 14612.5
+          },
+          "nearby": {
+            "n": 8,
+            "correct": 4,
+            "supported": 4,
+            "sessionsWithNoRead": 8,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1077.1,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1230.2,
+            "medianLocalMs": 26.59,
+            "medianSeconds": 8.39,
+            "medianSuccessfulAttemptSeconds": 8.39,
+            "providerAttempts": 8,
+            "casesWithRetries": 0,
+            "meanSeconds": 9.33,
+            "meanInput": 14525.6,
+            "meanCachedInput": 9424,
+            "meanOutput": 103.2,
+            "meanProviderTokens": 14628.9
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 7,
+            "gainPP": 12.5,
+            "pairedClusterBootstrap95PP": [
+              0.0,
+              37.5
+            ],
+            "familiesPP": {
+              "contract": 12.5
+            },
+            "familyResample95PP": [
+              12.5,
+              12.5
+            ],
+            "tiersPP": {
+              "sol": 12.5
+            },
+            "clusters": 8
+          },
+          "flat": {
+            "wins": 0,
+            "losses": 2,
+            "ties": 6,
+            "gainPP": -25.0,
+            "pairedClusterBootstrap95PP": [
+              -62.5,
+              0.0
+            ],
+            "familiesPP": {
+              "contract": -25.0
+            },
+            "familyResample95PP": [
+              -25.0,
+              -25.0
+            ],
+            "tiersPP": {
+              "sol": -25.0
+            },
+            "clusters": 8
+          },
+          "nearby": {
+            "wins": 0,
+            "losses": 2,
+            "ties": 6,
+            "gainPP": -25.0,
+            "pairedClusterBootstrap95PP": [
+              -62.5,
+              0.0
+            ],
+            "familiesPP": {
+              "contract": -25.0
+            },
+            "familyResample95PP": [
+              -25.0,
+              -25.0
+            ],
+            "tiersPP": {
+              "sol": -25.0
+            },
+            "clusters": 8
+          }
+        }
+      }
+    },
+    "positive privacy key": {
+      "both": {
+        "arms": {
+          "static": {
+            "n": 24,
+            "correct": 13,
+            "supported": 10,
+            "successfulTypes": {
+              "nearby": 26
+            },
+            "sessionsWithNoRead": 1,
+            "failedCalls": 7,
+            "attemptedCalls": 33,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 430.3,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 628.5,
+            "medianLocalMs": 13.73,
+            "medianSeconds": 33.54,
+            "medianSuccessfulAttemptSeconds": 33.54,
+            "providerAttempts": 24,
+            "casesWithRetries": 0,
+            "meanSeconds": 67.61,
+            "meanInput": 43953.7,
+            "meanCachedInput": 37936,
+            "meanOutput": 205.2,
+            "meanProviderTokens": 44159.0
+          },
+          "verified": {
+            "n": 24,
+            "correct": 12,
+            "supported": 8,
+            "successfulTypes": {
+              "nearby": 30
+            },
+            "sessionsWithNoRead": 2,
+            "failedCalls": 2,
+            "attemptedCalls": 32,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 472,
+            "meanMenuTokens": 79,
+            "meanApplicationTokens": 693.2,
+            "medianLocalMs": 13.73,
+            "medianSeconds": 31.44,
+            "medianSuccessfulAttemptSeconds": 31.44,
+            "providerAttempts": 26,
+            "casesWithRetries": 2,
+            "meanSeconds": 79.7,
+            "meanInput": 43105.8,
+            "meanCachedInput": 37861.3,
+            "meanOutput": 191.4,
+            "meanProviderTokens": 43297.2
+          },
+          "flat": {
+            "n": 24,
+            "correct": 10,
+            "supported": 9,
+            "sessionsWithNoRead": 24,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1186.4,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1304.7,
+            "medianLocalMs": 30.06,
+            "medianSeconds": 27.43,
+            "medianSuccessfulAttemptSeconds": 27.43,
+            "providerAttempts": 24,
+            "casesWithRetries": 0,
+            "meanSeconds": 47.21,
+            "meanInput": 13586.5,
+            "meanCachedInput": 9386.7,
+            "meanOutput": 232.6,
+            "meanProviderTokens": 13819.1
+          },
+          "nearby": {
+            "n": 24,
+            "correct": 10,
+            "supported": 9,
+            "sessionsWithNoRead": 24,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1187.5,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1305.8,
+            "medianLocalMs": 30.06,
+            "medianSeconds": 39.72,
+            "medianSuccessfulAttemptSeconds": 23.83,
+            "providerAttempts": 29,
+            "casesWithRetries": 5,
+            "meanSeconds": 88.71,
+            "meanInput": 13587.2,
+            "meanCachedInput": 8837.3,
+            "meanOutput": 220.9,
+            "meanProviderTokens": 13808.1
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 1,
+            "losses": 3,
+            "ties": 20,
+            "gainPP": -8.33,
+            "pairedClusterBootstrap95PP": [
+              -25.0,
+              8.33
+            ],
+            "familiesPP": {
+              "privacy": -8.33
+            },
+            "familyResample95PP": [
+              -8.33,
+              -8.33
+            ],
+            "tiersPP": {
+              "luna": -16.67,
+              "sol": 0
+            },
+            "clusters": 12
+          },
+          "flat": {
+            "wins": 3,
+            "losses": 4,
+            "ties": 17,
+            "gainPP": -4.17,
+            "pairedClusterBootstrap95PP": [
+              -29.17,
+              20.83
+            ],
+            "familiesPP": {
+              "privacy": -4.17
+            },
+            "familyResample95PP": [
+              -4.17,
+              -4.17
+            ],
+            "tiersPP": {
+              "luna": 0,
+              "sol": -8.33
+            },
+            "clusters": 12
+          },
+          "nearby": {
+            "wins": 3,
+            "losses": 4,
+            "ties": 17,
+            "gainPP": -4.17,
+            "pairedClusterBootstrap95PP": [
+              -25.0,
+              16.67
+            ],
+            "familiesPP": {
+              "privacy": -4.17
+            },
+            "familyResample95PP": [
+              -4.17,
+              -4.17
+            ],
+            "tiersPP": {
+              "luna": 0,
+              "sol": -8.33
+            },
+            "clusters": 12
+          }
+        }
+      },
+      "luna": {
+        "arms": {
+          "static": {
+            "n": 12,
+            "correct": 6,
+            "supported": 5,
+            "successfulTypes": {
+              "nearby": 11
+            },
+            "sessionsWithNoRead": 1,
+            "failedCalls": 3,
+            "attemptedCalls": 14,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 388.6,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 586.8,
+            "medianLocalMs": 13.73,
+            "medianSeconds": 110.24,
+            "medianSuccessfulAttemptSeconds": 110.24,
+            "providerAttempts": 12,
+            "casesWithRetries": 0,
+            "meanSeconds": 116.14,
+            "meanInput": 37017.6,
+            "meanCachedInput": 31498.7,
+            "meanOutput": 197.1,
+            "meanProviderTokens": 37214.7
+          },
+          "verified": {
+            "n": 12,
+            "correct": 6,
+            "supported": 3,
+            "successfulTypes": {
+              "nearby": 11
+            },
+            "sessionsWithNoRead": 2,
+            "failedCalls": 1,
+            "attemptedCalls": 12,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 396.2,
+            "meanMenuTokens": 79,
+            "meanApplicationTokens": 617.4,
+            "medianLocalMs": 13.73,
+            "medianSeconds": 70.43,
+            "medianSuccessfulAttemptSeconds": 62.28,
+            "providerAttempts": 14,
+            "casesWithRetries": 2,
+            "meanSeconds": 140.08,
+            "meanInput": 34085.2,
+            "meanCachedInput": 29450.7,
+            "meanOutput": 153.4,
+            "meanProviderTokens": 34238.6
+          },
+          "flat": {
+            "n": 12,
+            "correct": 4,
+            "supported": 3,
+            "sessionsWithNoRead": 12,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1186.4,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1304.7,
+            "medianLocalMs": 30.06,
+            "medianSeconds": 60.34,
+            "medianSuccessfulAttemptSeconds": 60.34,
+            "providerAttempts": 12,
+            "casesWithRetries": 0,
+            "meanSeconds": 80.34,
+            "meanInput": 12561.5,
+            "meanCachedInput": 8800,
+            "meanOutput": 192.1,
+            "meanProviderTokens": 12753.6
+          },
+          "nearby": {
+            "n": 12,
+            "correct": 4,
+            "supported": 3,
+            "sessionsWithNoRead": 12,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1187.5,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1305.8,
+            "medianLocalMs": 30.06,
+            "medianSeconds": 148.93,
+            "medianSuccessfulAttemptSeconds": 61.46,
+            "providerAttempts": 17,
+            "casesWithRetries": 5,
+            "meanSeconds": 163.25,
+            "meanInput": 12562.2,
+            "meanCachedInput": 8330.7,
+            "meanOutput": 182.1,
+            "meanProviderTokens": 12744.3
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 0,
+            "losses": 2,
+            "ties": 10,
+            "gainPP": -16.67,
+            "pairedClusterBootstrap95PP": [
+              -41.67,
+              0.0
+            ],
+            "familiesPP": {
+              "privacy": -16.67
+            },
+            "familyResample95PP": [
+              -16.67,
+              -16.67
+            ],
+            "tiersPP": {
+              "luna": -16.67
+            },
+            "clusters": 12
+          },
+          "flat": {
+            "wins": 2,
+            "losses": 2,
+            "ties": 8,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              -33.33,
+              33.33
+            ],
+            "familiesPP": {
+              "privacy": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "luna": 0
+            },
+            "clusters": 12
+          },
+          "nearby": {
+            "wins": 2,
+            "losses": 2,
+            "ties": 8,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              -33.33,
+              33.33
+            ],
+            "familiesPP": {
+              "privacy": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "luna": 0
+            },
+            "clusters": 12
+          }
+        }
+      },
+      "sol": {
+        "arms": {
+          "static": {
+            "n": 12,
+            "correct": 7,
+            "supported": 5,
+            "successfulTypes": {
+              "nearby": 15
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 4,
+            "attemptedCalls": 19,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 472.1,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 670.2,
+            "medianLocalMs": 13.73,
+            "medianSeconds": 18.82,
+            "medianSuccessfulAttemptSeconds": 18.82,
+            "providerAttempts": 12,
+            "casesWithRetries": 0,
+            "meanSeconds": 19.08,
+            "meanInput": 50889.8,
+            "meanCachedInput": 44373.3,
+            "meanOutput": 213.4,
+            "meanProviderTokens": 51103.2
+          },
+          "verified": {
+            "n": 12,
+            "correct": 6,
+            "supported": 5,
+            "successfulTypes": {
+              "nearby": 19
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 1,
+            "attemptedCalls": 20,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 547.8,
+            "meanMenuTokens": 79,
+            "meanApplicationTokens": 768.9,
+            "medianLocalMs": 13.73,
+            "medianSeconds": 18.54,
+            "medianSuccessfulAttemptSeconds": 18.54,
+            "providerAttempts": 12,
+            "casesWithRetries": 0,
+            "meanSeconds": 19.32,
+            "meanInput": 52126.4,
+            "meanCachedInput": 46272,
+            "meanOutput": 229.3,
+            "meanProviderTokens": 52355.8
+          },
+          "flat": {
+            "n": 12,
+            "correct": 6,
+            "supported": 6,
+            "sessionsWithNoRead": 12,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1186.4,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1304.7,
+            "medianLocalMs": 30.06,
+            "medianSeconds": 14.33,
+            "medianSuccessfulAttemptSeconds": 14.33,
+            "providerAttempts": 12,
+            "casesWithRetries": 0,
+            "meanSeconds": 14.08,
+            "meanInput": 14611.5,
+            "meanCachedInput": 9973.3,
+            "meanOutput": 273.1,
+            "meanProviderTokens": 14884.6
+          },
+          "nearby": {
+            "n": 12,
+            "correct": 6,
+            "supported": 6,
+            "sessionsWithNoRead": 12,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1187.5,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1305.8,
+            "medianLocalMs": 30.06,
+            "medianSeconds": 14.36,
+            "medianSuccessfulAttemptSeconds": 14.36,
+            "providerAttempts": 12,
+            "casesWithRetries": 0,
+            "meanSeconds": 14.16,
+            "meanInput": 14612.2,
+            "meanCachedInput": 9344,
+            "meanOutput": 259.7,
+            "meanProviderTokens": 14871.9
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 10,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              -25.0,
+              25.0
+            ],
+            "familiesPP": {
+              "privacy": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "sol": 0
+            },
+            "clusters": 12
+          },
+          "flat": {
+            "wins": 1,
+            "losses": 2,
+            "ties": 9,
+            "gainPP": -8.33,
+            "pairedClusterBootstrap95PP": [
+              -33.33,
+              16.67
+            ],
+            "familiesPP": {
+              "privacy": -8.33
+            },
+            "familyResample95PP": [
+              -8.33,
+              -8.33
+            ],
+            "tiersPP": {
+              "sol": -8.33
+            },
+            "clusters": 12
+          },
+          "nearby": {
+            "wins": 1,
+            "losses": 2,
+            "ties": 9,
+            "gainPP": -8.33,
+            "pairedClusterBootstrap95PP": [
+              -33.33,
+              16.67
+            ],
+            "familiesPP": {
+              "privacy": -8.33
+            },
+            "familyResample95PP": [
+              -8.33,
+              -8.33
+            ],
+            "tiersPP": {
+              "sol": -8.33
+            },
+            "clusters": 12
+          }
+        }
+      }
+    },
+    "empty privacy key": {
+      "both": {
+        "arms": {
+          "static": {
+            "n": 8,
+            "correct": 8,
+            "supported": 8,
+            "successfulTypes": {
+              "nearby": 10
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 3,
+            "attemptedCalls": 13,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 425.6,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 633.4,
+            "medianLocalMs": 14.09,
+            "medianSeconds": 40.65,
+            "medianSuccessfulAttemptSeconds": 40.65,
+            "providerAttempts": 8,
+            "casesWithRetries": 0,
+            "meanSeconds": 47.09,
+            "meanInput": 48426.1,
+            "meanCachedInput": 40496,
+            "meanOutput": 190.8,
+            "meanProviderTokens": 48616.9
+          },
+          "verified": {
+            "n": 8,
+            "correct": 8,
+            "supported": 8,
+            "successfulTypes": {
+              "nearby": 12
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 0,
+            "attemptedCalls": 12,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 484.5,
+            "meanMenuTokens": 77,
+            "meanApplicationTokens": 713.2,
+            "medianLocalMs": 14.09,
+            "medianSeconds": 41.5,
+            "medianSuccessfulAttemptSeconds": 41.5,
+            "providerAttempts": 8,
+            "casesWithRetries": 0,
+            "meanSeconds": 50.89,
+            "meanInput": 46603.2,
+            "meanCachedInput": 39408,
+            "meanOutput": 202.6,
+            "meanProviderTokens": 46805.9
+          },
+          "flat": {
+            "n": 8,
+            "correct": 8,
+            "supported": 7,
+            "sessionsWithNoRead": 8,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 961,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1088.8,
+            "medianLocalMs": 25.13,
+            "medianSeconds": 18.42,
+            "medianSuccessfulAttemptSeconds": 18.42,
+            "providerAttempts": 8,
+            "casesWithRetries": 0,
+            "meanSeconds": 46.72,
+            "meanInput": 13370.2,
+            "meanCachedInput": 10048,
+            "meanOutput": 126.6,
+            "meanProviderTokens": 13496.9
+          },
+          "nearby": {
+            "n": 8,
+            "correct": 8,
+            "supported": 8,
+            "sessionsWithNoRead": 8,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 960.8,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1088.5,
+            "medianLocalMs": 25.13,
+            "medianSeconds": 37.09,
+            "medianSuccessfulAttemptSeconds": 37.09,
+            "providerAttempts": 8,
+            "casesWithRetries": 0,
+            "meanSeconds": 56.86,
+            "meanInput": 13369.8,
+            "meanCachedInput": 8400,
+            "meanOutput": 130.2,
+            "meanProviderTokens": 13500
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 0,
+            "losses": 0,
+            "ties": 8,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              0.0,
+              0.0
+            ],
+            "familiesPP": {
+              "privacy": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "luna": 0,
+              "sol": 0
+            },
+            "clusters": 4
+          },
+          "flat": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 7,
+            "gainPP": 12.5,
+            "pairedClusterBootstrap95PP": [
+              0.0,
+              37.5
+            ],
+            "familiesPP": {
+              "privacy": 12.5
+            },
+            "familyResample95PP": [
+              12.5,
+              12.5
+            ],
+            "tiersPP": {
+              "luna": 25.0,
+              "sol": 0
+            },
+            "clusters": 4
+          },
+          "nearby": {
+            "wins": 0,
+            "losses": 0,
+            "ties": 8,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              0.0,
+              0.0
+            ],
+            "familiesPP": {
+              "privacy": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "luna": 0,
+              "sol": 0
+            },
+            "clusters": 4
+          }
+        }
+      },
+      "luna": {
+        "arms": {
+          "static": {
+            "n": 4,
+            "correct": 4,
+            "supported": 4,
+            "successfulTypes": {
+              "nearby": 4
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 1,
+            "attemptedCalls": 5,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 380.2,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 588,
+            "medianLocalMs": 14.09,
+            "medianSeconds": 60.66,
+            "medianSuccessfulAttemptSeconds": 60.66,
+            "providerAttempts": 4,
+            "casesWithRetries": 0,
+            "meanSeconds": 72.14,
+            "meanInput": 38968,
+            "meanCachedInput": 32032,
+            "meanOutput": 167.5,
+            "meanProviderTokens": 39135.5
+          },
+          "verified": {
+            "n": 4,
+            "correct": 4,
+            "supported": 4,
+            "successfulTypes": {
+              "nearby": 4
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 0,
+            "attemptedCalls": 4,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 398.2,
+            "meanMenuTokens": 77,
+            "meanApplicationTokens": 627,
+            "medianLocalMs": 14.09,
+            "medianSeconds": 71.74,
+            "medianSuccessfulAttemptSeconds": 71.74,
+            "providerAttempts": 4,
+            "casesWithRetries": 0,
+            "meanSeconds": 78.58,
+            "meanInput": 36064.2,
+            "meanCachedInput": 29920,
+            "meanOutput": 172.8,
+            "meanProviderTokens": 36237
+          },
+          "flat": {
+            "n": 4,
+            "correct": 4,
+            "supported": 3,
+            "sessionsWithNoRead": 4,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 961,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1088.8,
+            "medianLocalMs": 25.13,
+            "medianSeconds": 59.88,
+            "medianSuccessfulAttemptSeconds": 59.88,
+            "providerAttempts": 4,
+            "casesWithRetries": 0,
+            "meanSeconds": 79.12,
+            "meanInput": 12345.2,
+            "meanCachedInput": 9024,
+            "meanOutput": 106,
+            "meanProviderTokens": 12451.2
+          },
+          "nearby": {
+            "n": 4,
+            "correct": 4,
+            "supported": 4,
+            "sessionsWithNoRead": 4,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 960.8,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1088.5,
+            "medianLocalMs": 25.13,
+            "medianSeconds": 92.73,
+            "medianSuccessfulAttemptSeconds": 92.73,
+            "providerAttempts": 4,
+            "casesWithRetries": 0,
+            "meanSeconds": 99.97,
+            "meanInput": 12344.8,
+            "meanCachedInput": 8320,
+            "meanOutput": 111,
+            "meanProviderTokens": 12455.8
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 0,
+            "losses": 0,
+            "ties": 4,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              0.0,
+              0.0
+            ],
+            "familiesPP": {
+              "privacy": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "luna": 0
+            },
+            "clusters": 4
+          },
+          "flat": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 3,
+            "gainPP": 25.0,
+            "pairedClusterBootstrap95PP": [
+              0.0,
+              75.0
+            ],
+            "familiesPP": {
+              "privacy": 25.0
+            },
+            "familyResample95PP": [
+              25.0,
+              25.0
+            ],
+            "tiersPP": {
+              "luna": 25.0
+            },
+            "clusters": 4
+          },
+          "nearby": {
+            "wins": 0,
+            "losses": 0,
+            "ties": 4,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              0.0,
+              0.0
+            ],
+            "familiesPP": {
+              "privacy": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "luna": 0
+            },
+            "clusters": 4
+          }
+        }
+      },
+      "sol": {
+        "arms": {
+          "static": {
+            "n": 4,
+            "correct": 4,
+            "supported": 4,
+            "successfulTypes": {
+              "nearby": 6
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 2,
+            "attemptedCalls": 8,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 471,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 678.8,
+            "medianLocalMs": 14.09,
+            "medianSeconds": 20.4,
+            "medianSuccessfulAttemptSeconds": 20.4,
+            "providerAttempts": 4,
+            "casesWithRetries": 0,
+            "meanSeconds": 22.04,
+            "meanInput": 57884.2,
+            "meanCachedInput": 48960,
+            "meanOutput": 214,
+            "meanProviderTokens": 58098.2
+          },
+          "verified": {
+            "n": 4,
+            "correct": 4,
+            "supported": 4,
+            "successfulTypes": {
+              "nearby": 8
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 0,
+            "attemptedCalls": 8,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 570.8,
+            "meanMenuTokens": 77,
+            "meanApplicationTokens": 799.5,
+            "medianLocalMs": 14.09,
+            "medianSeconds": 22.67,
+            "medianSuccessfulAttemptSeconds": 22.67,
+            "providerAttempts": 4,
+            "casesWithRetries": 0,
+            "meanSeconds": 23.19,
+            "meanInput": 57142.2,
+            "meanCachedInput": 48896,
+            "meanOutput": 232.5,
+            "meanProviderTokens": 57374.8
+          },
+          "flat": {
+            "n": 4,
+            "correct": 4,
+            "supported": 4,
+            "sessionsWithNoRead": 4,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 961,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1088.8,
+            "medianLocalMs": 25.13,
+            "medianSeconds": 14.29,
+            "medianSuccessfulAttemptSeconds": 14.29,
+            "providerAttempts": 4,
+            "casesWithRetries": 0,
+            "meanSeconds": 14.31,
+            "meanInput": 14395.2,
+            "meanCachedInput": 11072,
+            "meanOutput": 147.2,
+            "meanProviderTokens": 14542.5
+          },
+          "nearby": {
+            "n": 4,
+            "correct": 4,
+            "supported": 4,
+            "sessionsWithNoRead": 4,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 960.8,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1088.5,
+            "medianLocalMs": 25.13,
+            "medianSeconds": 13.47,
+            "medianSuccessfulAttemptSeconds": 13.47,
+            "providerAttempts": 4,
+            "casesWithRetries": 0,
+            "meanSeconds": 13.76,
+            "meanInput": 14394.8,
+            "meanCachedInput": 8480,
+            "meanOutput": 149.5,
+            "meanProviderTokens": 14544.2
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 0,
+            "losses": 0,
+            "ties": 4,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              0.0,
+              0.0
+            ],
+            "familiesPP": {
+              "privacy": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "sol": 0
+            },
+            "clusters": 4
+          },
+          "flat": {
+            "wins": 0,
+            "losses": 0,
+            "ties": 4,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              0.0,
+              0.0
+            ],
+            "familiesPP": {
+              "privacy": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "sol": 0
+            },
+            "clusters": 4
+          },
+          "nearby": {
+            "wins": 0,
+            "losses": 0,
+            "ties": 4,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              0.0,
+              0.0
+            ],
+            "familiesPP": {
+              "privacy": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "sol": 0
+            },
+            "clusters": 4
+          }
+        }
+      }
+    },
+    "negative contract key": {
+      "both": {
+        "arms": {
+          "static": {
+            "n": 6,
+            "correct": 2,
+            "supported": 2,
+            "successfulTypes": {
+              "nearby": 9
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 0,
+            "attemptedCalls": 9,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 676.8,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 902.8,
+            "medianLocalMs": 14.72,
+            "medianSeconds": 37.74,
+            "medianSuccessfulAttemptSeconds": 37.74,
+            "providerAttempts": 6,
+            "casesWithRetries": 0,
+            "meanSeconds": 68.27,
+            "meanInput": 46803.3,
+            "meanCachedInput": 41557.3,
+            "meanOutput": 192.7,
+            "meanProviderTokens": 46996
+          },
+          "verified": {
+            "n": 6,
+            "correct": 2,
+            "supported": 2,
+            "successfulTypes": {
+              "nearby": 8
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 0,
+            "attemptedCalls": 8,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 636.2,
+            "meanMenuTokens": 76.3,
+            "meanApplicationTokens": 882.5,
+            "medianLocalMs": 14.72,
+            "medianSeconds": 69.95,
+            "medianSuccessfulAttemptSeconds": 69.95,
+            "providerAttempts": 6,
+            "casesWithRetries": 0,
+            "meanSeconds": 97.23,
+            "meanInput": 44480.7,
+            "meanCachedInput": 38912,
+            "meanOutput": 177,
+            "meanProviderTokens": 44657.7
+          },
+          "flat": {
+            "n": 6,
+            "correct": 3,
+            "supported": 3,
+            "sessionsWithNoRead": 6,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 968.7,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1114.7,
+            "medianLocalMs": 14.83,
+            "medianSeconds": 32.9,
+            "medianSuccessfulAttemptSeconds": 32.9,
+            "providerAttempts": 6,
+            "casesWithRetries": 0,
+            "meanSeconds": 60.84,
+            "meanInput": 13382,
+            "meanCachedInput": 8554.7,
+            "meanOutput": 76.8,
+            "meanProviderTokens": 13458.8
+          },
+          "nearby": {
+            "n": 6,
+            "correct": 3,
+            "supported": 3,
+            "sessionsWithNoRead": 6,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 968.7,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1114.7,
+            "medianLocalMs": 14.83,
+            "medianSeconds": 37.0,
+            "medianSuccessfulAttemptSeconds": 37.0,
+            "providerAttempts": 7,
+            "casesWithRetries": 1,
+            "meanSeconds": 95.02,
+            "meanInput": 13382,
+            "meanCachedInput": 8085.3,
+            "meanOutput": 97.7,
+            "meanProviderTokens": 13479.7
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 0,
+            "losses": 0,
+            "ties": 6,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              0.0,
+              0.0
+            ],
+            "familiesPP": {
+              "contract": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "luna": 0,
+              "sol": 0
+            },
+            "clusters": 3
+          },
+          "flat": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 5,
+            "gainPP": -16.67,
+            "pairedClusterBootstrap95PP": [
+              -50.0,
+              0.0
+            ],
+            "familiesPP": {
+              "contract": -16.67
+            },
+            "familyResample95PP": [
+              -16.67,
+              -16.67
+            ],
+            "tiersPP": {
+              "luna": 0,
+              "sol": -33.33
+            },
+            "clusters": 3
+          },
+          "nearby": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 5,
+            "gainPP": -16.67,
+            "pairedClusterBootstrap95PP": [
+              -50.0,
+              0.0
+            ],
+            "familiesPP": {
+              "contract": -16.67
+            },
+            "familyResample95PP": [
+              -16.67,
+              -16.67
+            ],
+            "tiersPP": {
+              "luna": 0,
+              "sol": -33.33
+            },
+            "clusters": 3
+          }
+        }
+      },
+      "luna": {
+        "arms": {
+          "static": {
+            "n": 3,
+            "correct": 2,
+            "supported": 2,
+            "successfulTypes": {
+              "nearby": 3
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 0,
+            "attemptedCalls": 3,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 510.7,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 736.7,
+            "medianLocalMs": 14.72,
+            "medianSeconds": 117.19,
+            "medianSuccessfulAttemptSeconds": 117.19,
+            "providerAttempts": 3,
+            "casesWithRetries": 0,
+            "meanSeconds": 122.22,
+            "meanInput": 36076.7,
+            "meanCachedInput": 31573.3,
+            "meanOutput": 143.7,
+            "meanProviderTokens": 36220.3
+          },
+          "verified": {
+            "n": 3,
+            "correct": 2,
+            "supported": 2,
+            "successfulTypes": {
+              "nearby": 3
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 0,
+            "attemptedCalls": 3,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 555,
+            "meanMenuTokens": 76.3,
+            "meanApplicationTokens": 801.3,
+            "medianLocalMs": 14.72,
+            "medianSeconds": 180.17,
+            "medianSuccessfulAttemptSeconds": 180.17,
+            "providerAttempts": 3,
+            "casesWithRetries": 0,
+            "meanSeconds": 181.74,
+            "meanInput": 36257.3,
+            "meanCachedInput": 28288,
+            "meanOutput": 136,
+            "meanProviderTokens": 36393.3
+          },
+          "flat": {
+            "n": 3,
+            "correct": 2,
+            "supported": 2,
+            "sessionsWithNoRead": 3,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 968.7,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1114.7,
+            "medianLocalMs": 14.83,
+            "medianSeconds": 119.65,
+            "medianSuccessfulAttemptSeconds": 119.65,
+            "providerAttempts": 3,
+            "casesWithRetries": 0,
+            "meanSeconds": 113.93,
+            "meanInput": 12357,
+            "meanCachedInput": 9258.7,
+            "meanOutput": 72,
+            "meanProviderTokens": 12429
+          },
+          "nearby": {
+            "n": 3,
+            "correct": 2,
+            "supported": 2,
+            "sessionsWithNoRead": 3,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 968.7,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1114.7,
+            "medianLocalMs": 14.83,
+            "medianSeconds": 181.57,
+            "medianSuccessfulAttemptSeconds": 89.52,
+            "providerAttempts": 4,
+            "casesWithRetries": 1,
+            "meanSeconds": 180.5,
+            "meanInput": 12357,
+            "meanCachedInput": 9258.7,
+            "meanOutput": 73.7,
+            "meanProviderTokens": 12430.7
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 0,
+            "losses": 0,
+            "ties": 3,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              0.0,
+              0.0
+            ],
+            "familiesPP": {
+              "contract": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "luna": 0
+            },
+            "clusters": 3
+          },
+          "flat": {
+            "wins": 0,
+            "losses": 0,
+            "ties": 3,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              0.0,
+              0.0
+            ],
+            "familiesPP": {
+              "contract": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "luna": 0
+            },
+            "clusters": 3
+          },
+          "nearby": {
+            "wins": 0,
+            "losses": 0,
+            "ties": 3,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              0.0,
+              0.0
+            ],
+            "familiesPP": {
+              "contract": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "luna": 0
+            },
+            "clusters": 3
+          }
+        }
+      },
+      "sol": {
+        "arms": {
+          "static": {
+            "n": 3,
+            "correct": 0,
+            "supported": 0,
+            "successfulTypes": {
+              "nearby": 6
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 0,
+            "attemptedCalls": 6,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 843,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 1069,
+            "medianLocalMs": 14.72,
+            "medianSeconds": 12.14,
+            "medianSuccessfulAttemptSeconds": 12.14,
+            "providerAttempts": 3,
+            "casesWithRetries": 0,
+            "meanSeconds": 14.33,
+            "meanInput": 57530,
+            "meanCachedInput": 51541.3,
+            "meanOutput": 241.7,
+            "meanProviderTokens": 57771.7
+          },
+          "verified": {
+            "n": 3,
+            "correct": 0,
+            "supported": 0,
+            "successfulTypes": {
+              "nearby": 5
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 0,
+            "attemptedCalls": 5,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 717.3,
+            "meanMenuTokens": 76.3,
+            "meanApplicationTokens": 963.7,
+            "medianLocalMs": 14.72,
+            "medianSeconds": 12.34,
+            "medianSuccessfulAttemptSeconds": 12.34,
+            "providerAttempts": 3,
+            "casesWithRetries": 0,
+            "meanSeconds": 12.71,
+            "meanInput": 52704,
+            "meanCachedInput": 49536,
+            "meanOutput": 218,
+            "meanProviderTokens": 52922
+          },
+          "flat": {
+            "n": 3,
+            "correct": 1,
+            "supported": 1,
+            "sessionsWithNoRead": 3,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 968.7,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1114.7,
+            "medianLocalMs": 14.83,
+            "medianSeconds": 7.2,
+            "medianSuccessfulAttemptSeconds": 7.2,
+            "providerAttempts": 3,
+            "casesWithRetries": 0,
+            "meanSeconds": 7.76,
+            "meanInput": 14407,
+            "meanCachedInput": 7850.7,
+            "meanOutput": 81.7,
+            "meanProviderTokens": 14488.7
+          },
+          "nearby": {
+            "n": 3,
+            "correct": 1,
+            "supported": 1,
+            "sessionsWithNoRead": 3,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 968.7,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1114.7,
+            "medianLocalMs": 14.83,
+            "medianSeconds": 8.55,
+            "medianSuccessfulAttemptSeconds": 8.55,
+            "providerAttempts": 3,
+            "casesWithRetries": 0,
+            "meanSeconds": 9.54,
+            "meanInput": 14407,
+            "meanCachedInput": 6912,
+            "meanOutput": 121.7,
+            "meanProviderTokens": 14528.7
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 0,
+            "losses": 0,
+            "ties": 3,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              0.0,
+              0.0
+            ],
+            "familiesPP": {
+              "contract": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "tiersPP": {
+              "sol": 0
+            },
+            "clusters": 3
+          },
+          "flat": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 2,
+            "gainPP": -33.33,
+            "pairedClusterBootstrap95PP": [
+              -100.0,
+              0.0
+            ],
+            "familiesPP": {
+              "contract": -33.33
+            },
+            "familyResample95PP": [
+              -33.33,
+              -33.33
+            ],
+            "tiersPP": {
+              "sol": -33.33
+            },
+            "clusters": 3
+          },
+          "nearby": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 2,
+            "gainPP": -33.33,
+            "pairedClusterBootstrap95PP": [
+              -100.0,
+              0.0
+            ],
+            "familiesPP": {
+              "contract": -33.33
+            },
+            "familyResample95PP": [
+              -33.33,
+              -33.33
+            ],
+            "tiersPP": {
+              "sol": -33.33
+            },
+            "clusters": 3
+          }
+        }
+      }
+    },
+    "audited valid only": {
+      "both": {
+        "arms": {
+          "static": {
+            "n": 14,
+            "correct": 10,
+            "supported": 9,
+            "successfulTypes": {
+              "nearby": 14,
+              "section": 4
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 3,
+            "attemptedCalls": 21,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 466.4,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 679.3,
+            "medianLocalMs": 13.37,
+            "medianSeconds": 31.56,
+            "medianSuccessfulAttemptSeconds": 31.56,
+            "providerAttempts": 18,
+            "casesWithRetries": 2,
+            "meanSeconds": 156.87,
+            "meanInput": 45894.9,
+            "meanCachedInput": 41865.1,
+            "meanOutput": 226.8,
+            "meanProviderTokens": 46121.7
+          },
+          "verified": {
+            "n": 14,
+            "correct": 11,
+            "supported": 8,
+            "successfulTypes": {
+              "nearby": 14,
+              "section": 3
+            },
+            "sessionsWithNoRead": 2,
+            "failedCalls": 1,
+            "attemptedCalls": 18,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 493.4,
+            "meanMenuTokens": 82.1,
+            "meanApplicationTokens": 732.4,
+            "medianLocalMs": 13.37,
+            "medianSeconds": 25.8,
+            "medianSuccessfulAttemptSeconds": 25.8,
+            "providerAttempts": 14,
+            "casesWithRetries": 0,
+            "meanSeconds": 69.15,
+            "meanInput": 41865.4,
+            "meanCachedInput": 36105.1,
+            "meanOutput": 186.4,
+            "meanProviderTokens": 42051.7
+          },
+          "flat": {
+            "n": 14,
+            "correct": 12,
+            "supported": 11,
+            "sessionsWithNoRead": 14,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1082.1,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1215,
+            "medianLocalMs": 21.96,
+            "medianSeconds": 23.45,
+            "medianSuccessfulAttemptSeconds": 23.45,
+            "providerAttempts": 15,
+            "casesWithRetries": 1,
+            "meanSeconds": 62.38,
+            "meanInput": 13493.9,
+            "meanCachedInput": 10212.6,
+            "meanOutput": 129.1,
+            "meanProviderTokens": 13623
+          },
+          "nearby": {
+            "n": 14,
+            "correct": 12,
+            "supported": 12,
+            "sessionsWithNoRead": 14,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1082.3,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1215.1,
+            "medianLocalMs": 21.96,
+            "medianSeconds": 21.31,
+            "medianSuccessfulAttemptSeconds": 19.94,
+            "providerAttempts": 16,
+            "casesWithRetries": 2,
+            "meanSeconds": 84.32,
+            "meanInput": 13493.6,
+            "meanCachedInput": 8868.6,
+            "meanOutput": 138.1,
+            "meanProviderTokens": 13631.7
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 13,
+            "gainPP": -7.14,
+            "pairedClusterBootstrap95PP": [
+              -14.29,
+              0.0
+            ],
+            "familiesPP": {
+              "privacy": -25.0,
+              "contract": 0,
+              "government": 0
+            },
+            "familyResample95PP": [
+              -25.0,
+              0.0
+            ],
+            "leaveOneFamilyOutPP": {
+              "privacy": 0,
+              "contract": -12.5,
+              "government": -10.0
+            },
+            "tiersPP": {
+              "luna": -14.29,
+              "sol": 0
+            },
+            "clusters": 7
+          },
+          "flat": {
+            "wins": 2,
+            "losses": 5,
+            "ties": 7,
+            "gainPP": -21.43,
+            "pairedClusterBootstrap95PP": [
+              -57.14,
+              14.29
+            ],
+            "familiesPP": {
+              "privacy": -25.0,
+              "contract": -50.0,
+              "government": 25.0
+            },
+            "familyResample95PP": [
+              -50.0,
+              25.0
+            ],
+            "leaveOneFamilyOutPP": {
+              "privacy": -20.0,
+              "contract": 0,
+              "government": -40.0
+            },
+            "tiersPP": {
+              "luna": 0,
+              "sol": -42.86
+            },
+            "clusters": 7
+          },
+          "nearby": {
+            "wins": 1,
+            "losses": 5,
+            "ties": 8,
+            "gainPP": -28.57,
+            "pairedClusterBootstrap95PP": [
+              -64.29,
+              7.14
+            ],
+            "familiesPP": {
+              "privacy": -25.0,
+              "contract": -50.0,
+              "government": 0
+            },
+            "familyResample95PP": [
+              -50.0,
+              0.0
+            ],
+            "leaveOneFamilyOutPP": {
+              "privacy": -30.0,
+              "contract": -12.5,
+              "government": -40.0
+            },
+            "tiersPP": {
+              "luna": -14.29,
+              "sol": -42.86
+            },
+            "clusters": 7
+          }
+        }
+      },
+      "luna": {
+        "arms": {
+          "static": {
+            "n": 7,
+            "correct": 6,
+            "supported": 6,
+            "successfulTypes": {
+              "nearby": 6,
+              "section": 2
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 2,
+            "attemptedCalls": 10,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 422.1,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 635,
+            "medianLocalMs": 13.37,
+            "medianSeconds": 153.03,
+            "medianSuccessfulAttemptSeconds": 117.19,
+            "providerAttempts": 11,
+            "casesWithRetries": 2,
+            "meanSeconds": 297.32,
+            "meanInput": 41292.9,
+            "meanCachedInput": 36205.7,
+            "meanOutput": 237.4,
+            "meanProviderTokens": 41530.3
+          },
+          "verified": {
+            "n": 7,
+            "correct": 7,
+            "supported": 5,
+            "successfulTypes": {
+              "nearby": 4,
+              "section": 2
+            },
+            "sessionsWithNoRead": 2,
+            "failedCalls": 1,
+            "attemptedCalls": 7,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 397,
+            "meanMenuTokens": 82.1,
+            "meanApplicationTokens": 636,
+            "medianLocalMs": 13.37,
+            "medianSeconds": 118.7,
+            "medianSuccessfulAttemptSeconds": 118.7,
+            "providerAttempts": 7,
+            "casesWithRetries": 0,
+            "meanSeconds": 122.31,
+            "meanInput": 32746,
+            "meanCachedInput": 26989.7,
+            "meanOutput": 148,
+            "meanProviderTokens": 32894
+          },
+          "flat": {
+            "n": 7,
+            "correct": 6,
+            "supported": 5,
+            "sessionsWithNoRead": 7,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1082.1,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1215,
+            "medianLocalMs": 21.96,
+            "medianSeconds": 120.1,
+            "medianSuccessfulAttemptSeconds": 59.87,
+            "providerAttempts": 8,
+            "casesWithRetries": 1,
+            "meanSeconds": 114.71,
+            "meanInput": 12468.9,
+            "meanCachedInput": 10331.4,
+            "meanOutput": 108.4,
+            "meanProviderTokens": 12577.3
+          },
+          "nearby": {
+            "n": 7,
+            "correct": 6,
+            "supported": 6,
+            "sessionsWithNoRead": 7,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1082.3,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1215.1,
+            "medianLocalMs": 21.96,
+            "medianSeconds": 180.43,
+            "medianSuccessfulAttemptSeconds": 89.52,
+            "providerAttempts": 9,
+            "casesWithRetries": 2,
+            "meanSeconds": 157.81,
+            "meanInput": 12468.6,
+            "meanCachedInput": 9526.9,
+            "meanOutput": 105.9,
+            "meanProviderTokens": 12574.4
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 6,
+            "gainPP": -14.29,
+            "pairedClusterBootstrap95PP": [
+              -28.57,
+              0.0
+            ],
+            "familiesPP": {
+              "privacy": -50.0,
+              "contract": 0,
+              "government": 0
+            },
+            "familyResample95PP": [
+              -50.0,
+              0.0
+            ],
+            "leaveOneFamilyOutPP": {
+              "privacy": 0,
+              "contract": -25.0,
+              "government": -20.0
+            },
+            "tiersPP": {
+              "luna": -14.29
+            },
+            "clusters": 7
+          },
+          "flat": {
+            "wins": 2,
+            "losses": 2,
+            "ties": 3,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              -42.86,
+              42.86
+            ],
+            "familiesPP": {
+              "privacy": 0,
+              "contract": -33.33,
+              "government": 50.0
+            },
+            "familyResample95PP": [
+              -33.33,
+              50.0
+            ],
+            "leaveOneFamilyOutPP": {
+              "privacy": 0,
+              "contract": 25.0,
+              "government": -20.0
+            },
+            "tiersPP": {
+              "luna": 0
+            },
+            "clusters": 7
+          },
+          "nearby": {
+            "wins": 1,
+            "losses": 2,
+            "ties": 4,
+            "gainPP": -14.29,
+            "pairedClusterBootstrap95PP": [
+              -57.14,
+              28.57
+            ],
+            "familiesPP": {
+              "privacy": 0,
+              "contract": -33.33,
+              "government": 0
+            },
+            "familyResample95PP": [
+              -33.33,
+              0.0
+            ],
+            "leaveOneFamilyOutPP": {
+              "privacy": -20.0,
+              "contract": 0,
+              "government": -20.0
+            },
+            "tiersPP": {
+              "luna": -14.29
+            },
+            "clusters": 7
+          }
+        }
+      },
+      "sol": {
+        "arms": {
+          "static": {
+            "n": 7,
+            "correct": 4,
+            "supported": 3,
+            "successfulTypes": {
+              "nearby": 8,
+              "section": 2
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 1,
+            "attemptedCalls": 11,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 510.7,
+            "meanMenuTokens": 56,
+            "meanApplicationTokens": 723.6,
+            "medianLocalMs": 13.37,
+            "medianSeconds": 15.0,
+            "medianSuccessfulAttemptSeconds": 15.0,
+            "providerAttempts": 7,
+            "casesWithRetries": 0,
+            "meanSeconds": 16.42,
+            "meanInput": 50497,
+            "meanCachedInput": 47524.6,
+            "meanOutput": 216.1,
+            "meanProviderTokens": 50713.1
+          },
+          "verified": {
+            "n": 7,
+            "correct": 4,
+            "supported": 3,
+            "successfulTypes": {
+              "nearby": 10,
+              "section": 1
+            },
+            "sessionsWithNoRead": 0,
+            "failedCalls": 0,
+            "attemptedCalls": 11,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 589.7,
+            "meanMenuTokens": 82.1,
+            "meanApplicationTokens": 828.7,
+            "medianLocalMs": 13.37,
+            "medianSeconds": 16.39,
+            "medianSuccessfulAttemptSeconds": 16.39,
+            "providerAttempts": 7,
+            "casesWithRetries": 0,
+            "meanSeconds": 16.0,
+            "meanInput": 50984.7,
+            "meanCachedInput": 45220.6,
+            "meanOutput": 224.7,
+            "meanProviderTokens": 51209.4
+          },
+          "flat": {
+            "n": 7,
+            "correct": 6,
+            "supported": 6,
+            "sessionsWithNoRead": 7,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1082.1,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1215,
+            "medianLocalMs": 21.96,
+            "medianSeconds": 9.97,
+            "medianSuccessfulAttemptSeconds": 9.97,
+            "providerAttempts": 7,
+            "casesWithRetries": 0,
+            "meanSeconds": 10.05,
+            "meanInput": 14518.9,
+            "meanCachedInput": 10093.7,
+            "meanOutput": 149.9,
+            "meanProviderTokens": 14668.7
+          },
+          "nearby": {
+            "n": 7,
+            "correct": 6,
+            "supported": 6,
+            "sessionsWithNoRead": 7,
+            "failedCalls": 0,
+            "attemptedCalls": 0,
+            "whollyRepeatedOpens": 0,
+            "meanOriginalTokens": 1082.3,
+            "meanMenuTokens": 0,
+            "meanApplicationTokens": 1215.1,
+            "medianLocalMs": 21.96,
+            "medianSeconds": 11.42,
+            "medianSuccessfulAttemptSeconds": 11.42,
+            "providerAttempts": 7,
+            "casesWithRetries": 0,
+            "meanSeconds": 10.84,
+            "meanInput": 14518.6,
+            "meanCachedInput": 8210.3,
+            "meanOutput": 170.4,
+            "meanProviderTokens": 14689
+          }
+        },
+        "paired": {
+          "static": {
+            "wins": 0,
+            "losses": 0,
+            "ties": 7,
+            "gainPP": 0.0,
+            "pairedClusterBootstrap95PP": [
+              0.0,
+              0.0
+            ],
+            "familiesPP": {
+              "privacy": 0,
+              "contract": 0,
+              "government": 0
+            },
+            "familyResample95PP": [
+              0.0,
+              0.0
+            ],
+            "leaveOneFamilyOutPP": {
+              "privacy": 0,
+              "contract": 0,
+              "government": 0
+            },
+            "tiersPP": {
+              "sol": 0
+            },
+            "clusters": 7
+          },
+          "flat": {
+            "wins": 0,
+            "losses": 3,
+            "ties": 4,
+            "gainPP": -42.86,
+            "pairedClusterBootstrap95PP": [
+              -71.43,
+              -14.29
+            ],
+            "familiesPP": {
+              "privacy": -50.0,
+              "contract": -66.67,
+              "government": 0
+            },
+            "familyResample95PP": [
+              -66.67,
+              0.0
+            ],
+            "leaveOneFamilyOutPP": {
+              "privacy": -40.0,
+              "contract": -25.0,
+              "government": -60.0
+            },
+            "tiersPP": {
+              "sol": -42.86
+            },
+            "clusters": 7
+          },
+          "nearby": {
+            "wins": 0,
+            "losses": 3,
+            "ties": 4,
+            "gainPP": -42.86,
+            "pairedClusterBootstrap95PP": [
+              -71.43,
+              -14.29
+            ],
+            "familiesPP": {
+              "privacy": -50.0,
+              "contract": -66.67,
+              "government": 0
+            },
+            "familyResample95PP": [
+              -66.67,
+              0.0
+            ],
+            "leaveOneFamilyOutPP": {
+              "privacy": -40.0,
+              "contract": -25.0,
+              "government": -60.0
+            },
+            "tiersPP": {
+              "sol": -42.86
+            },
+            "clusters": 7
+          }
+        }
+      }
+    }
+  },
+  "billing": {
+    "menu-public-verified": {
+      "phases": {
+        "review": {
+          "sessions": 86,
+          "attempts": 86,
+          "aggregateSeconds": 1258.44,
+          "input_tokens": 1525577,
+          "cached_input_tokens": 1081088,
+          "output_tokens": 48641
+        },
+        "answer": {
+          "sessions": 160,
+          "attempts": 169,
+          "aggregateSeconds": 12488.96,
+          "input_tokens": 7114405,
+          "cached_input_tokens": 6175616,
+          "output_tokens": 35559
+        }
+      },
+      "observations": 257,
+      "cutoff": 90
+    },
+    "menu-public-passages": {
+      "phases": {
+        "review": {
+          "sessions": 85,
+          "attempts": 85,
+          "aggregateSeconds": 1344.73,
+          "input_tokens": 1731450,
+          "cached_input_tokens": 1028352,
+          "output_tokens": 53387
+        },
+        "answer": {
+          "sessions": 160,
+          "attempts": 174,
+          "aggregateSeconds": 11263.19,
+          "input_tokens": 2152286,
+          "cached_input_tokens": 1496320,
+          "output_tokens": 35808
+        },
+        "archived incomplete transport": {
+          "sessions": 1,
+          "attempts": 3,
+          "aggregateSeconds": 630.15
+        }
+      },
+      "observations": 265,
+      "cutoff": 90
+    }
+  }
+}

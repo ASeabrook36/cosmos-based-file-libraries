@@ -1,0 +1,1928 @@
+{
+  "studies": {
+    "depth": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "search": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 15,
+            "strict": 13,
+            "facts": 15,
+            "seconds": 37.26,
+            "calls": 3.31,
+            "input": 75375,
+            "uncached": 11375,
+            "output": 494
+          },
+          "adaptive": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 12,
+            "strict": 11,
+            "facts": 15,
+            "seconds": 39.69,
+            "calls": 3.5,
+            "input": 76873,
+            "uncached": 11361,
+            "output": 511
+          }
+        },
+        "gpt-6-luna": {
+          "search": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 9,
+            "strict": 9,
+            "facts": 10,
+            "seconds": 29.87,
+            "calls": 1.38,
+            "input": 42491,
+            "uncached": 8467,
+            "output": 327
+          },
+          "adaptive": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 8,
+            "strict": 8,
+            "facts": 11,
+            "seconds": 30.61,
+            "calls": 1.56,
+            "input": 46367,
+            "uncached": 10319,
+            "output": 336
+          }
+        }
+      },
+      "continuous": true
+    },
+    "guided": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "adaptive": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 12,
+            "strict": 9,
+            "facts": 14,
+            "seconds": 45.41,
+            "calls": 4,
+            "input": 89504,
+            "uncached": 12528,
+            "output": 517
+          },
+          "guided": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 14,
+            "strict": 12,
+            "facts": 15,
+            "seconds": 45.27,
+            "calls": 3.94,
+            "input": 81486,
+            "uncached": 12662,
+            "output": 542
+          }
+        },
+        "gpt-6-luna": {
+          "adaptive": {
+            "n": 16,
+            "usageN": 15,
+            "pass": 7,
+            "strict": 6,
+            "facts": 8,
+            "seconds": 34.24,
+            "calls": 1.19,
+            "input": 41251,
+            "uncached": 8176,
+            "output": 304
+          },
+          "guided": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 6,
+            "strict": 6,
+            "facts": 9,
+            "seconds": 31.63,
+            "calls": 1.81,
+            "input": 49881,
+            "uncached": 9361,
+            "output": 344
+          }
+        }
+      },
+      "continuous": true
+    },
+    "earlier-census": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "plain": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 4,
+            "strict": 4,
+            "facts": 4,
+            "seconds": 6.43,
+            "calls": 1,
+            "input": 14309,
+            "uncached": 4586,
+            "output": 139,
+            "packetTokens": 1479
+          },
+          "grid_paths": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 24,
+            "strict": 24,
+            "facts": 24,
+            "seconds": 6.62,
+            "calls": 1,
+            "input": 14897,
+            "uncached": 5190,
+            "output": 139,
+            "packetTokens": 2026
+          },
+          "dated_cells": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 24,
+            "strict": 24,
+            "facts": 24,
+            "seconds": 6.22,
+            "calls": 1,
+            "input": 15298,
+            "uncached": 6204,
+            "output": 141,
+            "packetTokens": 2407
+          }
+        },
+        "gpt-6-luna": {
+          "plain": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 4,
+            "strict": 4,
+            "facts": 4,
+            "seconds": 5.76,
+            "calls": 1,
+            "input": 12257,
+            "uncached": 2721,
+            "output": 116,
+            "packetTokens": 1479
+          },
+          "grid_paths": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 12,
+            "strict": 12,
+            "facts": 17,
+            "seconds": 5.28,
+            "calls": 1,
+            "input": 12845,
+            "uncached": 3373,
+            "output": 131,
+            "packetTokens": 2026
+          },
+          "dated_cells": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 17,
+            "strict": 17,
+            "facts": 21,
+            "seconds": 5.84,
+            "calls": 1,
+            "input": 13246,
+            "uncached": 5160,
+            "output": 126,
+            "packetTokens": 2407
+          }
+        }
+      },
+      "continuous": true
+    },
+    "period-answers": {
+      "scores": {
+        "gpt-6-luna": {
+          "plain": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 11,
+            "strict": 11,
+            "facts": 11,
+            "seconds": 5.22,
+            "calls": 1,
+            "input": 11540,
+            "uncached": 2815,
+            "output": 56,
+            "packetTokens": 777
+          },
+          "dated_cells": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 11,
+            "strict": 11,
+            "facts": 11,
+            "seconds": 5.9,
+            "calls": 1,
+            "input": 12140,
+            "uncached": 3020,
+            "output": 65,
+            "packetTokens": 1346
+          },
+          "precise_dates": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 11,
+            "strict": 11,
+            "facts": 12,
+            "seconds": 5.16,
+            "calls": 1,
+            "input": 11861,
+            "uncached": 3434,
+            "output": 66,
+            "packetTokens": 1079
+          }
+        }
+      },
+      "continuous": false
+    },
+    "edition-agents": {
+      "scores": {
+        "gpt-6-luna": {
+          "passages": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 7,
+            "strict": 7,
+            "facts": 7,
+            "seconds": 11.89,
+            "calls": 2.17,
+            "input": 61838,
+            "uncached": 12259,
+            "output": 261
+          },
+          "library": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 8,
+            "strict": 8,
+            "facts": 10,
+            "seconds": 12.1,
+            "calls": 2,
+            "input": 67796,
+            "uncached": 11786,
+            "output": 296
+          },
+          "tabular": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 11,
+            "strict": 11,
+            "facts": 12,
+            "seconds": 10.46,
+            "calls": 1.33,
+            "input": 56216,
+            "uncached": 10136,
+            "output": 260
+          }
+        },
+        "gpt-6.2-sol": {
+          "passages": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 12,
+            "strict": 9,
+            "facts": 12,
+            "seconds": 14.2,
+            "calls": 3,
+            "input": 73381,
+            "uncached": 15087,
+            "output": 290
+          },
+          "library": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 11,
+            "strict": 11,
+            "facts": 11,
+            "seconds": 17.4,
+            "calls": 2.92,
+            "input": 89880,
+            "uncached": 14285,
+            "output": 344
+          },
+          "tabular": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 12,
+            "strict": 12,
+            "facts": 12,
+            "seconds": 14.89,
+            "calls": 2.33,
+            "input": 80175,
+            "uncached": 12239,
+            "output": 294
+          }
+        }
+      },
+      "continuous": false
+    },
+    "editions": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "passages": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 10,
+            "strict": 10,
+            "facts": 10,
+            "seconds": 5.61,
+            "calls": 1,
+            "input": 14553,
+            "uncached": 7769,
+            "output": 101,
+            "packetTokens": 1748
+          },
+          "indexed": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 12,
+            "strict": 12,
+            "facts": 12,
+            "seconds": 5.58,
+            "calls": 1,
+            "input": 14886,
+            "uncached": 9590,
+            "output": 102,
+            "packetTokens": 2078
+          },
+          "tabular": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 22,
+            "strict": 22,
+            "facts": 22,
+            "seconds": 5.64,
+            "calls": 1,
+            "input": 15052,
+            "uncached": 7842,
+            "output": 101,
+            "packetTokens": 2243
+          }
+        },
+        "gpt-6-luna": {
+          "passages": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 10,
+            "strict": 10,
+            "facts": 10,
+            "seconds": 4.71,
+            "calls": 1,
+            "input": 12501,
+            "uncached": 6379,
+            "output": 81,
+            "packetTokens": 1748
+          },
+          "indexed": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 11,
+            "strict": 11,
+            "facts": 12,
+            "seconds": 4.85,
+            "calls": 1,
+            "input": 12834,
+            "uncached": 5746,
+            "output": 79,
+            "packetTokens": 2078
+          },
+          "tabular": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 18,
+            "strict": 18,
+            "facts": 22,
+            "seconds": 4.81,
+            "calls": 1,
+            "input": 13000,
+            "uncached": 6814,
+            "output": 67,
+            "packetTokens": 2243
+          }
+        }
+      },
+      "continuous": true
+    },
+    "indexed-live": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "passages": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 12,
+            "strict": 11,
+            "facts": 12,
+            "seconds": 14.83,
+            "calls": 3.25,
+            "input": 71000,
+            "uncached": 11000,
+            "output": 347
+          },
+          "library": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 10,
+            "strict": 10,
+            "facts": 11,
+            "seconds": 15.76,
+            "calls": 3,
+            "input": 86794,
+            "uncached": 13055,
+            "output": 388
+          },
+          "indexed": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 11,
+            "strict": 11,
+            "facts": 11,
+            "seconds": 15.22,
+            "calls": 2.5,
+            "input": 81579,
+            "uncached": 11755,
+            "output": 366
+          }
+        },
+        "gpt-6-luna": {
+          "passages": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 6,
+            "strict": 6,
+            "facts": 6,
+            "seconds": 11.31,
+            "calls": 2.42,
+            "input": 67800,
+            "uncached": 12770,
+            "output": 345
+          },
+          "library": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 7,
+            "strict": 7,
+            "facts": 8,
+            "seconds": 11.56,
+            "calls": 2.08,
+            "input": 69349,
+            "uncached": 12272,
+            "output": 352
+          },
+          "indexed": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 9,
+            "strict": 9,
+            "facts": 9,
+            "seconds": 10.77,
+            "calls": 1.42,
+            "input": 58537,
+            "uncached": 11433,
+            "output": 294
+          }
+        }
+      },
+      "continuous": true
+    },
+    "full-library": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "passages": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 9,
+            "strict": 8,
+            "facts": 10,
+            "seconds": 40.75,
+            "calls": 3.67,
+            "input": 76809,
+            "uncached": 13897,
+            "output": 390
+          },
+          "labels": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 11,
+            "strict": 10,
+            "facts": 11,
+            "seconds": 40.83,
+            "calls": 3.33,
+            "input": 75609,
+            "uncached": 12494,
+            "output": 376
+          },
+          "library": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 10,
+            "strict": 10,
+            "facts": 11,
+            "seconds": 38.16,
+            "calls": 2.42,
+            "input": 71372,
+            "uncached": 14166,
+            "output": 346
+          }
+        },
+        "gpt-6-luna": {
+          "passages": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 4,
+            "strict": 4,
+            "facts": 4,
+            "seconds": 33.86,
+            "calls": 1.75,
+            "input": 51041,
+            "uncached": 8759,
+            "output": 293
+          },
+          "labels": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 6,
+            "strict": 6,
+            "facts": 8,
+            "seconds": 42.32,
+            "calls": 2.08,
+            "input": 62604,
+            "uncached": 13249,
+            "output": 321
+          },
+          "library": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 8,
+            "strict": 8,
+            "facts": 9,
+            "seconds": 37.74,
+            "calls": 2,
+            "input": 56771,
+            "uncached": 13497,
+            "output": 302
+          }
+        }
+      },
+      "continuous": true
+    },
+    "office-live": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "plain": {
+            "n": 26,
+            "usageN": 26,
+            "pass": 26,
+            "strict": 25,
+            "facts": 26,
+            "seconds": 38.87,
+            "calls": 2.35,
+            "input": 61550,
+            "uncached": 10980,
+            "output": 230
+          },
+          "context": {
+            "n": 26,
+            "usageN": 26,
+            "pass": 26,
+            "strict": 26,
+            "facts": 26,
+            "seconds": 32.84,
+            "calls": 2,
+            "input": 55447,
+            "uncached": 11440,
+            "output": 204
+          },
+          "compact": {
+            "n": 26,
+            "usageN": 26,
+            "pass": 26,
+            "strict": 25,
+            "facts": 26,
+            "seconds": 34.72,
+            "calls": 2.15,
+            "input": 54649,
+            "uncached": 12611,
+            "output": 210
+          }
+        },
+        "gpt-6-luna": {
+          "plain": {
+            "n": 26,
+            "usageN": 26,
+            "pass": 20,
+            "strict": 20,
+            "facts": 21,
+            "seconds": 34.0,
+            "calls": 1.62,
+            "input": 47326,
+            "uncached": 11387,
+            "output": 168
+          },
+          "context": {
+            "n": 26,
+            "usageN": 26,
+            "pass": 21,
+            "strict": 20,
+            "facts": 24,
+            "seconds": 31.44,
+            "calls": 1.69,
+            "input": 50305,
+            "uncached": 12560,
+            "output": 183
+          },
+          "compact": {
+            "n": 26,
+            "usageN": 26,
+            "pass": 23,
+            "strict": 22,
+            "facts": 23,
+            "seconds": 33.05,
+            "calls": 1.85,
+            "input": 50362,
+            "uncached": 10303,
+            "output": 192
+          }
+        }
+      },
+      "continuous": true
+    },
+    "zip-live": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "row_first": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 16,
+            "strict": 16,
+            "facts": 16,
+            "seconds": 29.03,
+            "calls": 2.12,
+            "input": 48429,
+            "uncached": 5565,
+            "output": 206
+          },
+          "family": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 16,
+            "strict": 16,
+            "facts": 16,
+            "seconds": 29.14,
+            "calls": 1.69,
+            "input": 46728,
+            "uncached": 6512,
+            "output": 193
+          },
+          "family_typed": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 16,
+            "strict": 16,
+            "facts": 16,
+            "seconds": 34.37,
+            "calls": 1.5,
+            "input": 44971,
+            "uncached": 10443,
+            "output": 190
+          }
+        },
+        "gpt-6-luna": {
+          "row_first": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 15,
+            "strict": 15,
+            "facts": 16,
+            "seconds": 40.66,
+            "calls": 1,
+            "input": 34522,
+            "uncached": 5938,
+            "output": 156
+          },
+          "family": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 16,
+            "strict": 16,
+            "facts": 16,
+            "seconds": 36.18,
+            "calls": 1.06,
+            "input": 34451,
+            "uncached": 5915,
+            "output": 148
+          },
+          "family_typed": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 15,
+            "strict": 15,
+            "facts": 16,
+            "seconds": 41.17,
+            "calls": 1.06,
+            "input": 37187,
+            "uncached": 7739,
+            "output": 139
+          }
+        }
+      },
+      "continuous": false
+    },
+    "cell-receipts": {
+      "scores": {
+        "gpt-6-luna": {
+          "ordinary": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 17,
+            "strict": 16,
+            "facts": 19,
+            "seconds": 12.25,
+            "calls": 2.17,
+            "input": 65071,
+            "uncached": 17247,
+            "output": 340
+          },
+          "cell_receipts": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 19,
+            "strict": 19,
+            "facts": 21,
+            "seconds": 12.68,
+            "calls": 2.25,
+            "input": 67763,
+            "uncached": 18185,
+            "output": 365
+          }
+        }
+      },
+      "continuous": true
+    },
+    "cell-citation-choice": {
+      "scores": {
+        "gpt-6-luna": {
+          "ordinary": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 18,
+            "strict": 18,
+            "facts": 19,
+            "seconds": 14.95,
+            "calls": 2.08,
+            "input": 60467,
+            "uncached": 14867,
+            "output": 328
+          },
+          "cell_receipts": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 19,
+            "strict": 19,
+            "facts": 21,
+            "seconds": 14.16,
+            "calls": 2.04,
+            "input": 61262,
+            "uncached": 16750,
+            "output": 319
+          }
+        }
+      },
+      "continuous": true
+    },
+    "cell-live": {
+      "scores": {
+        "gpt-6-luna": {
+          "passages": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 1,
+            "strict": 1,
+            "facts": 1,
+            "seconds": 15.82,
+            "calls": 2.17,
+            "input": 62802,
+            "uncached": 11986,
+            "output": 319
+          },
+          "worksheet": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 8,
+            "strict": 8,
+            "facts": 9,
+            "seconds": 18.23,
+            "calls": 2.17,
+            "input": 65653,
+            "uncached": 18335,
+            "output": 337
+          },
+          "cells": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 7,
+            "strict": 7,
+            "facts": 9,
+            "seconds": 20.81,
+            "calls": 2.17,
+            "input": 61234,
+            "uncached": 13554,
+            "output": 317
+          }
+        },
+        "gpt-6.2-sol": {
+          "passages": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 9,
+            "strict": 8,
+            "facts": 11,
+            "seconds": 28.52,
+            "calls": 3.42,
+            "input": 77688,
+            "uncached": 11555,
+            "output": 409
+          },
+          "worksheet": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 12,
+            "strict": 10,
+            "facts": 12,
+            "seconds": 21.8,
+            "calls": 2.42,
+            "input": 71544,
+            "uncached": 11949,
+            "output": 388
+          },
+          "cells": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 12,
+            "strict": 12,
+            "facts": 12,
+            "seconds": 21.79,
+            "calls": 2.42,
+            "input": 66474,
+            "uncached": 11221,
+            "output": 382
+          }
+        }
+      },
+      "continuous": true
+    },
+    "census": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "plain": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 3,
+            "strict": 3,
+            "facts": 3,
+            "seconds": 32.12,
+            "calls": 1,
+            "input": 14245,
+            "uncached": 3237,
+            "output": 118,
+            "packetTokens": 1418
+          },
+          "grid_context": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 3,
+            "strict": 3,
+            "facts": 3,
+            "seconds": 36.35,
+            "calls": 1,
+            "input": 14376,
+            "uncached": 3272,
+            "output": 140,
+            "packetTokens": 1549
+          },
+          "grid_rows": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 15,
+            "strict": 15,
+            "facts": 15,
+            "seconds": 37.3,
+            "calls": 1,
+            "input": 16027,
+            "uncached": 6475,
+            "output": 135,
+            "packetTokens": 3197
+          },
+          "grid_paths": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 15,
+            "strict": 15,
+            "facts": 15,
+            "seconds": 28.83,
+            "calls": 1,
+            "input": 17200,
+            "uncached": 6320,
+            "output": 137,
+            "packetTokens": 4282
+          }
+        },
+        "gpt-6-luna": {
+          "plain": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 3,
+            "strict": 3,
+            "facts": 3,
+            "seconds": 33.55,
+            "calls": 1,
+            "input": 12193,
+            "uncached": 3361,
+            "output": 102,
+            "packetTokens": 1418
+          },
+          "grid_context": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 3,
+            "strict": 3,
+            "facts": 3,
+            "seconds": 33.4,
+            "calls": 1,
+            "input": 12324,
+            "uncached": 5204,
+            "output": 94,
+            "packetTokens": 1549
+          },
+          "grid_rows": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 11,
+            "strict": 11,
+            "facts": 11,
+            "seconds": 37.28,
+            "calls": 1,
+            "input": 13975,
+            "uncached": 5671,
+            "output": 107,
+            "packetTokens": 3197
+          },
+          "grid_paths": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 12,
+            "strict": 12,
+            "facts": 12,
+            "seconds": 35.19,
+            "calls": 1,
+            "input": 15148,
+            "uncached": 6316,
+            "output": 102,
+            "packetTokens": 4282
+          }
+        }
+      },
+      "continuous": true
+    },
+    "time-live": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "search": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 9,
+            "strict": 9,
+            "facts": 10,
+            "seconds": 30.45,
+            "calls": 3.42,
+            "input": 64865,
+            "uncached": 13665,
+            "output": 402
+          },
+          "computation": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 12,
+            "strict": 12,
+            "facts": 12,
+            "seconds": 25.94,
+            "calls": 2.25,
+            "input": 57049,
+            "uncached": 11566,
+            "output": 306
+          }
+        },
+        "gpt-6-luna": {
+          "search": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 2,
+            "strict": 2,
+            "facts": 7,
+            "seconds": 40.29,
+            "calls": 2.17,
+            "input": 58086,
+            "uncached": 14502,
+            "output": 275
+          },
+          "computation": {
+            "n": 12,
+            "usageN": 12,
+            "pass": 7,
+            "strict": 7,
+            "facts": 12,
+            "seconds": 37.5,
+            "calls": 1.67,
+            "input": 38602,
+            "uncached": 9344,
+            "output": 255
+          }
+        }
+      },
+      "continuous": false
+    },
+    "collisions": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "plain": {
+            "n": 32,
+            "usageN": 32,
+            "pass": 20,
+            "strict": 20,
+            "facts": 20,
+            "seconds": 31.14,
+            "calls": 1,
+            "input": 14621,
+            "uncached": 3569,
+            "output": 82,
+            "packetTokens": 1798
+          },
+          "context": {
+            "n": 32,
+            "usageN": 32,
+            "pass": 20,
+            "strict": 20,
+            "facts": 20,
+            "seconds": 34.6,
+            "calls": 1,
+            "input": 14716,
+            "uncached": 3656,
+            "output": 83,
+            "packetTokens": 1892
+          },
+          "row_first": {
+            "n": 32,
+            "usageN": 32,
+            "pass": 31,
+            "strict": 31,
+            "facts": 32,
+            "seconds": 32.48,
+            "calls": 1,
+            "input": 13377,
+            "uncached": 3033,
+            "output": 73,
+            "packetTokens": 548
+          },
+          "family": {
+            "n": 32,
+            "usageN": 32,
+            "pass": 32,
+            "strict": 32,
+            "facts": 32,
+            "seconds": 35.12,
+            "calls": 1,
+            "input": 13314,
+            "uncached": 3314,
+            "output": 76,
+            "packetTokens": 486
+          }
+        },
+        "gpt-6-luna": {
+          "plain": {
+            "n": 32,
+            "usageN": 32,
+            "pass": 18,
+            "strict": 18,
+            "facts": 20,
+            "seconds": 33.42,
+            "calls": 1,
+            "input": 12569,
+            "uncached": 3233,
+            "output": 71,
+            "packetTokens": 1798
+          },
+          "context": {
+            "n": 32,
+            "usageN": 32,
+            "pass": 16,
+            "strict": 16,
+            "facts": 18,
+            "seconds": 31.55,
+            "calls": 1,
+            "input": 12664,
+            "uncached": 3316,
+            "output": 72,
+            "packetTokens": 1892
+          },
+          "row_first": {
+            "n": 32,
+            "usageN": 32,
+            "pass": 29,
+            "strict": 29,
+            "facts": 29,
+            "seconds": 26.73,
+            "calls": 1,
+            "input": 11325,
+            "uncached": 1733,
+            "output": 68,
+            "packetTokens": 548
+          },
+          "family": {
+            "n": 32,
+            "usageN": 32,
+            "pass": 29,
+            "strict": 29,
+            "facts": 30,
+            "seconds": 33.66,
+            "calls": 1,
+            "input": 11262,
+            "uncached": 1738,
+            "output": 66,
+            "packetTokens": 486
+          }
+        }
+      },
+      "continuous": true
+    },
+    "office": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "plain": {
+            "n": 52,
+            "usageN": 52,
+            "pass": 28,
+            "strict": 28,
+            "facts": 28,
+            "seconds": 32.7,
+            "calls": 1,
+            "input": 14483,
+            "uncached": 3463,
+            "output": 86,
+            "packetTokens": 1667
+          },
+          "context": {
+            "n": 52,
+            "usageN": 52,
+            "pass": 28,
+            "strict": 27,
+            "facts": 28,
+            "seconds": 29.8,
+            "calls": 1,
+            "input": 14778,
+            "uncached": 4166,
+            "output": 92,
+            "packetTokens": 1960
+          },
+          "row_context": {
+            "n": 52,
+            "usageN": 52,
+            "pass": 48,
+            "strict": 48,
+            "facts": 48,
+            "seconds": 29.04,
+            "calls": 1,
+            "input": 14949,
+            "uncached": 4288,
+            "output": 80,
+            "packetTokens": 2130
+          },
+          "row_first": {
+            "n": 52,
+            "usageN": 52,
+            "pass": 38,
+            "strict": 37,
+            "facts": 38,
+            "seconds": 31.05,
+            "calls": 1,
+            "input": 13492,
+            "uncached": 2602,
+            "output": 81,
+            "packetTokens": 665
+          }
+        },
+        "gpt-6-luna": {
+          "plain": {
+            "n": 52,
+            "usageN": 52,
+            "pass": 23,
+            "strict": 23,
+            "facts": 26,
+            "seconds": 32.74,
+            "calls": 1,
+            "input": 12431,
+            "uncached": 2863,
+            "output": 75,
+            "packetTokens": 1667
+          },
+          "context": {
+            "n": 52,
+            "usageN": 52,
+            "pass": 22,
+            "strict": 20,
+            "facts": 27,
+            "seconds": 32.18,
+            "calls": 1,
+            "input": 12726,
+            "uncached": 2959,
+            "output": 76,
+            "packetTokens": 1960
+          },
+          "row_context": {
+            "n": 52,
+            "usageN": 52,
+            "pass": 39,
+            "strict": 37,
+            "facts": 45,
+            "seconds": 31.97,
+            "calls": 1,
+            "input": 12897,
+            "uncached": 3162,
+            "output": 66,
+            "packetTokens": 2130
+          },
+          "row_first": {
+            "n": 52,
+            "usageN": 52,
+            "pass": 30,
+            "strict": 28,
+            "facts": 30,
+            "seconds": 29.02,
+            "calls": 1,
+            "input": 11440,
+            "uncached": 1830,
+            "output": 69,
+            "packetTokens": 665
+          }
+        }
+      },
+      "continuous": true
+    },
+    "rates-live": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "plain": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 16,
+            "strict": 16,
+            "facts": 16,
+            "seconds": 37.88,
+            "calls": 2.06,
+            "input": 57912,
+            "uncached": 16040,
+            "output": 229
+          },
+          "context": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 16,
+            "strict": 16,
+            "facts": 16,
+            "seconds": 39.02,
+            "calls": 1.31,
+            "input": 47081,
+            "uncached": 14153,
+            "output": 182
+          },
+          "compact": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 15,
+            "strict": 15,
+            "facts": 16,
+            "seconds": 32.96,
+            "calls": 1.31,
+            "input": 45646,
+            "uncached": 13150,
+            "output": 185
+          }
+        },
+        "gpt-6-luna": {
+          "plain": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 16,
+            "strict": 16,
+            "facts": 16,
+            "seconds": 40.58,
+            "calls": 1.25,
+            "input": 40807,
+            "uncached": 10479,
+            "output": 154
+          },
+          "context": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 15,
+            "strict": 15,
+            "facts": 16,
+            "seconds": 38.74,
+            "calls": 1.06,
+            "input": 38587,
+            "uncached": 13195,
+            "output": 147
+          },
+          "compact": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 15,
+            "strict": 15,
+            "facts": 16,
+            "seconds": 33.62,
+            "calls": 1.12,
+            "input": 39152,
+            "uncached": 9536,
+            "output": 165
+          }
+        }
+      },
+      "continuous": true
+    },
+    "rates": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "plain": {
+            "n": 32,
+            "usageN": 32,
+            "pass": 31,
+            "strict": 31,
+            "facts": 32,
+            "seconds": 15.74,
+            "calls": 1.25,
+            "input": 18974,
+            "uncached": 7302,
+            "output": 156
+          },
+          "context": {
+            "n": 32,
+            "usageN": 32,
+            "pass": 32,
+            "strict": 32,
+            "facts": 32,
+            "seconds": 14.51,
+            "calls": 1.06,
+            "input": 16388,
+            "uncached": 6836,
+            "output": 133
+          }
+        },
+        "gpt-6-luna": {
+          "plain": {
+            "n": 32,
+            "usageN": 32,
+            "pass": 30,
+            "strict": 30,
+            "facts": 32,
+            "seconds": 14.55,
+            "calls": 1.06,
+            "input": 15361,
+            "uncached": 5417,
+            "output": 100
+          },
+          "context": {
+            "n": 32,
+            "usageN": 32,
+            "pass": 31,
+            "strict": 31,
+            "facts": 32,
+            "seconds": 11.84,
+            "calls": 1.12,
+            "input": 16156,
+            "uncached": 5960,
+            "output": 110
+          }
+        }
+      },
+      "continuous": true
+    },
+    "main": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "plain": {
+            "n": 48,
+            "usageN": 48,
+            "pass": 48,
+            "strict": 40,
+            "facts": 48,
+            "seconds": 28.71,
+            "calls": 2.31,
+            "input": 35898,
+            "uncached": 14732,
+            "output": 310
+          },
+          "context": {
+            "n": 48,
+            "usageN": 48,
+            "pass": 47,
+            "strict": 38,
+            "facts": 47,
+            "seconds": 28.86,
+            "calls": 2.29,
+            "input": 37622,
+            "uncached": 15401,
+            "output": 312
+          }
+        },
+        "gpt-6-luna": {
+          "plain": {
+            "n": 48,
+            "usageN": 48,
+            "pass": 30,
+            "strict": 28,
+            "facts": 36,
+            "seconds": 17.66,
+            "calls": 1.42,
+            "input": 21436,
+            "uncached": 6879,
+            "output": 214
+          },
+          "context": {
+            "n": 48,
+            "usageN": 48,
+            "pass": 21,
+            "strict": 20,
+            "facts": 33,
+            "seconds": 16.35,
+            "calls": 1.4,
+            "input": 20695,
+            "uncached": 7570,
+            "output": 211
+          }
+        }
+      },
+      "continuous": true
+    },
+    "confirm": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "plain": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 24,
+            "strict": 22,
+            "facts": 24,
+            "seconds": 32.04,
+            "calls": 2.42,
+            "input": 37624,
+            "uncached": 17757,
+            "output": 313
+          },
+          "context": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 24,
+            "strict": 21,
+            "facts": 24,
+            "seconds": 26.38,
+            "calls": 2.33,
+            "input": 38904,
+            "uncached": 21699,
+            "output": 322
+          }
+        },
+        "gpt-6-luna": {
+          "plain": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 15,
+            "strict": 15,
+            "facts": 18,
+            "seconds": 17.19,
+            "calls": 1.42,
+            "input": 25253,
+            "uncached": 10218,
+            "output": 242
+          },
+          "context": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 10,
+            "strict": 10,
+            "facts": 15,
+            "seconds": 8.99,
+            "calls": 1.21,
+            "input": 16879,
+            "uncached": 8890,
+            "output": 182
+          }
+        }
+      },
+      "continuous": true
+    },
+    "reserve": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "plain": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 14,
+            "strict": 13,
+            "facts": 14,
+            "seconds": 88.45,
+            "calls": 3.44,
+            "input": 53559,
+            "uncached": 19591,
+            "output": 430
+          },
+          "nearby": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 13,
+            "strict": 10,
+            "facts": 14,
+            "seconds": 85.84,
+            "calls": 3.19,
+            "input": 51533,
+            "uncached": 19021,
+            "output": 432
+          },
+          "context": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 14,
+            "strict": 12,
+            "facts": 14,
+            "seconds": 76.91,
+            "calls": 3.12,
+            "input": 50611,
+            "uncached": 22083,
+            "output": 404
+          },
+          "governing_context": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 13,
+            "strict": 11,
+            "facts": 13,
+            "seconds": 73.25,
+            "calls": 3.06,
+            "input": 49271,
+            "uncached": 18511,
+            "output": 398
+          }
+        },
+        "gpt-6-luna": {
+          "plain": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 6,
+            "strict": 6,
+            "facts": 8,
+            "seconds": 35.61,
+            "calls": 1.44,
+            "input": 22558,
+            "uncached": 7358,
+            "output": 198
+          },
+          "nearby": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 4,
+            "strict": 4,
+            "facts": 9,
+            "seconds": 43.75,
+            "calls": 1.69,
+            "input": 25435,
+            "uncached": 8619,
+            "output": 239
+          },
+          "context": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 9,
+            "strict": 9,
+            "facts": 10,
+            "seconds": 37.66,
+            "calls": 1.5,
+            "input": 21496,
+            "uncached": 7160,
+            "output": 232
+          },
+          "governing_context": {
+            "n": 16,
+            "usageN": 16,
+            "pass": 8,
+            "strict": 7,
+            "facts": 9,
+            "seconds": 30.0,
+            "calls": 1.44,
+            "input": 22022,
+            "uncached": 6342,
+            "output": 215
+          }
+        }
+      },
+      "continuous": true
+    },
+    "mixed": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "plain": {
+            "n": 48,
+            "usageN": 48,
+            "pass": 41,
+            "strict": 38,
+            "facts": 41,
+            "seconds": 146.74,
+            "calls": 2.65,
+            "input": 41172,
+            "uncached": 13753,
+            "output": 347
+          },
+          "nearby": {
+            "n": 48,
+            "usageN": 48,
+            "pass": 41,
+            "strict": 39,
+            "facts": 42,
+            "seconds": 118.86,
+            "calls": 2.44,
+            "input": 39807,
+            "uncached": 14284,
+            "output": 338
+          },
+          "context": {
+            "n": 48,
+            "usageN": 48,
+            "pass": 42,
+            "strict": 40,
+            "facts": 43,
+            "seconds": 120.08,
+            "calls": 2.5,
+            "input": 40771,
+            "uncached": 14131,
+            "output": 337
+          },
+          "governing_context": {
+            "n": 48,
+            "usageN": 48,
+            "pass": 41,
+            "strict": 39,
+            "facts": 43,
+            "seconds": 121.08,
+            "calls": 2.54,
+            "input": 41587,
+            "uncached": 14609,
+            "output": 357
+          }
+        },
+        "gpt-6-luna": {
+          "plain": {
+            "n": 48,
+            "usageN": 48,
+            "pass": 27,
+            "strict": 27,
+            "facts": 33,
+            "seconds": 54.5,
+            "calls": 1.69,
+            "input": 25527,
+            "uncached": 6937,
+            "output": 217
+          },
+          "nearby": {
+            "n": 48,
+            "usageN": 48,
+            "pass": 25,
+            "strict": 23,
+            "facts": 32,
+            "seconds": 58.03,
+            "calls": 1.65,
+            "input": 27824,
+            "uncached": 8634,
+            "output": 234
+          },
+          "context": {
+            "n": 48,
+            "usageN": 48,
+            "pass": 30,
+            "strict": 30,
+            "facts": 35,
+            "seconds": 56.23,
+            "calls": 1.54,
+            "input": 25262,
+            "uncached": 7251,
+            "output": 208
+          },
+          "governing_context": {
+            "n": 48,
+            "usageN": 48,
+            "pass": 26,
+            "strict": 25,
+            "facts": 34,
+            "seconds": 56.23,
+            "calls": 1.48,
+            "input": 22982,
+            "uncached": 7161,
+            "output": 196
+          }
+        }
+      },
+      "continuous": true
+    },
+    "iana": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "plain": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 4,
+            "strict": 4,
+            "facts": 4,
+            "seconds": 24.75,
+            "calls": 1,
+            "input": 13792,
+            "uncached": 3200,
+            "output": 193,
+            "packetTokens": 954
+          },
+          "context": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 4,
+            "strict": 4,
+            "facts": 4,
+            "seconds": 23.52,
+            "calls": 1,
+            "input": 14368,
+            "uncached": 5802,
+            "output": 208,
+            "packetTokens": 1525
+          },
+          "row_context": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 4,
+            "strict": 4,
+            "facts": 4,
+            "seconds": 21.02,
+            "calls": 1,
+            "input": 15271,
+            "uncached": 4764,
+            "output": 236,
+            "packetTokens": 2415
+          },
+          "row_first": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 2,
+            "strict": 2,
+            "facts": 2,
+            "seconds": 26.35,
+            "calls": 1,
+            "input": 14508,
+            "uncached": 4444,
+            "output": 191,
+            "packetTokens": 1648
+          }
+        },
+        "gpt-6-luna": {
+          "plain": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 4,
+            "strict": 4,
+            "facts": 6,
+            "seconds": 18.5,
+            "calls": 1,
+            "input": 11740,
+            "uncached": 2438,
+            "output": 135,
+            "packetTokens": 954
+          },
+          "context": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 4,
+            "strict": 4,
+            "facts": 4,
+            "seconds": 22.07,
+            "calls": 1,
+            "input": 12316,
+            "uncached": 2758,
+            "output": 138,
+            "packetTokens": 1525
+          },
+          "row_context": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 4,
+            "strict": 4,
+            "facts": 4,
+            "seconds": 18.86,
+            "calls": 1,
+            "input": 13219,
+            "uncached": 3805,
+            "output": 171,
+            "packetTokens": 2415
+          },
+          "row_first": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 2,
+            "strict": 2,
+            "facts": 2,
+            "seconds": 25.42,
+            "calls": 1,
+            "input": 12456,
+            "uncached": 4211,
+            "output": 162,
+            "packetTokens": 1648
+          }
+        }
+      },
+      "continuous": true
+    },
+    "layout-rates": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "compact": {
+            "n": 32,
+            "usageN": 32,
+            "pass": 28,
+            "strict": 28,
+            "facts": 30,
+            "seconds": 17.1,
+            "calls": 1,
+            "input": 14566,
+            "uncached": 6954,
+            "output": 97,
+            "packetTokens": 1764
+          }
+        },
+        "gpt-6-luna": {
+          "compact": {
+            "n": 32,
+            "usageN": 32,
+            "pass": 27,
+            "strict": 27,
+            "facts": 28,
+            "seconds": 16.62,
+            "calls": 1,
+            "input": 12514,
+            "uncached": 6278,
+            "output": 84,
+            "packetTokens": 1764
+          }
+        }
+      },
+      "continuous": true
+    },
+    "layout-confirm": {
+      "scores": {
+        "gpt-6.2-sol": {
+          "compact": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 14,
+            "strict": 14,
+            "facts": 15,
+            "seconds": 18.88,
+            "calls": 1,
+            "input": 13978,
+            "uncached": 9125,
+            "output": 186,
+            "packetTokens": 1102
+          }
+        },
+        "gpt-6-luna": {
+          "compact": {
+            "n": 24,
+            "usageN": 24,
+            "pass": 11,
+            "strict": 11,
+            "facts": 14,
+            "seconds": 17.74,
+            "calls": 1,
+            "input": 11926,
+            "uncached": 6220,
+            "output": 133,
+            "packetTokens": 1102
+          }
+        }
+      },
+      "continuous": true
+    }
+  },
+  "azureSpendUSD": 0
+}

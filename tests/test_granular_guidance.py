@@ -1,5 +1,6 @@
 """Local guidance mitigation after live qualification; not proof of model behavior."""
 
+import copy
 import hashlib
 import io
 import json
@@ -63,7 +64,11 @@ def test_normal_client_exposes_granular_guidance_without_changing_other_tools():
             "with no source text or outline entries."
         ),
     }
-    assert digest(read_tool["function"]["parameters"]) == GRANULAR_READ_SCHEMA
+    parameters = copy.deepcopy(read_tool["function"]["parameters"])
+    selection_fields = parameters["properties"]["documents"]["items"]["properties"]
+    assert selection_fields.pop("evidenceScope")["enum"] == ["containing_section"]
+    assert "authoredSectionSelector reads its immediate authored section, excluding subsections" in description
+    assert digest(parameters) == GRANULAR_READ_SCHEMA
     assert digest([item for item in bundle if item is not read_tool]) == BASELINE_GRANULAR_OTHER_TOOLS
 
 

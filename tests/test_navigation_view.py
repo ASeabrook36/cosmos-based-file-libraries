@@ -36,6 +36,36 @@ def render(env, evidence, registry=None, introduced=None, request=None):
     return present(evidence, library_id=env.lib, register=registry.register, introduced=introduced, request=request)
 
 
+async def test_search_section_action_replaces_only_its_exact_server_selector():
+    env = await ready()
+    chunk = next(row for row in env.s.chunks.items.values() if QUALIFIER in row["text"])
+    env.s.reader.order = [chunk["id"]]
+    source = env.index.search(env.lib, "reader", "trial exception")["evidence"]
+    before = copy.deepcopy(source)
+    registry = Registry()
+    view = render(env, source, registry)
+    assert source == before and view.pop("presentation") == CONTRACT
+    hit = view["results"][0]
+    action = hit.pop("actions")["readSection"]
+    hit["authoredSectionSelector"] = registry.request(action, env.lib)
+    assert view == source
+    assert render(env, source, request={"details": True}) == source
+
+    for key, replacement in (
+        ("evidenceIds", ["another-hit"]),
+        ("generation", env.pin["generation"] + 1),
+        ("evidenceScope", None),
+    ):
+        # A malformed second row cannot allocate any references, even for the first.
+        malformed = copy.deepcopy(source)
+        bad_hit = copy.deepcopy(malformed["results"][0])
+        bad_hit["authoredSectionSelector"]["documents"][0][key] = replacement
+        malformed["results"].append(bad_hit)
+        registry = Registry()
+        assert render(env, malformed, registry) == malformed
+        assert not registry.values
+
+
 async def test_cell_sources_citations_relationships_and_exact_actions_survive_readable_projection():
     env = await ready()
     _, _, _, cell, _ = hierarchy(env)

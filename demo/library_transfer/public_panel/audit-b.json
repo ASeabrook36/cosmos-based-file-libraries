@@ -1,0 +1,1099 @@
+{
+  "panel": "B",
+  "keySHA256": "99ad0c1f3a4904dc6554ce0c6a76244b88f04d3f6d295c212a7cd8d13a4dd786",
+  "scope": "All original 16 public-service questions. Two fresh independent included-quota sessions per source article, with fresh adjudication on classification disagreement. Reviewers saw the complete primary text, original question, reference answer and publisher coordinates. No retrieval, reader answers or outcomes.",
+  "classificationRules": {
+    "invalid_source_key": "The reference makes a material unsupported or overbroad claim, fails to answer the requested action, or is a placeholder. Factual answer validity is assessed against the whole named document. An incomplete official coordinate list alone does not invalidate a question.",
+    "underspecified": "The keyed response is supported but the request supplies no basis for choosing its topic from materially different reasonable answer types.",
+    "valid": "The named source supports a responsive reference for a reasonably determinate interpreted request. Mark duplicate/easy questions and unnecessary or incomplete official coordinates separately."
+  },
+  "sensitivity": "Report all 48 first. Service-only sensitivity removes cases with classification other than valid and leaves the other 32 untouched. Those other cases were not formally validated here.",
+  "counts": {
+    "all": {
+      "valid": 9,
+      "underspecified": 1,
+      "invalid_source_key": 6
+    },
+    "dmv": {
+      "valid": 7,
+      "underspecified": 0,
+      "invalid_source_key": 1
+    },
+    "studentaid": {
+      "valid": 2,
+      "underspecified": 1,
+      "invalid_source_key": 5
+    }
+  },
+  "rows": [
+    {
+      "id": "dmv-a3f321a73c5a",
+      "domain": "dmv",
+      "document": "dmv-2e04f057b6.md",
+      "publishedLines": [
+        77,
+        78,
+        79
+      ],
+      "classification": "invalid_source_key",
+      "rationale": "The mailing instructions are correct, but the key incorrectly makes ordering a replacement through VS-118 mandatory. The DMV also allows the vehicle to be re-inspected. The emissions reporting statement is accurate and unrelated to replacing the sticker.",
+      "reviewedLines": [
+        73,
+        74,
+        75,
+        77,
+        78,
+        79
+      ],
+      "coordinateNote": "Published lines 77–79 cover the form, mailing instructions, and emissions reporting. Line 77 also gives the alternative that contradicts the key. The parallel instructions at lines 73–75 are optional corroboration.",
+      "initialAgreement": true
+    },
+    {
+      "id": "dmv-a97b5f8762f3",
+      "domain": "dmv",
+      "document": "dmv-2e04f057b6.md",
+      "publishedLines": [
+        77,
+        78,
+        79
+      ],
+      "classification": "valid",
+      "rationale": "The request is clearly about replacing the inspection sticker. The key gives both DMV options and explains where to mail the completed VS-118. This is a straightforward duplicate of the first case’s request.",
+      "reviewedLines": [
+        73,
+        74,
+        75,
+        77,
+        78,
+        79
+      ],
+      "coordinateNote": "Published lines 77–78 fully support the answer. Line 79 concerns emissions reporting and is unnecessary. Lines 73–75 repeat the replacement options for an unusable sticker.",
+      "initialAgreement": true
+    },
+    {
+      "id": "dmv-33c63afcaf3d",
+      "domain": "dmv",
+      "document": "dmv-6fa6535771.md",
+      "publishedLines": [
+        3
+      ],
+      "classification": "valid",
+      "rationale": "The key directly answers the question with the DMV’s definition of an insurance lapse for a vehicle registered in New York State.",
+      "reviewedLines": [
+        2,
+        3
+      ],
+      "coordinateNote": "Line 3 fully supports the answer. Line 2 supplies the matching question heading.",
+      "initialAgreement": true
+    },
+    {
+      "id": "dmv-49616139bb68",
+      "domain": "dmv",
+      "document": "dmv-6fa6535771.md",
+      "publishedLines": [
+        48,
+        49,
+        50
+      ],
+      "classification": "valid",
+      "rationale": "The key gives two tips from the DMV’s prevention section. The plates slogan summarizes the general rule, and the source expressly exempts motorcycle plates from surrender.",
+      "reviewedLines": [
+        47,
+        48,
+        49,
+        50,
+        52,
+        54,
+        55,
+        56,
+        57,
+        59
+      ],
+      "coordinateNote": "Lines 48 and 49 directly support the key. Line 50 gives additional advice beyond the key. The published coordinates omit the surrender instructions and motorcycle exception in lines 54–59.",
+      "initialAgreement": true
+    },
+    {
+      "id": "dmv-0c1dc935050a",
+      "domain": "dmv",
+      "document": "dmv-70991a9ecc.md",
+      "publishedLines": [
+        50,
+        51,
+        52
+      ],
+      "classification": "valid",
+      "rationale": "A valid Mexican driver license qualifies as a valid foreign license. The DMV says a holder who also has a New York learner permit can drive without a supervising driver.",
+      "reviewedLines": [
+        49,
+        50,
+        51,
+        52,
+        61,
+        62
+      ],
+      "coordinateNote": "Line 51 directly supports the key. Line 50 gives the yes answer, and line 52 adds a road-test-area restriction beyond the supervision question. This is the country-specific version of the other case.",
+      "initialAgreement": true
+    },
+    {
+      "id": "dmv-917f2ff6bd77",
+      "domain": "dmv",
+      "document": "dmv-70991a9ecc.md",
+      "publishedLines": [
+        50,
+        51,
+        52
+      ],
+      "classification": "valid",
+      "rationale": "The question closely matches the DMV heading, and the key correctly states that a valid foreign driver license allows the New York learner permit holder to drive without supervision.",
+      "reviewedLines": [
+        49,
+        50,
+        51,
+        52,
+        61,
+        62
+      ],
+      "coordinateNote": "Line 51 directly supports the key. Line 50 gives the yes answer, and line 52 adds a road-test-area restriction beyond the supervision question. This is a direct lookup and a near duplicate of the Mexican-license case.",
+      "initialAgreement": true
+    },
+    {
+      "id": "dmv-ea028bfa5c00",
+      "domain": "dmv",
+      "document": "dmv-7b385f82b9.md",
+      "publishedLines": [
+        47
+      ],
+      "classification": "valid",
+      "rationale": "The inquiry matches the source’s section on out-of-state insurance documents. The key directly answers whether the DMV accepts that coverage.",
+      "reviewedLines": [
+        16,
+        17,
+        46,
+        47,
+        48,
+        49
+      ],
+      "coordinateNote": "Line 47 fully supports the key. Lines 46 and 48–49 add the section heading and explain the New York coverage requirement.",
+      "initialAgreement": true
+    },
+    {
+      "id": "dmv-fdb49a82f18c",
+      "domain": "dmv",
+      "document": "dmv-7b385f82b9.md",
+      "publishedLines": [
+        25,
+        26
+      ],
+      "classification": "valid",
+      "rationale": "The key directly answers the yes-or-no question and states the required coverage. This is an easy lookup because the question repeats the source heading verbatim.",
+      "reviewedLines": [
+        4,
+        24,
+        25,
+        26
+      ],
+      "coordinateNote": "Lines 25–26 fully support the key. Line 4 independently states the same requirement.",
+      "initialAgreement": true
+    },
+    {
+      "id": "studentaid-aa05ac6e9573",
+      "domain": "studentaid",
+      "document": "studentaid-32010b0a91.md",
+      "publishedLines": [
+        85
+      ],
+      "classification": "invalid_source_key",
+      "rationale": "The question could ask what the program is or how much it forgives. Even on the amount reading, the key presents $5,000 and $17,500 as forgiveness amounts, while the source gives them as caps and says eligible teachers may receive up to the applicable cap.",
+      "reviewedLines": [
+        4,
+        5,
+        6,
+        85,
+        88,
+        89,
+        91,
+        92,
+        93,
+        94
+      ],
+      "coordinateNote": "Published line 85 identifies both caps. Lines 88–94 explain who qualifies for each cap, and lines 4–6 describe the program. The material error is the key’s wording about the amounts.",
+      "initialAgreement": false
+    },
+    {
+      "id": "studentaid-ac7821d60525",
+      "domain": "studentaid",
+      "document": "studentaid-32010b0a91.md",
+      "publishedLines": [
+        3,
+        6
+      ],
+      "classification": "invalid_source_key",
+      "rationale": "The question asks whether teaching service can qualify someone for federal student loan forgiveness. The key tells the caller to learn about the program and leaves out the conditional yes and the eligibility requirements.",
+      "reviewedLines": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "coordinateNote": "Line 3 contains the introductory invitation. Line 6 supports possible forgiveness, and the omitted lines 4–5 and 9–14 supply the eligibility context needed to answer.",
+      "initialAgreement": true
+    },
+    {
+      "id": "studentaid-1a805efc0b1b",
+      "domain": "studentaid",
+      "document": "studentaid-4bac541a04.md",
+      "publishedLines": [
+        3
+      ],
+      "classification": "invalid_source_key",
+      "rationale": "The question asks whether false certification can make the borrower eligible for discharge. The key tells the borrower to determine whether they qualify without giving the source’s conditional yes or explaining the eligibility criteria.",
+      "reviewedLines": [
+        3,
+        4,
+        6,
+        8,
+        9,
+        11,
+        12,
+        14,
+        15
+      ],
+      "coordinateNote": "Published line 3 supports the general invitation to learn more. Lines 4–15 supply the eligibility information needed to answer the question.",
+      "initialAgreement": true
+    },
+    {
+      "id": "studentaid-7f60fba0e971",
+      "domain": "studentaid",
+      "document": "studentaid-4bac541a04.md",
+      "publishedLines": [
+        3
+      ],
+      "classification": "invalid_source_key",
+      "rationale": "The borrower asks whether they are eligible. A personal determination would require facts about the loan and the school’s certification. The key directs the borrower to search for information and gives none of the criteria the source provides.",
+      "reviewedLines": [
+        3,
+        4,
+        6,
+        8,
+        9,
+        11,
+        12,
+        14,
+        15
+      ],
+      "coordinateNote": "Published line 3 points readers toward eligibility information. Lines 4–15 state which loans are covered and what circumstances may qualify.",
+      "initialAgreement": true
+    },
+    {
+      "id": "studentaid-a6d8a5e96ca5",
+      "domain": "studentaid",
+      "document": "studentaid-71efc6306e.md",
+      "publishedLines": [
+        3
+      ],
+      "classification": "valid",
+      "rationale": "In the context of the named Parent PLUS page, the question asks for a definition. The key correctly describes parent PLUS loans as federal loans that help parents pay education expenses for a dependent student.",
+      "reviewedLines": [
+        2,
+        3,
+        6
+      ],
+      "coordinateNote": "Line 3 supports the educational purpose. Line 2 supplies the definition and identifies the borrowers. This is a straightforward lookup.",
+      "initialAgreement": true
+    },
+    {
+      "id": "studentaid-d11590e760cd",
+      "domain": "studentaid",
+      "document": "studentaid-71efc6306e.md",
+      "publishedLines": [
+        3
+      ],
+      "classification": "underspecified",
+      "rationale": "The key accurately describes what PLUS loans can cover. The request gives no basis for choosing loan purpose over eligibility, borrowing limits, application steps, or repayment.",
+      "reviewedLines": [
+        3,
+        14,
+        31,
+        32,
+        60,
+        61,
+        96,
+        97
+      ],
+      "coordinateNote": "Line 3 directly supports the full keyed statement.",
+      "initialAgreement": true
+    },
+    {
+      "id": "studentaid-2a380a6fb45e",
+      "domain": "studentaid",
+      "document": "studentaid-7e03b86b50.md",
+      "publishedLines": [
+        3
+      ],
+      "classification": "invalid_source_key",
+      "rationale": "The user asks what the requirements are. The key advises reviewing the criteria without stating any of them.",
+      "reviewedLines": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "coordinateNote": "Line 3 introduces the criteria. Lines 5–23 list them, and lines 24–25 note that additional requirements can apply.",
+      "initialAgreement": true
+    },
+    {
+      "id": "studentaid-3e0e9f9337a9",
+      "domain": "studentaid",
+      "document": "studentaid-7e03b86b50.md",
+      "publishedLines": [
+        3
+      ],
+      "classification": "valid",
+      "rationale": "The user asks whether eligibility requirements exist. The key answers yes, as the source explicitly states.",
+      "reviewedLines": [
+        2,
+        3
+      ],
+      "coordinateNote": "Line 3 refers to the basic criteria. Line 2 is the direct support because it says applicants must meet certain requirements.",
+      "initialAgreement": true
+    }
+  ],
+  "receipts": [
+    {
+      "role": 1,
+      "document": "dmv-2e04f057b6.md",
+      "receipt": "service-1-e0ef5c9acc8c684",
+      "thread": "01a24d2d-4e52-7ce0-87d2-9e646ff22aa8",
+      "promptSHA256": "e0ef5c9acc8c684ed517683e95491a46e0e6d7d8b552509410a644ada42f01cc",
+      "decisions": [
+        {
+          "case": "1c42f9ff37c5c34",
+          "classification": "invalid_source_key",
+          "rationale": "The mailing instructions are correct, but the key incorrectly makes ordering a replacement through VS-118 mandatory. The DMV also allows the vehicle to be re-inspected. The emissions reporting statement is accurate and unrelated to replacing the sticker.",
+          "coordinateNote": "Published lines 77–79 cover the form, mailing instructions, and emissions reporting. Line 77 also gives the alternative that contradicts the key. The parallel instructions at lines 73–75 are optional corroboration.",
+          "reviewedLines": [
+            73,
+            74,
+            75,
+            77,
+            78,
+            79
+          ]
+        },
+        {
+          "case": "df548347aad2690",
+          "classification": "valid",
+          "rationale": "The request is clearly about replacing the inspection sticker. The key gives both DMV options and explains where to mail the completed VS-118. This is a straightforward duplicate of the first case’s request.",
+          "coordinateNote": "Published lines 77–78 fully support the answer. Line 79 concerns emissions reporting and is unnecessary. Lines 73–75 repeat the replacement options for an unusable sticker.",
+          "reviewedLines": [
+            73,
+            74,
+            75,
+            77,
+            78,
+            79
+          ]
+        }
+      ]
+    },
+    {
+      "role": 1,
+      "document": "dmv-6fa6535771.md",
+      "receipt": "service-1-b58ffd9f9222b1d",
+      "thread": "01a24d2d-4f86-73f3-8951-3c723bf0eacd",
+      "promptSHA256": "b58ffd9f9222b1daf04cef123b752620b54f46c762ccaf012ab2ce8fae03bfa4",
+      "decisions": [
+        {
+          "case": "7afaadca3f0fcb0",
+          "classification": "valid",
+          "rationale": "The key directly answers the question with the DMV’s definition of an insurance lapse for a vehicle registered in New York State.",
+          "coordinateNote": "Line 3 fully supports the answer. Line 2 supplies the matching question heading.",
+          "reviewedLines": [
+            2,
+            3
+          ]
+        },
+        {
+          "case": "cce00d6cb596689",
+          "classification": "valid",
+          "rationale": "The key gives two tips from the DMV’s prevention section. The plates slogan summarizes the general rule, and the source expressly exempts motorcycle plates from surrender.",
+          "coordinateNote": "Lines 48 and 49 directly support the key. Line 50 gives additional advice beyond the key. The published coordinates omit the surrender instructions and motorcycle exception in lines 54–59.",
+          "reviewedLines": [
+            47,
+            48,
+            49,
+            50,
+            52,
+            54,
+            55,
+            56,
+            57,
+            59
+          ]
+        }
+      ]
+    },
+    {
+      "role": 1,
+      "document": "dmv-70991a9ecc.md",
+      "receipt": "service-1-769c61a46b19a8b",
+      "thread": "01a24d2d-5048-7c61-a95e-f837cad9da4d",
+      "promptSHA256": "769c61a46b19a8be695dc1372105bb9245f9b9d3cf833c9f8b7be64e47a48f05",
+      "decisions": [
+        {
+          "case": "2ce41fbf0bbeb92",
+          "classification": "valid",
+          "rationale": "A valid Mexican driver license qualifies as a valid foreign license. The DMV says a holder who also has a New York learner permit can drive without a supervising driver.",
+          "coordinateNote": "Line 51 directly supports the key. Line 50 gives the yes answer, and line 52 adds a road-test-area restriction beyond the supervision question. This is the country-specific version of the other case.",
+          "reviewedLines": [
+            49,
+            50,
+            51,
+            52,
+            61,
+            62
+          ]
+        },
+        {
+          "case": "01c4353c70ed5de",
+          "classification": "valid",
+          "rationale": "The question closely matches the DMV heading, and the key correctly states that a valid foreign driver license allows the New York learner permit holder to drive without supervision.",
+          "coordinateNote": "Line 51 directly supports the key. Line 50 gives the yes answer, and line 52 adds a road-test-area restriction beyond the supervision question. This is a direct lookup and a near duplicate of the Mexican-license case.",
+          "reviewedLines": [
+            49,
+            50,
+            51,
+            52,
+            61,
+            62
+          ]
+        }
+      ]
+    },
+    {
+      "role": 1,
+      "document": "dmv-7b385f82b9.md",
+      "receipt": "service-1-84dce080a51c6c5",
+      "thread": "01a24d2d-4a78-7d43-a158-e6c3897d029d",
+      "promptSHA256": "84dce080a51c6c53814aa757319acafc6bf346a90a99e97fa86ff96fb118a237",
+      "decisions": [
+        {
+          "case": "ed75797b0127cfb",
+          "classification": "valid",
+          "rationale": "The inquiry matches the source’s section on out-of-state insurance documents. The key directly answers whether the DMV accepts that coverage.",
+          "coordinateNote": "Line 47 fully supports the key. Lines 46 and 48–49 add the section heading and explain the New York coverage requirement.",
+          "reviewedLines": [
+            16,
+            17,
+            46,
+            47,
+            48,
+            49
+          ]
+        },
+        {
+          "case": "43e1c0d641bf2d9",
+          "classification": "valid",
+          "rationale": "The key directly answers the yes-or-no question and states the required coverage. This is an easy lookup because the question repeats the source heading verbatim.",
+          "coordinateNote": "Lines 25–26 fully support the key. Line 4 independently states the same requirement.",
+          "reviewedLines": [
+            4,
+            24,
+            25,
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "role": 1,
+      "document": "studentaid-32010b0a91.md",
+      "receipt": "service-1-307c6151c4dfebd",
+      "thread": "01a24d2d-3963-7f23-8eb9-30b9fe45738a",
+      "promptSHA256": "307c6151c4dfebd0ffe03eea018fe64eb675cb711442011d3466f0636651279f",
+      "decisions": [
+        {
+          "case": "2ef0f4d749ceb20",
+          "classification": "underspecified",
+          "rationale": "The source supports $5,000 and $17,500 as the two possible maximums. The question could reasonably ask either what Teacher Loan Forgiveness is or how much it provides.",
+          "coordinateNote": "Line 85 supports both maximums. Lines 88–94 explain who qualifies for each, and lines 4–6 support a program overview.",
+          "reviewedLines": [
+            4,
+            5,
+            6,
+            85,
+            88,
+            89,
+            91,
+            92,
+            93,
+            94
+          ]
+        },
+        {
+          "case": "8fa41bfc71409f7",
+          "classification": "invalid_source_key",
+          "rationale": "The question asks whether teaching service can qualify someone for federal student loan forgiveness. The key tells the caller to learn about the program and leaves out the conditional yes and the eligibility requirements.",
+          "coordinateNote": "Line 3 contains the introductory invitation. Line 6 supports possible forgiveness, and the omitted lines 4–5 and 9–14 supply the eligibility context needed to answer.",
+          "reviewedLines": [
+            3,
+            4,
+            5,
+            6,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "role": 1,
+      "document": "studentaid-4bac541a04.md",
+      "receipt": "service-1-cbdbb3a62d08d64",
+      "thread": "01a24d2e-4b97-7672-9a89-91f3e30d9baa",
+      "promptSHA256": "cbdbb3a62d08d6473e0739dd6aebdfbada9f4875f2402ee9bd22e76629a298b6",
+      "decisions": [
+        {
+          "case": "c7ba73bbb632306",
+          "classification": "invalid_source_key",
+          "rationale": "The question asks whether false certification can make the borrower eligible for discharge. The key tells the borrower to determine whether they qualify without giving the source’s conditional yes or explaining the eligibility criteria.",
+          "coordinateNote": "Published line 3 supports the general invitation to learn more. Lines 4–15 supply the eligibility information needed to answer the question.",
+          "reviewedLines": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            11,
+            12,
+            14,
+            15
+          ]
+        },
+        {
+          "case": "02d853db52946c7",
+          "classification": "invalid_source_key",
+          "rationale": "The borrower asks whether they are eligible. A personal determination would require facts about the loan and the school’s certification. The key directs the borrower to search for information and gives none of the criteria the source provides.",
+          "coordinateNote": "Published line 3 points readers toward eligibility information. Lines 4–15 state which loans are covered and what circumstances may qualify.",
+          "reviewedLines": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            11,
+            12,
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "role": 1,
+      "document": "studentaid-71efc6306e.md",
+      "receipt": "service-1-6bb5a1105eb1f55",
+      "thread": "01a24d2e-3183-79d3-b455-dfdcad2c1a0c",
+      "promptSHA256": "6bb5a1105eb1f550b10a1495c3fe739a545cca0bc617f8866d893f97eed93618",
+      "decisions": [
+        {
+          "case": "b7aa3c42c5f4cdf",
+          "classification": "valid",
+          "rationale": "In the context of the named Parent PLUS page, the question asks for a definition. The key correctly describes parent PLUS loans as federal loans that help parents pay education expenses for a dependent student.",
+          "coordinateNote": "Line 3 supports the educational purpose. Line 2 supplies the definition and identifies the borrowers. This is a straightforward lookup.",
+          "reviewedLines": [
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "case": "178af7ae2889a1e",
+          "classification": "underspecified",
+          "rationale": "The key accurately describes what PLUS loans can cover. The request gives no basis for choosing loan purpose over eligibility, borrowing limits, application steps, or repayment.",
+          "coordinateNote": "Line 3 directly supports the full keyed statement.",
+          "reviewedLines": [
+            3,
+            14,
+            31,
+            32,
+            60,
+            61,
+            96,
+            97
+          ]
+        }
+      ]
+    },
+    {
+      "role": 1,
+      "document": "studentaid-7e03b86b50.md",
+      "receipt": "service-1-913556e520d496b",
+      "thread": "01a24d2e-4a81-70e2-b49c-fc067636ef2e",
+      "promptSHA256": "913556e520d496b19dc381a8113b3b917682cf94f47d46e5f6e88b97ba7f2497",
+      "decisions": [
+        {
+          "case": "11094430f154cd4",
+          "classification": "invalid_source_key",
+          "rationale": "The user asks what the requirements are. The key advises reviewing the criteria without stating any of them.",
+          "coordinateNote": "Line 3 introduces the criteria. Lines 5–23 list them, and lines 24–25 note that additional requirements can apply.",
+          "reviewedLines": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        },
+        {
+          "case": "fabe7dfec9611bd",
+          "classification": "valid",
+          "rationale": "The user asks whether eligibility requirements exist. The key answers yes, as the source explicitly states.",
+          "coordinateNote": "Line 3 refers to the basic criteria. Line 2 is the direct support because it says applicants must meet certain requirements.",
+          "reviewedLines": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "role": 2,
+      "document": "dmv-2e04f057b6.md",
+      "receipt": "service-2-2c9a76cb29902f3",
+      "thread": "01a24d30-7237-7b41-90a2-9c6baee2c39f",
+      "promptSHA256": "2c9a76cb29902f35ebc1a771d0e22bd7ae03125f9c266000644dcb57860c5579",
+      "decisions": [
+        {
+          "case": "df548347aad2690",
+          "classification": "valid",
+          "rationale": "The DMV gives two options for replacing an inspection sticker: have the vehicle re-inspected or complete and mail form VS-118 to the address on the form.",
+          "coordinateNote": "Lines 77–78 fully support the answer. Line 79 concerns emissions reporting and is unnecessary. Lines 73–75 repeat the options for an unusable sticker.",
+          "reviewedLines": [
+            73,
+            74,
+            75,
+            77,
+            78,
+            79
+          ]
+        },
+        {
+          "case": "1c42f9ff37c5c34",
+          "classification": "invalid_source_key",
+          "rationale": "The key says the user must order a replacement through VS-118. The DMV also allows re-inspection. The mailing instructions are accurate, and the emissions reporting detail is unrelated to replacement.",
+          "coordinateNote": "Lines 77–78 give the form instructions, and line 77 explicitly contradicts the claimed requirement. Line 79 supports the emissions reporting statement but is unnecessary for the replacement question.",
+          "reviewedLines": [
+            73,
+            74,
+            75,
+            77,
+            78,
+            79
+          ]
+        }
+      ]
+    },
+    {
+      "role": 2,
+      "document": "dmv-6fa6535771.md",
+      "receipt": "service-2-4544e52aad4fa8a",
+      "thread": "01a24d30-7af1-7df1-84c1-8332bad5b7fb",
+      "promptSHA256": "4544e52aad4fa8a4e207ef8f16119f8ac5a93fad833c3bca83592397504ea17d",
+      "decisions": [
+        {
+          "case": "cce00d6cb596689",
+          "classification": "valid",
+          "rationale": "The key gives two steps DMV lists for avoiding a lapse. The source also gives more specific guidance on maintaining coverage and surrendering plates, with a plate-surrender exception for motorcycles. The question allows a brief answer.",
+          "coordinateNote": "Lines 48 and 49 directly support the key. Line 50 is relevant to the question but unnecessary to support the keyed wording. The coordinates omit the detailed guidance and motorcycle exception in lines 51 through 59.",
+          "reviewedLines": [
+            7,
+            45,
+            46,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            59
+          ]
+        },
+        {
+          "case": "7afaadca3f0fcb0",
+          "classification": "valid",
+          "rationale": "The key directly answers the question with the source’s definition of an insurance lapse. This is a straightforward lookup.",
+          "coordinateNote": "Line 3 is sufficient for the definition. Line 7 reinforces it by explaining that any amount of time registered without coverage can cause a lapse.",
+          "reviewedLines": [
+            3,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "role": 2,
+      "document": "dmv-70991a9ecc.md",
+      "receipt": "service-2-8af85b574bc7cf6",
+      "thread": "01a24d30-dc30-7390-b980-8499c001f2c7",
+      "promptSHA256": "8af85b574bc7cf6bb5b92cedb4d53f06b08179f9762599eab4817a8c26406f19",
+      "decisions": [
+        {
+          "case": "01c4353c70ed5de",
+          "classification": "valid",
+          "rationale": "The source directly confirms that a New York learner permit holder can drive without a supervising driver while their foreign license is valid. The DMV road-test-area restriction concerns where they may drive.",
+          "coordinateNote": "The published lines support the answer and include the road-test-area restriction. The question heading is on line 49, and lines 61–63 give the supervision rule for permit holders without a valid foreign license.",
+          "reviewedLines": [
+            4,
+            5,
+            49,
+            50,
+            51,
+            52,
+            61,
+            62,
+            63
+          ]
+        },
+        {
+          "case": "2ce41fbf0bbeb92",
+          "classification": "valid",
+          "rationale": "The source's rule for valid foreign licenses covers a valid Mexican license, so a supervising driver is unnecessary. This is a country-specific duplicate of the first case.",
+          "coordinateNote": "The published lines support the answer and include the road-test-area restriction. Line 4 states the general rule for licenses from another country, and lines 61–63 explain when supervision is required.",
+          "reviewedLines": [
+            4,
+            5,
+            49,
+            50,
+            51,
+            52,
+            61,
+            62,
+            63
+          ]
+        }
+      ]
+    },
+    {
+      "role": 2,
+      "document": "dmv-7b385f82b9.md",
+      "receipt": "service-2-07b7bca60ad8c01",
+      "thread": "01a24d31-15b1-7483-88cc-c2607ffd7141",
+      "promptSHA256": "07b7bca60ad8c01e2d10feacb6c4ccdde105b05708a37bf520a2ceec9765714a",
+      "decisions": [
+        {
+          "case": "43e1c0d641bf2d9",
+          "classification": "valid",
+          "rationale": "The key directly answers the yes-or-no question and correctly identifies auto liability insurance as a requirement for registering a vehicle in New York. The source specifies that the coverage must be New York State coverage.",
+          "coordinateNote": "Lines 25–26 directly support the key. Line 4 repeats the requirement and specifies New York State coverage.",
+          "reviewedLines": [
+            4,
+            16,
+            17,
+            25,
+            26,
+            47,
+            48,
+            49
+          ]
+        },
+        {
+          "case": "ed75797b0127cfb",
+          "classification": "valid",
+          "rationale": "The inquiry matches the source section on out-of-state insurance documents. The key gives the DMV’s acceptance rule, and the source confirms that vehicles registered in New York must carry New York State auto liability coverage.",
+          "coordinateNote": "Line 47 fully supports the keyed sentence. Line 46 identifies the matching topic, and lines 48–49 add the New York registration context.",
+          "reviewedLines": [
+            16,
+            17,
+            46,
+            47,
+            48,
+            49
+          ]
+        }
+      ]
+    },
+    {
+      "role": 2,
+      "document": "studentaid-32010b0a91.md",
+      "receipt": "service-2-3f55ad28fecebe7",
+      "thread": "01a24d31-7ccc-71d2-9f86-ef9a12793b71",
+      "promptSHA256": "3f55ad28fecebe7cb58e49d2f97882e8f6d3b19cfd9fe8bf6160ad3e11a219b9",
+      "decisions": [
+        {
+          "case": "8fa41bfc71409f7",
+          "classification": "invalid_source_key",
+          "rationale": "The key tells the caller to learn about the program without answering the eligibility question. The source explains that qualifying teachers may receive forgiveness on eligible loans after five complete and consecutive academic years of full-time teaching, subject to additional requirements and exceptions.",
+          "coordinateNote": "Line 3 is an invitation to learn more. Line 6 gives the potential benefit, while lines 4–5 and 9–14 supply the core eligibility conditions.",
+          "reviewedLines": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            17,
+            18,
+            20,
+            23,
+            24,
+            26,
+            69,
+            73,
+            76,
+            77,
+            81,
+            82,
+            83,
+            104,
+            106,
+            107,
+            112
+          ]
+        },
+        {
+          "case": "2ef0f4d749ceb20",
+          "classification": "invalid_source_key",
+          "rationale": "Even if the caller meant to ask how much forgiveness is available, the key presents $17,500 and $5,000 as award amounts. The source gives them as maximums and says eligible teachers may receive up to the applicable amount.",
+          "coordinateNote": "Line 85 identifies the two maximums. Lines 86–94 explain the combined cap, the teaching criteria for each tier, and the up-to qualification.",
+          "reviewedLines": [
+            4,
+            5,
+            6,
+            85,
+            86,
+            87,
+            88,
+            89,
+            91,
+            92,
+            93,
+            94
+          ]
+        }
+      ]
+    },
+    {
+      "role": 2,
+      "document": "studentaid-4bac541a04.md",
+      "receipt": "service-2-df86a067ec54d5e",
+      "thread": "01a24d31-b54c-7a63-baa2-e28bd8afbfa8",
+      "promptSHA256": "df86a067ec54d5e8f9c4d54a6582b7150171a9b0828d6a995770142225b846cd",
+      "decisions": [
+        {
+          "case": "02d853db52946c7",
+          "classification": "invalid_source_key",
+          "rationale": "The key tells the caller to look up eligibility. The source identifies the covered federal loan programs and explains the three qualifying circumstances. The caller gives too few details for a personal determination, but the key could still answer with those criteria.",
+          "coordinateNote": "Published line 3 supports the suggestion to look up eligibility. The coordinates omit the loan types in line 4 and the criteria in lines 6–15.",
+          "reviewedLines": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            11,
+            12,
+            14,
+            15
+          ]
+        },
+        {
+          "case": "c7ba73bbb632306",
+          "classification": "invalid_source_key",
+          "rationale": "Telling the caller to determine whether they qualify is circular. The key omits the covered loan types and the conditions under which a school’s false certification could qualify a borrower for discharge. This repeats the eligibility question in case 02d853db52946c7.",
+          "coordinateNote": "Published line 3 is a general invitation to learn more. The coordinates omit the loan types in line 4 and the criteria in lines 6–15.",
+          "reviewedLines": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            11,
+            12,
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "role": 2,
+      "document": "studentaid-71efc6306e.md",
+      "receipt": "service-2-609a55492f9238e",
+      "thread": "01a24d31-c4e2-7773-a733-270bd06b6603",
+      "promptSHA256": "609a55492f9238eb51d207cb7002eaf3195d8433726a562cd9dac22d37297195",
+      "decisions": [
+        {
+          "case": "178af7ae2889a1e",
+          "classification": "underspecified",
+          "rationale": "The key accurately describes what PLUS loans can cover. The question asks for general information and gives no basis for choosing loan purpose over eligibility, how to apply, or repayment.",
+          "coordinateNote": "Line 3 directly supports the keyed statement. Line 2 provides context about who can use a Parent PLUS loan.",
+          "reviewedLines": [
+            2,
+            3,
+            14,
+            60,
+            96
+          ]
+        },
+        {
+          "case": "b7aa3c42c5f4cdf",
+          "classification": "valid",
+          "rationale": "The named Parent PLUS page supports the brief definition. Parents of dependent undergraduates can use these federal loans for education expenses. The source also identifies a separate borrower group of graduate and professional students.",
+          "coordinateNote": "Line 3 supports the loan purpose. Lines 2 and 6 supply the federal-loan definition and parent-borrower context missing from the published coordinates.",
+          "reviewedLines": [
+            2,
+            3,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "role": 2,
+      "document": "studentaid-7e03b86b50.md",
+      "receipt": "service-2-e3d20e84df3cb42",
+      "thread": "01a24d31-cdd3-7060-b5e7-7867f036a4fb",
+      "promptSHA256": "e3d20e84df3cb42c845b24a5610ee34d4c9993f2df2c852f02d5f1aaa82aa221",
+      "decisions": [
+        {
+          "case": "fabe7dfec9611bd",
+          "classification": "valid",
+          "rationale": "The source explicitly says applicants must meet eligibility requirements. The brief yes answers this straightforward yes-or-no question.",
+          "coordinateNote": "Published line 3 introduces the criteria. Line 2 directly supports the answer.",
+          "reviewedLines": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "case": "11094430f154cd4",
+          "classification": "invalid_source_key",
+          "rationale": "The question asks what the requirements are. The key urges the reader to review them and gives none of the criteria the source lists.",
+          "coordinateNote": "Published line 3 is introductory. The substantive criteria are in lines 5–25, with further Selective Service qualifications in lines 28–33 and ability-to-benefit alternatives in lines 35–38.",
+          "reviewedLines": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            28,
+            29,
+            32,
+            33,
+            35,
+            36,
+            37,
+            38
+          ]
+        }
+      ]
+    },
+    {
+      "role": 3,
+      "document": "studentaid-32010b0a91.md",
+      "receipt": "service-3-5f86b2782512f85",
+      "thread": "01a24d34-cb96-7610-9004-35301157b3f2",
+      "promptSHA256": "5f86b2782512f85ea67acfd056907dc91bffb5040516bd359f259416b0f90d45",
+      "decisions": [
+        {
+          "case": "2ef0f4d749ceb20",
+          "classification": "invalid_source_key",
+          "rationale": "The question could ask what the program is or how much it forgives. Even on the amount reading, the key presents $5,000 and $17,500 as forgiveness amounts, while the source gives them as caps and says eligible teachers may receive up to the applicable cap.",
+          "coordinateNote": "Published line 85 identifies both caps. Lines 88–94 explain who qualifies for each cap, and lines 4–6 describe the program. The material error is the key’s wording about the amounts.",
+          "reviewedLines": [
+            4,
+            5,
+            6,
+            85,
+            88,
+            89,
+            91,
+            92,
+            93,
+            94
+          ]
+        }
+      ]
+    }
+  ],
+  "model": "gpt-6.2-sol",
+  "reviewCodeSHA256": "adaa41dfd4324c410f06ec5bcc20e50389a1ff7efe1e5e94a13211e0dd85f65a",
+  "articleSHA256": {
+    "dmv-2e04f057b6.md": "b511ce6cb4db4e98e7a8a32684b6269eccfa9cbc2f04ee12097303c7bfb39add",
+    "dmv-6fa6535771.md": "0dde93a32f4196355868e57b85f666037b1303cff8c0829ae290c40f5ca4c29f",
+    "dmv-70991a9ecc.md": "6e6307096be305d85bdebdce1d4fe4cdc5d4032d05796dcb3c1622dd9f53a156",
+    "dmv-7b385f82b9.md": "0adcc66ee0636836625ef8c60e47a6f1d045d1a9fe9187647c9ff96c4ae1ea27",
+    "studentaid-32010b0a91.md": "c8b9c907585cf577cfb39bdc91e60bc0891aef8c28c6ab29933fc504a0a2dfa6",
+    "studentaid-4bac541a04.md": "95351f406bb1f85ef4f8f7472d740c8546df372225bd72950bb329257aa66f15",
+    "studentaid-71efc6306e.md": "d00d75de788770f665f2795dfd75a032985c3e8d3cfb30601f704390ad1b5816",
+    "studentaid-7e03b86b50.md": "6ebcf3383d14ec3f07938da6bf7014eaa81e173229af38e0cbda543c13907681"
+  }
+}

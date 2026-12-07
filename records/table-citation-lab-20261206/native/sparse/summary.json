@@ -1,0 +1,90 @@
+{
+  "tiers": {
+    "luna": {
+      "dense": {
+        "supported": 11,
+        "correct": 12,
+        "offered": 461,
+        "citedOriginalTargets": 25,
+        "citedGoldTargets": 25,
+        "unresolvedAliases": 0,
+        "answersUsingAlias": 12,
+        "n": 12,
+        "meanPacketTokens": 1941.8,
+        "meanModelSeconds": 4.306,
+        "medianModelSeconds": 4.213,
+        "meanTokens": {
+          "input_tokens": 13126.8,
+          "cached_input_tokens": 5674.7,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 56.2,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "sparse": {
+        "supported": 10,
+        "correct": 11,
+        "offered": 25,
+        "citedOriginalTargets": 17,
+        "citedGoldTargets": 16,
+        "unresolvedAliases": 0,
+        "answersUsingAlias": 11,
+        "n": 12,
+        "meanPacketTokens": 1830.6,
+        "meanModelSeconds": 5.074,
+        "medianModelSeconds": 4.243,
+        "meanTokens": {
+          "input_tokens": 13015.6,
+          "cached_input_tokens": 6816,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 63.2,
+          "reasoning_output_tokens": 0
+        }
+      }
+    },
+    "sol": {
+      "dense": {
+        "supported": 12,
+        "correct": 12,
+        "offered": 461,
+        "citedOriginalTargets": 28,
+        "citedGoldTargets": 28,
+        "unresolvedAliases": 0,
+        "answersUsingAlias": 12,
+        "n": 12,
+        "meanPacketTokens": 1941.8,
+        "meanModelSeconds": 5.432,
+        "medianModelSeconds": 4.716,
+        "meanTokens": {
+          "input_tokens": 15176.8,
+          "cached_input_tokens": 8618.7,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 62.3,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "sparse": {
+        "supported": 10,
+        "correct": 12,
+        "offered": 25,
+        "citedOriginalTargets": 16,
+        "citedGoldTargets": 16,
+        "unresolvedAliases": 0,
+        "answersUsingAlias": 11,
+        "n": 12,
+        "meanPacketTokens": 1830.6,
+        "meanModelSeconds": 4.768,
+        "medianModelSeconds": 4.5,
+        "meanTokens": {
+          "input_tokens": 15065.6,
+          "cached_input_tokens": 8618.7,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 71.6,
+          "reasoning_output_tokens": 2.3
+        }
+      }
+    }
+  },
+  "blindedReviewCases": 45,
+  "adjudicatedAnswers": 1
+}

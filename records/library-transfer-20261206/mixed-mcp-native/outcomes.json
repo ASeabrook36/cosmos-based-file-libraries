@@ -1,0 +1,182 @@
+{
+  "comparisons": {
+    "detailed": {
+      "wins": 4,
+      "losses": 5,
+      "ties": 23,
+      "gainPP": -3.12,
+      "pairedClusterBootstrap95PP": [
+        -21.88,
+        15.62
+      ],
+      "familiesPP": {
+        "va": 25.0,
+        "ssa": -25.0,
+        "contract": 0,
+        "privacy": -12.5
+      },
+      "familyResample95PP": [
+        -18.75,
+        15.62
+      ],
+      "leaveOneFamilyOutPP": {
+        "va": -12.5,
+        "ssa": 4.17,
+        "contract": -4.17,
+        "privacy": 0
+      },
+      "tiersPP": {
+        "luna": -6.25,
+        "sol": 0
+      },
+      "clusters": 16
+    },
+    "nearby": {
+      "wins": 3,
+      "losses": 9,
+      "ties": 20,
+      "gainPP": -18.75,
+      "pairedClusterBootstrap95PP": [
+        -40.62,
+        0.0
+      ],
+      "familiesPP": {
+        "va": 0,
+        "ssa": -25.0,
+        "contract": -25.0,
+        "privacy": -25.0
+      },
+      "familyResample95PP": [
+        -25.0,
+        -6.25
+      ],
+      "leaveOneFamilyOutPP": {
+        "va": -25.0,
+        "ssa": -16.67,
+        "contract": -16.67,
+        "privacy": -16.67
+      },
+      "tiersPP": {
+        "luna": -31.25,
+        "sol": -6.25
+      },
+      "clusters": 16
+    }
+  },
+  "metrics": {
+    "luna/detailed": {
+      "n": 16,
+      "supported": 9,
+      "correct": 13,
+      "failed": 7,
+      "zeroOpens": 14,
+      "medianSeconds": 101.95,
+      "sourceTokens": 435.12,
+      "openingSDKText": 1836.88,
+      "firstUseSchemaInstructions": 279,
+      "amortizedVisible": 2022.0,
+      "firstUseWire": 465,
+      "followupWire": 316.69,
+      "grossInput": 28065.06,
+      "cachedInput": 21560,
+      "uncachedInput": 6505.06,
+      "output": 227.62,
+      "successful": 0.12
+    },
+    "luna/compact": {
+      "n": 16,
+      "supported": 8,
+      "correct": 12,
+      "failed": 0,
+      "zeroOpens": 7,
+      "medianSeconds": 151.54,
+      "sourceTokens": 547.88,
+      "openingSDKText": 561.62,
+      "firstUseSchemaInstructions": 125,
+      "amortizedVisible": 856.88,
+      "firstUseWire": 311,
+      "followupWire": 665.19,
+      "grossInput": 30559.12,
+      "cachedInput": 23904,
+      "uncachedInput": 6655.12,
+      "output": 227.44,
+      "successful": 0.75
+    },
+    "luna/nearby": {
+      "n": 16,
+      "supported": 13,
+      "correct": 15,
+      "failed": 0,
+      "zeroOpens": 16,
+      "medianSeconds": 174.54,
+      "sourceTokens": 1097,
+      "openingSDKText": 1097,
+      "firstUseSchemaInstructions": 0,
+      "amortizedVisible": 1232.25,
+      "firstUseWire": 0,
+      "followupWire": 0,
+      "grossInput": 12485.06,
+      "cachedInput": 8672,
+      "uncachedInput": 3813.06,
+      "output": 167.25,
+      "successful": 0
+    },
+    "sol/detailed": {
+      "n": 16,
+      "supported": 12,
+      "correct": 13,
+      "failed": 8,
+      "zeroOpens": 5,
+      "medianSeconds": 25.51,
+      "sourceTokens": 595.81,
+      "openingSDKText": 1836.88,
+      "firstUseSchemaInstructions": 279,
+      "amortizedVisible": 2436.38,
+      "firstUseWire": 465,
+      "followupWire": 1545,
+      "grossInput": 48360.19,
+      "cachedInput": 40360,
+      "uncachedInput": 8000.19,
+      "output": 393,
+      "successful": 0.88
+    },
+    "sol/compact": {
+      "n": 16,
+      "supported": 12,
+      "correct": 13,
+      "failed": 0,
+      "zeroOpens": 5,
+      "medianSeconds": 21.23,
+      "sourceTokens": 645.5,
+      "openingSDKText": 561.62,
+      "firstUseSchemaInstructions": 125,
+      "amortizedVisible": 983.06,
+      "firstUseWire": 311,
+      "followupWire": 1181.38,
+      "grossInput": 41806.06,
+      "cachedInput": 33872,
+      "uncachedInput": 7934.06,
+      "output": 308.19,
+      "successful": 1.31
+    },
+    "sol/nearby": {
+      "n": 16,
+      "supported": 13,
+      "correct": 14,
+      "failed": 0,
+      "zeroOpens": 16,
+      "medianSeconds": 17.34,
+      "sourceTokens": 1097,
+      "openingSDKText": 1097,
+      "firstUseSchemaInstructions": 0,
+      "amortizedVisible": 1232.25,
+      "firstUseWire": 0,
+      "followupWire": 0,
+      "grossInput": 20181.12,
+      "cachedInput": 17032,
+      "uncachedInput": 3149.12,
+      "output": 308.25,
+      "successful": 0
+    }
+  }
+}

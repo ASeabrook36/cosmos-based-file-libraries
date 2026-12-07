@@ -1,0 +1,9 @@
+# Compact evidence transfer
+
+The independently frozen ten-unit allocator is tested on the primary mixed library and the published A library. Its directory digest is 6e979dddf9171ac3267fb06a342b4dc2047dcaf7686c9481e7546617021f010a. The ranking and source dependencies come from frozen reader b00aee71ad3582e742a2438f6f27bb1b27bd370cce26f30184e8be6fdd29dc0d. The selection rule, location renderer and parameter of ten were finalized before the allocator developer opened either panel.
+
+Each four-arm main stage reuses the original 900-token flat, nearby and structural answers and blind grades when their complete input digests match. The new compact answer sees the same original question and instructions. Each four-arm secondary stage reuses compact and runs three original readers capped at the compact packet's actual token length for that specific question (minimum supported cap 48). Fully supported answers, original source tokens, metered input/output tokens, native latency and paired wins/losses are compared within each panel and model tier. The two tiers read the same questions.
+
+The first compact excerpt per source file carries the full path. Subsequent line ranges apply to that file until the next full path. Every excerpt carries original line and character offsets. The answer instruction explicitly requests canonical document-and-line citations. The shared blind grading rubric accepts equivalent unambiguous citation spelling and visible evidence, including scoped ranges. No grader instructions or answer prompts change for this condition.
+
+The historical evidence calibration informed candidate selection. These secondary model experiments are exploratory replication. The matched comparison measures evidence efficiency including the named reader's layout and granularity. Timing comparisons across resumed/reused stages can reflect service load and caching. The endpoint has no Azure dependencies.

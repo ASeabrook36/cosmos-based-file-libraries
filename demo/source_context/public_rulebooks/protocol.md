@@ -1,0 +1,9 @@
+# Frozen WCA answer comparison
+
+Compare 21 independently accepted historical questions using passage search, the original automatic context reader and the revised governing reader. Both answering models receive an identical tool schema, the same three ranked opening passages and up to three additional searches. Use two independent answers per question, reader and tier. Score the final answer with two blind reviews and adjudicate disagreements as in the shared protocol.
+
+Count strict, completely correct and source-supported answers first. Report all requested facts correct, all requested facts supported, model time, local MCP time, provider tokens, reformulations, and contrasts grouped by question. Independently replay each search and bound every returned range to unchanged publisher bytes. Separate edition provenance on line 3 from the substantive rule a document states. Check whether the governing reader changes opening or later packets. This WCA library has three pairs of rulebooks and guidelines and no stand-alone register.
+
+For sensitivity, identify citations spanning adjacent packets from the same original. A citation may span several returned ranges only when every original line in its inclusive interval was available somewhere in that trial. Inspect any strict scoring differences separately, preserving the frozen primary. For identified cases with a substantive dispute, use independent blind rereviews on the exact received evidence, including authored ancestry and the visible union of original coordinates. The hosted original text and verbatim prompts, quotes and model outputs remain in private receipts. Public results contain counts, digests, source coordinates and short original descriptions of any examples.
+
+Use the shared account guard at 80% and stop dispatching new provider calls before 23:00 UTC on December 3. Local verification incurs no model usage. [Shared protocol](../protocol.md)

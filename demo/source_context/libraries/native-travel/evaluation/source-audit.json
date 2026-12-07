@@ -1,0 +1,178 @@
+{
+  "goldSHA256": "990316ee440b6d9c6b7a77117f7452a144f0c6c1c9e79cf69f1ed8bf2943275e",
+  "documents": {
+    "breakdown.docx.md": "24cba36130a66d0273f604c51787d4d854e640545ca05eeb23c7625d53c33a99",
+    "rates26.xlsx.md": "0afffd1e79a2159052eac2c3e74c68726cf44db06bc4f4509ccef9b39ac8301c",
+    "rates27.xlsx.md": "287bfe2dedbd190b44a5ed6a5a3498f37b6fd6c83604e9fd411ac9b10dc9eae6",
+    "zip26.xlsx.md": "714e756c518b9af28cd35736adf6fcaf9d32385b9e0c4056ea7805f77956e09d",
+    "zip27.xlsx.md": "abafccf49945b56a4419b35b923e2b7881cf1609ca666c4bd60e63d805bd3983"
+  },
+  "reviews": [
+    {
+      "questions": [
+        {
+          "id": "N01",
+          "finding": "ok",
+          "reason": "The quoted title, header, and Mobile row match rates26.xlsx.md lines 1, 3, and 14. Line 14 lists $114 in FY26 Lodging Rate and $74 in FY26 M&IE. The question asks only for lodging."
+        },
+        {
+          "id": "N02",
+          "finding": "ok",
+          "reason": "The quoted title, header, and Marin row match rates27.xlsx.md lines 1, 3, and 43. Line 43 lists $92 in FY27 M&IE for Mill Valley / San Rafael / Novato across the full fiscal year."
+        },
+        {
+          "id": "N03",
+          "finding": "ok",
+          "reason": "The quoted title, header, and row match rates26.xlsx.md lines 1, 3, and 43. The requested December 1–March 31 Mammoth Lakes row lists $86 in FY26 M&IE. The adjacent seasons also list $86 in that column."
+        },
+        {
+          "id": "N04",
+          "finding": "ok",
+          "reason": "The quoted title, header, and row match rates27.xlsx.md lines 1, 3, and 14. Line 14 lists $152 in FY27 Lodging Rate for October 1–31, 2026. The $152 in line 16 applies to March–September 2027."
+        },
+        {
+          "id": "N05",
+          "finding": "ok",
+          "reason": "The exact title quoted from rates27.xlsx.md line 1 gives October 1, 2026 as the FY2027 effective date."
+        },
+        {
+          "id": "N06",
+          "finding": "ok",
+          "reason": "The quoted title, header, and standard CONUS row match rates26.xlsx.md lines 1, 3, and 5. Line 5 supports both amounts requested by the question, $110 lodging and $68 M&IE."
+        },
+        {
+          "id": "N07",
+          "finding": "ok",
+          "reason": "The quoted header and row match zip26.xlsx.md lines 1 and 8. The unique row for ZIP 06340 has FiscalYear 2026 and $124 in Oct. The effective date in rates26.xlsx.md line 1 places that column in October 2025."
+        },
+        {
+          "id": "N08",
+          "finding": "ok",
+          "reason": "The quoted header and row match zip27.xlsx.md lines 1 and 78. The unique FY2027 row for ZIP 94116 has $232 in Aug and $279 in the adjacent Sep column. The requested August 2027 value agrees with rates27.xlsx.md line 63."
+        },
+        {
+          "id": "N09",
+          "finding": "ok",
+          "reason": "The quoted header and row match zip26.xlsx.md lines 1 and 82. The unique FY2026 row for ZIP 95549 has $125 in Dec. The December 2025 value also agrees with the October–May season in rates26.xlsx.md line 37."
+        }
+      ],
+      "inputSHA256": "4c0d0a403bd06eec7b3e14049712f2d250346702eb080e38c0aece986b63be8b",
+      "usage": {
+        "input_tokens": 69647,
+        "cached_input_tokens": 10624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 757,
+        "reasoning_output_tokens": 44
+      }
+    },
+    {
+      "questions": [
+        {
+          "id": "N10",
+          "finding": "ok",
+          "reason": "zip27.xlsx.md line 64 lists $80 in Meals for ZIP 76005, the only field requested. The header and row quotations match lines 1 and 64."
+        },
+        {
+          "id": "N11",
+          "finding": "ok",
+          "reason": "The Nov cell for ZIP 12196 is $121 in zip26.xlsx.md line 18 and $129 in zip27.xlsx.md line 18. The question explicitly asks for both editions, and both header and row quotations match, including the extra space after Troy in FY2026."
+        },
+        {
+          "id": "N12",
+          "finding": "ok",
+          "reason": "The Apr cell for ZIP 95671 is $150 in zip26.xlsx.md line 86 and $156 in zip27.xlsx.md line 86. Both requested edition values are keyed, and the header and row quotations match."
+        },
+        {
+          "id": "N13",
+          "finding": "ok",
+          "reason": "The Jun cell for ZIP 01841 is $137 in both editions, at line 4 of zip26.xlsx.md and zip27.xlsx.md. The key correctly gives the value for each edition, and the header and row quotations match."
+        },
+        {
+          "id": "N14",
+          "finding": "ok",
+          "reason": "For ZIP 10458, zip26.xlsx.md line 15 gives Jan lodging of $179 and Jul lodging of $237. Both months are requested, and the quotations match lines 1 and 15."
+        },
+        {
+          "id": "N15",
+          "finding": "ok",
+          "reason": "For ZIP 20011, zip27.xlsx.md line 38 gives Feb lodging of $203 and Sep lodging of $287. The adjacent Mar and Aug cells are $295 and $192, respectively. The quotations match lines 1 and 38."
+        },
+        {
+          "id": "N16",
+          "finding": "ok",
+          "reason": "For ZIP 30311, zip26.xlsx.md line 46 gives Mar lodging of $197 and May lodging of $182. Both months are requested, and the quotations match lines 1 and 46."
+        },
+        {
+          "id": "N17",
+          "finding": "ok",
+          "reason": "In the separately named FY2025 breakdown, breakdown.docx.md line 8 gives $20 in the Lunch cell of the $74 total row. The title, header, and row quotations match lines 1, 5, and 8."
+        },
+        {
+          "id": "N18",
+          "finding": "ok",
+          "reason": "The question names the First & Last Day of Travel column in the FY2025 breakdown. Its single cell on the $92 total row is $69.00. The title, header, and row quotations match breakdown.docx.md lines 1, 5, and 11."
+        }
+      ],
+      "inputSHA256": "160c21a22fb646c6c3b1fcabf5cf4818e113c993a8252146bc24f0008c9041f2",
+      "usage": {
+        "input_tokens": 70660,
+        "cached_input_tokens": 10624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 735,
+        "reasoning_output_tokens": 68
+      }
+    },
+    {
+      "questions": [
+        {
+          "id": "N19",
+          "finding": "ok",
+          "reason": "Both requested values are supported. The Meals cell for ZIP 19032 is $80 in zip26.xlsx.md line 35, and the Dinner cell for the $80 tier is $33 in breakdown.docx.md line 9. The quoted headers, rows, and FY2025 title match."
+        },
+        {
+          "id": "N20",
+          "finding": "ok",
+          "reason": "Both requested values are supported. The Meals cell for ZIP 84058 is $74 in zip27.xlsx.md line 72, and the Breakfast cell for the $74 tier is $18 in breakdown.docx.md line 8. The quoted headers, rows, and FY2025 title match."
+        },
+        {
+          "id": "N21",
+          "finding": "ok",
+          "reason": "Both requested values are supported. The Meals cell for ZIP 14140 is $80 in zip27.xlsx.md line 26, the sole row for that ZIP. The First & Last Day of Travel cell for the $80 tier lists $60.00 in breakdown.docx.md line 9. The question asks for that listed amount, and the quotations match."
+        },
+        {
+          "id": "N22",
+          "finding": "ok",
+          "reason": "The Name and State cells for ZIP 80110 give Denver / Aurora, CO, in zip26.xlsx.md line 69. The only October-start row for that destination prints October 1 and October 31 in Season Begin and Season End in rates26.xlsx.md line 109. All three claims are requested, and the quotations match."
+        },
+        {
+          "id": "N23",
+          "finding": "ok",
+          "reason": "The Name and State cells for ZIP 07031 give Newark, NJ, in zip27.xlsx.md line 11. The only October-start row prints October 1, 2026 and December 31, 2026 in Season Begin and Season End in rates27.xlsx.md line 428. Line 430 repeats the lodging rate for September with its own season dates. All three claims are requested, and the quotations match."
+        },
+        {
+          "id": "N24",
+          "finding": "ok",
+          "reason": "The quoted master titles match. The standard CONUS lodging cells give $110 for FY2026 and $113 for FY2027, with the latter row ending September 30, 2027. The library supplies no FY2028 lodging amount, so the keyed abstention answers the conditional question. rates26.xlsx.md lines 1 and 5 and rates27.xlsx.md lines 1 and 5."
+        },
+        {
+          "id": "N25",
+          "finding": "ok",
+          "reason": "The quoted headers match. The FY2027 master provides lodging and M&IE, the ZIP matrix provides monthly rates and Meals, and the breakdown provides meal and incidental amounts. No source has a private-car mileage field, so withholding a cents-per-mile figure is correct. rates27.xlsx.md line 3, zip27.xlsx.md line 1, and breakdown.docx.md line 5."
+        },
+        {
+          "id": "N26",
+          "finding": "ok",
+          "reason": "The quotations match. February 2027 falls within the dates of the $113 standard lodging row, but that row’s Destination cell expressly limits it to standard CONUS coverage. The library supplies no Paris, France lodging allowance, so the keyed abstention answers the conditional question. rates27.xlsx.md lines 3 and 5 and breakdown.docx.md line 1."
+        }
+      ],
+      "inputSHA256": "f18bdbfd24f6d6268ebb5e9204b426f12ab1f30bbb39afa51940d79d48d9f888",
+      "usage": {
+        "input_tokens": 71639,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 862,
+        "reasoning_output_tokens": 67
+      }
+    }
+  ]
+}

@@ -308,6 +308,36 @@ def test_style_linked_level_wins_over_ignored_style_ilvl_and_numid_zero_suppress
     assert numbering(p, doc)["status"] == "suppressed"
 
 
+def test_numbering_uses_applied_style_link_before_inherited_link_and_preserves_direct_level():
+    doc = Document()
+    numbered(doc, doc.add_paragraph("Seed for numbering definition"))
+    parent = doc.styles.add_style("Contract heading", WD_STYLE_TYPE.PARAGRAPH)
+    child = doc.styles.add_style("Contract subheading", WD_STYLE_TYPE.PARAGRAPH)
+    child.base_style = parent
+    parent.element.get_or_add_pPr().get_or_add_numPr().append(element("numId", val=42))
+    abstract = next(n for n in doc.part.numbering_part.element if n.get(qn("w:abstractNumId")) == "42")
+    parent_level, child_level = abstract.findall(qn("w:lvl"))
+    parent_level.append(element("pStyle", val=parent.style_id))
+    p = doc.add_paragraph("Exit Plan", child)
+    assert numbering(p, doc)["properties"] == {"numId": 42, "ilvl": 0}
+    child_level.append(element("pStyle", val=child.style_id))
+    result = numbering(p, doc)
+    assert result["properties"] == {"numId": 42, "ilvl": 4}
+    assert result["origins"] == {"numId": "style:" + parent.style_id, "ilvl": "abstract-pStyle"}
+    assert result["status"] == "unresolved_preserved_properties"
+    p._p.get_or_add_pPr().get_or_add_numPr().append(element("ilvl", val=0))
+    assert numbering(p, doc)["origins"]["ilvl"] == "paragraph"
+    assert numbering(p, doc)["properties"]["ilvl"] == 0
+
+    unlinked = doc.styles.add_style("Contract detail", WD_STYLE_TYPE.PARAGRAPH)
+    unlinked.base_style = child
+    with pytest.raises(ValueError, match="ambiguous style-linked numbering level"):
+        numbering(doc.add_paragraph("Two inherited links", unlinked), doc)
+    parent_level.find(qn("w:pStyle")).set(qn("w:val"), child.style_id)
+    with pytest.raises(ValueError, match="ambiguous style-linked numbering level"):
+        numbering(doc.add_paragraph("Duplicate exact link", child), doc)
+
+
 def test_numbering_restart_and_overrides_preserved_without_inventing_labels():
     doc = fixture()
     num = next(n for n in doc.part.numbering_part.element if n.get(qn("w:numId")) == "42")

@@ -1,0 +1,43 @@
+{
+  "library": "Five complete CODATA constants tables as distributed in SciPy 1.18.1",
+  "source_file": "scipy/constants/_codata.py",
+  "source_sha256": "998eed721f0c84b23385c4a4e5436a79a0b6a4a3caf212e28b8fa9a440bc5c58",
+  "distribution": "https://pypi.org/project/scipy/1.18.1/",
+  "compiled_tables_origin": "https://physics.nist.gov/cuu/Constants/",
+  "historical_example": "https://physics.nist.gov/cuu/Constants/archive2018.html",
+  "license": "See LICENSE-scipy.txt",
+  "reproduce": "Run python prepare.py PATH/TO/scipy/constants/_codata.py from this directory. The script pins SHA-256.",
+  "scope": "Five full similarly formatted NIST-derived tabulations, one per edition (2006–2022). The 2002 excerpt in the source distribution is excluded. The files presented to the reader are mechanical Markdown pipe-table projections. Quantities, values, uncertainty, units, printed grouping and row order are preserved. These are repeated editions of a single publisher and table family, not five publishers or a test of native Excel ingestion. Question authors had access to these tables and no reader outputs. Gold quotes are pinned to the projected lines. Equivalent units, scientific notation and group/spacing are accepted. Gold requires column headings to demonstrate the role of each numeric field; a correct number alone is a separate factual criterion.",
+  "files": [
+    {
+      "name": "codata-2006.md",
+      "sha256": "9d5386ec9069185e1be7c7f98b5e1a4dc41f97b63e6dee1f5496a87182d729ae",
+      "data_rows": 326,
+      "bytes": 24432
+    },
+    {
+      "name": "codata-2010.md",
+      "sha256": "61a44e00acde3f800d8bffb7bc09e1817ec811e9e9fb40fd9320a0b24bfe14e2",
+      "data_rows": 335,
+      "bytes": 25227
+    },
+    {
+      "name": "codata-2014.md",
+      "sha256": "c33e0c1191f18ecad6ebce0e53fe502e616fc27540fade28294ac5a7f98a347a",
+      "data_rows": 335,
+      "bytes": 25471
+    },
+    {
+      "name": "codata-2018.md",
+      "sha256": "c97538d25b290d55b4686f1fc574a6101a1ccc60a623f26fc00172602e67652b",
+      "data_rows": 354,
+      "bytes": 27081
+    },
+    {
+      "name": "codata-2022.md",
+      "sha256": "416d29644ff90731c2cbdfecf36e435f89d49702763a1bdb8936aba36092d3a0",
+      "data_rows": 355,
+      "bytes": 27258
+    }
+  ]
+}

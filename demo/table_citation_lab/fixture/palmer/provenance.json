@@ -1,0 +1,71 @@
+{
+  "title": "Palmer Archipelago penguin measurements (raw data)",
+  "publisher": "Palmer Station Antarctica LTER and Kristen Gorman, distributed by Allison Horst, Alison Hill and Kristen Gorman in palmerpenguins",
+  "source": "https://allisonhorst.github.io/palmerpenguins/",
+  "publication": "https://doi.org/10.1371/journal.pone.0090081",
+  "datasetDOI": "https://doi.org/10.5281/zenodo.3960218",
+  "originalDataCitations": "See the three species-specific Environmental Data Initiative citations and Gorman et al. (2014) on the publisher page.",
+  "rights": "CC0 1.0 Universal for the Palmer penguin dataset. Source attribution and literature references retained. No artwork is distributed.",
+  "license": "https://github.com/allisonhorst/palmerpenguins/blob/main/LICENSE.md",
+  "downloaded": "2026-12-06",
+  "selection": "All 344 rows and all 17 columns of the source distribution. No filter by individual, island, condition or measurement completeness. Questions are selected for common measurement, comparison and data-quality tasks, not sampled from user traffic.",
+  "projection": "Partition by existing studyName and species to form nine Markdown documents. Preserve native column order, spelling, all values including NA, original precision, notes and within-partition order. Each scoped tuple (studyName, species, Individual ID) uniquely identifies a record. The same bare individual ID may refer to separate sampled birds across studies and species.",
+  "reproduce": "Run python demo/table_citation_lab/fixture/project.py using the compressed upstream snapshot.",
+  "files": [
+    {
+      "file": "pal0708-adelie.md",
+      "sha256": "63f051e5d30fdfd32ecdf7cf383d64fa3e4480edc78f75c13bd31e02112ca727",
+      "dataRows": 50
+    },
+    {
+      "file": "pal0708-chinstrap.md",
+      "sha256": "4db6afadf3bba340d5f2a7735f63b877750740503d8bf7f8c7ac9f27563fcaa5",
+      "dataRows": 26
+    },
+    {
+      "file": "pal0708-gentoo.md",
+      "sha256": "a676b287162de02a3e5f27b1547a71358abee2046caafdcebb04071c1a9a1403",
+      "dataRows": 34
+    },
+    {
+      "file": "pal0809-adelie.md",
+      "sha256": "609ca4efc7386106e456f59c4d383c3e065322041a010939ded665138244d79b",
+      "dataRows": 50
+    },
+    {
+      "file": "pal0809-chinstrap.md",
+      "sha256": "410ae12ccf797c929f803993bddb2976d3d4a2c3dcaa2befe71f0d3fdbde229e",
+      "dataRows": 18
+    },
+    {
+      "file": "pal0809-gentoo.md",
+      "sha256": "9d0cc9750ef49ce39ca2781f9b6b7a447d543fee4f41f939d0e20523b761df21",
+      "dataRows": 46
+    },
+    {
+      "file": "pal0910-adelie.md",
+      "sha256": "643ed62185e0fc1746b370606b6b88148524cc621294c255375362aee34eb3c5",
+      "dataRows": 52
+    },
+    {
+      "file": "pal0910-chinstrap.md",
+      "sha256": "40f40b46796582e25fc55aad69e356b05a728ea53895a0a585570f72b49c84ef",
+      "dataRows": 24
+    },
+    {
+      "file": "pal0910-gentoo.md",
+      "sha256": "c0a990a1b3ca1dcf0b5d2695c3f3df4cace386a5f0b8bbd21e5bcd26ba0f081e",
+      "dataRows": 44
+    }
+  ],
+  "upstream": [
+    {
+      "archive": "penguins_raw.csv.gz",
+      "source": "https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins_raw.csv",
+      "originalSHA256": "144f623143c9360fd77322a4f86acb06dc198814dbd2669724c63e6457b907bd",
+      "compressedSHA256": "53bec900575f0df6ec3c3ffa58e7707726f937184edbe7c684e3a9efb5a9f881",
+      "dataRows": 344
+    }
+  ],
+  "goldSHA256": "7be2357f7668350d9ffd530e61c012e30b127ff0b48ec1400088ffa36da3b5c8"
+}

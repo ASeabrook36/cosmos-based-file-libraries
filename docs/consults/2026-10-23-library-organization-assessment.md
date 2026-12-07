@@ -1,9 +1,7 @@
-Authored by Strategist v4.
-
 # Library organization assessment
 
-Date: 2026-10-23 (America/New_York). Updated 2026-10-24 with hybrid advice and the requested evidence plan.
-Reviewed snapshot: [39632f2](https://github.com/ASeabrook36/cosmos-based-file-libraries/tree/39632f2b1c8f2db7bee65323888228fbba83fee0).
+Date: 2026-10-23 (America/New_York). Updated 2026-10-24 with hybrid advice and the evaluation plan.
+Reviewed snapshot: `39632f2`.
 Status: technical consultation and recommendations; no new binding ruling, product decision, production approval, or authorization of spend.
 
 ## Judgment
@@ -14,7 +12,6 @@ The important transfer from Pragmantic Index is the mechanism: scope a vector se
 
 ## Basis and verification
 
-Read the canonical Strategist profile v4, firm charter and advisory structure, repository README, CLAUDE.md, spec, build plan (the repository's current phase record), evidence and prior review response. Root AGENTS.md and .github/copilot-instructions.md each returned GitHub API 404; no repository-specific authority envelope is assumed.
 
 Inspected container definitions and the search, document-store, ingestion, chunk-write, embedding and demo-agent paths. Read the committed Phase 0 canary and Phase 1 and Phase 3 filters records. Current snapshot's commit trailer identifies Claude Opus 5.5; this consultation uses a different model family. This is an architecture assessment, not a formal PR approval or complete conformance review.
 
@@ -28,7 +25,7 @@ Verified means inspection of code or committed machine output, not a fresh live 
 - Personal binding is immutable and checked on every search. It is a backstop to platform authorization, not a replacement for it: X-Agent-Id is trustworthy only when a trusted platform supplies it and enforces caller access.
 - Blob stores original bytes; Cosmos stores searchable text, metadata and vectors. Explicit scalar indexing and not returning vectors are appropriate cost choices.
 
-The spec currently describes shared libraries as attachable to official agents. Andrew's phrase “assignable to multiple agents” does not independently settle whether personal agents should also be allowed to attach shared libraries. The storage layout can support that behavior; changing the platform's attachment policy is an Andrew-owned product decision, not a reason to change partitioning.
+The spec currently describes shared libraries as attachable to official agents. The phrase “assignable to multiple agents” does not independently settle whether personal agents should also be allowed to attach shared libraries. The storage layout can support that behavior; changing the platform's attachment policy is an the study-owned product decision, not a reason to change partitioning.
 
 ## Qualifications that affect speed, scale and cost
 
@@ -80,7 +77,7 @@ Microsoft still asks users of vector search with hierarchical partition keys to 
 
 ## Follow-up: what hybrid would earn here
 
-Added 2026-10-24 at Andrew's request. This section records advice and a concrete evidence plan; it changes no accepted protocol, phase exit check, production configuration or spending authority.
+Scope clarification, 2026-10-24. This section records advice and a concrete evidence plan; it changes no accepted protocol, phase exit check, production configuration or spending authority.
 
 Hybrid combines semantic retrieval with lexical ranking. Its credible benefit here is finding distinctive names, product codes, identifiers, rare jargon and explicit wording that embeddings can overlook. Structured metadata filtering already works with vector search; dates, tags, authors and library isolation do not require hybrid. Lexical ranking of body text is also different from a guaranteed literal identifier lookup: tokenization and punctuation handling must be checked on the actual identifiers.
 
@@ -88,11 +85,11 @@ Recommendation: use vector-only search for the structural proof. Include exact-t
 
 Microsoft's [hybrid overview](https://learn.microsoft.com/en-us/azure/search/hybrid-search-overview) explains the semantic/lexical distinction and exact-term use cases. Its Azure AI Search relevance claims do not establish quality or economics for this Cosmos implementation.
 
-The current build plan already includes hybrid measurements. Deferring those is a recommendation for Andrew's scope decision, not a silent removal of an existing phase requirement. Leave the existing code and full-text index unchanged during the first structural comparison, so it measures the actual configuration.
+The current build plan already includes hybrid measurements. Deferring those is a recommendation for the scope decision, not a silent removal of an existing phase requirement. Leave the existing code and full-text index unchanged during the first structural comparison, so it measures the actual configuration.
 
 ## Concrete next evidence: three questions
 
-Extend the existing Phase 4 work rather than start a separate broad benchmark. The table specifies observations needed to answer Andrew's questions; the sequence below keeps the work bounded. Proposed counts are practical starting samples, not scientific acceptance thresholds.
+Extend the existing Phase 4 work rather than start a separate broad benchmark. The table specifies observations needed to answer the research questions; the sequence below keeps the work bounded. Proposed counts are practical starting samples, not scientific acceptance thresholds.
 
 | Question | Concrete comparison | What the result establishes |
 |---|---|---|
@@ -122,7 +119,7 @@ The three implementation concerns do not currently require changing `libraryId �
 
 Evidence that would justify reopening the foundational design includes settled queries contacting unrelated ranges, scans or index-quality failures at intended large-library sizes, or a popular library's capacity ceiling remaining inadequate after measured capacity and workload controls. Diagnose any failure against actual routing, query shape, SDK/service behavior and declared support before concluding that the keys are wrong.
 
-The measurements should expose performance curves and limitations. Andrew retains the decision on required scale, acceptable latency/quality, cost and any new live-resource commitment. A 1,000-library demonstration establishes only the tested topology and traffic; it does not certify arbitrary production scale. No tests have been executed by this documentation update.
+The measurements should expose performance curves and limitations. Deployment planning determines required scale, acceptable latency/quality, cost and any new live-resource commitment. A 1,000-library demonstration establishes only the tested topology and traffic; it does not certify arbitrary production scale. No tests have been executed by this documentation update.
 
 ## Sources
 

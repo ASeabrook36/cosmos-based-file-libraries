@@ -25,7 +25,7 @@ The fourth choice is a creation action, not a fourth ingestion provider. The cur
 
 ## Evidence and current implementation
 
-Inspected application behavior and experiment evidence at commit `4c89d60d627c69970f3b1cd01b1a498d53aeee46`. This assessment did not run new live benchmarks or inspect the operator's current Azure resources.
+Inspected application behavior and experiment evidence at commit `4c89d60d627c69970f3b1cd01b1a498d53aeee46`. This assessment did not run new live benchmarks or inspect the administrator's current Azure resources.
 
 - [README](../../README.md): the documented demo runs the API and worker locally against Azure services. Upload saves an original to Blob, creates a document record and sends a Service Bus ingestion message. The persistent Python worker consumes it. Container Apps hosting remains planned.
 - [Infrastructure](../../infra/main.bicep): provisions dependent services and identities, but does not host the normal API/worker.

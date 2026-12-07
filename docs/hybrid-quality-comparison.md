@@ -63,7 +63,7 @@ Preparation encountered two service failure types across these attempts:
 2. Two atomic creation attempts for the same planned replacement account used the
    same proven ARM template, region, serverless mode and container definitions.
    Both were rejected with `Invalid capability EnableNoSQLVectorSearch`, including
-   the retry after the operator removed a subscription spending limit.
+   the retry after the administrator removed a subscription spending limit.
 3. A separately reviewed two-stage attempt created that same empty account
    successfully, then received the identical capability error on Microsoft's
    documented enablement update. The update explicitly retained serverless.

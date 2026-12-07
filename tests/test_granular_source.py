@@ -7,7 +7,8 @@ import io
 import pytest
 from docx import Document
 from docx.enum.style import WD_STYLE_TYPE
-from docx.oxml import OxmlElement
+from docx.enum.text import WD_BREAK
+from docx.oxml import OxmlElement, parse_xml
 from docx.oxml.ns import qn
 
 from fli.chunking import Chunker, default_tokenizer
@@ -20,6 +21,7 @@ from fli.granular_source import (
     plain_sections,
     validate_sections,
 )
+from fli.presentation import project
 from fli.source_fidelity import original_blocks
 
 
@@ -153,6 +155,75 @@ def test_each_paragraph_can_be_selected_and_carries_exact_parent_and_cell_relati
     blank = next(s for s in sections if s["sourceStructure"]["paragraphs"][0]["text"] == "")
     assert blank["text"].endswith("<p></p>\n</table-cell>")
     assert blank["location"]["originalCoordinate"]["column"] == 0
+
+
+async def test_explicit_page_breaks_keep_their_original_positions_in_a_section_read():
+    from tests.test_granular_navigation import child_named, read, ready
+
+    document = Document()
+    document.add_heading("Terms", 1)
+    paragraph = document.add_paragraph()
+    first = paragraph.add_run("Line one")
+    first.add_break()
+    first.add_text("Line two")
+    second = paragraph.add_run("Before")
+    second.add_break(WD_BREAK.PAGE)
+    second.add_text("After <page-break/>")
+    document.add_page_break()
+    document.add_paragraph("Next paragraph")
+    source = bytes_for(document)
+    blocks, _ = original_blocks(source)
+    assert blocks[1]["paragraphs"][0]["runs"] == ["Line one\nLine two", "Before\fAfter <page-break/>"]
+    assert blocks[2]["paragraphs"][0]["text"] == "\f"
+
+    env = await ready(source=source)
+    evidence = read(env, child_named(env, None, "Terms")["readSelector"])
+    rows = evidence["documents"][0]["sections"]
+    assert evidence["selectionComplete"]
+    assert [row["text"] for row in rows] == [
+        "<p>Terms</p>",
+        "<p>Line one\nLine twoBefore<page-break/>After &lt;page-break/&gt;</p>",
+        "<p><page-break/></p>",
+        "<p>Next paragraph</p>",
+    ]
+    assert [row["location"]["paragraph"] for row in rows] == [1, 2, 3, 4]
+    assert all("page" not in row["location"] for row in rows)
+
+
+@pytest.mark.parametrize("element,kind", [("br", "column"), ("br", "unknown"), ("cr", "page")])
+def test_unsupported_word_breaks_still_refuse(element, kind):
+    document = Document()
+    document.add_paragraph("Before").add_run()._r.append(xml(element, type=kind))
+    with pytest.raises(ValueError, match="non-text run break"):
+        bind(bytes_for(document))
+
+
+def test_source_fidelity_alignment_with_page_breaks_preserves_original_and_checks_provider_text():
+    from fli import source_fidelity
+    from tests.test_source_fidelity import work
+
+    document = Document()
+    run = document.add_paragraph().add_run("Before")
+    run.add_break(WD_BREAK.PAGE)
+    run.add_text("After")
+    source = bytes_for(document)
+    text = "Before After"
+    analysis = {
+        "contentFormat": "markdown",
+        "stringIndexType": "unicodeCodePoint",
+        "content": text,
+        "paragraphs": [{"content": text, "spans": [{"offset": 0, "length": len(text)}]}],
+    }
+    job = work(source)
+    sections, _ = source_fidelity.source_sections(source, analysis, job)
+    source_fidelity.validate_sections(
+        sections, {"activeGeneration": 1, "sha256": job["sourceSha256"], "ingestionJob": job}
+    )
+    assert sections[0]["text"] == "<p>Before<page-break/>After</p>"
+    assert sections[0]["sourceStructure"]["paragraphs"][0]["provider"]["span"] == {"offset": 0, "length": len(text)}
+    analysis["content"] = analysis["paragraphs"][0]["content"] = "Before Other"
+    with pytest.raises(ValueError, match="paragraph mapping is not exact"):
+        source_fidelity.source_sections(source, analysis, job)
 
 
 def test_merge_continuations_and_cell_topology_are_preserved_in_original_paragraph_order():
@@ -382,3 +453,183 @@ def test_malformed_identity_containers_refuse_as_validation_errors(path, replace
     container[path[-1]] = replacement
     with pytest.raises(ValueError):
         validate_sections(sections, record)
+
+
+def alternate_drawing(requirement="wps", choice_text="Map", fallback_text="Old map"):
+    return parse_xml(f"""
+        <mc:AlternateContent xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+            xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+            xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape"
+            xmlns:v="urn:schemas-microsoft-com:vml"
+            xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"
+            xmlns:future="urn:future">
+          <mc:Choice Requires="{requirement}"><w:drawing><a:moveTo/>
+            <wps:txbx><w:txbxContent>
+               <w:p><w:r><w:t>{choice_text}</w:t></w:r></w:p>
+               <w:p><w:fldSimple w:instr=" REF location "><w:r><w:t>Point</w:t></w:r></w:fldSimple></w:p>
+            </w:txbxContent></wps:txbx></w:drawing></mc:Choice>
+          <mc:Fallback><w:pict><v:shape><v:textbox><w:txbxContent>
+            <w:p><w:r><w:t>{fallback_text}</w:t></w:r></w:p>
+          </w:txbxContent></v:textbox></v:shape></w:pict></mc:Fallback>
+        </mc:AlternateContent>""")
+
+
+@pytest.mark.parametrize(("requirement", "prefer_choice"), [("wps", True), ("w wps", True), ("future", False)])
+def test_drawing_text_appears_once_at_its_host_with_local_box_ordinals(requirement, prefer_choice):
+    doc = Document()
+    doc.add_heading("Location", level=1)
+    p = doc.add_paragraph("Before ")
+    container = alternate_drawing(requirement)
+    # A broken further alternative in the discarded branch must not be visited.
+    discarded_run = next(container[1 if prefer_choice else 0].iter(qn("w:r")))
+    discarded_run.append(alternate_drawing("undefined-prefix"))
+    p.add_run()._r.append(container)
+    p.add_run(" after")
+    doc.add_paragraph("Next")
+    sections, _, record = bind(bytes_for(doc))
+    validate_sections(sections, record)
+    assert [s["location"]["paragraph"] for s in sections] == [1, 2, 3]
+    block = sections[1]["sourceStructure"]["paragraphs"][0]
+    assert "fields" not in block
+    box = block["inlineObjects"][0]
+    expected = ["Map", "Point"] if prefer_choice else ["Old map"]
+    assert box["kind"] == "textBox" and box["offset"] == len("Before ")
+    assert [q["text"] for q in box["paragraphs"]] == expected
+    assert [q["ordinal"] for q in box["paragraphs"]] == list(range(1, len(expected) + 1))
+    assert block["text"] == "Before \n" + "\n".join(expected) + "\n after"
+    assert plain_sections(sections)[1].text == block["text"]
+    assert sections[1]["heading"] == "Location"
+    assert (
+        sections[1]["text"]
+        == "<p>Before <text-box>" + "\n".join(f"<p>{t}</p>" for t in expected) + "</text-box> after</p>"
+    )
+    if prefer_choice:
+        assert box["paragraphs"][1]["fields"][0]["attributes"]["instr"] == " REF location "
+        altered = copy.deepcopy(sections)
+        altered[1]["sourceStructure"]["paragraphs"][0]["inlineObjects"][0]["paragraphs"][1]["runs"] = ["Other"]
+        with pytest.raises(ValueError, match="runs differ"):
+            validate_sections(altered, record)
+
+
+def test_numbered_box_paragraph_uses_its_own_list_catalog_without_changing_the_host():
+    doc = Document()
+    p = doc.add_paragraph()
+    container = alternate_drawing()
+    p.add_run()._r.append(container)
+    from docx.text.paragraph import Paragraph
+
+    child = next(container[0].iter(qn("w:p")))
+    numbered(doc, Paragraph(child, doc), level=1)
+    sections, _, record = bind(bytes_for(doc))
+    validate_sections(sections, record)
+    host = sections[0]["sourceStructure"]["paragraphs"][0]
+    assert host["numbering"] is None
+    number = host["inlineObjects"][0]["paragraphs"][0]["numbering"]
+    assert number["properties"] == {"numId": 99, "ilvl": 1}
+    assert number["definitionSha256"] in sections[0]["sourceStructure"]["numberingDefinitions"]
+    assert '<text-box><list-item numId="99" level="1"' in sections[0]["text"]
+    evidence, _ = project(sections[0])
+    assert evidence["sourceStructure"] == {
+        "scope": "original-main-body",
+        "numberingMarkers": "unresolved_preserved_properties",
+        "fields": "cached-display-only",
+    }
+
+
+def test_font_symbol_in_control_wrapped_cell_retains_position_font_and_source_code():
+    doc = Document()
+    table = doc.add_table(rows=1, cols=2)
+    table.cell(0, 0).text = "Status"
+    cell = table.cell(0, 1)
+    p = cell.paragraphs[0]
+    run = p.add_run("A")
+    run._r.append(xml("sym", font='Wing & "Dings"', char="F050"))
+    run.add_text(" B")
+    other = p.add_run()
+    other._r.append(xml("sym", font="Other font", char="F050"))
+    # Word also permits a content control around an entire row or cell.
+    for node in (cell._tc, table.rows[0]._tr):
+        wrap = xml("sdt")
+        content = xml("sdtContent")
+        wrap.append(content)
+        node.addprevious(wrap)
+        content.append(node)
+    sections, _, record = bind(bytes_for(doc))
+    validate_sections(sections, record)
+    assert [s["location"]["originalCoordinate"]["column"] for s in sections] == [0, 1]
+    block = sections[1]["sourceStructure"]["paragraphs"][0]
+    assert block["runs"] == ["A\ufffc B", "\ufffc"]
+    assert block["inlineObjects"] == [
+        {"kind": "symbol", "offset": 1, "font": 'Wing & "Dings"', "char": "F050"},
+        {"kind": "symbol", "offset": 4, "font": "Other font", "char": "F050"},
+    ]
+    assert (
+        'A<symbol font="Wing &amp; &quot;Dings&quot;" char="F050"/> B<symbol font="Other font" char="F050"/>'
+        in sections[1]["text"]
+    )
+    assert plain_sections(sections)[1].text == 'A[Word symbol Wing & "Dings" 0xF050] B[Word symbol Other font 0xF050]'
+    block["inlineObjects"][1]["offset"] = 3
+    with pytest.raises(ValueError, match="symbol position differs"):
+        validate_sections(sections, record)
+
+
+@pytest.mark.parametrize("attrs", [{"char": "F050"}, {"font": "Wingdings"}, {"font": "Wingdings", "char": "ZZZZ"}])
+def test_incomplete_or_invalid_font_symbol_is_rejected(attrs):
+    doc = Document()
+    doc.add_paragraph("See ").add_run()._r.append(xml("sym", **attrs))
+    with pytest.raises(ValueError, match="invalid font symbol"):
+        bind(bytes_for(doc))
+
+
+def test_revision_in_selected_drawing_text_is_still_refused():
+    doc = Document()
+    container = alternate_drawing()
+    next(container[0].iter(qn("w:p"))).append(xml("moveTo"))
+    doc.add_paragraph("Before").add_run()._r.append(container)
+    with pytest.raises(ValueError, match="unsupported paragraph construct"):
+        bind(bytes_for(doc))
+
+
+def test_required_unknown_graphic_representation_without_fallback_is_refused():
+    doc = Document()
+    container = alternate_drawing("future")
+    container.remove(container[1])
+    doc.add_paragraph("Before").add_run()._r.append(container)
+    with pytest.raises(ValueError, match="no supported alternate representation"):
+        bind(bytes_for(doc))
+
+
+def test_alternate_run_formatting_preserves_displayed_text():
+    doc = Document()
+    run = doc.add_paragraph().add_run("Formatted text")
+    run._r.get_or_add_rPr().append(
+        parse_xml("""
+        <mc:AlternateContent xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+            xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+            xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml">
+          <mc:Choice Requires="w14"><w14:glow w14:rad="0"><w14:srgbClr w14:val="000000"/></w14:glow></mc:Choice>
+          <mc:Fallback><w:color w:val="000000"/></mc:Fallback>
+        </mc:AlternateContent>""")
+    )
+    sections, _, record = bind(bytes_for(doc))
+    validate_sections(sections, record)
+    assert plain_sections(sections)[0].text == "Formatted text"
+
+
+def test_nested_choice_resolves_prefix_declared_only_on_its_outer_alternate():
+    doc = Document()
+    outer = alternate_drawing()
+    doc.add_paragraph().add_run()._r.append(outer)
+    run = next(outer[0].iter(qn("w:r")))
+    # 'future' is in scope here, and occurs only in Requires inside the drawing.
+    run.append(
+        parse_xml("""
+        <mc:AlternateContent xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+            xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+          <mc:Choice Requires="future"><w:drawing/></mc:Choice>
+          <mc:Fallback><w:pict/></mc:Fallback>
+        </mc:AlternateContent>""")
+    )
+    sections, _, record = bind(bytes_for(doc))
+    validate_sections(sections, record)
+    assert plain_sections(sections)[0].text == "\nMap\nPoint\n"

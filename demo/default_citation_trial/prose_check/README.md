@@ -1,0 +1,5 @@
+# Negative controls for prose
+
+This check uses the complete story *The Gift of the Magi* and the full Apache License 2.0 in a separate two-document library. Both originals are archived. The projection removes Gutenberg packaging from the searchable story, preserves paragraph wording with normalized whitespace, and marks the license’s numbered section headings. Four questions and their expected source lines were locked before any retrieval. One real default MCP session per question per model checks if this feature changes the available cited evidence when the documents have no tables. The check tests neutrality, including for the interpretation question. It does not estimate model accuracy on fiction or the law. [Original story](https://www.gutenberg.org/ebooks/7256) · [Original license](https://www.apache.org/licenses/LICENSE-2.0.txt)
+
+Use `prepare.py --verify` and `run.py --tier luna --verify` or `--tier sol --verify` with the project Python environment to replay the recorded results without model calls.

@@ -1,5 +1,46 @@
 # Build plan
 
+**Local worksheet and table retrieval, December 3, 2026.** The local MCP demo
+can find a named row, recover its original title and ordered headers, and return
+the dates that distinguish neighboring values. On 12 fresh GSA questions run
+twice, single-search fully supported answers improved from 10/24 to 22/24
+on the larger model and from 10/24 to 18/24 on the smaller one. The downloadable
+SQLite example shares one worksheet header across revision-bound row records.
+All 342 rows in six workbooks reconstructed correctly. Azure deployment and
+request-unit testing are pending. [Design and paired results](automatic-source-context-20261203.md),
+[offline demo and database](../output/file-library-demo.zip), [local MCP quickstart](../demo/source_context/quickstart.md)
+
+**Hard local MCP accuracy study, December 3, 2026.** Literal passage search answered 48/48 short-library trials and 16/16 long-library trials correctly. Searchable headings reached 43/48 and 16/16. Adding original titles, table headers and effective-date rows corrected four of four previously failed source-only answers in a targeted diagnostic. [Complete results and offline source replays](hard-section-accuracy-20261203.md)
+
+**Local MCP section discovery, December 3, 2026.** Searchable authored headings
+are the default in the standalone local demo. The three primary configurations
+each passed 48/48; headings reduced total answering input by 26% versus passages
+alone. A 48-answer follow-up tested returning original evidence with a section
+result. [Results, limitations and the two-version procurement demo](local-section-discovery-pilot-20261203.md)
+
+**Word parser repair and replay, December 3, 2026.** Both previously rejected
+Word files now publish searchable passages. All three setups passed 7/9 on the
+originals. Across all twelve questions, the assistant opened a heading twice
+when offered. Keep the structure-aware index and navigation opt-in.
+[Replay scores, section choices and source-text costs](local-structure-parser-replay-20261203.md)
+
+**Pre-repair local indexing and presentation comparison, December 3, 2026.** The default
+indexed all three fresh originals and passed 7/9 answer checks. Both granular
+presentations passed 3/9 after their shared index rejected both Word files.
+On a separately selected compatible Word checklist, opening a heading recovered
+a missing verification procedure and matched the default answer. The two Word
+failures prompted the parser repair and replay above.
+[Three-way results and scoring sensitivity](local-structure-comparison-20261203.md)
+
+**Explicit section reads, December 3, 2026.** Granular passage hits now offer an
+action to open the immediate authored section. Nearby passages are still the
+default. The Word readers also recognize headings declared in custom styles.
+A [fresh nine-question comparison](section-choice-pilot-20261203.md) tested the
+existing tools with and without that action. GPT-5 mini never selected it in 27
+opportunities. The contract notice question had two missing points that a single
+section read could supply. Generated summaries for finding an unnamed file remain
+an open question. [Section-read contract and evidence](granular-source-navigation.md#opening-an-authored-section-from-a-search-hit)
+
 **Presentation and source-bookmark integration, 2026-11-06:** the user authorized
 integration of reviewed candidate `34d6fc6`. The
 [qualified presentation and bookmarks](granular-source-bookmarks.md) add shorter

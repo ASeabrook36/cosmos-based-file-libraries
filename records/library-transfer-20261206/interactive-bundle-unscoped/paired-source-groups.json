@@ -1,0 +1,220 @@
+{
+  "modelAnswersPerArm": 68,
+  "families": 6,
+  "byArm": {
+    "flat": {
+      "n": 68,
+      "fullySupported": 49,
+      "correct": 56,
+      "optionalCalls": 20,
+      "meanVisibleSourceTokens": 1145.5882352941176,
+      "meanFullModelTokens": 20520.0,
+      "meanUncachedInputTokens": 4155.661764705882,
+      "medianNativeSeconds": 46.85758000006899,
+      "p95NativeSeconds": 129.92746137254872,
+      "usage": {
+        "input_tokens": 1386841,
+        "cached_input_tokens": 1104256,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8519,
+        "reasoning_output_tokens": 285
+      }
+    },
+    "nearby": {
+      "n": 68,
+      "fullySupported": 49,
+      "correct": 53,
+      "optionalCalls": 22,
+      "meanVisibleSourceTokens": 1161.9558823529412,
+      "meanFullModelTokens": 22200.852941176472,
+      "meanUncachedInputTokens": 3834.8676470588234,
+      "medianNativeSeconds": 47.44125381251797,
+      "p95NativeSeconds": 139.0567055243999,
+      "usage": {
+        "input_tokens": 1500835,
+        "cached_input_tokens": 1240064,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8823,
+        "reasoning_output_tokens": 328
+      }
+    },
+    "bundle760": {
+      "n": 68,
+      "fullySupported": 53,
+      "correct": 56,
+      "optionalCalls": 18,
+      "meanVisibleSourceTokens": 949.2058823529412,
+      "meanFullModelTokens": 20202.382352941175,
+      "meanUncachedInputTokens": 3638.544117647059,
+      "medianNativeSeconds": 50.752069771056995,
+      "p95NativeSeconds": 130.4677948605502,
+      "usage": {
+        "input_tokens": 1365245,
+        "cached_input_tokens": 1117824,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8517,
+        "reasoning_output_tokens": 246
+      }
+    },
+    "bundle900": {
+      "n": 68,
+      "fullySupported": 55,
+      "correct": 58,
+      "optionalCalls": 14,
+      "meanVisibleSourceTokens": 1058.6911764705883,
+      "meanFullModelTokens": 19118.485294117647,
+      "meanUncachedInputTokens": 3722.8676470588234,
+      "medianNativeSeconds": 47.89035450015217,
+      "p95NativeSeconds": 139.1175093709957,
+      "usage": {
+        "input_tokens": 1291875,
+        "cached_input_tokens": 1038720,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8182,
+        "reasoning_output_tokens": 125
+      }
+    }
+  },
+  "paired": {
+    "bundle760 vs flat": {
+      "wins": 6,
+      "losses": 2,
+      "ties": 60,
+      "gainPP": 5.88,
+      "pairedClusterBootstrap95PP": [
+        5.71,
+        6.06
+      ],
+      "familiesPP": {
+        "studentaid": 8.33,
+        "fiction": -8.33,
+        "research": 16.67,
+        "dmv": 0,
+        "encyclopedia": 0,
+        "finance": 20.0
+      },
+      "familyResample95PP": [
+        -1.47,
+        13.64
+      ],
+      "leaveOneFamilyOutPP": {
+        "studentaid": 5.36,
+        "fiction": 8.93,
+        "research": 3.57,
+        "dmv": 7.14,
+        "encyclopedia": 6.9,
+        "finance": 3.45
+      },
+      "tiersPP": {
+        "luna": 2.94,
+        "sol": 8.82
+      },
+      "clusters": 7
+    },
+    "bundle760 vs nearby": {
+      "wins": 6,
+      "losses": 2,
+      "ties": 60,
+      "gainPP": 5.88,
+      "pairedClusterBootstrap95PP": [
+        5.71,
+        6.06
+      ],
+      "familiesPP": {
+        "studentaid": 0,
+        "fiction": 8.33,
+        "research": 8.33,
+        "dmv": 0,
+        "encyclopedia": 0,
+        "finance": 20.0
+      },
+      "familyResample95PP": [
+        1.43,
+        12.12
+      ],
+      "leaveOneFamilyOutPP": {
+        "studentaid": 7.14,
+        "fiction": 5.36,
+        "research": 5.36,
+        "dmv": 7.14,
+        "encyclopedia": 6.9,
+        "finance": 3.45
+      },
+      "tiersPP": {
+        "luna": 2.94,
+        "sol": 8.82
+      },
+      "clusters": 7
+    },
+    "bundle900 vs flat": {
+      "wins": 7,
+      "losses": 1,
+      "ties": 60,
+      "gainPP": 8.82,
+      "pairedClusterBootstrap95PP": [
+        8.57,
+        9.09
+      ],
+      "familiesPP": {
+        "studentaid": 8.33,
+        "fiction": 0,
+        "research": 0,
+        "dmv": 0,
+        "encyclopedia": 0,
+        "finance": 50.0
+      },
+      "familyResample95PP": [
+        0.0,
+        24.24
+      ],
+      "leaveOneFamilyOutPP": {
+        "studentaid": 8.93,
+        "fiction": 10.71,
+        "research": 10.71,
+        "dmv": 10.71,
+        "encyclopedia": 10.34,
+        "finance": 1.72
+      },
+      "tiersPP": {
+        "luna": 11.76,
+        "sol": 5.88
+      },
+      "clusters": 7
+    },
+    "bundle900 vs nearby": {
+      "wins": 8,
+      "losses": 2,
+      "ties": 58,
+      "gainPP": 8.82,
+      "pairedClusterBootstrap95PP": [
+        8.57,
+        9.09
+      ],
+      "familiesPP": {
+        "studentaid": 0,
+        "fiction": 16.67,
+        "research": -8.33,
+        "dmv": 0,
+        "encyclopedia": 0,
+        "finance": 50.0
+      },
+      "familyResample95PP": [
+        -2.94,
+        25.76
+      ],
+      "leaveOneFamilyOutPP": {
+        "studentaid": 10.71,
+        "fiction": 7.14,
+        "research": 12.5,
+        "dmv": 10.71,
+        "encyclopedia": 10.34,
+        "finance": 1.72
+      },
+      "tiersPP": {
+        "luna": 11.76,
+        "sol": 5.88
+      },
+      "clusters": 7
+    }
+  }
+}

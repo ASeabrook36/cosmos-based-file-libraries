@@ -1,0 +1,27 @@
+{
+  "databaseBytes": 364544,
+  "coldNewProcessOsCacheUncontrolled": {
+    "spawnThroughInitializeMs": {
+      "n": 24,
+      "median": 42.8875,
+      "p95": 44.2462
+    },
+    "spawnInitializeListThroughFirstTwoCellReplyMs": {
+      "n": 24,
+      "median": 43.0807,
+      "p95": 44.4535
+    },
+    "responseLineBytes": {
+      "n": 24,
+      "median": 2931.5,
+      "p95": 3079
+    },
+    "inProcessVerifiedDatabaseOpenOnlyMs": {
+      "n": 24,
+      "median": 2.3239,
+      "p95": 2.5837
+    }
+  },
+  "allMeasuredToolCalls": 1224,
+  "elapsedSeconds": 121.017
+}

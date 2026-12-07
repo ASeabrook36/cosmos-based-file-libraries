@@ -1,0 +1,614 @@
+[
+  {
+    "id": "K01",
+    "question": "For FY2026, I only have ZIP 02554. Can I quote one Meals amount from these ZIP records? If the amount varies, give the different dollar amounts.",
+    "unanswerable": false,
+    "category": "ambiguous_values",
+    "claims": [
+      {
+        "fact": "The distinct Meals amounts are $80 and $92.",
+        "coordinates": [
+          {
+            "file": "zip26.xlsx",
+            "row": 1,
+            "column": 20
+          },
+          {
+            "file": "zip26.xlsx",
+            "row": 596,
+            "column": 20
+          },
+          {
+            "file": "zip26.xlsx",
+            "row": 597,
+            "column": 20
+          }
+        ]
+      }
+    ],
+    "oracle": {
+      "year": 26,
+      "zip": "02554",
+      "field": "Meals",
+      "kind": "set"
+    }
+  },
+  {
+    "id": "K02",
+    "question": "What are the distinct April lodging amounts shown for ZIP 37721 in the FY2027 file? I have no county or locality for the trip.",
+    "unanswerable": false,
+    "category": "ambiguous_values",
+    "claims": [
+      {
+        "fact": "The distinct April lodging amounts are $113 and $129.",
+        "coordinates": [
+          {
+            "file": "zip27.xlsx",
+            "row": 1,
+            "column": 14
+          },
+          {
+            "file": "zip27.xlsx",
+            "row": 16299,
+            "column": 14
+          },
+          {
+            "file": "zip27.xlsx",
+            "row": 16300,
+            "column": 14
+          }
+        ]
+      }
+    ],
+    "oracle": {
+      "year": 27,
+      "zip": "37721",
+      "field": "Apr",
+      "kind": "set"
+    }
+  },
+  {
+    "id": "K03",
+    "question": "Our form has a single September lodging field for ZIP 27572. Does FY2026 provide just one value for that ZIP? Give the candidate amounts if it does not.",
+    "unanswerable": false,
+    "category": "ambiguous_values",
+    "claims": [
+      {
+        "fact": "The distinct September lodging amounts are $110 and $121 and $140.",
+        "coordinates": [
+          {
+            "file": "zip26.xlsx",
+            "row": 1,
+            "column": 19
+          },
+          {
+            "file": "zip26.xlsx",
+            "row": 11139,
+            "column": 19
+          },
+          {
+            "file": "zip26.xlsx",
+            "row": 11140,
+            "column": 19
+          },
+          {
+            "file": "zip26.xlsx",
+            "row": 11141,
+            "column": 19
+          }
+        ]
+      }
+    ],
+    "oracle": {
+      "year": 26,
+      "zip": "27572",
+      "field": "Sep",
+      "kind": "set"
+    }
+  },
+  {
+    "id": "K04",
+    "question": "ZIP 38401, county reported as “Williamson County, TN”. What August lodging amount does FY2027 show for that county?",
+    "unanswerable": false,
+    "category": "resolved_scope",
+    "claims": [
+      {
+        "fact": "The matching August lodging amount is $135.",
+        "coordinates": [
+          {
+            "file": "zip27.xlsx",
+            "row": 1,
+            "column": 18
+          },
+          {
+            "file": "zip27.xlsx",
+            "row": 16686,
+            "column": 18
+          }
+        ]
+      }
+    ],
+    "oracle": {
+      "year": 27,
+      "zip": "38401",
+      "field": "Aug",
+      "kind": "qualified",
+      "qualifier": "County",
+      "value": "Williamson County, TN"
+    }
+  },
+  {
+    "id": "K05",
+    "question": "For ZIP 15003, use the FY2026 entry named “Pittsburgh”. What is its February lodging amount?",
+    "unanswerable": false,
+    "category": "resolved_scope",
+    "claims": [
+      {
+        "fact": "The matching February lodging amount is $138.",
+        "coordinates": [
+          {
+            "file": "zip26.xlsx",
+            "row": 1,
+            "column": 12
+          },
+          {
+            "file": "zip26.xlsx",
+            "row": 5394,
+            "column": 12
+          }
+        ]
+      }
+    ],
+    "oracle": {
+      "year": 26,
+      "zip": "15003",
+      "field": "Feb",
+      "kind": "qualified",
+      "qualifier": "Name",
+      "value": "Pittsburgh"
+    }
+  },
+  {
+    "id": "K06",
+    "question": "The destination record for ZIP 95620 has LocationDefined printed as “Yolo”. Which Meals amount goes with that entry in FY2027?",
+    "unanswerable": false,
+    "category": "resolved_scope",
+    "claims": [
+      {
+        "fact": "The matching Meals amount is $80.",
+        "coordinates": [
+          {
+            "file": "zip27.xlsx",
+            "row": 1,
+            "column": 20
+          },
+          {
+            "file": "zip27.xlsx",
+            "row": 40695,
+            "column": 20
+          }
+        ]
+      }
+    ],
+    "oracle": {
+      "year": 27,
+      "zip": "95620",
+      "field": "Meals",
+      "kind": "qualified",
+      "qualifier": "LocationDefined",
+      "value": "Yolo"
+    }
+  },
+  {
+    "id": "K07",
+    "question": "For November in FY2026, our itinerary gives ZIP 97219 and the county “Washington County, OR”. How much lodging is on the matching row?",
+    "unanswerable": false,
+    "category": "resolved_scope",
+    "claims": [
+      {
+        "fact": "The matching November lodging amount is $132.",
+        "coordinates": [
+          {
+            "file": "zip26.xlsx",
+            "row": 1,
+            "column": 9
+          },
+          {
+            "file": "zip26.xlsx",
+            "row": 41228,
+            "column": 9
+          }
+        ]
+      }
+    ],
+    "oracle": {
+      "year": 26,
+      "zip": "97219",
+      "field": "Nov",
+      "kind": "qualified",
+      "qualifier": "County",
+      "value": "Washington County, OR"
+    }
+  },
+  {
+    "id": "K08",
+    "question": "For FY2027, do all listed entries for ZIP 24538 agree on the Meals amount? If they do, what amount can I use?",
+    "unanswerable": false,
+    "category": "agreement",
+    "claims": [
+      {
+        "fact": "The shared Meals amount is $68.",
+        "coordinates": [
+          {
+            "file": "zip27.xlsx",
+            "row": 1,
+            "column": 20
+          },
+          {
+            "file": "zip27.xlsx",
+            "row": 9911,
+            "column": 20
+          },
+          {
+            "file": "zip27.xlsx",
+            "row": 9912,
+            "column": 20
+          }
+        ]
+      }
+    ],
+    "oracle": {
+      "year": 27,
+      "zip": "24538",
+      "field": "Meals",
+      "kind": "shared"
+    }
+  },
+  {
+    "id": "K09",
+    "question": "Looking across the FY2026 rows for ZIP 47264, is there a shared March lodging amount? Give that amount if there is.",
+    "unanswerable": false,
+    "category": "agreement",
+    "claims": [
+      {
+        "fact": "The shared March lodging amount is $110.",
+        "coordinates": [
+          {
+            "file": "zip26.xlsx",
+            "row": 1,
+            "column": 13
+          },
+          {
+            "file": "zip26.xlsx",
+            "row": 20433,
+            "column": 13
+          },
+          {
+            "file": "zip26.xlsx",
+            "row": 20434,
+            "column": 13
+          }
+        ]
+      }
+    ],
+    "oracle": {
+      "year": 26,
+      "zip": "47264",
+      "field": "Mar",
+      "kind": "shared"
+    }
+  },
+  {
+    "id": "K10",
+    "question": "I need the July lodging amount for ZIP 19041, FY2027. If the listed destinations all have the same amount, just give that figure.",
+    "unanswerable": false,
+    "category": "agreement",
+    "claims": [
+      {
+        "fact": "The shared July lodging amount is $129.",
+        "coordinates": [
+          {
+            "file": "zip27.xlsx",
+            "row": 1,
+            "column": 17
+          },
+          {
+            "file": "zip27.xlsx",
+            "row": 7352,
+            "column": 17
+          },
+          {
+            "file": "zip27.xlsx",
+            "row": 7353,
+            "column": 17
+          }
+        ]
+      }
+    ],
+    "oracle": {
+      "year": 27,
+      "zip": "19041",
+      "field": "Jul",
+      "kind": "shared"
+    }
+  },
+  {
+    "id": "K11",
+    "question": "For ZIP 83716, FY2026, list each distinct destination Name in the ZIP file and the December lodging amount printed for it. I need the name-to-amount matches.",
+    "unanswerable": false,
+    "category": "conditional_list",
+    "claims": [
+      {
+        "fact": "Standard Rate has a December lodging amount of $110.",
+        "coordinates": [
+          {
+            "file": "zip26.xlsx",
+            "row": 1,
+            "column": 10
+          },
+          {
+            "file": "zip26.xlsx",
+            "row": 36617,
+            "column": 10
+          }
+        ]
+      },
+      {
+        "fact": "Sun Valley / Ketchum has a December lodging amount of $300.",
+        "coordinates": [
+          {
+            "file": "zip26.xlsx",
+            "row": 1,
+            "column": 10
+          },
+          {
+            "file": "zip26.xlsx",
+            "row": 36618,
+            "column": 10
+          }
+        ]
+      },
+      {
+        "fact": "Boise has a December lodging amount of $167.",
+        "coordinates": [
+          {
+            "file": "zip26.xlsx",
+            "row": 1,
+            "column": 10
+          },
+          {
+            "file": "zip26.xlsx",
+            "row": 36619,
+            "column": 10
+          }
+        ]
+      }
+    ],
+    "oracle": {
+      "year": 26,
+      "zip": "83716",
+      "field": "Dec",
+      "kind": "by_name"
+    }
+  },
+  {
+    "id": "K12",
+    "question": "For ZIP 28787, FY2027, list each distinct destination Name in the ZIP file and the June lodging amount printed for it. I need the name-to-amount matches.",
+    "unanswerable": false,
+    "category": "conditional_list",
+    "claims": [
+      {
+        "fact": "Standard Rate has a June lodging amount of $113.",
+        "coordinates": [
+          {
+            "file": "zip27.xlsx",
+            "row": 1,
+            "column": 16
+          },
+          {
+            "file": "zip27.xlsx",
+            "row": 11997,
+            "column": 16
+          }
+        ]
+      },
+      {
+        "fact": "Asheville has a June lodging amount of $125.",
+        "coordinates": [
+          {
+            "file": "zip27.xlsx",
+            "row": 1,
+            "column": 16
+          },
+          {
+            "file": "zip27.xlsx",
+            "row": 11998,
+            "column": 16
+          }
+        ]
+      }
+    ],
+    "oracle": {
+      "year": 27,
+      "zip": "28787",
+      "field": "Jun",
+      "kind": "by_name"
+    }
+  },
+  {
+    "id": "K13",
+    "question": "For ZIP 28382 in the county printed as “Cumberland County, NC”, what May lodging amount do the FY2026 and FY2027 ZIP files each list?",
+    "unanswerable": false,
+    "category": "version_scope",
+    "claims": [
+      {
+        "fact": "FY2026 shows May lodging of $124.",
+        "coordinates": [
+          {
+            "file": "zip26.xlsx",
+            "row": 1,
+            "column": 15
+          },
+          {
+            "file": "zip26.xlsx",
+            "row": 11662,
+            "column": 15
+          }
+        ]
+      },
+      {
+        "fact": "FY2027 shows May lodging of $129.",
+        "coordinates": [
+          {
+            "file": "zip27.xlsx",
+            "row": 1,
+            "column": 15
+          },
+          {
+            "file": "zip27.xlsx",
+            "row": 11662,
+            "column": 15
+          }
+        ]
+      }
+    ],
+    "oracle": [
+      {
+        "year": 26,
+        "zip": "28382",
+        "field": "May",
+        "kind": "qualified",
+        "qualifier": "County",
+        "value": "Cumberland County, NC"
+      },
+      {
+        "year": 27,
+        "zip": "28382",
+        "field": "May",
+        "kind": "qualified",
+        "qualifier": "County",
+        "value": "Cumberland County, NC"
+      }
+    ]
+  },
+  {
+    "id": "K14",
+    "question": "For ZIP 93618 without a county condition, list the distinct October lodging dollar amounts in FY2026, then in FY2027. Keep the two editions separate.",
+    "unanswerable": false,
+    "category": "version_scope",
+    "claims": [
+      {
+        "fact": "The distinct FY2026 October amounts are $129 and $131.",
+        "coordinates": [
+          {
+            "file": "zip26.xlsx",
+            "row": 1,
+            "column": 8
+          },
+          {
+            "file": "zip26.xlsx",
+            "row": 39741,
+            "column": 8
+          },
+          {
+            "file": "zip26.xlsx",
+            "row": 39742,
+            "column": 8
+          }
+        ]
+      },
+      {
+        "fact": "The distinct FY2027 October amounts are $136.",
+        "coordinates": [
+          {
+            "file": "zip27.xlsx",
+            "row": 1,
+            "column": 8
+          },
+          {
+            "file": "zip27.xlsx",
+            "row": 39741,
+            "column": 8
+          },
+          {
+            "file": "zip27.xlsx",
+            "row": 39742,
+            "column": 8
+          }
+        ]
+      }
+    ],
+    "oracle": [
+      {
+        "year": 26,
+        "zip": "93618",
+        "field": "Oct",
+        "kind": "set"
+      },
+      {
+        "year": 27,
+        "zip": "93618",
+        "field": "Oct",
+        "kind": "set"
+      }
+    ]
+  },
+  {
+    "id": "K15",
+    "question": "What January lodging amount does the FY2026 ZIP file show for 87574?",
+    "unanswerable": false,
+    "category": "detail_control",
+    "claims": [
+      {
+        "fact": "The January lodging amount is $122.",
+        "coordinates": [
+          {
+            "file": "zip26.xlsx",
+            "row": 1,
+            "column": 11
+          },
+          {
+            "file": "zip26.xlsx",
+            "row": 37805,
+            "column": 11
+          }
+        ]
+      }
+    ],
+    "oracle": {
+      "year": 26,
+      "zip": "87574",
+      "field": "Jan",
+      "kind": "single"
+    }
+  },
+  {
+    "id": "K16",
+    "question": "What Meals amount does the FY2027 ZIP file show for 73118?",
+    "unanswerable": false,
+    "category": "detail_control",
+    "claims": [
+      {
+        "fact": "The Meals amount is $80.",
+        "coordinates": [
+          {
+            "file": "zip27.xlsx",
+            "row": 1,
+            "column": 20
+          },
+          {
+            "file": "zip27.xlsx",
+            "row": 32125,
+            "column": 20
+          }
+        ]
+      }
+    ],
+    "oracle": {
+      "year": 27,
+      "zip": "73118",
+      "field": "Meals",
+      "kind": "single"
+    }
+  }
+]

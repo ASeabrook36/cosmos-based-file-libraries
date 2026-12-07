@@ -175,7 +175,8 @@ class Chunker:
         tokens = self.tokenizer.encode(section.heading)
         if len(tokens) <= self.heading_max:
             return section.heading, section.text
-        return self.tokenizer.decode(tokens[: self.heading_max]).strip(), f"{section.heading}\n{section.text}"
+        body = section.text if section.is_heading_paragraph else f"{section.heading}\n{section.text}"
+        return self.tokenizer.decode(tokens[: self.heading_max]).strip(), body
 
     def _window(self, sections: list[Section]) -> list[Piece]:
         out: list[Piece] = []
@@ -184,7 +185,7 @@ class Chunker:
             sentences = [s for s in split_sentences(text) if s]
             if not sentences:
                 continue
-            prefix = f"{heading}\n" if heading else ""
+            prefix = f"{heading}\n" if heading and not section.is_heading_paragraph else ""
             prefix_tokens = self.count(prefix) if prefix else 0
             budget = max(1, self.target - prefix_tokens)
             units: list[tuple[str, int]] = []

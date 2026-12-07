@@ -1,0 +1,25 @@
+# Hard accuracy study of section discovery
+
+## Question and decision
+
+Does section search improve the probability of a fully correct, source-supported answer when a plausible rule is superseded, local, prospective, or subject to an exception? Compare accuracy first, elapsed time second and quota usage third. Publish both directions of every paired comparison, including cases that neither interface solves. Distinguish a repeated win on a question from one success in a variable pair of runs.
+
+## Primary test
+
+An independent author creates unfamiliar fictional document families containing operational rules, near-neighbor alternatives, exceptions, registers and revisions. Both current and earlier material must be searchable. An earlier rule can be correct when the question concerns an earlier date. Keep original Markdown, chronology, line numbers, source digests, 24 questions and required facts. Include direct lookups and queries genuinely unanswerable from the library. Freeze the corpus and gold before querying the answers or rankings. Check source fidelity and scope independently. Generate descriptions from the texts alone.
+
+Run the same 24 questions twice per condition using the existing local MCP experiment model, prompts, passage scoring and tools. The base configuration searches passages and can open the containing section or search again. The headings configuration starts with the same original passage hits plus up to three authored section candidates. The descriptions configuration indexes and shows source-only descriptions with the heading paths. All three receive the same top three original passage hits and up to three additional MCP calls. Record each extra section query and its cost. Generated hints cannot satisfy a citation. All external model calls use ChatGPT-authenticated Codex with included quota; the reader and index run locally.
+
+Score 144 fresh answers. Two blinded reviewers check completeness, each material fact, its source and scope, and unsupported additions. Adjudicate disagreements. Preserve original reviews. Verify each cited source range was actually delivered. For cases with failed answers, repeat the answer using the gold source lines in isolation as a diagnostic. A supplied bounded source window cannot prove absence throughout a library. Keep failures with sufficient evidence visible. Report question-level variation, gains, regressions, exact source acquisition, valid equivalent citations, historical/current edition confusion, elapsed time, model usage and guard checks. Primary inference is limited to this authored workload.
+
+## Independent design confirmation
+
+An independently authored reserve has a different document family and 12 new questions. Seal its source, questions and rubric and keep all reserve queries out of implementation development. Freeze the new product method before release. The candidate follows explicit local Markdown references or distinctive literal identifiers into original source evidence. Following a reference does not decide authority, temporal applicability or precedence: the answer must establish those from the original evidence.
+
+Run four configurations twice per reserve question. Include passage search and passage-plus-headings as direct replication. Two additional configurations receive the same heading cards and the same number of extra source passage slots at section search. The control fills up to two slots with the next global passage hits, excluding the original three. The candidate seeks source-linked passages and fills unused slots from the same global ranking. Record actual source tokens and trace which references were used. Compare the candidate primarily with the matched extra-passage control. Keep the study unanswered until the method is frozen. If the documents contain no usable links or identifiers, report that explicitly. Avoid retrofitting documents to the candidate.
+
+## Mechanism and limitations
+
+For the most repeatable discordant cases, replay the original evidence packets without candidate descriptions or action history. Use a deterministic selection: compare each section condition with passages, prioritizing two passes against two fails, then largest remaining difference, in ascending question ID; retain up to the first two cases in each direction per comparison. Use equivalent final-answer prompts on each side's actually received originals, two fresh attempts and blind grading. This checks how much the documents delivered can explain. The selected episodes are a diagnostic, not an additional held-out accuracy estimate. Report all counts and any post-freeze issues separately.
+
+If the primary comparison saturates again, test a separately labelled time-constrained scenario on the same questions with one follow-up call per setup and the same evidence rules. Only claim an effect under that interaction budget. Neither the stress case nor the reserve changes the primary denominator. Save the source, prompts, outcomes and verification receipts. Stop before a projected quota overrun or any billable external model or Azure work.

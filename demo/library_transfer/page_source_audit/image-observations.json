@@ -1,0 +1,175 @@
+{
+  "V365": {
+    "classification": "explicit",
+    "ocrLineIDs": [
+      57,
+      62,
+      66
+    ],
+    "rationale": "The two requested product names appear below the named column in both the image and OCR. The answer joins two entries with an added conjunction, so a whole-answer substring misses them."
+  },
+  "V18964": {
+    "classification": "irrecoverable_ocr",
+    "ocrLineIDs": [
+      4,
+      7,
+      9,
+      72
+    ],
+    "rationale": "The handwritten date prepared reads 8/25/88 on the page. The field OCR reads 8 /25 /15 and a separate handwritten approval reads 8/25/ 58. A printed 8/88 accompanies the form number; it dates the template, leaving the request year indeterminate from the OCR. Word and line transcriptions have the same errors."
+  },
+  "V22080": {
+    "classification": "explicit",
+    "ocrLineIDs": [
+      18,
+      19,
+      20,
+      21
+    ],
+    "rationale": "The left column says PARKING RATES ON BACK followed by OF THIS RECEIPT. Both lines are intact in OCR, but the row ordering inserts Ticket and License fields from the right column between them."
+  },
+  "V47797": {
+    "classification": "recoverable_ocr",
+    "ocrLineIDs": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "rationale": "The voucher date is split across the preprinted date line. The OCR has February 8, at the upper right and 197 4 farther right on the same baseline. The interleaved voucher number at the left does not govern the date."
+  },
+  "V4746": {
+    "classification": "irrecoverable_ocr",
+    "ocrLineIDs": [
+      23,
+      24,
+      26,
+      27,
+      28,
+      29
+    ],
+    "rationale": "The original handwriting contains all ten digits in the cellular-phone field. The line and word transcriptions each omit a digit in the middle group. The neighboring home and fax fields contain different numbers, so they cannot supply the missing digit."
+  },
+  "V62995": {
+    "classification": "conflicting_ocr",
+    "ocrLineIDs": [
+      8,
+      9,
+      11,
+      12,
+      25,
+      35,
+      36,
+      37
+    ],
+    "rationale": "The handwritten claimed amount is 166.75. Its label and position are intact but both line and word OCR read 166.25. An indirect reconstruction from 58.75 paid plus 108.00 disallowed gives the correct sum, but transcriptions of the deduction also include 108.80 and malformed amounts. The page proves the key while exact verification from its OCR alone is uncertain."
+  },
+  "V476": {
+    "classification": "irrecoverable_ocr",
+    "ocrLineIDs": [
+      1,
+      2,
+      3
+    ],
+    "rationale": "The small heading beneath the date reads TOTAL UNITED STATES on the image. The complete OCR omits that country line; neither United nor States appears anywhere in the archived OCR words. The row values cannot identify the country."
+  },
+  "V64405": {
+    "classification": "recoverable_ocr",
+    "ocrLineIDs": [
+      4,
+      7,
+      55,
+      56,
+      57,
+      58
+    ],
+    "rationale": "The APS row and Satellite Symposia Permitted header intersect at a printed Yes. The aligned OCR entry reads es; the lost initial is recoverable from the repeated binary alternatives."
+  },
+  "V63203": {
+    "classification": "recoverable_ocr",
+    "ocrLineIDs": [
+      2,
+      13,
+      20,
+      24
+    ],
+    "rationale": "A large I supplies the initial of the word Information in a vertically stacked acronym diagram. The OCR starts NFORMATION; the other stacked expansion terms and page context support the answer."
+  },
+  "V56399": {
+    "classification": "recoverable_ocr",
+    "ocrLineIDs": [
+      52,
+      80,
+      81,
+      82
+    ],
+    "rationale": "The Plant and equipment / owned assets columns in the second financial table show Written Down Value and Written Down. OCR merges text across neighboring cells. The separate owned-and-leased subcategory has dash values, so a response should avoid applying the method to every subcategory."
+  },
+  "V60739": {
+    "classification": "conflicting_ocr",
+    "ocrLineIDs": [
+      3,
+      9,
+      42
+    ],
+    "rationale": "The raster shows the passenger name handwritten in the issuance area and the same name typed below in a different form field. OCR destroys the handwritten passenger name but preserves a name at the bottom by the payment information. It is a plausible reconstruction, but a cardholder need not be the passenger, so the OCR alone does not directly establish the named relationship."
+  },
+  "V47815": {
+    "classification": "irrecoverable_ocr",
+    "ocrLineIDs": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "rationale": "In the diagram a dashed arrow from the upper-right block points to the upper-left one. The text and rectangular word polygons identify the block labels, but do not encode which shapes the graphic connector joins."
+  },
+  "V56410": {
+    "classification": "irrecoverable_ocr",
+    "ocrLineIDs": [
+      38,
+      39,
+      40,
+      41
+    ],
+    "rationale": "The figure legend pairs a dotted swatch with Grants. OCR captures its text and those of the other two legend entries, but does not preserve any fill patterns, so none can be matched reliably to dotted bars."
+  },
+  "V59636": {
+    "classification": "recoverable_ocr",
+    "ocrLineIDs": [
+      3,
+      4,
+      5
+    ],
+    "rationale": "Magic Moments is the large, heavy printed title on the raster; adjacent nutrition text is handwritten. OCR combines them in one line. Individual word polygons make Magic and Moments the two tallest words, although font weight and handwriting style are absent."
+  },
+  "V64916": {
+    "classification": "irrecoverable_ocr",
+    "ocrLineIDs": [
+      1,
+      4,
+      5,
+      81,
+      85,
+      86,
+      87,
+      90,
+      91,
+      92,
+      95
+    ],
+    "rationale": "The raster shows a quantity of 18 for the posture chair, and the other printed quantities are smaller. OCR lets 678.60 divided by 37.70 recover that one row, but loses several competing quantities. A different row reads 8.00 instead of 96.00 for a total of 288.00. With that apparent quantity of 36 and another missing unit price, OCR alone cannot prove the requested maximum."
+  },
+  "V8560": {
+    "classification": "recoverable_ocr",
+    "ocrLineIDs": [
+      1,
+      2,
+      3,
+      7,
+      13
+    ],
+    "rationale": "The opening sentence of THE PRESIDENT identifies the founder, and the full name is intact in OCR. One OCR rendering substitutes T for I in CEI; the logo, organization heading and expanded name identify the organization."
+  }
+}

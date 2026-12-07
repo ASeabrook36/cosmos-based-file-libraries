@@ -1,0 +1,526 @@
+{
+  "summaries": {
+    "all": {
+      "paired": {
+        "correct": {
+          "governing": 7,
+          "flat190": 11,
+          "wins": 0,
+          "losses": 4,
+          "ties": 14,
+          "n": 18
+        },
+        "allQuotesResolve": {
+          "governing": 18,
+          "flat190": 18,
+          "wins": 0,
+          "losses": 0,
+          "ties": 18,
+          "n": 18
+        },
+        "support": {
+          "governing": 14,
+          "flat190": 14,
+          "wins": 1,
+          "losses": 1,
+          "ties": 16,
+          "n": 18
+        },
+        "coverage": {
+          "governing": 16,
+          "flat190": 17,
+          "wins": 1,
+          "losses": 2,
+          "ties": 15,
+          "n": 18
+        },
+        "grounded": {
+          "governing": 14,
+          "flat190": 14,
+          "wins": 1,
+          "losses": 1,
+          "ties": 16,
+          "n": 18
+        },
+        "fullySupported": {
+          "governing": 5,
+          "flat190": 9,
+          "wins": 0,
+          "losses": 4,
+          "ties": 14,
+          "n": 18
+        }
+      },
+      "resources": {
+        "flat190": {
+          "meanInput": 13456.5,
+          "meanOutput": 190.55555555555554,
+          "meanFullTokens": 13647.055555555555,
+          "meanShownTokens": 899.8888888888889,
+          "medianSeconds": 8.468576082999999,
+          "p95Seconds": 54.50108510449999,
+          "meanSeconds": 21.683943518333333,
+          "attempts": 18
+        },
+        "governing": {
+          "meanInput": 13467.277777777777,
+          "meanOutput": 183.61111111111111,
+          "meanFullTokens": 13650.888888888889,
+          "meanShownTokens": 900,
+          "medianSeconds": 9.7563837085,
+          "p95Seconds": 57.72259983755,
+          "meanSeconds": 25.939000409722222,
+          "attempts": 18
+        }
+      }
+    },
+    "luna": {
+      "paired": {
+        "correct": {
+          "governing": 4,
+          "flat190": 6,
+          "wins": 0,
+          "losses": 2,
+          "ties": 7,
+          "n": 9
+        },
+        "allQuotesResolve": {
+          "governing": 9,
+          "flat190": 9,
+          "wins": 0,
+          "losses": 0,
+          "ties": 9,
+          "n": 9
+        },
+        "support": {
+          "governing": 5,
+          "flat190": 6,
+          "wins": 0,
+          "losses": 1,
+          "ties": 8,
+          "n": 9
+        },
+        "coverage": {
+          "governing": 7,
+          "flat190": 9,
+          "wins": 0,
+          "losses": 2,
+          "ties": 7,
+          "n": 9
+        },
+        "grounded": {
+          "governing": 5,
+          "flat190": 6,
+          "wins": 0,
+          "losses": 1,
+          "ties": 8,
+          "n": 9
+        },
+        "fullySupported": {
+          "governing": 2,
+          "flat190": 4,
+          "wins": 0,
+          "losses": 2,
+          "ties": 7,
+          "n": 9
+        }
+      },
+      "resources": {
+        "flat190": {
+          "meanInput": 12422,
+          "meanOutput": 175.55555555555554,
+          "meanFullTokens": 12597.555555555555,
+          "meanShownTokens": 899.8888888888889,
+          "medianSeconds": 51.730939792,
+          "p95Seconds": 56.567172917,
+          "meanSeconds": 35.681803564666666,
+          "attempts": 9
+        },
+        "governing": {
+          "meanInput": 12432.777777777777,
+          "meanOutput": 168.22222222222223,
+          "meanFullTokens": 12601,
+          "meanShownTokens": 900,
+          "medianSeconds": 49.468139875,
+          "p95Seconds": 58.7471199752,
+          "meanSeconds": 44.62898488877778,
+          "attempts": 9
+        }
+      }
+    },
+    "candidateGain": {
+      "paired": {
+        "correct": {
+          "governing": 7,
+          "flat190": 9,
+          "wins": 0,
+          "losses": 2,
+          "ties": 14,
+          "n": 16
+        },
+        "allQuotesResolve": {
+          "governing": 16,
+          "flat190": 16,
+          "wins": 0,
+          "losses": 0,
+          "ties": 16,
+          "n": 16
+        },
+        "support": {
+          "governing": 13,
+          "flat190": 13,
+          "wins": 1,
+          "losses": 1,
+          "ties": 14,
+          "n": 16
+        },
+        "coverage": {
+          "governing": 14,
+          "flat190": 15,
+          "wins": 1,
+          "losses": 2,
+          "ties": 13,
+          "n": 16
+        },
+        "grounded": {
+          "governing": 13,
+          "flat190": 13,
+          "wins": 1,
+          "losses": 1,
+          "ties": 14,
+          "n": 16
+        },
+        "fullySupported": {
+          "governing": 5,
+          "flat190": 8,
+          "wins": 0,
+          "losses": 3,
+          "ties": 13,
+          "n": 16
+        }
+      },
+      "resources": {
+        "flat190": {
+          "meanInput": 13457.375,
+          "meanOutput": 179.375,
+          "meanFullTokens": 13636.75,
+          "meanShownTokens": 900,
+          "medianSeconds": 8.468576082999999,
+          "p95Seconds": 54.9602157295,
+          "meanSeconds": 23.3020983435625,
+          "attempts": 16
+        },
+        "governing": {
+          "meanInput": 13467.25,
+          "meanOutput": 177.375,
+          "meanFullTokens": 13644.625,
+          "meanShownTokens": 900,
+          "medianSeconds": 22.167489353999997,
+          "p95Seconds": 57.95027097925,
+          "meanSeconds": 28.042116145875,
+          "attempts": 16
+        }
+      }
+    },
+    "SUPPORTS": {
+      "paired": {
+        "correct": {
+          "governing": 4,
+          "flat190": 8,
+          "wins": 0,
+          "losses": 4,
+          "ties": 6,
+          "n": 10
+        },
+        "allQuotesResolve": {
+          "governing": 10,
+          "flat190": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 10,
+          "n": 10
+        },
+        "support": {
+          "governing": 8,
+          "flat190": 8,
+          "wins": 0,
+          "losses": 0,
+          "ties": 10,
+          "n": 10
+        },
+        "coverage": {
+          "governing": 10,
+          "flat190": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 10,
+          "n": 10
+        },
+        "grounded": {
+          "governing": 8,
+          "flat190": 8,
+          "wins": 0,
+          "losses": 0,
+          "ties": 10,
+          "n": 10
+        },
+        "fullySupported": {
+          "governing": 4,
+          "flat190": 7,
+          "wins": 0,
+          "losses": 3,
+          "ties": 7,
+          "n": 10
+        }
+      },
+      "resources": {
+        "flat190": {
+          "meanInput": 13460.1,
+          "meanOutput": 205.6,
+          "meanFullTokens": 13665.7,
+          "meanShownTokens": 899.8,
+          "medianSeconds": 8.468576082999999,
+          "p95Seconds": 53.499450110299996,
+          "meanSeconds": 19.245005716399998,
+          "attempts": 10
+        },
+        "governing": {
+          "meanInput": 13471.1,
+          "meanOutput": 205.8,
+          "meanFullTokens": 13676.9,
+          "meanShownTokens": 900,
+          "medianSeconds": 9.7563837085,
+          "p95Seconds": 58.502031404499995,
+          "meanSeconds": 25.2395424292,
+          "attempts": 10
+        }
+      }
+    },
+    "sol": {
+      "paired": {
+        "correct": {
+          "governing": 3,
+          "flat190": 5,
+          "wins": 0,
+          "losses": 2,
+          "ties": 7,
+          "n": 9
+        },
+        "allQuotesResolve": {
+          "governing": 9,
+          "flat190": 9,
+          "wins": 0,
+          "losses": 0,
+          "ties": 9,
+          "n": 9
+        },
+        "support": {
+          "governing": 9,
+          "flat190": 8,
+          "wins": 1,
+          "losses": 0,
+          "ties": 8,
+          "n": 9
+        },
+        "coverage": {
+          "governing": 9,
+          "flat190": 8,
+          "wins": 1,
+          "losses": 0,
+          "ties": 8,
+          "n": 9
+        },
+        "grounded": {
+          "governing": 9,
+          "flat190": 8,
+          "wins": 1,
+          "losses": 0,
+          "ties": 8,
+          "n": 9
+        },
+        "fullySupported": {
+          "governing": 3,
+          "flat190": 5,
+          "wins": 0,
+          "losses": 2,
+          "ties": 7,
+          "n": 9
+        }
+      },
+      "resources": {
+        "flat190": {
+          "meanInput": 14491,
+          "meanOutput": 205.55555555555554,
+          "meanFullTokens": 14696.555555555555,
+          "meanShownTokens": 899.8888888888889,
+          "medianSeconds": 8.056511792,
+          "p95Seconds": 9.2348499328,
+          "meanSeconds": 7.686083472,
+          "attempts": 9
+        },
+        "governing": {
+          "meanInput": 14501.777777777777,
+          "meanOutput": 199,
+          "meanFullTokens": 14700.777777777777,
+          "meanShownTokens": 900,
+          "medianSeconds": 7.416614834,
+          "p95Seconds": 8.604382658399999,
+          "meanSeconds": 7.249015930666666,
+          "attempts": 9
+        }
+      }
+    },
+    "candidateLoss": {
+      "paired": {
+        "correct": {
+          "governing": 0,
+          "flat190": 2,
+          "wins": 0,
+          "losses": 2,
+          "ties": 0,
+          "n": 2
+        },
+        "allQuotesResolve": {
+          "governing": 2,
+          "flat190": 2,
+          "wins": 0,
+          "losses": 0,
+          "ties": 2,
+          "n": 2
+        },
+        "support": {
+          "governing": 1,
+          "flat190": 1,
+          "wins": 0,
+          "losses": 0,
+          "ties": 2,
+          "n": 2
+        },
+        "coverage": {
+          "governing": 2,
+          "flat190": 2,
+          "wins": 0,
+          "losses": 0,
+          "ties": 2,
+          "n": 2
+        },
+        "grounded": {
+          "governing": 1,
+          "flat190": 1,
+          "wins": 0,
+          "losses": 0,
+          "ties": 2,
+          "n": 2
+        },
+        "fullySupported": {
+          "governing": 0,
+          "flat190": 1,
+          "wins": 0,
+          "losses": 1,
+          "ties": 1,
+          "n": 2
+        }
+      },
+      "resources": {
+        "flat190": {
+          "meanInput": 13449.5,
+          "meanOutput": 280,
+          "meanFullTokens": 13729.5,
+          "meanShownTokens": 899,
+          "medianSeconds": 8.7387049165,
+          "p95Seconds": 9.297972603849999,
+          "meanSeconds": 8.7387049165,
+          "attempts": 2
+        },
+        "governing": {
+          "meanInput": 13467.5,
+          "meanOutput": 233.5,
+          "meanFullTokens": 13701,
+          "meanShownTokens": 900,
+          "medianSeconds": 9.1140745205,
+          "p95Seconds": 10.28696563955,
+          "meanSeconds": 9.1140745205,
+          "attempts": 2
+        }
+      }
+    },
+    "REFUTES": {
+      "paired": {
+        "correct": {
+          "governing": 3,
+          "flat190": 3,
+          "wins": 0,
+          "losses": 0,
+          "ties": 8,
+          "n": 8
+        },
+        "allQuotesResolve": {
+          "governing": 8,
+          "flat190": 8,
+          "wins": 0,
+          "losses": 0,
+          "ties": 8,
+          "n": 8
+        },
+        "support": {
+          "governing": 6,
+          "flat190": 6,
+          "wins": 1,
+          "losses": 1,
+          "ties": 6,
+          "n": 8
+        },
+        "coverage": {
+          "governing": 6,
+          "flat190": 7,
+          "wins": 1,
+          "losses": 2,
+          "ties": 5,
+          "n": 8
+        },
+        "grounded": {
+          "governing": 6,
+          "flat190": 6,
+          "wins": 1,
+          "losses": 1,
+          "ties": 6,
+          "n": 8
+        },
+        "fullySupported": {
+          "governing": 1,
+          "flat190": 2,
+          "wins": 0,
+          "losses": 1,
+          "ties": 7,
+          "n": 8
+        }
+      },
+      "resources": {
+        "flat190": {
+          "meanInput": 13452,
+          "meanOutput": 171.75,
+          "meanFullTokens": 13623.75,
+          "meanShownTokens": 900,
+          "medianSeconds": 8.5741242705,
+          "p95Seconds": 56.24739486885,
+          "meanSeconds": 24.73261577075,
+          "attempts": 8
+        },
+        "governing": {
+          "meanInput": 13462.5,
+          "meanOutput": 155.875,
+          "meanFullTokens": 13618.375,
+          "meanShownTokens": 900,
+          "medianSeconds": 21.3280565,
+          "p95Seconds": 55.79555805185,
+          "meanSeconds": 26.813322885375,
+          "attempts": 8
+        }
+      }
+    }
+  },
+  "reviewAgreement": {
+    "twoInitialAgreeOnBothFlags": 34,
+    "adjudicated": 2
+  }
+}

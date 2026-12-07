@@ -1,10 +1,13 @@
 """Normal-agent delivery, continuity, delayed scopes and fail-closed restoration."""
 
 import copy
+import io
 import json
 from types import SimpleNamespace
 
 import pytest
+from docx import Document
+from docx.enum.style import WD_STYLE_TYPE
 
 from fli_demo.agent import Reply, ToolCall, _run_documents, build_tools, run_turn
 from fli_demo.navigation_refs import NavigationSession, target_of
@@ -19,6 +22,74 @@ def actor(env):
 
 def read_name(tools):
     return next(t["function"]["name"] for t in tools if t["function"]["name"].startswith("read_documents_"))
+
+
+async def test_search_hit_opens_inherited_word_heading_then_explicitly_expands_to_subsections():
+    document = Document()
+    clause = document.styles.add_style("Contract clause", WD_STYLE_TYPE.PARAGRAPH)
+    clause.base_style = document.styles["Heading 2"]
+    clause_alias = document.styles.add_style("Schedule clause", WD_STYLE_TYPE.PARAGRAPH)
+    clause_alias.base_style = clause
+    document.add_paragraph("Exit Plan", clause_alias)
+    document.add_paragraph("Submit the plan within six months.")
+    document.add_heading("Required items", level=3)
+    document.add_paragraph("List each handover contact.")
+    document.add_paragraph("Assistance period", clause)
+    document.add_paragraph("Give written notice.")
+    stream = io.BytesIO()
+    document.save(stream)
+
+    env = await ready(source=stream.getvalue(), name="schedule.docx")
+    hit = next(chunk for chunk in env.s.chunks.items.values() if "Submit the plan" in chunk["text"])
+    env.s.reader.order = [hit["id"]]
+
+    def chat(messages, tools):
+        last = messages[-1]
+        if last["role"] == "user":
+            search = next(t["function"]["name"] for t in tools if t["function"]["name"].startswith("search_library_"))
+            return Reply(None, [ToolCall("find-clause", search, json.dumps({"query": "submit the plan"}))])
+        payload = json.loads(last["content"])
+        if last["tool_call_id"] == "find-clause":
+            passage = payload["results"][0]
+            assert passage["heading"] == "Exit Plan"
+            args = {"reference": passage["actions"]["readSection"]}
+            return Reply(None, [ToolCall("own-content", read_name(tools), json.dumps(args))])
+
+        assert payload["selectionComplete"] and not payload["documentComplete"]
+        selected = payload["documents"][0]
+        (node,) = selected["selectionSummary"]["nodes"]
+        assert node["title"] == "Exit Plan"
+        sections = selected["sections"]
+        source = [(row["text"], row["citation"]) for row in sections]
+        own_content = [
+            ("<p>Exit Plan</p>", "schedule.docx (source paragraph 1)"),
+            ("<p>Submit the plan within six months.</p>", "schedule.docx (source paragraph 2)"),
+        ]
+        if last["tool_call_id"] == "own-content":
+            assert node["readScope"] == "own_content_excluding_authored_subsections"
+            assert source == own_content
+            args = {"reference": sections[-1]["actions"]["section"]}
+            return Reply(None, [ToolCall("include-subsections", read_name(tools), json.dumps(args))])
+        assert last["tool_call_id"] == "include-subsections"
+        assert node["readScope"] == "authored_subtree"
+        assert source == [
+            *own_content,
+            ("<p>Required items</p>", "schedule.docx (source paragraph 3)"),
+            ("<p>List each handover contact.</p>", "schedule.docx (source paragraph 4)"),
+        ]
+        return Reply("The plan is due within six months and lists handover contacts (schedule.docx, paragraphs 2–4).")
+
+    turn = run_turn(
+        chat,
+        env.index,
+        actor(env),
+        [],
+        "Open the clause about submitting the plan, then include its subsections.",
+        presentation="navigation",
+        image_inputs=False,
+    )
+    assert len(turn.searches) == 3
+    assert all(trace.library_id == env.lib and trace.error is None for trace in turn.searches)
 
 
 async def test_actual_model_view_canonical_evidence_and_named_id_diagnostics():

@@ -1,0 +1,1117 @@
+{
+  "groups": {
+    "all": {
+      "n": 24,
+      "methods": {
+        "flat": {
+          "supported": 9,
+          "officialSupported": 12,
+          "grounded": 21,
+          "justifiedAbstention": 16
+        },
+        "near": {
+          "supported": 9,
+          "officialSupported": 12,
+          "grounded": 21,
+          "justifiedAbstention": 11
+        },
+        "compact": {
+          "supported": 7,
+          "officialSupported": 11,
+          "grounded": 19,
+          "justifiedAbstention": 16
+        },
+        "withoutPointers": {
+          "supported": 7,
+          "officialSupported": 11,
+          "grounded": 19,
+          "justifiedAbstention": 15
+        },
+        "reinvest": {
+          "supported": 7,
+          "officialSupported": 10,
+          "grounded": 19,
+          "justifiedAbstention": 15
+        }
+      },
+      "pairedVsFlat": {
+        "near": {
+          "wins": 4,
+          "losses": 4,
+          "ties": 16,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -29.17,
+            29.17
+          ],
+          "familiesPP": {
+            "Software": -8.33,
+            "Legal": 8.33
+          },
+          "familyResample95PP": [
+            -8.33,
+            8.33
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": 8.33,
+            "Legal": -8.33
+          },
+          "tiersPP": {
+            "luna": 0,
+            "sol": 0
+          },
+          "clusters": 12
+        },
+        "compact": {
+          "wins": 0,
+          "losses": 2,
+          "ties": 22,
+          "gainPP": -8.33,
+          "pairedClusterBootstrap95PP": [
+            -20.83,
+            0.0
+          ],
+          "familiesPP": {
+            "Software": -8.33,
+            "Legal": -8.33
+          },
+          "familyResample95PP": [
+            -8.33,
+            -8.33
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": -8.33,
+            "Legal": -8.33
+          },
+          "tiersPP": {
+            "luna": -16.67,
+            "sol": 0
+          },
+          "clusters": 12
+        },
+        "withoutPointers": {
+          "wins": 1,
+          "losses": 3,
+          "ties": 20,
+          "gainPP": -8.33,
+          "pairedClusterBootstrap95PP": [
+            -20.83,
+            0.0
+          ],
+          "familiesPP": {
+            "Software": -8.33,
+            "Legal": -8.33
+          },
+          "familyResample95PP": [
+            -8.33,
+            -8.33
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": -8.33,
+            "Legal": -8.33
+          },
+          "tiersPP": {
+            "luna": -25.0,
+            "sol": 8.33
+          },
+          "clusters": 12
+        },
+        "reinvest": {
+          "wins": 1,
+          "losses": 3,
+          "ties": 20,
+          "gainPP": -8.33,
+          "pairedClusterBootstrap95PP": [
+            -20.83,
+            0.0
+          ],
+          "familiesPP": {
+            "Software": -8.33,
+            "Legal": -8.33
+          },
+          "familyResample95PP": [
+            -8.33,
+            -8.33
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": -8.33,
+            "Legal": -8.33
+          },
+          "tiersPP": {
+            "luna": -25.0,
+            "sol": 8.33
+          },
+          "clusters": 12
+        }
+      }
+    },
+    "luna": {
+      "n": 12,
+      "methods": {
+        "flat": {
+          "supported": 4,
+          "officialSupported": 6,
+          "grounded": 9,
+          "justifiedAbstention": 8
+        },
+        "near": {
+          "supported": 4,
+          "officialSupported": 6,
+          "grounded": 9,
+          "justifiedAbstention": 5
+        },
+        "compact": {
+          "supported": 2,
+          "officialSupported": 5,
+          "grounded": 7,
+          "justifiedAbstention": 8
+        },
+        "withoutPointers": {
+          "supported": 1,
+          "officialSupported": 5,
+          "grounded": 7,
+          "justifiedAbstention": 7
+        },
+        "reinvest": {
+          "supported": 1,
+          "officialSupported": 4,
+          "grounded": 7,
+          "justifiedAbstention": 7
+        }
+      },
+      "pairedVsFlat": {
+        "near": {
+          "wins": 2,
+          "losses": 2,
+          "ties": 8,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -33.33,
+            33.33
+          ],
+          "familiesPP": {
+            "Software": -16.67,
+            "Legal": 16.67
+          },
+          "familyResample95PP": [
+            -16.67,
+            16.67
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": 16.67,
+            "Legal": -16.67
+          },
+          "tiersPP": {
+            "luna": 0
+          },
+          "clusters": 12
+        },
+        "compact": {
+          "wins": 0,
+          "losses": 2,
+          "ties": 10,
+          "gainPP": -16.67,
+          "pairedClusterBootstrap95PP": [
+            -41.67,
+            0.0
+          ],
+          "familiesPP": {
+            "Software": -16.67,
+            "Legal": -16.67
+          },
+          "familyResample95PP": [
+            -16.67,
+            -16.67
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": -16.67,
+            "Legal": -16.67
+          },
+          "tiersPP": {
+            "luna": -16.67
+          },
+          "clusters": 12
+        },
+        "withoutPointers": {
+          "wins": 0,
+          "losses": 3,
+          "ties": 9,
+          "gainPP": -25.0,
+          "pairedClusterBootstrap95PP": [
+            -50.0,
+            0.0
+          ],
+          "familiesPP": {
+            "Software": -33.33,
+            "Legal": -16.67
+          },
+          "familyResample95PP": [
+            -33.33,
+            -16.67
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": -16.67,
+            "Legal": -33.33
+          },
+          "tiersPP": {
+            "luna": -25.0
+          },
+          "clusters": 12
+        },
+        "reinvest": {
+          "wins": 0,
+          "losses": 3,
+          "ties": 9,
+          "gainPP": -25.0,
+          "pairedClusterBootstrap95PP": [
+            -50.0,
+            0.0
+          ],
+          "familiesPP": {
+            "Software": -33.33,
+            "Legal": -16.67
+          },
+          "familyResample95PP": [
+            -33.33,
+            -16.67
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": -16.67,
+            "Legal": -33.33
+          },
+          "tiersPP": {
+            "luna": -25.0
+          },
+          "clusters": 12
+        }
+      }
+    },
+    "Software": {
+      "n": 12,
+      "methods": {
+        "flat": {
+          "supported": 6,
+          "officialSupported": 8,
+          "grounded": 10,
+          "justifiedAbstention": 7
+        },
+        "near": {
+          "supported": 5,
+          "officialSupported": 8,
+          "grounded": 10,
+          "justifiedAbstention": 4
+        },
+        "compact": {
+          "supported": 5,
+          "officialSupported": 8,
+          "grounded": 10,
+          "justifiedAbstention": 7
+        },
+        "withoutPointers": {
+          "supported": 5,
+          "officialSupported": 7,
+          "grounded": 9,
+          "justifiedAbstention": 6
+        },
+        "reinvest": {
+          "supported": 5,
+          "officialSupported": 7,
+          "grounded": 9,
+          "justifiedAbstention": 6
+        }
+      },
+      "pairedVsFlat": {
+        "near": {
+          "wins": 2,
+          "losses": 3,
+          "ties": 7,
+          "gainPP": -8.33,
+          "pairedClusterBootstrap95PP": [
+            -58.33,
+            41.67
+          ],
+          "familiesPP": {
+            "Software": -8.33
+          },
+          "familyResample95PP": [
+            -8.33,
+            -8.33
+          ],
+          "tiersPP": {
+            "luna": -16.67,
+            "sol": 0
+          },
+          "clusters": 6
+        },
+        "compact": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 11,
+          "gainPP": -8.33,
+          "pairedClusterBootstrap95PP": [
+            -25.0,
+            0.0
+          ],
+          "familiesPP": {
+            "Software": -8.33
+          },
+          "familyResample95PP": [
+            -8.33,
+            -8.33
+          ],
+          "tiersPP": {
+            "luna": -16.67,
+            "sol": 0
+          },
+          "clusters": 6
+        },
+        "withoutPointers": {
+          "wins": 1,
+          "losses": 2,
+          "ties": 9,
+          "gainPP": -8.33,
+          "pairedClusterBootstrap95PP": [
+            -25.0,
+            0.0
+          ],
+          "familiesPP": {
+            "Software": -8.33
+          },
+          "familyResample95PP": [
+            -8.33,
+            -8.33
+          ],
+          "tiersPP": {
+            "luna": -33.33,
+            "sol": 16.67
+          },
+          "clusters": 6
+        },
+        "reinvest": {
+          "wins": 1,
+          "losses": 2,
+          "ties": 9,
+          "gainPP": -8.33,
+          "pairedClusterBootstrap95PP": [
+            -25.0,
+            0.0
+          ],
+          "familiesPP": {
+            "Software": -8.33
+          },
+          "familyResample95PP": [
+            -8.33,
+            -8.33
+          ],
+          "tiersPP": {
+            "luna": -33.33,
+            "sol": 16.67
+          },
+          "clusters": 6
+        }
+      }
+    },
+    "materially_misleading": {
+      "n": 4,
+      "methods": {
+        "flat": {
+          "supported": 2,
+          "officialSupported": 4,
+          "grounded": 2,
+          "justifiedAbstention": 1
+        },
+        "near": {
+          "supported": 1,
+          "officialSupported": 2,
+          "grounded": 2,
+          "justifiedAbstention": 1
+        },
+        "compact": {
+          "supported": 2,
+          "officialSupported": 4,
+          "grounded": 2,
+          "justifiedAbstention": 1
+        },
+        "withoutPointers": {
+          "supported": 2,
+          "officialSupported": 4,
+          "grounded": 2,
+          "justifiedAbstention": 1
+        },
+        "reinvest": {
+          "supported": 2,
+          "officialSupported": 4,
+          "grounded": 2,
+          "justifiedAbstention": 1
+        }
+      },
+      "pairedVsFlat": {
+        "near": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 3,
+          "gainPP": -25.0,
+          "pairedClusterBootstrap95PP": [
+            -25.0,
+            -25.0
+          ],
+          "familiesPP": {
+            "Software": 0,
+            "Legal": -50.0
+          },
+          "familyResample95PP": [
+            -50.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": -50.0,
+            "Legal": 0
+          },
+          "tiersPP": {
+            "luna": 0,
+            "sol": -50.0
+          },
+          "clusters": 2
+        },
+        "compact": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 4,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "Software": 0,
+            "Legal": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": 0,
+            "Legal": 0
+          },
+          "tiersPP": {
+            "luna": 0,
+            "sol": 0
+          },
+          "clusters": 2
+        },
+        "withoutPointers": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 4,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "Software": 0,
+            "Legal": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": 0,
+            "Legal": 0
+          },
+          "tiersPP": {
+            "luna": 0,
+            "sol": 0
+          },
+          "clusters": 2
+        },
+        "reinvest": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 4,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "Software": 0,
+            "Legal": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": 0,
+            "Legal": 0
+          },
+          "tiersPP": {
+            "luna": 0,
+            "sol": 0
+          },
+          "clusters": 2
+        }
+      }
+    },
+    "sol": {
+      "n": 12,
+      "methods": {
+        "flat": {
+          "supported": 5,
+          "officialSupported": 6,
+          "grounded": 12,
+          "justifiedAbstention": 8
+        },
+        "near": {
+          "supported": 5,
+          "officialSupported": 6,
+          "grounded": 12,
+          "justifiedAbstention": 6
+        },
+        "compact": {
+          "supported": 5,
+          "officialSupported": 6,
+          "grounded": 12,
+          "justifiedAbstention": 8
+        },
+        "withoutPointers": {
+          "supported": 6,
+          "officialSupported": 6,
+          "grounded": 12,
+          "justifiedAbstention": 8
+        },
+        "reinvest": {
+          "supported": 6,
+          "officialSupported": 6,
+          "grounded": 12,
+          "justifiedAbstention": 8
+        }
+      },
+      "pairedVsFlat": {
+        "near": {
+          "wins": 2,
+          "losses": 2,
+          "ties": 8,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -33.33,
+            33.33
+          ],
+          "familiesPP": {
+            "Software": 0,
+            "Legal": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": 0,
+            "Legal": 0
+          },
+          "tiersPP": {
+            "sol": 0
+          },
+          "clusters": 12
+        },
+        "compact": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "Software": 0,
+            "Legal": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": 0,
+            "Legal": 0
+          },
+          "tiersPP": {
+            "sol": 0
+          },
+          "clusters": 12
+        },
+        "withoutPointers": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 11,
+          "gainPP": 8.33,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            25.0
+          ],
+          "familiesPP": {
+            "Software": 16.67,
+            "Legal": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            16.67
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": 0,
+            "Legal": 16.67
+          },
+          "tiersPP": {
+            "sol": 8.33
+          },
+          "clusters": 12
+        },
+        "reinvest": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 11,
+          "gainPP": 8.33,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            25.0
+          ],
+          "familiesPP": {
+            "Software": 16.67,
+            "Legal": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            16.67
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": 0,
+            "Legal": 16.67
+          },
+          "tiersPP": {
+            "sol": 8.33
+          },
+          "clusters": 12
+        }
+      }
+    },
+    "supported": {
+      "n": 16,
+      "methods": {
+        "flat": {
+          "supported": 6,
+          "officialSupported": 6,
+          "grounded": 15,
+          "justifiedAbstention": 11
+        },
+        "near": {
+          "supported": 8,
+          "officialSupported": 10,
+          "grounded": 15,
+          "justifiedAbstention": 6
+        },
+        "compact": {
+          "supported": 5,
+          "officialSupported": 5,
+          "grounded": 13,
+          "justifiedAbstention": 11
+        },
+        "withoutPointers": {
+          "supported": 4,
+          "officialSupported": 6,
+          "grounded": 13,
+          "justifiedAbstention": 10
+        },
+        "reinvest": {
+          "supported": 4,
+          "officialSupported": 5,
+          "grounded": 13,
+          "justifiedAbstention": 10
+        }
+      },
+      "pairedVsFlat": {
+        "near": {
+          "wins": 4,
+          "losses": 2,
+          "ties": 10,
+          "gainPP": 12.5,
+          "pairedClusterBootstrap95PP": [
+            -25.0,
+            50.0
+          ],
+          "familiesPP": {
+            "Software": 0,
+            "Legal": 25.0
+          },
+          "familyResample95PP": [
+            0.0,
+            25.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": 25.0,
+            "Legal": 0
+          },
+          "tiersPP": {
+            "sol": 12.5,
+            "luna": 12.5
+          },
+          "clusters": 8
+        },
+        "compact": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 15,
+          "gainPP": -6.25,
+          "pairedClusterBootstrap95PP": [
+            -18.75,
+            0.0
+          ],
+          "familiesPP": {
+            "Software": 0,
+            "Legal": -12.5
+          },
+          "familyResample95PP": [
+            -12.5,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": -12.5,
+            "Legal": 0
+          },
+          "tiersPP": {
+            "sol": 0,
+            "luna": -12.5
+          },
+          "clusters": 8
+        },
+        "withoutPointers": {
+          "wins": 0,
+          "losses": 2,
+          "ties": 14,
+          "gainPP": -12.5,
+          "pairedClusterBootstrap95PP": [
+            -31.25,
+            0.0
+          ],
+          "familiesPP": {
+            "Software": -12.5,
+            "Legal": -12.5
+          },
+          "familyResample95PP": [
+            -12.5,
+            -12.5
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": -12.5,
+            "Legal": -12.5
+          },
+          "tiersPP": {
+            "sol": 0,
+            "luna": -25.0
+          },
+          "clusters": 8
+        },
+        "reinvest": {
+          "wins": 0,
+          "losses": 2,
+          "ties": 14,
+          "gainPP": -12.5,
+          "pairedClusterBootstrap95PP": [
+            -31.25,
+            0.0
+          ],
+          "familiesPP": {
+            "Software": -12.5,
+            "Legal": -12.5
+          },
+          "familyResample95PP": [
+            -12.5,
+            -12.5
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": -12.5,
+            "Legal": -12.5
+          },
+          "tiersPP": {
+            "sol": 0,
+            "luna": -25.0
+          },
+          "clusters": 8
+        }
+      }
+    },
+    "Legal": {
+      "n": 12,
+      "methods": {
+        "flat": {
+          "supported": 3,
+          "officialSupported": 4,
+          "grounded": 11,
+          "justifiedAbstention": 9
+        },
+        "near": {
+          "supported": 4,
+          "officialSupported": 4,
+          "grounded": 11,
+          "justifiedAbstention": 7
+        },
+        "compact": {
+          "supported": 2,
+          "officialSupported": 3,
+          "grounded": 9,
+          "justifiedAbstention": 9
+        },
+        "withoutPointers": {
+          "supported": 2,
+          "officialSupported": 4,
+          "grounded": 10,
+          "justifiedAbstention": 9
+        },
+        "reinvest": {
+          "supported": 2,
+          "officialSupported": 3,
+          "grounded": 10,
+          "justifiedAbstention": 9
+        }
+      },
+      "pairedVsFlat": {
+        "near": {
+          "wins": 2,
+          "losses": 1,
+          "ties": 9,
+          "gainPP": 8.33,
+          "pairedClusterBootstrap95PP": [
+            -25.0,
+            50.0
+          ],
+          "familiesPP": {
+            "Legal": 8.33
+          },
+          "familyResample95PP": [
+            8.33,
+            8.33
+          ],
+          "tiersPP": {
+            "luna": 16.67,
+            "sol": 0
+          },
+          "clusters": 6
+        },
+        "compact": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 11,
+          "gainPP": -8.33,
+          "pairedClusterBootstrap95PP": [
+            -25.0,
+            0.0
+          ],
+          "familiesPP": {
+            "Legal": -8.33
+          },
+          "familyResample95PP": [
+            -8.33,
+            -8.33
+          ],
+          "tiersPP": {
+            "luna": -16.67,
+            "sol": 0
+          },
+          "clusters": 6
+        },
+        "withoutPointers": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 11,
+          "gainPP": -8.33,
+          "pairedClusterBootstrap95PP": [
+            -25.0,
+            0.0
+          ],
+          "familiesPP": {
+            "Legal": -8.33
+          },
+          "familyResample95PP": [
+            -8.33,
+            -8.33
+          ],
+          "tiersPP": {
+            "luna": -16.67,
+            "sol": 0
+          },
+          "clusters": 6
+        },
+        "reinvest": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 11,
+          "gainPP": -8.33,
+          "pairedClusterBootstrap95PP": [
+            -25.0,
+            0.0
+          ],
+          "familiesPP": {
+            "Legal": -8.33
+          },
+          "familyResample95PP": [
+            -8.33,
+            -8.33
+          ],
+          "tiersPP": {
+            "luna": -16.67,
+            "sol": 0
+          },
+          "clusters": 6
+        }
+      }
+    },
+    "supported_with_snapshot_scope": {
+      "n": 4,
+      "methods": {
+        "flat": {
+          "supported": 1,
+          "officialSupported": 2,
+          "grounded": 4,
+          "justifiedAbstention": 4
+        },
+        "near": {
+          "supported": 0,
+          "officialSupported": 0,
+          "grounded": 4,
+          "justifiedAbstention": 4
+        },
+        "compact": {
+          "supported": 0,
+          "officialSupported": 2,
+          "grounded": 4,
+          "justifiedAbstention": 4
+        },
+        "withoutPointers": {
+          "supported": 1,
+          "officialSupported": 1,
+          "grounded": 4,
+          "justifiedAbstention": 4
+        },
+        "reinvest": {
+          "supported": 1,
+          "officialSupported": 1,
+          "grounded": 4,
+          "justifiedAbstention": 4
+        }
+      },
+      "pairedVsFlat": {
+        "near": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 3,
+          "gainPP": -25.0,
+          "pairedClusterBootstrap95PP": [
+            -25.0,
+            -25.0
+          ],
+          "familiesPP": {
+            "Software": -50.0,
+            "Legal": 0
+          },
+          "familyResample95PP": [
+            -50.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": 0,
+            "Legal": -50.0
+          },
+          "tiersPP": {
+            "luna": -50.0,
+            "sol": 0
+          },
+          "clusters": 2
+        },
+        "compact": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 3,
+          "gainPP": -25.0,
+          "pairedClusterBootstrap95PP": [
+            -25.0,
+            -25.0
+          ],
+          "familiesPP": {
+            "Software": -50.0,
+            "Legal": 0
+          },
+          "familyResample95PP": [
+            -50.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": 0,
+            "Legal": -50.0
+          },
+          "tiersPP": {
+            "luna": -50.0,
+            "sol": 0
+          },
+          "clusters": 2
+        },
+        "withoutPointers": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 2,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "Software": 0,
+            "Legal": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": 0,
+            "Legal": 0
+          },
+          "tiersPP": {
+            "luna": -50.0,
+            "sol": 50.0
+          },
+          "clusters": 2
+        },
+        "reinvest": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 2,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "Software": 0,
+            "Legal": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "Software": 0,
+            "Legal": 0
+          },
+          "tiersPP": {
+            "luna": -50.0,
+            "sol": 50.0
+          },
+          "clusters": 2
+        }
+      }
+    }
+  },
+  "providerAttempts": 73
+}

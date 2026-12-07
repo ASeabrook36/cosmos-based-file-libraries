@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">
+<title>What did the reader actually see? · the library</title>
+<style>
+:root{font:16px/1.55 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172e30;background:#f6f5ef;--line:#c9d1c8;--teal:#125649}*{box-sizing:border-box}body{margin:0}main{width:min(1160px,calc(100% - 48px));margin:36px auto 56px}h1,h2,p{margin:0 0 .65rem}h1,h2{font-family:"Iowan Old Style",Georgia,serif;line-height:1.1;font-weight:500}h1{font-size:clamp(40px,6vw,75px);max-width:950px;letter-spacing:-.05em}h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.035em}header>p{max-width:78ch}header,section{padding:24px 0;border-bottom:1px solid var(--line)}.controls,.twoup,.title{display:flex;gap:18px}.controls{align-items:flex-end;flex-wrap:wrap;margin:12px 0}label{display:block;font-size:.83rem;font-weight:650}select{display:block;margin-top:4px;padding:8px 30px 8px 10px;border:1px solid #899c93;background:white;border-radius:4px;font:inherit;color:inherit;max-width:100%}blockquote{font-family:Georgia,serif;font-size:1.4rem;margin:18px 0 22px;padding-left:16px;border-left:3px solid #72a091}.twoup>article{flex:1;min-width:0;padding:19px 20px 16px;background:#fffef9;border:1px solid var(--line);border-top:4px solid #64867c;border-radius:4px}article h3{margin:0;font-size:1.06rem}.status{font-size:.9rem;font-weight:650;color:#2f6755;margin:6px 0 13px}.miss{color:#875528}.answer{white-space:pre-wrap}.measure,.note{font-size:.85rem;color:#4c605b}.measure{padding:10px 0 4px;border-top:1px solid var(--line)}summary{cursor:pointer;font-weight:600;color:var(--teal);padding:6px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.48 ui-monospace,monospace;max-height:340px;overflow:auto;background:#f5f4ea;padding:10px;border-radius:3px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:.9rem}th,td{padding:.65rem .6rem;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}th{font-weight:650;color:#335b54}th:nth-child(-n+2),td:nth-child(-n+2){text-align:left}td:last-child{font-weight:700}.note{margin-top:10px}footer{padding:16px 0;font-size:.85rem;color:#425f54}a{color:var(--teal)}:focus-visible{outline:3px solid #246b70;outline-offset:2px}@media(max-width:720px){main{width:calc(100% - 26px);margin-top:12px}.twoup{flex-direction:column}.controls{gap:8px}td,th{padding:.5rem .3rem}.twoup>article{padding:12px}select{font-size:16px}}
+.controls label{min-width:0;max-width:100%}.answer{overflow-wrap:anywhere}@media(max-width:720px){.controls select{max-width:calc(100vw - 30px)}}
+</style></head><body><main>
+<header><h1>What did the reader actually see?</h1><p>One search can bring a linked article, several passages on the same topic, or a table row with the dates that give its numbers meaning. Choose a question to compare the answers and see every excerpt the models received.</p></header>
+<section aria-labelledby="cases"><h2 id="cases">Replay a real search</h2>
+<div class="controls"><label>Question<select id="example"></select></label><label>Answer model<select id="tier"><option value="luna">GPT-6-Luna</option><option value="sol">GPT-6.2-Sol</option></select></label><label>Comparison reader<select id="ordinary"></select></label></div>
+<blockquote id="question"></blockquote><div class="twoup" id="panels" aria-live="polite"></div>
+<p class="note">The examples include successes and misses. Each model saw the question and its own original excerpts. Two independent reviews checked completeness and citations. A third review resolved disagreements. Session times include model work on a shared host.</p></section>
+<section aria-labelledby="results"><h2 id="results">How often were answers fully supported?</h2><p>Each entry counts answers from two models. Several rows reuse questions to isolate a change in the reader or library. Read each row as its own comparison.</p><div class="scroll"><table><thead><tr><th scope="col">Setting</th><th scope="col">Structure used</th><th scope="col">Passages</th><th scope="col">With neighbors</th><th scope="col">With structure</th></tr></thead><tbody>{{ROWS}}</tbody></table></div>
+<p class="note">In the named-file comparison, both agents could open more evidence twice. The 95% interval for the structure reader's gain over passages spans −3.65 to +4.69 percentage points.</p>
+<p>On 24 financial questions answered by both models, selecting rows with their headers gave {{ROW160}} fully supported answers. An equally sized 160-token opening that returned a whole table when it fit and mixed-size passages otherwise scored {{TABLE160}}. The same comparison reader scored {{TABLE900}} with up to 900 tokens.</p></section>
+<footer>Local the library retrieval experiment · All evidence in this replay is included in this file. <a href="../library-transfer-20261206.md">Methods and result records</a></footer>
+</main><script id="receipts" type="application/json">{{DATA}}</script><script>
+const data=JSON.parse(document.querySelector('#receipts').textContent);
+const elem=(name,text,cls)=>{const e=document.createElement(name);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};
+const example=document.querySelector('#example'),tier=document.querySelector('#tier'),ordinary=document.querySelector('#ordinary');
+data.cases.forEach((c,i)=>{const o=elem('option',c.label);o.value=i;example.append(o)});
+const selected=data.cases.findIndex(c=>c.id===location.hash.slice(1));
+if(selected>=0)example.value=String(selected);
+function fold(title,body,source){const d=elem('details');d.append(elem('summary',title),elem(source?'pre':'p',body));return d}
+function pane(key,record,interactive){
+  const article=elem('article');
+  article.append(elem('h3',data.arms[key]),elem('p',record.supported?'Fully supported':'Incomplete or unsupported',record.supported?'status':'status miss'),elem('p',record.answer,'answer'));
+  const stats=[record.evidenceTokens.toLocaleString()+' evidence tokens',record.fullTokens.toLocaleString()+' total model tokens',record.seconds+' seconds'];
+  if(interactive)stats.push(record.followups.length+' follow-up '+(record.followups.length===1?'call':'calls'));
+  article.append(elem('p',stats.join(' · '),'measure'),fold('Read the opening evidence',record.evidence,true));
+  record.followups.forEach((op,i)=>article.append(fold('Read follow-up '+(i+1)+' · '+op.tool,JSON.stringify(op.arguments,null,2)+'\n\n'+op.evidence,true)));
+  article.append(fold('Read the grading decision',record.reason,false));
+  return article;
+}
+function draw(){
+  const c=data.cases[Number(example.value)], run=c.runs[tier.value], previous=ordinary.value;
+  ordinary.replaceChildren(...c.baselines.map(key=>{const o=elem('option',data.arms[key]);o.value=key;return o}));
+  ordinary.value=c.baselines.includes(previous)?previous:c.baselines[0];
+  document.querySelector('#question').textContent=c.question;
+  document.querySelector('#panels').replaceChildren(pane(ordinary.value,run[ordinary.value],c.interactive),pane(c.candidate,run[c.candidate],c.interactive));
+}
+[example,tier,ordinary].forEach(x=>x.addEventListener('change',draw));draw();
+</script></body></html>

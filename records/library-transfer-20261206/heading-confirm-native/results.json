@@ -1,0 +1,2232 @@
+{
+  "groups": {
+    "sol": {
+      "scores": {
+        "flat190-original": {
+          "n": 32,
+          "supported": 22,
+          "correct": 22,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 7.3679099878063425,
+          "meanInput": 14329.1875,
+          "meanOutput": 85.375,
+          "medianAnswerSeconds": 5.6674593745
+        },
+        "near190-original": {
+          "n": 32,
+          "supported": 21,
+          "correct": 21,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 7.133924387744628,
+          "meanInput": 14329.90625,
+          "meanOutput": 84.25,
+          "medianAnswerSeconds": 5.499704874999999
+        },
+        "flat190-path": {
+          "n": 32,
+          "supported": 22,
+          "correct": 22,
+          "failed": 0,
+          "meanSourceTokens": 899.96875,
+          "meanLookupMs": 8.726748637855053,
+          "meanInput": 14329.21875,
+          "meanOutput": 86.0625,
+          "medianAnswerSeconds": 5.3657091455
+        },
+        "near190-path": {
+          "n": 32,
+          "supported": 22,
+          "correct": 22,
+          "failed": 0,
+          "meanSourceTokens": 899.96875,
+          "meanLookupMs": 7.86603766027838,
+          "meanInput": 14330,
+          "meanOutput": 78.9375,
+          "medianAnswerSeconds": 5.596374812500001
+        }
+      },
+      "contrasts": {
+        "flat190-path/flat190-original": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 32,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "A": 0,
+            "B": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 0,
+            "B": 0
+          },
+          "tiersPP": {
+            "sol": 0
+          },
+          "clusters": 32
+        },
+        "flat190-path/near190-original": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 31,
+          "gainPP": 3.12,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            9.38
+          ],
+          "familiesPP": {
+            "A": 0,
+            "B": 6.25
+          },
+          "familyResample95PP": [
+            0.0,
+            6.25
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 6.25,
+            "B": 0
+          },
+          "tiersPP": {
+            "sol": 3.12
+          },
+          "clusters": 32
+        },
+        "near190-path/flat190-original": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 32,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "A": 0,
+            "B": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 0,
+            "B": 0
+          },
+          "tiersPP": {
+            "sol": 0
+          },
+          "clusters": 32
+        },
+        "near190-path/near190-original": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 31,
+          "gainPP": 3.12,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            9.38
+          ],
+          "familiesPP": {
+            "A": 0,
+            "B": 6.25
+          },
+          "familyResample95PP": [
+            0.0,
+            6.25
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 6.25,
+            "B": 0
+          },
+          "tiersPP": {
+            "sol": 3.12
+          },
+          "clusters": 32
+        }
+      }
+    },
+    "natural/A": {
+      "scores": {
+        "flat190-original": {
+          "n": 24,
+          "supported": 18,
+          "correct": 18,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 6.756124668754637,
+          "meanInput": 13297.833333333334,
+          "meanOutput": 84.70833333333333,
+          "medianAnswerSeconds": 6.668958854
+        },
+        "near190-original": {
+          "n": 24,
+          "supported": 16,
+          "correct": 18,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 6.811735996355613,
+          "meanInput": 13299.333333333334,
+          "meanOutput": 81.95833333333333,
+          "medianAnswerSeconds": 7.0233594375
+        },
+        "flat190-path": {
+          "n": 24,
+          "supported": 18,
+          "correct": 18,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 8.274940812649826,
+          "meanInput": 13297.916666666666,
+          "meanOutput": 93.54166666666667,
+          "medianAnswerSeconds": 6.2207802705
+        },
+        "near190-path": {
+          "n": 24,
+          "supported": 16,
+          "correct": 18,
+          "failed": 0,
+          "meanSourceTokens": 899.9166666666666,
+          "meanLookupMs": 7.625000008071463,
+          "meanInput": 13299.5,
+          "meanOutput": 83.33333333333333,
+          "medianAnswerSeconds": 6.7056786665
+        }
+      },
+      "contrasts": {
+        "flat190-path/flat190-original": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 24,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "A": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "sol": 0,
+            "luna": 0
+          },
+          "clusters": 12
+        },
+        "flat190-path/near190-original": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 22,
+          "gainPP": 8.33,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            20.83
+          ],
+          "familiesPP": {
+            "A": 8.33
+          },
+          "familyResample95PP": [
+            8.33,
+            8.33
+          ],
+          "tiersPP": {
+            "sol": 0,
+            "luna": 16.67
+          },
+          "clusters": 12
+        },
+        "near190-path/flat190-original": {
+          "wins": 0,
+          "losses": 2,
+          "ties": 22,
+          "gainPP": -8.33,
+          "pairedClusterBootstrap95PP": [
+            -20.83,
+            0.0
+          ],
+          "familiesPP": {
+            "A": -8.33
+          },
+          "familyResample95PP": [
+            -8.33,
+            -8.33
+          ],
+          "tiersPP": {
+            "sol": 0,
+            "luna": -16.67
+          },
+          "clusters": 12
+        },
+        "near190-path/near190-original": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 24,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "A": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "sol": 0,
+            "luna": 0
+          },
+          "clusters": 12
+        }
+      }
+    },
+    "natural/sol": {
+      "scores": {
+        "flat190-original": {
+          "n": 24,
+          "supported": 17,
+          "correct": 17,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 7.560110883787274,
+          "meanInput": 14329.041666666666,
+          "meanOutput": 80.66666666666667,
+          "medianAnswerSeconds": 5.727510437499999
+        },
+        "near190-original": {
+          "n": 24,
+          "supported": 17,
+          "correct": 17,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 7.423564054382344,
+          "meanInput": 14329.75,
+          "meanOutput": 79.20833333333333,
+          "medianAnswerSeconds": 5.3069888965
+        },
+        "flat190-path": {
+          "n": 24,
+          "supported": 17,
+          "correct": 17,
+          "failed": 0,
+          "meanSourceTokens": 899.9583333333334,
+          "meanLookupMs": 8.860942597190538,
+          "meanInput": 14329.125,
+          "meanOutput": 73.91666666666667,
+          "medianAnswerSeconds": 5.202373583000001
+        },
+        "near190-path": {
+          "n": 24,
+          "supported": 17,
+          "correct": 17,
+          "failed": 0,
+          "meanSourceTokens": 899.9583333333334,
+          "meanLookupMs": 8.233409549575299,
+          "meanInput": 14329.833333333334,
+          "meanOutput": 76.41666666666667,
+          "medianAnswerSeconds": 5.6617373539999996
+        }
+      },
+      "contrasts": {
+        "flat190-path/flat190-original": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 24,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "A": 0,
+            "B": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 0,
+            "B": 0
+          },
+          "tiersPP": {
+            "sol": 0
+          },
+          "clusters": 24
+        },
+        "flat190-path/near190-original": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 24,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "A": 0,
+            "B": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 0,
+            "B": 0
+          },
+          "tiersPP": {
+            "sol": 0
+          },
+          "clusters": 24
+        },
+        "near190-path/flat190-original": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 24,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "A": 0,
+            "B": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 0,
+            "B": 0
+          },
+          "tiersPP": {
+            "sol": 0
+          },
+          "clusters": 24
+        },
+        "near190-path/near190-original": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 24,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "A": 0,
+            "B": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 0,
+            "B": 0
+          },
+          "tiersPP": {
+            "sol": 0
+          },
+          "clusters": 24
+        }
+      }
+    },
+    "natural": {
+      "scores": {
+        "flat190-original": {
+          "n": 48,
+          "supported": 35,
+          "correct": 36,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 7.560110883787274,
+          "meanInput": 13304.041666666666,
+          "meanOutput": 83.72916666666667,
+          "medianAnswerSeconds": 5.945625396
+        },
+        "near190-original": {
+          "n": 48,
+          "supported": 34,
+          "correct": 37,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 7.423564054382344,
+          "meanInput": 13304.75,
+          "meanOutput": 79.47916666666667,
+          "medianAnswerSeconds": 5.739634312500001
+        },
+        "flat190-path": {
+          "n": 48,
+          "supported": 36,
+          "correct": 37,
+          "failed": 0,
+          "meanSourceTokens": 899.9583333333334,
+          "meanLookupMs": 8.860942597190538,
+          "meanInput": 13304.125,
+          "meanOutput": 84.27083333333333,
+          "medianAnswerSeconds": 5.646584729500001
+        },
+        "near190-path": {
+          "n": 48,
+          "supported": 33,
+          "correct": 36,
+          "failed": 0,
+          "meanSourceTokens": 899.9583333333334,
+          "meanLookupMs": 8.233409549575299,
+          "meanInput": 13304.833333333334,
+          "meanOutput": 82.1875,
+          "medianAnswerSeconds": 6.137530875
+        }
+      },
+      "contrasts": {
+        "flat190-path/flat190-original": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 47,
+          "gainPP": 2.08,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            6.25
+          ],
+          "familiesPP": {
+            "A": 0,
+            "B": 4.17
+          },
+          "familyResample95PP": [
+            0.0,
+            4.17
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 4.17,
+            "B": 0
+          },
+          "tiersPP": {
+            "sol": 0,
+            "luna": 4.17
+          },
+          "clusters": 24
+        },
+        "flat190-path/near190-original": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 46,
+          "gainPP": 4.17,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            10.42
+          ],
+          "familiesPP": {
+            "A": 8.33,
+            "B": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            8.33
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 0,
+            "B": 8.33
+          },
+          "tiersPP": {
+            "sol": 0,
+            "luna": 8.33
+          },
+          "clusters": 24
+        },
+        "near190-path/flat190-original": {
+          "wins": 0,
+          "losses": 2,
+          "ties": 46,
+          "gainPP": -4.17,
+          "pairedClusterBootstrap95PP": [
+            -10.42,
+            0.0
+          ],
+          "familiesPP": {
+            "A": -8.33,
+            "B": 0
+          },
+          "familyResample95PP": [
+            -8.33,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 0,
+            "B": -8.33
+          },
+          "tiersPP": {
+            "sol": 0,
+            "luna": -8.33
+          },
+          "clusters": 24
+        },
+        "near190-path/near190-original": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 47,
+          "gainPP": -2.08,
+          "pairedClusterBootstrap95PP": [
+            -6.25,
+            0.0
+          ],
+          "familiesPP": {
+            "A": 0,
+            "B": -4.17
+          },
+          "familyResample95PP": [
+            -4.17,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": -4.17,
+            "B": 0
+          },
+          "tiersPP": {
+            "sol": 0,
+            "luna": -4.17
+          },
+          "clusters": 24
+        }
+      }
+    },
+    "A": {
+      "scores": {
+        "flat190-original": {
+          "n": 32,
+          "supported": 20,
+          "correct": 22,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 6.574020517291501,
+          "meanInput": 13303.8125,
+          "meanOutput": 85.125,
+          "medianAnswerSeconds": 6.158272312
+        },
+        "near190-original": {
+          "n": 32,
+          "supported": 18,
+          "correct": 22,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 6.526124925585464,
+          "meanInput": 13304.5625,
+          "meanOutput": 81.6875,
+          "medianAnswerSeconds": 6.9646117919999995
+        },
+        "flat190-path": {
+          "n": 32,
+          "supported": 20,
+          "correct": 21,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 8.240249881055206,
+          "meanInput": 13303.875,
+          "meanOutput": 90.65625,
+          "medianAnswerSeconds": 6.2207802705
+        },
+        "near190-path": {
+          "n": 32,
+          "supported": 19,
+          "correct": 21,
+          "failed": 0,
+          "meanSourceTokens": 899.9375,
+          "meanLookupMs": 7.2511640610173345,
+          "meanInput": 13304.75,
+          "meanOutput": 84.6875,
+          "medianAnswerSeconds": 6.3570051665000005
+        }
+      },
+      "contrasts": {
+        "flat190-path/flat190-original": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 32,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "A": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "sol": 0,
+            "luna": 0
+          },
+          "clusters": 16
+        },
+        "flat190-path/near190-original": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 30,
+          "gainPP": 6.25,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            15.62
+          ],
+          "familiesPP": {
+            "A": 6.25
+          },
+          "familyResample95PP": [
+            6.25,
+            6.25
+          ],
+          "tiersPP": {
+            "sol": 0,
+            "luna": 12.5
+          },
+          "clusters": 16
+        },
+        "near190-path/flat190-original": {
+          "wins": 1,
+          "losses": 2,
+          "ties": 29,
+          "gainPP": -3.12,
+          "pairedClusterBootstrap95PP": [
+            -12.5,
+            6.25
+          ],
+          "familiesPP": {
+            "A": -3.12
+          },
+          "familyResample95PP": [
+            -3.12,
+            -3.12
+          ],
+          "tiersPP": {
+            "sol": 0,
+            "luna": -6.25
+          },
+          "clusters": 16
+        },
+        "near190-path/near190-original": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 31,
+          "gainPP": 3.12,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            9.38
+          ],
+          "familiesPP": {
+            "A": 3.12
+          },
+          "familyResample95PP": [
+            3.12,
+            3.12
+          ],
+          "tiersPP": {
+            "sol": 0,
+            "luna": 6.25
+          },
+          "clusters": 16
+        }
+      }
+    },
+    "all": {
+      "scores": {
+        "flat190-original": {
+          "n": 64,
+          "supported": 42,
+          "correct": 46,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 7.3679099878063425,
+          "meanInput": 13304.1875,
+          "meanOutput": 88.015625,
+          "medianAnswerSeconds": 5.945625396
+        },
+        "near190-original": {
+          "n": 64,
+          "supported": 40,
+          "correct": 45,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 7.133924387744628,
+          "meanInput": 13304.90625,
+          "meanOutput": 83.953125,
+          "medianAnswerSeconds": 5.8052874375
+        },
+        "flat190-path": {
+          "n": 64,
+          "supported": 44,
+          "correct": 46,
+          "failed": 0,
+          "meanSourceTokens": 899.96875,
+          "meanLookupMs": 8.726748637855053,
+          "meanInput": 13304.21875,
+          "meanOutput": 90.75,
+          "medianAnswerSeconds": 5.7529423545
+        },
+        "near190-path": {
+          "n": 64,
+          "supported": 41,
+          "correct": 44,
+          "failed": 0,
+          "meanSourceTokens": 899.96875,
+          "meanLookupMs": 7.86603766027838,
+          "meanInput": 13305,
+          "meanOutput": 86.109375,
+          "medianAnswerSeconds": 5.967406542
+        }
+      },
+      "contrasts": {
+        "flat190-path/flat190-original": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 62,
+          "gainPP": 3.12,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            7.81
+          ],
+          "familiesPP": {
+            "A": 0,
+            "B": 6.25
+          },
+          "familyResample95PP": [
+            0.0,
+            6.25
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 6.25,
+            "B": 0
+          },
+          "tiersPP": {
+            "sol": 0,
+            "luna": 6.25
+          },
+          "clusters": 32
+        },
+        "flat190-path/near190-original": {
+          "wins": 4,
+          "losses": 0,
+          "ties": 60,
+          "gainPP": 6.25,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            14.06
+          ],
+          "familiesPP": {
+            "A": 6.25,
+            "B": 6.25
+          },
+          "familyResample95PP": [
+            6.25,
+            6.25
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 6.25,
+            "B": 6.25
+          },
+          "tiersPP": {
+            "sol": 3.12,
+            "luna": 9.38
+          },
+          "clusters": 32
+        },
+        "near190-path/flat190-original": {
+          "wins": 1,
+          "losses": 2,
+          "ties": 61,
+          "gainPP": -1.56,
+          "pairedClusterBootstrap95PP": [
+            -6.25,
+            3.12
+          ],
+          "familiesPP": {
+            "A": -3.12,
+            "B": 0
+          },
+          "familyResample95PP": [
+            -3.12,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 0,
+            "B": -3.12
+          },
+          "tiersPP": {
+            "sol": 0,
+            "luna": -3.12
+          },
+          "clusters": 32
+        },
+        "near190-path/near190-original": {
+          "wins": 2,
+          "losses": 1,
+          "ties": 61,
+          "gainPP": 1.56,
+          "pairedClusterBootstrap95PP": [
+            -3.12,
+            7.81
+          ],
+          "familiesPP": {
+            "A": 3.12,
+            "B": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            3.12
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 0,
+            "B": 3.12
+          },
+          "tiersPP": {
+            "sol": 3.12,
+            "luna": 0
+          },
+          "clusters": 32
+        }
+      }
+    },
+    "luna": {
+      "scores": {
+        "flat190-original": {
+          "n": 32,
+          "supported": 20,
+          "correct": 24,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 7.3679099878063425,
+          "meanInput": 12279.1875,
+          "meanOutput": 90.65625,
+          "medianAnswerSeconds": 6.959401167
+        },
+        "near190-original": {
+          "n": 32,
+          "supported": 19,
+          "correct": 24,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 7.133924387744628,
+          "meanInput": 12279.90625,
+          "meanOutput": 83.65625,
+          "medianAnswerSeconds": 6.9646117919999995
+        },
+        "flat190-path": {
+          "n": 32,
+          "supported": 22,
+          "correct": 24,
+          "failed": 0,
+          "meanSourceTokens": 899.96875,
+          "meanLookupMs": 8.726748637855053,
+          "meanInput": 12279.21875,
+          "meanOutput": 95.4375,
+          "medianAnswerSeconds": 6.345212020999999
+        },
+        "near190-path": {
+          "n": 32,
+          "supported": 19,
+          "correct": 22,
+          "failed": 0,
+          "meanSourceTokens": 899.96875,
+          "meanLookupMs": 7.86603766027838,
+          "meanInput": 12280,
+          "meanOutput": 93.28125,
+          "medianAnswerSeconds": 6.3647960205
+        }
+      },
+      "contrasts": {
+        "flat190-path/flat190-original": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 30,
+          "gainPP": 6.25,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            15.62
+          ],
+          "familiesPP": {
+            "A": 0,
+            "B": 12.5
+          },
+          "familyResample95PP": [
+            0.0,
+            12.5
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 12.5,
+            "B": 0
+          },
+          "tiersPP": {
+            "luna": 6.25
+          },
+          "clusters": 32
+        },
+        "flat190-path/near190-original": {
+          "wins": 3,
+          "losses": 0,
+          "ties": 29,
+          "gainPP": 9.38,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            18.75
+          ],
+          "familiesPP": {
+            "A": 12.5,
+            "B": 6.25
+          },
+          "familyResample95PP": [
+            6.25,
+            12.5
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 6.25,
+            "B": 12.5
+          },
+          "tiersPP": {
+            "luna": 9.38
+          },
+          "clusters": 32
+        },
+        "near190-path/flat190-original": {
+          "wins": 1,
+          "losses": 2,
+          "ties": 29,
+          "gainPP": -3.12,
+          "pairedClusterBootstrap95PP": [
+            -12.5,
+            6.25
+          ],
+          "familiesPP": {
+            "A": -6.25,
+            "B": 0
+          },
+          "familyResample95PP": [
+            -6.25,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 0,
+            "B": -6.25
+          },
+          "tiersPP": {
+            "luna": -3.12
+          },
+          "clusters": 32
+        },
+        "near190-path/near190-original": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 30,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -9.38,
+            9.38
+          ],
+          "familiesPP": {
+            "A": 6.25,
+            "B": -6.25
+          },
+          "familyResample95PP": [
+            -6.25,
+            6.25
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": -6.25,
+            "B": 6.25
+          },
+          "tiersPP": {
+            "luna": 0
+          },
+          "clusters": 32
+        }
+      }
+    },
+    "natural/luna": {
+      "scores": {
+        "flat190-original": {
+          "n": 24,
+          "supported": 18,
+          "correct": 19,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 7.560110883787274,
+          "meanInput": 12279.041666666666,
+          "meanOutput": 86.79166666666667,
+          "medianAnswerSeconds": 6.959401167
+        },
+        "near190-original": {
+          "n": 24,
+          "supported": 17,
+          "correct": 20,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 7.423564054382344,
+          "meanInput": 12279.75,
+          "meanOutput": 79.75,
+          "medianAnswerSeconds": 6.8704544585
+        },
+        "flat190-path": {
+          "n": 24,
+          "supported": 19,
+          "correct": 20,
+          "failed": 0,
+          "meanSourceTokens": 899.9583333333334,
+          "meanLookupMs": 8.860942597190538,
+          "meanInput": 12279.125,
+          "meanOutput": 94.625,
+          "medianAnswerSeconds": 6.433311604
+        },
+        "near190-path": {
+          "n": 24,
+          "supported": 16,
+          "correct": 19,
+          "failed": 0,
+          "meanSourceTokens": 899.9583333333334,
+          "meanLookupMs": 8.233409549575299,
+          "meanInput": 12279.833333333334,
+          "meanOutput": 87.95833333333333,
+          "medianAnswerSeconds": 6.579496354
+        }
+      },
+      "contrasts": {
+        "flat190-path/flat190-original": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 23,
+          "gainPP": 4.17,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            12.5
+          ],
+          "familiesPP": {
+            "A": 0,
+            "B": 8.33
+          },
+          "familyResample95PP": [
+            0.0,
+            8.33
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 8.33,
+            "B": 0
+          },
+          "tiersPP": {
+            "luna": 4.17
+          },
+          "clusters": 24
+        },
+        "flat190-path/near190-original": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 22,
+          "gainPP": 8.33,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            20.83
+          ],
+          "familiesPP": {
+            "A": 16.67,
+            "B": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            16.67
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 0,
+            "B": 16.67
+          },
+          "tiersPP": {
+            "luna": 8.33
+          },
+          "clusters": 24
+        },
+        "near190-path/flat190-original": {
+          "wins": 0,
+          "losses": 2,
+          "ties": 22,
+          "gainPP": -8.33,
+          "pairedClusterBootstrap95PP": [
+            -20.83,
+            0.0
+          ],
+          "familiesPP": {
+            "A": -16.67,
+            "B": 0
+          },
+          "familyResample95PP": [
+            -16.67,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 0,
+            "B": -16.67
+          },
+          "tiersPP": {
+            "luna": -8.33
+          },
+          "clusters": 24
+        },
+        "near190-path/near190-original": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 23,
+          "gainPP": -4.17,
+          "pairedClusterBootstrap95PP": [
+            -12.5,
+            0.0
+          ],
+          "familiesPP": {
+            "A": 0,
+            "B": -8.33
+          },
+          "familyResample95PP": [
+            -8.33,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": -8.33,
+            "B": 0
+          },
+          "tiersPP": {
+            "luna": -4.17
+          },
+          "clusters": 24
+        }
+      }
+    },
+    "section_context": {
+      "scores": {
+        "flat190-original": {
+          "n": 16,
+          "supported": 7,
+          "correct": 10,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 6.791307299863547,
+          "meanInput": 13304.625,
+          "meanOutput": 100.875,
+          "medianAnswerSeconds": 5.812774417000001
+        },
+        "near190-original": {
+          "n": 16,
+          "supported": 6,
+          "correct": 8,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 6.265005387831479,
+          "meanInput": 13305.375,
+          "meanOutput": 97.375,
+          "medianAnswerSeconds": 5.8605140625
+        },
+        "flat190-path": {
+          "n": 16,
+          "supported": 8,
+          "correct": 9,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 8.324166759848595,
+          "meanInput": 13304.5,
+          "meanOutput": 110.1875,
+          "medianAnswerSeconds": 5.830992521500001
+        },
+        "near190-path": {
+          "n": 16,
+          "supported": 8,
+          "correct": 8,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 6.763921992387623,
+          "meanInput": 13305.5,
+          "meanOutput": 97.875,
+          "medianAnswerSeconds": 5.6850044585
+        }
+      },
+      "contrasts": {
+        "flat190-path/flat190-original": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 15,
+          "gainPP": 6.25,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            18.75
+          ],
+          "familiesPP": {
+            "A": 0,
+            "B": 12.5
+          },
+          "familyResample95PP": [
+            0.0,
+            12.5
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 12.5,
+            "B": 0
+          },
+          "tiersPP": {
+            "luna": 12.5,
+            "sol": 0
+          },
+          "clusters": 8
+        },
+        "flat190-path/near190-original": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 14,
+          "gainPP": 12.5,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            37.5
+          ],
+          "familiesPP": {
+            "A": 0,
+            "B": 25.0
+          },
+          "familyResample95PP": [
+            0.0,
+            25.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 25.0,
+            "B": 0
+          },
+          "tiersPP": {
+            "luna": 12.5,
+            "sol": 12.5
+          },
+          "clusters": 8
+        },
+        "near190-path/flat190-original": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 15,
+          "gainPP": 6.25,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            18.75
+          ],
+          "familiesPP": {
+            "A": 12.5,
+            "B": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            12.5
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 0,
+            "B": 12.5
+          },
+          "tiersPP": {
+            "luna": 12.5,
+            "sol": 0
+          },
+          "clusters": 8
+        },
+        "near190-path/near190-original": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 14,
+          "gainPP": 12.5,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            31.25
+          ],
+          "familiesPP": {
+            "A": 12.5,
+            "B": 12.5
+          },
+          "familyResample95PP": [
+            12.5,
+            12.5
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 12.5,
+            "B": 12.5
+          },
+          "tiersPP": {
+            "luna": 12.5,
+            "sol": 12.5
+          },
+          "clusters": 8
+        }
+      }
+    },
+    "section_context/luna": {
+      "scores": {
+        "flat190-original": {
+          "n": 8,
+          "supported": 2,
+          "correct": 5,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 6.791307299863547,
+          "meanInput": 12279.625,
+          "meanOutput": 102.25,
+          "medianAnswerSeconds": 9.596040166500002
+        },
+        "near190-original": {
+          "n": 8,
+          "supported": 2,
+          "correct": 4,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 6.265005387831479,
+          "meanInput": 12280.375,
+          "meanOutput": 95.375,
+          "medianAnswerSeconds": 10.775970729
+        },
+        "flat190-path": {
+          "n": 8,
+          "supported": 3,
+          "correct": 4,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 8.324166759848595,
+          "meanInput": 12279.5,
+          "meanOutput": 97.875,
+          "medianAnswerSeconds": 6.1186653965
+        },
+        "near190-path": {
+          "n": 8,
+          "supported": 3,
+          "correct": 3,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 6.763921992387623,
+          "meanInput": 12280.5,
+          "meanOutput": 109.25,
+          "medianAnswerSeconds": 6.1815138334999995
+        }
+      },
+      "contrasts": {
+        "flat190-path/flat190-original": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 7,
+          "gainPP": 12.5,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            37.5
+          ],
+          "familiesPP": {
+            "A": 0,
+            "B": 25.0
+          },
+          "familyResample95PP": [
+            0.0,
+            25.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 25.0,
+            "B": 0
+          },
+          "tiersPP": {
+            "luna": 12.5
+          },
+          "clusters": 8
+        },
+        "flat190-path/near190-original": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 7,
+          "gainPP": 12.5,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            37.5
+          ],
+          "familiesPP": {
+            "A": 0,
+            "B": 25.0
+          },
+          "familyResample95PP": [
+            0.0,
+            25.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 25.0,
+            "B": 0
+          },
+          "tiersPP": {
+            "luna": 12.5
+          },
+          "clusters": 8
+        },
+        "near190-path/flat190-original": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 7,
+          "gainPP": 12.5,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            37.5
+          ],
+          "familiesPP": {
+            "A": 25.0,
+            "B": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            25.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 0,
+            "B": 25.0
+          },
+          "tiersPP": {
+            "luna": 12.5
+          },
+          "clusters": 8
+        },
+        "near190-path/near190-original": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 7,
+          "gainPP": 12.5,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            37.5
+          ],
+          "familiesPP": {
+            "A": 25.0,
+            "B": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            25.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "A": 0,
+            "B": 25.0
+          },
+          "tiersPP": {
+            "luna": 12.5
+          },
+          "clusters": 8
+        }
+      }
+    },
+    "section_context/A": {
+      "scores": {
+        "flat190-original": {
+          "n": 8,
+          "supported": 2,
+          "correct": 4,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 6.027708062902093,
+          "meanInput": 13321.75,
+          "meanOutput": 86.375,
+          "medianAnswerSeconds": 5.580407167
+        },
+        "near190-original": {
+          "n": 8,
+          "supported": 2,
+          "correct": 4,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 5.669291713275015,
+          "meanInput": 13320.25,
+          "meanOutput": 80.875,
+          "medianAnswerSeconds": 5.7678656665
+        },
+        "flat190-path": {
+          "n": 8,
+          "supported": 2,
+          "correct": 3,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 8.136177086271346,
+          "meanInput": 13321.75,
+          "meanOutput": 82,
+          "medianAnswerSeconds": 6.1186653965
+        },
+        "near190-path": {
+          "n": 8,
+          "supported": 3,
+          "correct": 3,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 6.129656219854951,
+          "meanInput": 13320.5,
+          "meanOutput": 88.75,
+          "medianAnswerSeconds": 5.559593313
+        }
+      },
+      "contrasts": {
+        "flat190-path/flat190-original": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 8,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "A": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "luna": 0,
+            "sol": 0
+          },
+          "clusters": 4
+        },
+        "flat190-path/near190-original": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 8,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "A": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "luna": 0,
+            "sol": 0
+          },
+          "clusters": 4
+        },
+        "near190-path/flat190-original": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 7,
+          "gainPP": 12.5,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            37.5
+          ],
+          "familiesPP": {
+            "A": 12.5
+          },
+          "familyResample95PP": [
+            12.5,
+            12.5
+          ],
+          "tiersPP": {
+            "luna": 25.0,
+            "sol": 0
+          },
+          "clusters": 4
+        },
+        "near190-path/near190-original": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 7,
+          "gainPP": 12.5,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            37.5
+          ],
+          "familiesPP": {
+            "A": 12.5
+          },
+          "familyResample95PP": [
+            12.5,
+            12.5
+          ],
+          "tiersPP": {
+            "luna": 25.0,
+            "sol": 0
+          },
+          "clusters": 4
+        }
+      }
+    },
+    "B": {
+      "scores": {
+        "flat190-original": {
+          "n": 32,
+          "supported": 22,
+          "correct": 24,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 8.161799458321184,
+          "meanInput": 13304.5625,
+          "meanOutput": 90.90625,
+          "medianAnswerSeconds": 5.894472917
+        },
+        "near190-original": {
+          "n": 32,
+          "supported": 22,
+          "correct": 23,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 7.741723849903792,
+          "meanInput": 13305.25,
+          "meanOutput": 86.21875,
+          "medianAnswerSeconds": 5.499704874999999
+        },
+        "flat190-path": {
+          "n": 32,
+          "supported": 24,
+          "correct": 25,
+          "failed": 0,
+          "meanSourceTokens": 899.9375,
+          "meanLookupMs": 9.2132473946549,
+          "meanInput": 13304.5625,
+          "meanOutput": 90.84375,
+          "medianAnswerSeconds": 5.5749332085
+        },
+        "near190-path": {
+          "n": 32,
+          "supported": 22,
+          "correct": 23,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 8.480911259539425,
+          "meanInput": 13305.25,
+          "meanOutput": 87.53125,
+          "medianAnswerSeconds": 5.596374812500001
+        }
+      },
+      "contrasts": {
+        "flat190-path/flat190-original": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 30,
+          "gainPP": 6.25,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            15.62
+          ],
+          "familiesPP": {
+            "B": 6.25
+          },
+          "familyResample95PP": [
+            6.25,
+            6.25
+          ],
+          "tiersPP": {
+            "luna": 12.5,
+            "sol": 0
+          },
+          "clusters": 16
+        },
+        "flat190-path/near190-original": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 30,
+          "gainPP": 6.25,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            18.75
+          ],
+          "familiesPP": {
+            "B": 6.25
+          },
+          "familyResample95PP": [
+            6.25,
+            6.25
+          ],
+          "tiersPP": {
+            "luna": 6.25,
+            "sol": 6.25
+          },
+          "clusters": 16
+        },
+        "near190-path/flat190-original": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 32,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "B": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "luna": 0,
+            "sol": 0
+          },
+          "clusters": 16
+        },
+        "near190-path/near190-original": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 30,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -9.38,
+            9.38
+          ],
+          "familiesPP": {
+            "B": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "luna": -6.25,
+            "sol": 6.25
+          },
+          "clusters": 16
+        }
+      }
+    },
+    "natural/B": {
+      "scores": {
+        "flat190-original": {
+          "n": 24,
+          "supported": 17,
+          "correct": 18,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 8.364097098819911,
+          "meanInput": 13310.25,
+          "meanOutput": 82.75,
+          "medianAnswerSeconds": 5.8286782084999995
+        },
+        "near190-original": {
+          "n": 24,
+          "supported": 18,
+          "correct": 19,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 8.035392112409076,
+          "meanInput": 13310.166666666666,
+          "meanOutput": 77,
+          "medianAnswerSeconds": 5.409607374999999
+        },
+        "flat190-path": {
+          "n": 24,
+          "supported": 18,
+          "correct": 19,
+          "failed": 0,
+          "meanSourceTokens": 899.9166666666666,
+          "meanLookupMs": 9.446944381731251,
+          "meanInput": 13310.333333333334,
+          "meanOutput": 75,
+          "medianAnswerSeconds": 5.5749332085
+        },
+        "near190-path": {
+          "n": 24,
+          "supported": 17,
+          "correct": 18,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 8.841819091079136,
+          "meanInput": 13310.166666666666,
+          "meanOutput": 81.04166666666667,
+          "medianAnswerSeconds": 5.596374812500001
+        }
+      },
+      "contrasts": {
+        "flat190-path/flat190-original": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 23,
+          "gainPP": 4.17,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            12.5
+          ],
+          "familiesPP": {
+            "B": 4.17
+          },
+          "familyResample95PP": [
+            4.17,
+            4.17
+          ],
+          "tiersPP": {
+            "luna": 8.33,
+            "sol": 0
+          },
+          "clusters": 12
+        },
+        "flat190-path/near190-original": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 24,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "B": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "luna": 0,
+            "sol": 0
+          },
+          "clusters": 12
+        },
+        "near190-path/flat190-original": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 24,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "B": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "luna": 0,
+            "sol": 0
+          },
+          "clusters": 12
+        },
+        "near190-path/near190-original": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 23,
+          "gainPP": -4.17,
+          "pairedClusterBootstrap95PP": [
+            -12.5,
+            0.0
+          ],
+          "familiesPP": {
+            "B": -4.17
+          },
+          "familyResample95PP": [
+            -4.17,
+            -4.17
+          ],
+          "tiersPP": {
+            "luna": -8.33,
+            "sol": 0
+          },
+          "clusters": 12
+        }
+      }
+    },
+    "section_context/B": {
+      "scores": {
+        "flat190-original": {
+          "n": 8,
+          "supported": 5,
+          "correct": 6,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 7.554906536825001,
+          "meanInput": 13287.5,
+          "meanOutput": 115.375,
+          "medianAnswerSeconds": 6.563440979000001
+        },
+        "near190-original": {
+          "n": 8,
+          "supported": 4,
+          "correct": 4,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 6.860719062387943,
+          "meanInput": 13290.5,
+          "meanOutput": 113.875,
+          "medianAnswerSeconds": 6.7370883955
+        },
+        "flat190-path": {
+          "n": 8,
+          "supported": 6,
+          "correct": 6,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 8.512156433425844,
+          "meanInput": 13287.25,
+          "meanOutput": 138.375,
+          "medianAnswerSeconds": 5.638580646
+        },
+        "near190-path": {
+          "n": 8,
+          "supported": 5,
+          "correct": 5,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 7.398187764920294,
+          "meanInput": 13290.5,
+          "meanOutput": 107,
+          "medianAnswerSeconds": 5.989101957999999
+        }
+      },
+      "contrasts": {
+        "flat190-path/flat190-original": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 7,
+          "gainPP": 12.5,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            37.5
+          ],
+          "familiesPP": {
+            "B": 12.5
+          },
+          "familyResample95PP": [
+            12.5,
+            12.5
+          ],
+          "tiersPP": {
+            "sol": 0,
+            "luna": 25.0
+          },
+          "clusters": 4
+        },
+        "flat190-path/near190-original": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 6,
+          "gainPP": 25.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            75.0
+          ],
+          "familiesPP": {
+            "B": 25.0
+          },
+          "familyResample95PP": [
+            25.0,
+            25.0
+          ],
+          "tiersPP": {
+            "sol": 25.0,
+            "luna": 25.0
+          },
+          "clusters": 4
+        },
+        "near190-path/flat190-original": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 8,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "B": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "sol": 0,
+            "luna": 0
+          },
+          "clusters": 4
+        },
+        "near190-path/near190-original": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 7,
+          "gainPP": 12.5,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            37.5
+          ],
+          "familiesPP": {
+            "B": 12.5
+          },
+          "familyResample95PP": [
+            12.5,
+            12.5
+          ],
+          "tiersPP": {
+            "sol": 25.0,
+            "luna": 0
+          },
+          "clusters": 4
+        }
+      }
+    },
+    "section_context/sol": {
+      "scores": {
+        "flat190-original": {
+          "n": 8,
+          "supported": 5,
+          "correct": 5,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 6.791307299863547,
+          "meanInput": 14329.625,
+          "meanOutput": 99.5,
+          "medianAnswerSeconds": 5.40362975
+        },
+        "near190-original": {
+          "n": 8,
+          "supported": 4,
+          "correct": 4,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 6.265005387831479,
+          "meanInput": 14330.375,
+          "meanOutput": 99.375,
+          "medianAnswerSeconds": 5.6201216665
+        },
+        "flat190-path": {
+          "n": 8,
+          "supported": 5,
+          "correct": 5,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 8.324166759848595,
+          "meanInput": 14329.5,
+          "meanOutput": 122.5,
+          "medianAnswerSeconds": 5.6069542915
+        },
+        "near190-path": {
+          "n": 8,
+          "supported": 5,
+          "correct": 5,
+          "failed": 0,
+          "meanSourceTokens": 900,
+          "meanLookupMs": 6.763921992387623,
+          "meanInput": 14330.5,
+          "meanOutput": 86.5,
+          "medianAnswerSeconds": 5.367181437499999
+        }
+      },
+      "contrasts": {
+        "flat190-path/flat190-original": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 8,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "B": 0,
+            "A": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "B": 0,
+            "A": 0
+          },
+          "tiersPP": {
+            "sol": 0
+          },
+          "clusters": 8
+        },
+        "flat190-path/near190-original": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 7,
+          "gainPP": 12.5,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            37.5
+          ],
+          "familiesPP": {
+            "B": 25.0,
+            "A": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            25.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "B": 0,
+            "A": 25.0
+          },
+          "tiersPP": {
+            "sol": 12.5
+          },
+          "clusters": 8
+        },
+        "near190-path/flat190-original": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 8,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "B": 0,
+            "A": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "B": 0,
+            "A": 0
+          },
+          "tiersPP": {
+            "sol": 0
+          },
+          "clusters": 8
+        },
+        "near190-path/near190-original": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 7,
+          "gainPP": 12.5,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            37.5
+          ],
+          "familiesPP": {
+            "B": 25.0,
+            "A": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            25.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "B": 0,
+            "A": 25.0
+          },
+          "tiersPP": {
+            "sol": 12.5
+          },
+          "clusters": 8
+        }
+      }
+    }
+  },
+  "logicalAnswers": 256,
+  "physicalAnswers": 214
+}

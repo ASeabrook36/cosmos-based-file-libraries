@@ -1,0 +1,5 @@
+# Criteria for spending answer calls on the new ranking policy
+
+This secondary decision is recorded while the first panel is running and before opening its question-level results. Both panels' older ordinary and structured outcomes, and their candidate-depth diagnostics, are already known. The test remains developmental.
+
+Use the primary 900-token return across all 83 questions with a complete publisher witness. Record 1,900 separately. To nominate source-composed reranking for an independent broad library, require more complete evidence than both reranked passage controls (flat and neighbors) and than heading-only reranking in each panel, with at least two more questions than the stronger reranked passage control in aggregate outside the deliberately link-enriched questions. Report physically matched and independent-unit controls and regressions. An outcome confined to the linked subset remains evidence about that use case. An ordinary cross-encoder win over the original unreranked passage baseline is evidence about reranking and can nominate a stronger control for future trials.

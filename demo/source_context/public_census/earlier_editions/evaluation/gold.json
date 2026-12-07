@@ -1,0 +1,668 @@
+[
+  {
+    "id": "E01",
+    "question": "What July 1, 2021 resident population does the Census Bureau give for Maine in its 2022 estimates workbook?",
+    "category": "routine",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "E01C1",
+        "fact": "Vintage 2022: July 1, 2021 resident population for Maine is 1,377,238.",
+        "evidence": [
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:E2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020 to July 1, 2022\""
+          },
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A4=\"Geographic Area\" | B3:B4=\"April 1, 2020 Estimates Base\" | C3:E3=\"Population Estimate (as of July 1)\""
+          },
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "C4=\"2020\" | D4=\"2021\" | E4=\"2022\""
+          },
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 29,
+            "end": 29,
+            "quote": "A29=\".Maine\" | B29=\"1362341\" | C29=\"1363557\" | D29=\"1377238\" | E29=\"1385340\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E02",
+    "question": "Using the Vintage 2022 population estimates, give Nevada’s April 2020 estimates base and its July 2020 population separately.",
+    "category": "base_vs_july",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "E02C1",
+        "fact": "Vintage 2022: April 1, 2020 population estimates base for Nevada is 3,104,624.",
+        "evidence": [
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:E2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020 to July 1, 2022\""
+          },
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A4=\"Geographic Area\" | B3:B4=\"April 1, 2020 Estimates Base\" | C3:E3=\"Population Estimate (as of July 1)\""
+          },
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 38,
+            "end": 38,
+            "quote": "A38=\".Nevada\" | B38=\"3104624\" | C38=\"3115648\" | D38=\"3146402\" | E38=\"3177772\""
+          }
+        ]
+      },
+      {
+        "id": "E02C2",
+        "fact": "Vintage 2022: July 1, 2020 resident population for Nevada is 3,115,648.",
+        "evidence": [
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:E2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020 to July 1, 2022\""
+          },
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A4=\"Geographic Area\" | B3:B4=\"April 1, 2020 Estimates Base\" | C3:E3=\"Population Estimate (as of July 1)\""
+          },
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "C4=\"2020\" | D4=\"2021\" | E4=\"2022\""
+          },
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 38,
+            "end": 38,
+            "quote": "A38=\".Nevada\" | B38=\"3104624\" | C38=\"3115648\" | D38=\"3146402\" | E38=\"3177772\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E03",
+    "question": "I have two Census releases for Michigan. What July 1, 2022 population did the 2022 release give, and what did the 2023 release give for that very same date?",
+    "category": "vintage",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "E03C1",
+        "fact": "Vintage 2022: July 1, 2022 resident population for Michigan is 10,034,113.",
+        "evidence": [
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:E2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020 to July 1, 2022\""
+          },
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A4=\"Geographic Area\" | B3:B4=\"April 1, 2020 Estimates Base\" | C3:E3=\"Population Estimate (as of July 1)\""
+          },
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "C4=\"2020\" | D4=\"2021\" | E4=\"2022\""
+          },
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 32,
+            "end": 32,
+            "quote": "A32=\".Michigan\" | B32=\"10077325\" | C32=\"10069577\" | D32=\"10037504\" | E32=\"10034113\""
+          }
+        ]
+      },
+      {
+        "id": "E03C2",
+        "fact": "Vintage 2023: July 1, 2022 resident population for Michigan is 10,033,281.",
+        "evidence": [
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:S2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2023\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:F4=\"Population Estimate \\n(as of July 1)\" | G3:K3=\"National Ranking of Regions and States\" | L3:M4=\"Change, July 1, 2022 to July 1,2023\" | N3:O4=\"Change, April 1, 2020 to July 1,2023\" | P3:S3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | H5=\"2020\" | I5=\"2021\" | J5=\"2022\" | K5=\"2023\" | L5=\"Number\" | M5=\"Percent\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 33,
+            "end": 33,
+            "quote": "A33=\".Michigan\" | B33=\"10077674\" | C33=\"10070627\" | D33=\"10038117\" | E33=\"10033281\" | F33=\"10037261\" | G33=\"10\" | H33=\"10\" | I33=\"10\" | J33=\"10\" | K33=\"10\" | L33=\"3980\" | M33=\"-\" | N33=\"-40413\" | O33=\"-0.4010151548859389\" | P33=\"35\" | Q33=\"41\" | R33=\"46\" | S33=\"42\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E04",
+    "question": "For Delaware in July 2023, what resident population and what national population rank appear in the 2023 change-and-rankings workbook?",
+    "category": "level_vs_rank",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "E04C1",
+        "fact": "Vintage 2023: July 1, 2023 resident population for Delaware is 1,031,890.",
+        "evidence": [
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:S2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2023\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:F4=\"Population Estimate \\n(as of July 1)\" | G3:K3=\"National Ranking of Regions and States\" | L3:M4=\"Change, July 1, 2022 to July 1,2023\" | N3:O4=\"Change, April 1, 2020 to July 1,2023\" | P3:S3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | H5=\"2020\" | I5=\"2021\" | J5=\"2022\" | K5=\"2023\" | L5=\"Number\" | M5=\"Percent\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 18,
+            "end": 18,
+            "quote": "A18=\".Delaware\" | B18=\"989946\" | C18=\"991862\" | D18=\"1004881\" | E18=\"1019459\" | F18=\"1031890\" | G18=\"45\" | H18=\"45\" | I18=\"45\" | J18=\"45\" | K18=\"45\" | L18=\"12431\" | M18=\"1.219372235666172\" | N18=\"41944\" | O18=\"4.236998785792356\" | P18=\"26\" | Q18=\"6\" | R18=\"19\" | S18=\"7\""
+          }
+        ]
+      },
+      {
+        "id": "E04C2",
+        "fact": "Vintage 2023: national population rank on July 1, 2023 for Delaware is 45.",
+        "evidence": [
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:S2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2023\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:F4=\"Population Estimate \\n(as of July 1)\" | G3:K3=\"National Ranking of Regions and States\" | L3:M4=\"Change, July 1, 2022 to July 1,2023\" | N3:O4=\"Change, April 1, 2020 to July 1,2023\" | P3:S3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "G4:G5=\"April 1, 2020 Population Estimates Base\" | H4:K4=\"Population Estimate \\n(as of July 1)\" | P4:Q4=\"Change, July 1, 2022 to July 1,2023\" | R4:S4=\"Change, April 1, 2020 to July 1,2023\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | H5=\"2020\" | I5=\"2021\" | J5=\"2022\" | K5=\"2023\" | L5=\"Number\" | M5=\"Percent\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 18,
+            "end": 18,
+            "quote": "A18=\".Delaware\" | B18=\"989946\" | C18=\"991862\" | D18=\"1004881\" | E18=\"1019459\" | F18=\"1031890\" | G18=\"45\" | H18=\"45\" | I18=\"45\" | J18=\"45\" | K18=\"45\" | L18=\"12431\" | M18=\"1.219372235666172\" | N18=\"41944\" | O18=\"4.236998785792356\" | P18=\"26\" | Q18=\"6\" | R18=\"19\" | S18=\"7\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E05",
+    "question": "In Vintage 2023, how much did Mississippi’s population change in people over the year ending July 1, 2023, and over the full period from the April 2020 base? Indicate gain or loss for each.",
+    "category": "annual_vs_cumulative",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "E05C1",
+        "fact": "Vintage 2023: population change, July 2022–July 2023, in people for Mississippi is 762.",
+        "evidence": [
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:S2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2023\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:F4=\"Population Estimate \\n(as of July 1)\" | G3:K3=\"National Ranking of Regions and States\" | L3:M4=\"Change, July 1, 2022 to July 1,2023\" | N3:O4=\"Change, April 1, 2020 to July 1,2023\" | P3:S3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | H5=\"2020\" | I5=\"2021\" | J5=\"2022\" | K5=\"2023\" | L5=\"Number\" | M5=\"Percent\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 35,
+            "end": 35,
+            "quote": "A35=\".Mississippi\" | B35=\"2961306\" | C35=\"2958409\" | D35=\"2949582\" | E35=\"2938928\" | F35=\"2939690\" | G35=\"34\" | H35=\"34\" | I35=\"34\" | J35=\"34\" | K35=\"35\" | L35=\"762\" | M35=\"-\" | N35=\"-21616\" | O35=\"-0.7299482052851005\" | P35=\"41\" | Q35=\"42\" | R35=\"43\" | S35=\"44\""
+          }
+        ]
+      },
+      {
+        "id": "E05C2",
+        "fact": "Vintage 2023: population change from the April 2020 base to July 2023, in people for Mississippi is -21,616.",
+        "evidence": [
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:S2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2023\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:F4=\"Population Estimate \\n(as of July 1)\" | G3:K3=\"National Ranking of Regions and States\" | L3:M4=\"Change, July 1, 2022 to July 1,2023\" | N3:O4=\"Change, April 1, 2020 to July 1,2023\" | P3:S3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | H5=\"2020\" | I5=\"2021\" | J5=\"2022\" | K5=\"2023\" | L5=\"Number\" | M5=\"Percent\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 35,
+            "end": 35,
+            "quote": "A35=\".Mississippi\" | B35=\"2961306\" | C35=\"2958409\" | D35=\"2949582\" | E35=\"2938928\" | F35=\"2939690\" | G35=\"34\" | H35=\"34\" | I35=\"34\" | J35=\"34\" | K35=\"35\" | L35=\"762\" | M35=\"-\" | N35=\"-21616\" | O35=\"-0.7299482052851005\" | P35=\"41\" | Q35=\"42\" | R35=\"43\" | S35=\"44\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E06",
+    "question": "In the 2023 rankings, where did Utah rank nationally for July 2022 to July 2023 growth by percentage and by number of residents? Label the two ranks.",
+    "category": "rank_metric",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "E06C1",
+        "fact": "Vintage 2023: national rank for July 2022–July 2023 change by percentage for Utah is 9.",
+        "evidence": [
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:S2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2023\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:F4=\"Population Estimate \\n(as of July 1)\" | G3:K3=\"National Ranking of Regions and States\" | L3:M4=\"Change, July 1, 2022 to July 1,2023\" | N3:O4=\"Change, April 1, 2020 to July 1,2023\" | P3:S3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "G4:G5=\"April 1, 2020 Population Estimates Base\" | H4:K4=\"Population Estimate \\n(as of July 1)\" | P4:Q4=\"Change, July 1, 2022 to July 1,2023\" | R4:S4=\"Change, April 1, 2020 to July 1,2023\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | H5=\"2020\" | I5=\"2021\" | J5=\"2022\" | K5=\"2023\" | L5=\"Number\" | M5=\"Percent\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 55,
+            "end": 55,
+            "quote": "A55=\".Utah\" | B55=\"3271614\" | C55=\"3283982\" | D55=\"3339284\" | E55=\"3381236\" | F55=\"3417734\" | G55=\"30\" | H55=\"30\" | I55=\"30\" | J55=\"30\" | K55=\"30\" | L55=\"36498\" | M55=\"1.0794277595530155\" | N55=\"146120\" | O55=\"4.466297063162097\" | P55=\"10\" | Q55=\"9\" | R55=\"8\" | S55=\"6\""
+          }
+        ]
+      },
+      {
+        "id": "E06C2",
+        "fact": "Vintage 2023: national rank for July 2022–July 2023 change by number of residents for Utah is 10.",
+        "evidence": [
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:S2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2023\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:F4=\"Population Estimate \\n(as of July 1)\" | G3:K3=\"National Ranking of Regions and States\" | L3:M4=\"Change, July 1, 2022 to July 1,2023\" | N3:O4=\"Change, April 1, 2020 to July 1,2023\" | P3:S3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "G4:G5=\"April 1, 2020 Population Estimates Base\" | H4:K4=\"Population Estimate \\n(as of July 1)\" | P4:Q4=\"Change, July 1, 2022 to July 1,2023\" | R4:S4=\"Change, April 1, 2020 to July 1,2023\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | H5=\"2020\" | I5=\"2021\" | J5=\"2022\" | K5=\"2023\" | L5=\"Number\" | M5=\"Percent\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 55,
+            "end": 55,
+            "quote": "A55=\".Utah\" | B55=\"3271614\" | C55=\"3283982\" | D55=\"3339284\" | E55=\"3381236\" | F55=\"3417734\" | G55=\"30\" | H55=\"30\" | I55=\"30\" | J55=\"30\" | K55=\"30\" | L55=\"36498\" | M55=\"1.0794277595530155\" | N55=\"146120\" | O55=\"4.466297063162097\" | P55=\"10\" | Q55=\"9\" | R55=\"8\" | S55=\"6\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E07",
+    "question": "How much did Colorado gain or lose in the year from July 2022 to July 2023 according to the 2023 release? Report the change in people and as a percent to one decimal place.",
+    "category": "number_vs_percent",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "E07C1",
+        "fact": "Vintage 2023: population change, July 2022–July 2023, in people for Colorado is 36,571.",
+        "evidence": [
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:S2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2023\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:F4=\"Population Estimate \\n(as of July 1)\" | G3:K3=\"National Ranking of Regions and States\" | L3:M4=\"Change, July 1, 2022 to July 1,2023\" | N3:O4=\"Change, April 1, 2020 to July 1,2023\" | P3:S3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | H5=\"2020\" | I5=\"2021\" | J5=\"2022\" | K5=\"2023\" | L5=\"Number\" | M5=\"Percent\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 16,
+            "end": 16,
+            "quote": "A16=\".Colorado\" | B16=\"5773707\" | C16=\"5785219\" | D16=\"5811596\" | E16=\"5841039\" | F16=\"5877610\" | G16=\"21\" | H16=\"21\" | I16=\"21\" | J16=\"21\" | K16=\"21\" | L16=\"36571\" | M16=\"0.6261043625971339\" | N16=\"103903\" | O16=\"1.7995890681671238\" | P16=\"9\" | Q16=\"18\" | R16=\"11\" | S16=\"17\""
+          }
+        ]
+      },
+      {
+        "id": "E07C2",
+        "fact": "Vintage 2023: population change, July 2022–July 2023, in percent for Colorado is 0.6%.",
+        "evidence": [
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:S2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2023\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:F4=\"Population Estimate \\n(as of July 1)\" | G3:K3=\"National Ranking of Regions and States\" | L3:M4=\"Change, July 1, 2022 to July 1,2023\" | N3:O4=\"Change, April 1, 2020 to July 1,2023\" | P3:S3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | H5=\"2020\" | I5=\"2021\" | J5=\"2022\" | K5=\"2023\" | L5=\"Number\" | M5=\"Percent\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 16,
+            "end": 16,
+            "quote": "A16=\".Colorado\" | B16=\"5773707\" | C16=\"5785219\" | D16=\"5811596\" | E16=\"5841039\" | F16=\"5877610\" | G16=\"21\" | H16=\"21\" | I16=\"21\" | J16=\"21\" | K16=\"21\" | L16=\"36571\" | M16=\"0.6261043625971339\" | N16=\"103903\" | O16=\"1.7995890681671238\" | P16=\"9\" | Q16=\"18\" | R16=\"11\" | S16=\"17\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E08",
+    "question": "The 2023 change table gives two percentages for Kentucky. What percentage change does it show for the last year, and what percentage change since the April 2020 estimates base? Round each to one decimal place.",
+    "category": "annual_vs_cumulative",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "E08C1",
+        "fact": "Vintage 2023: population change, July 2022–July 2023, in percent for Kentucky is 0.3%.",
+        "evidence": [
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:S2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2023\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:F4=\"Population Estimate \\n(as of July 1)\" | G3:K3=\"National Ranking of Regions and States\" | L3:M4=\"Change, July 1, 2022 to July 1,2023\" | N3:O4=\"Change, April 1, 2020 to July 1,2023\" | P3:S3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | H5=\"2020\" | I5=\"2021\" | J5=\"2022\" | K5=\"2023\" | L5=\"Number\" | M5=\"Percent\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 28,
+            "end": 28,
+            "quote": "A28=\".Kentucky\" | B28=\"4506297\" | C28=\"4508155\" | D28=\"4507600\" | E28=\"4511563\" | F28=\"4526154\" | G28=\"26\" | H28=\"26\" | I28=\"26\" | J28=\"26\" | K28=\"26\" | L28=\"14591\" | M28=\"0.3234134157053775\" | N28=\"19857\" | O28=\"0.4406500503628589\" | P28=\"25\" | Q28=\"29\" | R28=\"25\" | S28=\"30\""
+          }
+        ]
+      },
+      {
+        "id": "E08C2",
+        "fact": "Vintage 2023: population change from the April 2020 base to July 2023, in percent for Kentucky is 0.4%.",
+        "evidence": [
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:S2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2023\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:F4=\"Population Estimate \\n(as of July 1)\" | G3:K3=\"National Ranking of Regions and States\" | L3:M4=\"Change, July 1, 2022 to July 1,2023\" | N3:O4=\"Change, April 1, 2020 to July 1,2023\" | P3:S3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | H5=\"2020\" | I5=\"2021\" | J5=\"2022\" | K5=\"2023\" | L5=\"Number\" | M5=\"Percent\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 28,
+            "end": 28,
+            "quote": "A28=\".Kentucky\" | B28=\"4506297\" | C28=\"4508155\" | D28=\"4507600\" | E28=\"4511563\" | F28=\"4526154\" | G28=\"26\" | H28=\"26\" | I28=\"26\" | J28=\"26\" | K28=\"26\" | L28=\"14591\" | M28=\"0.3234134157053775\" | N28=\"19857\" | O28=\"0.4406500503628589\" | P28=\"25\" | Q28=\"29\" | R28=\"25\" | S28=\"30\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E09",
+    "question": "According to the earlier of these two workbooks, how many Minnesota residents were estimated for July 1, 2022, and in what month and year was that workbook released?",
+    "category": "release_vs_estimate",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "E09C1",
+        "fact": "Vintage 2022: July 1, 2022 resident population for Minnesota is 5,717,184.",
+        "evidence": [
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:E2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020 to July 1, 2022\""
+          },
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A4=\"Geographic Area\" | B3:B4=\"April 1, 2020 Estimates Base\" | C3:E3=\"Population Estimate (as of July 1)\""
+          },
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "C4=\"2020\" | D4=\"2021\" | E4=\"2022\""
+          },
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 33,
+            "end": 33,
+            "quote": "A33=\".Minnesota\" | B33=\"5706504\" | C33=\"5709852\" | D33=\"5711471\" | E33=\"5717184\""
+          }
+        ]
+      },
+      {
+        "id": "E09C2",
+        "fact": "Vintage 2022: workbook release month and year is December 2022.",
+        "evidence": [
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:E2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020 to July 1, 2022\""
+          },
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 67,
+            "end": 67,
+            "quote": "A67:E67=\"Release Date: December 2022\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E10",
+    "question": "What April 1, 2020 estimates base does each vintage report for Louisiana? Label the 2022 and 2023 publications.",
+    "category": "vintage",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "E10C1",
+        "fact": "Vintage 2022: April 1, 2020 population estimates base for Louisiana is 4,657,749.",
+        "evidence": [
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:E2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020 to July 1, 2022\""
+          },
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A4=\"Geographic Area\" | B3:B4=\"April 1, 2020 Estimates Base\" | C3:E3=\"Population Estimate (as of July 1)\""
+          },
+          {
+            "file": "NST-EST2022-POP.xlsx.md",
+            "start": 28,
+            "end": 28,
+            "quote": "A28=\".Louisiana\" | B28=\"4657749\" | C28=\"4651664\" | D28=\"4627098\" | E28=\"4590241\""
+          }
+        ]
+      },
+      {
+        "id": "E10C2",
+        "fact": "Vintage 2023: April 1, 2020 population estimates base for Louisiana is 4,657,785.",
+        "evidence": [
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:S2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2023\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:F4=\"Population Estimate \\n(as of July 1)\" | G3:K3=\"National Ranking of Regions and States\" | L3:M4=\"Change, July 1, 2022 to July 1,2023\" | N3:O4=\"Change, April 1, 2020 to July 1,2023\" | P3:S3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "NST-EST2023-CHG.xlsx.md",
+            "start": 29,
+            "end": 29,
+            "quote": "A29=\".Louisiana\" | B29=\"4657785\" | C29=\"4652022\" | D29=\"4627047\" | E29=\"4588023\" | F29=\"4573749\" | G29=\"25\" | H29=\"25\" | I29=\"25\" | J29=\"25\" | K29=\"25\" | L29=\"-14274\" | M29=\"-0.311114395023739\" | N29=\"-84036\" | O29=\"-1.8042052177161463\" | P29=\"48\" | Q29=\"50\" | R29=\"48\" | S29=\"49\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E11",
+    "question": "Using just these two tables, what was New Hampshire’s resident population on October 1, 2022?",
+    "category": "missing_time",
+    "unanswerable": true,
+    "claims": [
+      {
+        "id": "E11C1",
+        "fact": "The tables give April 1, 2020 and July 1 reference dates. They do not report New Hampshire’s October 1, 2022 population.",
+        "evidence": [],
+        "abstention": true
+      }
+    ]
+  },
+  {
+    "id": "E12",
+    "question": "What was the number of Alaska residents under age 18 on July 1, 2022 according to these workbooks?",
+    "category": "missing_measure",
+    "unanswerable": true,
+    "claims": [
+      {
+        "id": "E12C1",
+        "fact": "These workbooks report all-age resident population and contain no under-18 breakdown for Alaska.",
+        "evidence": [],
+        "abstention": true
+      }
+    ]
+  }
+]

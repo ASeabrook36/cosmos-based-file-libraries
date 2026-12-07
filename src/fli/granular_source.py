@@ -13,12 +13,12 @@ import io
 import re
 
 from docx import Document
-from docx.oxml.ns import qn
 from docx.text.paragraph import Paragraph
 
 from fli.checkpoints import digest
+from fli.docx_outline import DocxOutline
 from fli.extraction import Section
-from fli.source_fidelity import original_blocks, render
+from fli.source_fidelity import main_paragraphs, original_blocks, paragraph_body, paragraphs_with_boxes, render
 from fli.structure_lab import markdown_document
 
 PROFILE = "custom-granular-v1"
@@ -27,7 +27,8 @@ LIMITATIONS = [
     "DOCX coverage is supported main-body paragraphs and tables, not complete Office fidelity or rendered pages.",
     "Authored DOCX outline levels and Markdown ATX headings establish hierarchy; visual formatting does not.",
     "DOCX list identities/depth and numbering definitions are preserved; printed ordinal markers remain unresolved.",
-    "Fields retain cached visible text only; unsupported revisions, footnotes, text boxes and nested tables fail.",
+    "Drawing text boxes retain anchored Word paragraphs in XML order. Font symbols retain their font and code.",
+    "Fields retain cached visible text only; unsupported revisions, footnotes and nested tables fail.",
     "Markdown selection uses exact ATX source blocks, not inferred paragraph, table-cell or page coordinates.",
     "Passage mappings identify containing source atoms; normalized chunk text has no claimed exact character offsets.",
 ]
@@ -50,33 +51,10 @@ def _binding(work, source):
     }
 
 
-def _heading(element, document):
-    paragraph = Paragraph(element, document)
-    candidates = [("paragraph", paragraph._p.pPr)]
-    style, seen = paragraph.style, set()
-    while style is not None:
-        require(style.style_id not in seen, "cyclic paragraph style ancestry")
-        seen.add(style.style_id)
-        candidates.append(("style:" + style.style_id, style.element.pPr))
-        style = style.base_style
-    defaults = document.styles.element.find(qn("w:docDefaults"))
-    if defaults is not None:
-        props = defaults.find(qn("w:pPrDefault"))
-        candidates.append(("document-default", None if props is None else props.find(qn("w:pPr"))))
-    for origin, props in candidates:
-        levels = [] if props is None else props.findall(qn("w:outlineLvl"))
-        require(len(levels) <= 1, "ambiguous authored outline level")
-        if levels:
-            value = levels[0].get(qn("w:val"))
-            require(isinstance(value, str) and re.fullmatch(r"[0-9]", value), "invalid authored outline level")
-            return {"level": int(value) + 1 if value != "9" else None, "origin": origin}
-    return None
-
-
 def _numbering_catalog(atoms):
     definitions = {}
-    for atom in atoms:
-        number = atom["paragraphs"][0]["numbering"]
+    for paragraph in paragraphs_with_boxes(atom["paragraphs"][0] for atom in atoms):
+        number = paragraph["numbering"]
         if number and number["status"] != "suppressed":
             definition = {
                 "numId": number["properties"]["numId"],
@@ -92,7 +70,8 @@ def _numbering_catalog(atoms):
 def _docx_atoms(source):
     blocks, _ = original_blocks(source)
     document = Document(io.BytesIO(source))
-    headings = {i: _heading(p, document) for i, p in enumerate(document.element.body.iter(qn("w:p")), 1)}
+    outline = DocxOutline(document)
+    headings = {i: outline.authored(Paragraph(p, document)) for i, p in enumerate(main_paragraphs(document), 1)}
     atoms = []
     for block in blocks:
         for paragraph in block["paragraphs"]:
@@ -376,7 +355,7 @@ def plain_sections(sections):
     return [
         Section(
             section.get("heading"),
-            section["sourceStructure"]["paragraphs"][0]["text"]
+            paragraph_body(section["sourceStructure"]["paragraphs"][0], markup=False)
             if section["sourceStructure"]["scope"] == "original-main-body"
             else section["sourceStructure"]["sourceText"],
             copy.deepcopy(section["location"]),
@@ -444,33 +423,33 @@ def validate_sections(sections, document):
                 value.get("scope") == "original-main-body" and isinstance(paragraphs, list) and len(paragraphs) == 1,
                 "paragraph atom unavailable",
             )
-            paragraph = paragraphs[0]
-            require(isinstance(paragraph, dict), "paragraph structure unavailable")
-            runs = paragraph.get("runs")
-            require(
-                isinstance(paragraph.get("text"), str)
-                and isinstance(runs, list)
-                and all(isinstance(run, str) for run in runs)
-                and "".join(runs) == paragraph["text"],
-                "original runs differ",
-            )
-            number = paragraph["numbering"]
-            require(number is None or isinstance(number, dict), "numbering structure unavailable")
-            if number is not None:
+            for paragraph in paragraphs_with_boxes(paragraphs):
+                require(isinstance(paragraph, dict), "paragraph structure unavailable")
+                runs = paragraph.get("runs")
                 require(
-                    number.get("status") in {"suppressed", "unresolved_preserved_properties"}
-                    and isinstance(number.get("properties"), dict),
-                    "numbering properties unavailable",
+                    isinstance(paragraph.get("text"), str)
+                    and isinstance(runs, list)
+                    and all(isinstance(run, str) for run in runs)
+                    and "".join(runs) == paragraph["text"],
+                    "original runs differ",
                 )
-            if number is not None and number["status"] != "suppressed":
-                reference = number.get("definitionSha256")
-                require(
-                    isinstance(reference, str)
-                    and reference in definitions
-                    and definitions[reference]["numId"] == number["properties"]["numId"],
-                    "numbering definition differs",
-                )
-                used.add(reference)
+                number = paragraph["numbering"]
+                require(number is None or isinstance(number, dict), "numbering structure unavailable")
+                if number is not None:
+                    require(
+                        number.get("status") in {"suppressed", "unresolved_preserved_properties"}
+                        and isinstance(number.get("properties"), dict),
+                        "numbering properties unavailable",
+                    )
+                if number is not None and number["status"] != "suppressed":
+                    reference = number.get("definitionSha256")
+                    require(
+                        isinstance(reference, str)
+                        and reference in definitions
+                        and definitions[reference]["numId"] == number["properties"]["numId"],
+                        "numbering definition differs",
+                    )
+                    used.add(reference)
             atoms.append({k: value[k] for k in ("coordinate", "paragraphs", "mergeContinuationRow") if k in value})
         else:
             require(tree["fileType"] == "md" and value.get("scope") == "markdown-utf8-text", "unsupported source scope")

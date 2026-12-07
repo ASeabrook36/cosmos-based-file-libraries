@@ -1,0 +1,301 @@
+{
+  "byArm": {
+    "flat": {
+      "evidenceTokensMean": 888.4,
+      "referenceExposure": {
+        "keyedDocumentsExposed": {
+          "yes": 35,
+          "total": 36
+        },
+        "wholeWitnessesExposed": {
+          "yes": 24,
+          "total": 36
+        }
+      },
+      "wholeWitnessesByFamily": {
+        "application": [
+          5,
+          6
+        ],
+        "economics": [
+          3,
+          6
+        ],
+        "fiction": [
+          2,
+          6
+        ],
+        "guide": [
+          6,
+          6
+        ],
+        "incident": [
+          2,
+          6
+        ],
+        "policy": [
+          6,
+          6
+        ]
+      },
+      "models": {
+        "luna": {
+          "correct": 30,
+          "supported": 28,
+          "n": 36,
+          "meanProviderTokens": {
+            "input_tokens": 24526.4,
+            "cached_input_tokens": 18385.8,
+            "output_tokens": 117.9,
+            "reasoning_output_tokens": 0.0
+          },
+          "meanAnswerSeconds": 58.22,
+          "p50p95AnswerSeconds": [
+            51.68,
+            90.23
+          ],
+          "meanFollowups": 0.5
+        },
+        "sol": {
+          "correct": 36,
+          "supported": 35,
+          "n": 36,
+          "meanProviderTokens": {
+            "input_tokens": 26574.0,
+            "cached_input_tokens": 21500.4,
+            "output_tokens": 153.6,
+            "reasoning_output_tokens": 5.3
+          },
+          "meanAnswerSeconds": 56.56,
+          "p50p95AnswerSeconds": [
+            49.02,
+            108.09
+          ],
+          "meanFollowups": 0.444
+        }
+      }
+    },
+    "nearby": {
+      "evidenceTokensMean": 888,
+      "referenceExposure": {
+        "keyedDocumentsExposed": {
+          "yes": 33,
+          "total": 36
+        },
+        "wholeWitnessesExposed": {
+          "yes": 24,
+          "total": 36
+        }
+      },
+      "wholeWitnessesByFamily": {
+        "application": [
+          5,
+          6
+        ],
+        "economics": [
+          3,
+          6
+        ],
+        "fiction": [
+          2,
+          6
+        ],
+        "guide": [
+          6,
+          6
+        ],
+        "incident": [
+          2,
+          6
+        ],
+        "policy": [
+          6,
+          6
+        ]
+      },
+      "models": {
+        "luna": {
+          "correct": 26,
+          "supported": 25,
+          "n": 36,
+          "meanProviderTokens": {
+            "input_tokens": 21973.0,
+            "cached_input_tokens": 16583.1,
+            "output_tokens": 109.4,
+            "reasoning_output_tokens": 0.0
+          },
+          "meanAnswerSeconds": 52.52,
+          "p50p95AnswerSeconds": [
+            46.86,
+            88.5
+          ],
+          "meanFollowups": 0.389
+        },
+        "sol": {
+          "correct": 36,
+          "supported": 36,
+          "n": 36,
+          "meanProviderTokens": {
+            "input_tokens": 27071.4,
+            "cached_input_tokens": 22200.9,
+            "output_tokens": 162.6,
+            "reasoning_output_tokens": 14.5
+          },
+          "meanAnswerSeconds": 55.13,
+          "p50p95AnswerSeconds": [
+            51.45,
+            90.68
+          ],
+          "meanFollowups": 0.472
+        }
+      }
+    },
+    "aliases": {
+      "evidenceTokensMean": 888.8,
+      "referenceExposure": {
+        "keyedDocumentsExposed": {
+          "yes": 36,
+          "total": 36
+        },
+        "wholeWitnessesExposed": {
+          "yes": 29,
+          "total": 36
+        }
+      },
+      "wholeWitnessesByFamily": {
+        "application": [
+          6,
+          6
+        ],
+        "economics": [
+          5,
+          6
+        ],
+        "fiction": [
+          2,
+          6
+        ],
+        "guide": [
+          6,
+          6
+        ],
+        "incident": [
+          4,
+          6
+        ],
+        "policy": [
+          6,
+          6
+        ]
+      },
+      "models": {
+        "luna": {
+          "correct": 34,
+          "supported": 29,
+          "n": 36,
+          "meanProviderTokens": {
+            "input_tokens": 17487.7,
+            "cached_input_tokens": 12988.4,
+            "output_tokens": 101.1,
+            "reasoning_output_tokens": 0.0
+          },
+          "meanAnswerSeconds": 49.84,
+          "p50p95AnswerSeconds": [
+            48.68,
+            76.72
+          ],
+          "meanFollowups": 0.167
+        },
+        "sol": {
+          "correct": 36,
+          "supported": 36,
+          "n": 36,
+          "meanProviderTokens": {
+            "input_tokens": 16085.7,
+            "cached_input_tokens": 13226.7,
+            "output_tokens": 123.2,
+            "reasoning_output_tokens": 7.1
+          },
+          "meanAnswerSeconds": 49.82,
+          "p50p95AnswerSeconds": [
+            44.46,
+            90.41
+          ],
+          "meanFollowups": 0.056
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "aliases vs flat": {
+      "wins": 7,
+      "losses": 5,
+      "ties": 60,
+      "gainPP": 2.78,
+      "pairedClusterBootstrap95PP": [
+        -5.56,
+        11.11
+      ],
+      "familiesPP": {
+        "application": 0,
+        "economics": 16.67,
+        "fiction": 0,
+        "guide": 0,
+        "incident": 8.33,
+        "policy": -8.33
+      },
+      "familyResample95PP": [
+        -2.78,
+        9.72
+      ],
+      "leaveOneFamilyOutPP": {
+        "application": 3.33,
+        "economics": 0,
+        "fiction": 3.33,
+        "guide": 3.33,
+        "incident": 1.67,
+        "policy": 5.0
+      },
+      "tiersPP": {
+        "luna": 2.78,
+        "sol": 2.78
+      },
+      "clusters": 36
+    },
+    "aliases vs nearby": {
+      "wins": 7,
+      "losses": 3,
+      "ties": 62,
+      "gainPP": 5.56,
+      "pairedClusterBootstrap95PP": [
+        -2.78,
+        13.89
+      ],
+      "familiesPP": {
+        "application": 0,
+        "economics": 16.67,
+        "fiction": 8.33,
+        "guide": -8.33,
+        "incident": 16.67,
+        "policy": 0
+      },
+      "familyResample95PP": [
+        -1.39,
+        12.5
+      ],
+      "leaveOneFamilyOutPP": {
+        "application": 6.67,
+        "economics": 3.33,
+        "fiction": 5.0,
+        "guide": 8.33,
+        "incident": 3.33,
+        "policy": 6.67
+      },
+      "tiersPP": {
+        "luna": 11.11,
+        "sol": 0
+      },
+      "clusters": 36
+    }
+  }
+}

@@ -1,0 +1,3057 @@
+{
+  "equalObservedPlannerViews": 180,
+  "groups": {
+    "all": {
+      "originalVsBound": {
+        "read": {
+          "first": {
+            "n": 90,
+            "counts": {
+              "valid": 74,
+              "supported": 11,
+              "assertedError": 1
+            },
+            "means": {
+              "supported": 0.12222222222222222,
+              "valid": 0.8222222222222222,
+              "assertedError": 0.011111111111111112,
+              "inputTokens": 1609.6555555555556,
+              "outputTokens": 159.95555555555555,
+              "totalTokens": 1769.611111111111,
+              "seconds": 9.54820527453493,
+              "calls": 1.7333333333333334
+            },
+            "medianSeconds": 8.640958436764777,
+            "actions": {
+              "nearby": 44,
+              "finish": 24,
+              "whole": 21,
+              "malformed": 1
+            }
+          },
+          "second": {
+            "n": 90,
+            "counts": {
+              "valid": 89,
+              "supported": 12,
+              "assertedError": 2
+            },
+            "means": {
+              "supported": 0.13333333333333333,
+              "valid": 0.9888888888888889,
+              "assertedError": 0.022222222222222223,
+              "inputTokens": 1511.7222222222222,
+              "outputTokens": 134.01111111111112,
+              "totalTokens": 1645.7333333333333,
+              "seconds": 9.271208383303343,
+              "calls": 1.6111111111111112
+            },
+            "medianSeconds": 8.894297416321933,
+            "actions": {
+              "nearby": 44,
+              "finish": 35,
+              "whole": 10,
+              "malformed": 1
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": 0.011111111111111112,
+              "interval95": [
+                0.0,
+                0.03488372093023256
+              ]
+            },
+            "valid": {
+              "difference": 0.16666666666666666,
+              "interval95": [
+                0.1111111111111111,
+                0.2261904761904762
+              ]
+            },
+            "assertedError": {
+              "difference": 0.011111111111111112,
+              "interval95": [
+                0.0,
+                0.03488372093023256
+              ]
+            },
+            "inputTokens": {
+              "difference": -97.93333333333334,
+              "interval95": [
+                -139.40232364685002,
+                -56.83604651162793
+              ]
+            },
+            "outputTokens": {
+              "difference": -25.944444444444443,
+              "interval95": [
+                -36.9662178853755,
+                -15.542912137681167
+              ]
+            },
+            "totalTokens": {
+              "difference": -123.87777777777778,
+              "interval95": [
+                -175.75056818181818,
+                -73.22080470401693
+              ]
+            },
+            "seconds": {
+              "difference": -0.27699689123158655,
+              "interval95": [
+                -0.535423252879687,
+                -0.03026593746549149
+              ]
+            },
+            "calls": {
+              "difference": -0.12222222222222222,
+              "interval95": [
+                -0.17391304347826086,
+                -0.06976744186046512
+              ]
+            }
+          },
+          "bothSupported": 11,
+          "neither": 78
+        },
+        "source": {
+          "first": {
+            "n": 90,
+            "counts": {
+              "valid": 47,
+              "supported": 9,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.1,
+              "valid": 0.5222222222222223,
+              "assertedError": 0.0,
+              "inputTokens": 1786.9555555555555,
+              "outputTokens": 291.0444444444444,
+              "totalTokens": 2078.0,
+              "seconds": 13.93554597309687,
+              "calls": 2.0
+            },
+            "medianSeconds": 11.535191126167774,
+            "actions": {
+              "nearby": 25,
+              "context": 46,
+              "malformed": 16,
+              "calculate": 3
+            }
+          },
+          "second": {
+            "n": 90,
+            "counts": {
+              "valid": 74,
+              "supported": 9,
+              "assertedError": 3
+            },
+            "means": {
+              "supported": 0.1,
+              "valid": 0.8222222222222222,
+              "assertedError": 0.03333333333333333,
+              "inputTokens": 1627.0444444444445,
+              "outputTokens": 249.1,
+              "totalTokens": 1876.1444444444444,
+              "seconds": 13.525832848116341,
+              "calls": 1.788888888888889
+            },
+            "medianSeconds": 12.177511415909976,
+            "actions": {
+              "nearby": 25,
+              "finish": 19,
+              "malformed": 16,
+              "context": 26,
+              "calculate": 3,
+              "whole": 1
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "valid": {
+              "difference": 0.3,
+              "interval95": [
+                0.22727272727272727,
+                0.375
+              ]
+            },
+            "assertedError": {
+              "difference": 0.03333333333333333,
+              "interval95": [
+                0.0,
+                0.07142857142857142
+              ]
+            },
+            "inputTokens": {
+              "difference": -159.9111111111111,
+              "interval95": [
+                -208.32737922705314,
+                -110.56531448202963
+              ]
+            },
+            "outputTokens": {
+              "difference": -41.94444444444444,
+              "interval95": [
+                -53.702282801418434,
+                -29.95527777777778
+              ]
+            },
+            "totalTokens": {
+              "difference": -201.85555555555555,
+              "interval95": [
+                -261.307126450677,
+                -141.6756589147287
+              ]
+            },
+            "seconds": {
+              "difference": -0.40971312498052914,
+              "interval95": [
+                -0.7258358180175046,
+                -0.08674842345552426
+              ]
+            },
+            "calls": {
+              "difference": -0.2111111111111111,
+              "interval95": [
+                -0.26744186046511625,
+                -0.1511627906976744
+              ]
+            }
+          },
+          "bothSupported": 9,
+          "neither": 81
+        }
+      },
+      "readVsSource": {
+        "original": {
+          "first": {
+            "n": 90,
+            "counts": {
+              "valid": 74,
+              "supported": 11,
+              "assertedError": 1
+            },
+            "means": {
+              "supported": 0.12222222222222222,
+              "valid": 0.8222222222222222,
+              "assertedError": 0.011111111111111112,
+              "inputTokens": 1609.6555555555556,
+              "outputTokens": 159.95555555555555,
+              "totalTokens": 1769.611111111111,
+              "seconds": 9.54820527453493,
+              "calls": 1.7333333333333334
+            },
+            "medianSeconds": 8.640958436764777,
+            "actions": {
+              "nearby": 44,
+              "finish": 24,
+              "whole": 21,
+              "malformed": 1
+            }
+          },
+          "second": {
+            "n": 90,
+            "counts": {
+              "valid": 47,
+              "supported": 9,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.1,
+              "valid": 0.5222222222222223,
+              "assertedError": 0.0,
+              "inputTokens": 1786.9555555555555,
+              "outputTokens": 291.0444444444444,
+              "totalTokens": 2078.0,
+              "seconds": 13.93554597309687,
+              "calls": 2.0
+            },
+            "medianSeconds": 11.535191126167774,
+            "actions": {
+              "nearby": 25,
+              "context": 46,
+              "malformed": 16,
+              "calculate": 3
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": -0.022222222222222223,
+              "interval95": [
+                -0.06818181818181818,
+                0.021739130434782608
+              ]
+            },
+            "valid": {
+              "difference": -0.3,
+              "interval95": [
+                -0.41304347826086957,
+                -0.18478260869565216
+              ]
+            },
+            "assertedError": {
+              "difference": -0.011111111111111112,
+              "interval95": [
+                -0.03409090909090909,
+                0.0
+              ]
+            },
+            "inputTokens": {
+              "difference": 177.3,
+              "interval95": [
+                79.59916666666666,
+                262.6561111111111
+              ]
+            },
+            "outputTokens": {
+              "difference": 131.0888888888889,
+              "interval95": [
+                109.3328488372093,
+                152.4190091001011
+              ]
+            },
+            "totalTokens": {
+              "difference": 308.3888888888889,
+              "interval95": [
+                200.84718149646108,
+                402.34387351778645
+              ]
+            },
+            "seconds": {
+              "difference": 4.387340698561942,
+              "interval95": [
+                3.6356666141524023,
+                5.137560815949183
+              ]
+            },
+            "calls": {
+              "difference": 0.26666666666666666,
+              "interval95": [
+                0.20454545454545456,
+                0.32558139534883723
+              ]
+            }
+          },
+          "bothSupported": 8,
+          "neither": 78
+        },
+        "bound": {
+          "first": {
+            "n": 90,
+            "counts": {
+              "valid": 89,
+              "supported": 12,
+              "assertedError": 2
+            },
+            "means": {
+              "supported": 0.13333333333333333,
+              "valid": 0.9888888888888889,
+              "assertedError": 0.022222222222222223,
+              "inputTokens": 1511.7222222222222,
+              "outputTokens": 134.01111111111112,
+              "totalTokens": 1645.7333333333333,
+              "seconds": 9.271208383303343,
+              "calls": 1.6111111111111112
+            },
+            "medianSeconds": 8.894297416321933,
+            "actions": {
+              "nearby": 44,
+              "finish": 35,
+              "whole": 10,
+              "malformed": 1
+            }
+          },
+          "second": {
+            "n": 90,
+            "counts": {
+              "valid": 74,
+              "supported": 9,
+              "assertedError": 3
+            },
+            "means": {
+              "supported": 0.1,
+              "valid": 0.8222222222222222,
+              "assertedError": 0.03333333333333333,
+              "inputTokens": 1627.0444444444445,
+              "outputTokens": 249.1,
+              "totalTokens": 1876.1444444444444,
+              "seconds": 13.525832848116341,
+              "calls": 1.788888888888889
+            },
+            "medianSeconds": 12.177511415909976,
+            "actions": {
+              "nearby": 25,
+              "finish": 19,
+              "malformed": 16,
+              "context": 26,
+              "calculate": 3,
+              "whole": 1
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": -0.03333333333333333,
+              "interval95": [
+                -0.07446808510638298,
+                0.0
+              ]
+            },
+            "valid": {
+              "difference": -0.16666666666666666,
+              "interval95": [
+                -0.23469387755102042,
+                -0.1
+              ]
+            },
+            "assertedError": {
+              "difference": 0.011111111111111112,
+              "interval95": [
+                0.0,
+                0.03409090909090909
+              ]
+            },
+            "inputTokens": {
+              "difference": 115.32222222222222,
+              "interval95": [
+                14.584492753623191,
+                206.14416708796762
+              ]
+            },
+            "outputTokens": {
+              "difference": 115.08888888888889,
+              "interval95": [
+                95.32532229524772,
+                135.06980897009967
+              ]
+            },
+            "totalTokens": {
+              "difference": 230.4111111111111,
+              "interval95": [
+                118.8551893939394,
+                329.66211919729204
+              ]
+            },
+            "seconds": {
+              "difference": 4.254624464812999,
+              "interval95": [
+                3.5963989528294187,
+                4.921908251127583
+              ]
+            },
+            "calls": {
+              "difference": 0.17777777777777778,
+              "interval95": [
+                0.10227272727272728,
+                0.24468085106382978
+              ]
+            }
+          },
+          "bothSupported": 9,
+          "neither": 78
+        }
+      },
+      "interaction": {
+        "supported": {
+          "difference": -0.011111111111111112,
+          "interval95": [
+            -0.03488372093023256,
+            0.0
+          ]
+        },
+        "valid": {
+          "difference": 0.13333333333333333,
+          "interval95": [
+            0.03571428571428571,
+            0.23255813953488372
+          ]
+        },
+        "assertedError": {
+          "difference": 0.022222222222222223,
+          "interval95": [
+            0.0,
+            0.05555555555555555
+          ]
+        },
+        "inputTokens": {
+          "difference": -61.977777777777774,
+          "interval95": [
+            -114.85989906832299,
+            -9.310555555555565
+          ]
+        },
+        "outputTokens": {
+          "difference": -16.0,
+          "interval95": [
+            -29.454545454545453,
+            -1.6509948320413461
+          ]
+        },
+        "totalTokens": {
+          "difference": -77.97777777777777,
+          "interval95": [
+            -143.06649393326592,
+            -12.275568181818304
+          ]
+        },
+        "seconds": {
+          "difference": -0.13271623374894262,
+          "interval95": [
+            -0.45520540099617474,
+            0.18817147092231368
+          ]
+        },
+        "calls": {
+          "difference": -0.08888888888888889,
+          "interval95": [
+            -0.15555555555555556,
+            -0.022222222222222223
+          ]
+        }
+      }
+    },
+    "panel/logistics_manager": {
+      "originalVsBound": {
+        "read": {
+          "first": {
+            "n": 30,
+            "counts": {
+              "valid": 27,
+              "supported": 8,
+              "assertedError": 1
+            },
+            "means": {
+              "supported": 0.26666666666666666,
+              "valid": 0.9,
+              "assertedError": 0.03333333333333333,
+              "inputTokens": 1548.0,
+              "outputTokens": 128.7,
+              "totalTokens": 1676.7,
+              "seconds": 7.828589266724885,
+              "calls": 1.7
+            },
+            "medianSeconds": 9.094658208778128,
+            "actions": {
+              "nearby": 15,
+              "finish": 9,
+              "whole": 6
+            }
+          },
+          "second": {
+            "n": 30,
+            "counts": {
+              "valid": 30,
+              "supported": 9,
+              "assertedError": 1
+            },
+            "means": {
+              "supported": 0.3,
+              "valid": 1.0,
+              "assertedError": 0.03333333333333333,
+              "inputTokens": 1520.2666666666667,
+              "outputTokens": 118.53333333333333,
+              "totalTokens": 1638.8,
+              "seconds": 8.13510847229821,
+              "calls": 1.6666666666666667
+            },
+            "medianSeconds": 8.650497979484499,
+            "actions": {
+              "nearby": 15,
+              "finish": 10,
+              "whole": 5
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": 0.03333333333333333,
+              "interval95": [
+                0.0,
+                0.1
+              ]
+            },
+            "valid": {
+              "difference": 0.1,
+              "interval95": [
+                0.0,
+                0.2
+              ]
+            },
+            "assertedError": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "inputTokens": {
+              "difference": -27.733333333333334,
+              "interval95": [
+                -88.4,
+                5.2
+              ]
+            },
+            "outputTokens": {
+              "difference": -10.166666666666666,
+              "interval95": [
+                -28.766666666666666,
+                1.8666666666666667
+              ]
+            },
+            "totalTokens": {
+              "difference": -37.9,
+              "interval95": [
+                -113.7,
+                1.8666666666666667
+              ]
+            },
+            "seconds": {
+              "difference": 0.30651920557332535,
+              "interval95": [
+                -0.034423363510674466,
+                0.5543633897280476
+              ]
+            },
+            "calls": {
+              "difference": -0.03333333333333333,
+              "interval95": [
+                -0.1,
+                0.0
+              ]
+            }
+          },
+          "bothSupported": 8,
+          "neither": 21
+        },
+        "source": {
+          "first": {
+            "n": 30,
+            "counts": {
+              "valid": 18,
+              "supported": 7,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.23333333333333334,
+              "valid": 0.6,
+              "assertedError": 0.0,
+              "inputTokens": 1729.7333333333333,
+              "outputTokens": 263.46666666666664,
+              "totalTokens": 1993.2,
+              "seconds": 12.02319252329568,
+              "calls": 2.0
+            },
+            "medianSeconds": 11.227978813229129,
+            "actions": {
+              "nearby": 9,
+              "context": 16,
+              "malformed": 3,
+              "calculate": 2
+            }
+          },
+          "second": {
+            "n": 30,
+            "counts": {
+              "valid": 27,
+              "supported": 7,
+              "assertedError": 2
+            },
+            "means": {
+              "supported": 0.23333333333333334,
+              "valid": 0.9,
+              "assertedError": 0.06666666666666667,
+              "inputTokens": 1622.7666666666667,
+              "outputTokens": 232.3,
+              "totalTokens": 1855.0666666666666,
+              "seconds": 12.258749254016827,
+              "calls": 1.8333333333333333
+            },
+            "medianSeconds": 11.90555095858872,
+            "actions": {
+              "nearby": 9,
+              "finish": 5,
+              "malformed": 3,
+              "context": 11,
+              "calculate": 2
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "valid": {
+              "difference": 0.3,
+              "interval95": [
+                0.16666666666666666,
+                0.4666666666666667
+              ]
+            },
+            "assertedError": {
+              "difference": 0.06666666666666667,
+              "interval95": [
+                0.0,
+                0.16666666666666666
+              ]
+            },
+            "inputTokens": {
+              "difference": -106.96666666666667,
+              "interval95": [
+                -197.80083333333334,
+                -23.533333333333335
+              ]
+            },
+            "outputTokens": {
+              "difference": -31.166666666666668,
+              "interval95": [
+                -54.66833333333333,
+                -9.599166666666678
+              ]
+            },
+            "totalTokens": {
+              "difference": -138.13333333333333,
+              "interval95": [
+                -249.2675,
+                -36.62833333333341
+              ]
+            },
+            "seconds": {
+              "difference": 0.23555673072114586,
+              "interval95": [
+                -0.25801390608850244,
+                0.7041701118325969
+              ]
+            },
+            "calls": {
+              "difference": -0.16666666666666666,
+              "interval95": [
+                -0.3,
+                -0.06666666666666667
+              ]
+            }
+          },
+          "bothSupported": 7,
+          "neither": 23
+        }
+      },
+      "readVsSource": {
+        "original": {
+          "first": {
+            "n": 30,
+            "counts": {
+              "valid": 27,
+              "supported": 8,
+              "assertedError": 1
+            },
+            "means": {
+              "supported": 0.26666666666666666,
+              "valid": 0.9,
+              "assertedError": 0.03333333333333333,
+              "inputTokens": 1548.0,
+              "outputTokens": 128.7,
+              "totalTokens": 1676.7,
+              "seconds": 7.828589266724885,
+              "calls": 1.7
+            },
+            "medianSeconds": 9.094658208778128,
+            "actions": {
+              "nearby": 15,
+              "finish": 9,
+              "whole": 6
+            }
+          },
+          "second": {
+            "n": 30,
+            "counts": {
+              "valid": 18,
+              "supported": 7,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.23333333333333334,
+              "valid": 0.6,
+              "assertedError": 0.0,
+              "inputTokens": 1729.7333333333333,
+              "outputTokens": 263.46666666666664,
+              "totalTokens": 1993.2,
+              "seconds": 12.02319252329568,
+              "calls": 2.0
+            },
+            "medianSeconds": 11.227978813229129,
+            "actions": {
+              "nearby": 9,
+              "context": 16,
+              "malformed": 3,
+              "calculate": 2
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": -0.03333333333333333,
+              "interval95": [
+                -0.16666666666666666,
+                0.06666666666666667
+              ]
+            },
+            "valid": {
+              "difference": -0.3,
+              "interval95": [
+                -0.5333333333333333,
+                -0.06666666666666667
+              ]
+            },
+            "assertedError": {
+              "difference": -0.03333333333333333,
+              "interval95": [
+                -0.1,
+                0.0
+              ]
+            },
+            "inputTokens": {
+              "difference": 181.73333333333332,
+              "interval95": [
+                -23.310833333333324,
+                345.23333333333335
+              ]
+            },
+            "outputTokens": {
+              "difference": 134.76666666666668,
+              "interval95": [
+                88.6,
+                178.70166666666663
+              ]
+            },
+            "totalTokens": {
+              "difference": 316.5,
+              "interval95": [
+                96.05333333333334,
+                499.7041666666666
+              ]
+            },
+            "seconds": {
+              "difference": 4.1946032565707965,
+              "interval95": [
+                2.9675141750415786,
+                5.420576011756203
+              ]
+            },
+            "calls": {
+              "difference": 0.3,
+              "interval95": [
+                0.16666666666666666,
+                0.43333333333333335
+              ]
+            }
+          },
+          "bothSupported": 6,
+          "neither": 21
+        },
+        "bound": {
+          "first": {
+            "n": 30,
+            "counts": {
+              "valid": 30,
+              "supported": 9,
+              "assertedError": 1
+            },
+            "means": {
+              "supported": 0.3,
+              "valid": 1.0,
+              "assertedError": 0.03333333333333333,
+              "inputTokens": 1520.2666666666667,
+              "outputTokens": 118.53333333333333,
+              "totalTokens": 1638.8,
+              "seconds": 8.13510847229821,
+              "calls": 1.6666666666666667
+            },
+            "medianSeconds": 8.650497979484499,
+            "actions": {
+              "nearby": 15,
+              "finish": 10,
+              "whole": 5
+            }
+          },
+          "second": {
+            "n": 30,
+            "counts": {
+              "valid": 27,
+              "supported": 7,
+              "assertedError": 2
+            },
+            "means": {
+              "supported": 0.23333333333333334,
+              "valid": 0.9,
+              "assertedError": 0.06666666666666667,
+              "inputTokens": 1622.7666666666667,
+              "outputTokens": 232.3,
+              "totalTokens": 1855.0666666666666,
+              "seconds": 12.258749254016827,
+              "calls": 1.8333333333333333
+            },
+            "medianSeconds": 11.90555095858872,
+            "actions": {
+              "nearby": 9,
+              "finish": 5,
+              "malformed": 3,
+              "context": 11,
+              "calculate": 2
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": -0.06666666666666667,
+              "interval95": [
+                -0.16666666666666666,
+                0.0
+              ]
+            },
+            "valid": {
+              "difference": -0.1,
+              "interval95": [
+                -0.2,
+                0.0
+              ]
+            },
+            "assertedError": {
+              "difference": 0.03333333333333333,
+              "interval95": [
+                0.0,
+                0.1
+              ]
+            },
+            "inputTokens": {
+              "difference": 102.5,
+              "interval95": [
+                -98.2025,
+                277.16999999999996
+              ]
+            },
+            "outputTokens": {
+              "difference": 113.76666666666667,
+              "interval95": [
+                79.23166666666667,
+                151.4
+              ]
+            },
+            "totalTokens": {
+              "difference": 216.26666666666668,
+              "interval95": [
+                5.665833333333334,
+                408.5033333333333
+              ]
+            },
+            "seconds": {
+              "difference": 4.123640781718617,
+              "interval95": [
+                3.0831938092526983,
+                5.221255101289523
+              ]
+            },
+            "calls": {
+              "difference": 0.16666666666666666,
+              "interval95": [
+                0.0,
+                0.3
+              ]
+            }
+          },
+          "bothSupported": 7,
+          "neither": 21
+        }
+      },
+      "interaction": {
+        "supported": {
+          "difference": -0.03333333333333333,
+          "interval95": [
+            -0.1,
+            0.0
+          ]
+        },
+        "valid": {
+          "difference": 0.2,
+          "interval95": [
+            0.0,
+            0.4
+          ]
+        },
+        "assertedError": {
+          "difference": 0.06666666666666667,
+          "interval95": [
+            0.0,
+            0.16666666666666666
+          ]
+        },
+        "inputTokens": {
+          "difference": -79.23333333333333,
+          "interval95": [
+            -188.6375,
+            35.40083333333332
+          ]
+        },
+        "outputTokens": {
+          "difference": -21.0,
+          "interval95": [
+            -51.13333333333333,
+            9.833333333333334
+          ]
+        },
+        "totalTokens": {
+          "difference": -100.23333333333333,
+          "interval95": [
+            -234.9675,
+            41.434999999999974
+          ]
+        },
+        "seconds": {
+          "difference": -0.07096247485217949,
+          "interval95": [
+            -0.6593919017216345,
+            0.516858102397139
+          ]
+        },
+        "calls": {
+          "difference": -0.13333333333333333,
+          "interval95": [
+            -0.26666666666666666,
+            0.0
+          ]
+        }
+      }
+    },
+    "panel/operations_manager": {
+      "originalVsBound": {
+        "read": {
+          "first": {
+            "n": 30,
+            "counts": {
+              "valid": 27,
+              "supported": 1,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.03333333333333333,
+              "valid": 0.9,
+              "assertedError": 0.0,
+              "inputTokens": 1522.0666666666666,
+              "outputTokens": 166.3,
+              "totalTokens": 1688.3666666666666,
+              "seconds": 10.888817727736507,
+              "calls": 1.6
+            },
+            "medianSeconds": 9.416451000375673,
+            "actions": {
+              "nearby": 14,
+              "whole": 3,
+              "finish": 12,
+              "malformed": 1
+            }
+          },
+          "second": {
+            "n": 30,
+            "counts": {
+              "valid": 29,
+              "supported": 1,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.03333333333333333,
+              "valid": 0.9666666666666667,
+              "assertedError": 0.0,
+              "inputTokens": 1501.8666666666666,
+              "outputTokens": 159.0,
+              "totalTokens": 1660.8666666666666,
+              "seconds": 10.700113417984296,
+              "calls": 1.5666666666666667
+            },
+            "medianSeconds": 9.874467541230842,
+            "actions": {
+              "nearby": 14,
+              "whole": 2,
+              "finish": 13,
+              "malformed": 1
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "valid": {
+              "difference": 0.06666666666666667,
+              "interval95": [
+                0.0,
+                0.16666666666666666
+              ]
+            },
+            "assertedError": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "inputTokens": {
+              "difference": -20.2,
+              "interval95": [
+                -60.6,
+                0.0
+              ]
+            },
+            "outputTokens": {
+              "difference": -7.3,
+              "interval95": [
+                -21.9,
+                0.0
+              ]
+            },
+            "totalTokens": {
+              "difference": -27.5,
+              "interval95": [
+                -82.5,
+                0.0
+              ]
+            },
+            "seconds": {
+              "difference": -0.18870430975221097,
+              "interval95": [
+                -0.7192787675481911,
+                0.2347269804329456
+              ]
+            },
+            "calls": {
+              "difference": -0.03333333333333333,
+              "interval95": [
+                -0.1,
+                0.0
+              ]
+            }
+          },
+          "bothSupported": 1,
+          "neither": 29
+        },
+        "source": {
+          "first": {
+            "n": 30,
+            "counts": {
+              "valid": 21,
+              "supported": 1,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.03333333333333333,
+              "valid": 0.7,
+              "assertedError": 0.0,
+              "inputTokens": 1866.3666666666666,
+              "outputTokens": 294.8666666666667,
+              "totalTokens": 2161.233333333333,
+              "seconds": 14.60356789867704,
+              "calls": 2.0
+            },
+            "medianSeconds": 11.960378730203956,
+            "actions": {
+              "nearby": 9,
+              "context": 15,
+              "malformed": 5,
+              "calculate": 1
+            }
+          },
+          "second": {
+            "n": 30,
+            "counts": {
+              "valid": 25,
+              "supported": 1,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.03333333333333333,
+              "valid": 0.8333333333333334,
+              "assertedError": 0.0,
+              "inputTokens": 1843.0333333333333,
+              "outputTokens": 292.8666666666667,
+              "totalTokens": 2135.9,
+              "seconds": 14.510487140109763,
+              "calls": 1.9666666666666666
+            },
+            "medianSeconds": 12.673714728327468,
+            "actions": {
+              "nearby": 9,
+              "finish": 1,
+              "malformed": 5,
+              "context": 14,
+              "calculate": 1
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "valid": {
+              "difference": 0.13333333333333333,
+              "interval95": [
+                0.0,
+                0.3
+              ]
+            },
+            "assertedError": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "inputTokens": {
+              "difference": -23.333333333333332,
+              "interval95": [
+                -87.13333333333334,
+                14.966666666666667
+              ]
+            },
+            "outputTokens": {
+              "difference": -2.0,
+              "interval95": [
+                -16.7,
+                8.8
+              ]
+            },
+            "totalTokens": {
+              "difference": -25.333333333333332,
+              "interval95": [
+                -103.43333333333334,
+                22.966666666666665
+              ]
+            },
+            "seconds": {
+              "difference": -0.09308075856727858,
+              "interval95": [
+                -0.7021402605126301,
+                0.40898688459264415
+              ]
+            },
+            "calls": {
+              "difference": -0.03333333333333333,
+              "interval95": [
+                -0.1,
+                0.0
+              ]
+            }
+          },
+          "bothSupported": 1,
+          "neither": 29
+        }
+      },
+      "readVsSource": {
+        "original": {
+          "first": {
+            "n": 30,
+            "counts": {
+              "valid": 27,
+              "supported": 1,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.03333333333333333,
+              "valid": 0.9,
+              "assertedError": 0.0,
+              "inputTokens": 1522.0666666666666,
+              "outputTokens": 166.3,
+              "totalTokens": 1688.3666666666666,
+              "seconds": 10.888817727736507,
+              "calls": 1.6
+            },
+            "medianSeconds": 9.416451000375673,
+            "actions": {
+              "nearby": 14,
+              "whole": 3,
+              "finish": 12,
+              "malformed": 1
+            }
+          },
+          "second": {
+            "n": 30,
+            "counts": {
+              "valid": 21,
+              "supported": 1,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.03333333333333333,
+              "valid": 0.7,
+              "assertedError": 0.0,
+              "inputTokens": 1866.3666666666666,
+              "outputTokens": 294.8666666666667,
+              "totalTokens": 2161.233333333333,
+              "seconds": 14.60356789867704,
+              "calls": 2.0
+            },
+            "medianSeconds": 11.960378730203956,
+            "actions": {
+              "nearby": 9,
+              "context": 15,
+              "malformed": 5,
+              "calculate": 1
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "valid": {
+              "difference": -0.2,
+              "interval95": [
+                -0.4,
+                0.0
+              ]
+            },
+            "assertedError": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "inputTokens": {
+              "difference": 344.3,
+              "interval95": [
+                148.86666666666667,
+                510.9733333333332
+              ]
+            },
+            "outputTokens": {
+              "difference": 128.56666666666666,
+              "interval95": [
+                89.39916666666667,
+                167.00166666666664
+              ]
+            },
+            "totalTokens": {
+              "difference": 472.8666666666667,
+              "interval95": [
+                251.86333333333334,
+                657.7683333333333
+              ]
+            },
+            "seconds": {
+              "difference": 3.7147501709405333,
+              "interval95": [
+                2.0375877608428707,
+                5.346384567141843
+              ]
+            },
+            "calls": {
+              "difference": 0.4,
+              "interval95": [
+                0.3,
+                0.5
+              ]
+            }
+          },
+          "bothSupported": 1,
+          "neither": 29
+        },
+        "bound": {
+          "first": {
+            "n": 30,
+            "counts": {
+              "valid": 29,
+              "supported": 1,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.03333333333333333,
+              "valid": 0.9666666666666667,
+              "assertedError": 0.0,
+              "inputTokens": 1501.8666666666666,
+              "outputTokens": 159.0,
+              "totalTokens": 1660.8666666666666,
+              "seconds": 10.700113417984296,
+              "calls": 1.5666666666666667
+            },
+            "medianSeconds": 9.874467541230842,
+            "actions": {
+              "nearby": 14,
+              "whole": 2,
+              "finish": 13,
+              "malformed": 1
+            }
+          },
+          "second": {
+            "n": 30,
+            "counts": {
+              "valid": 25,
+              "supported": 1,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.03333333333333333,
+              "valid": 0.8333333333333334,
+              "assertedError": 0.0,
+              "inputTokens": 1843.0333333333333,
+              "outputTokens": 292.8666666666667,
+              "totalTokens": 2135.9,
+              "seconds": 14.510487140109763,
+              "calls": 1.9666666666666666
+            },
+            "medianSeconds": 12.673714728327468,
+            "actions": {
+              "nearby": 9,
+              "finish": 1,
+              "malformed": 5,
+              "context": 14,
+              "calculate": 1
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "valid": {
+              "difference": -0.13333333333333333,
+              "interval95": [
+                -0.26666666666666666,
+                -0.03333333333333333
+              ]
+            },
+            "assertedError": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "inputTokens": {
+              "difference": 341.1666666666667,
+              "interval95": [
+                128.95833333333334,
+                518.3733333333332
+              ]
+            },
+            "outputTokens": {
+              "difference": 133.86666666666667,
+              "interval95": [
+                88.66583333333334,
+                176.6
+              ]
+            },
+            "totalTokens": {
+              "difference": 475.03333333333336,
+              "interval95": [
+                231.93166666666667,
+                671.3358333333333
+              ]
+            },
+            "seconds": {
+              "difference": 3.810373722125466,
+              "interval95": [
+                2.3547487558370146,
+                5.271407455186514
+              ]
+            },
+            "calls": {
+              "difference": 0.4,
+              "interval95": [
+                0.23333333333333334,
+                0.5
+              ]
+            }
+          },
+          "bothSupported": 1,
+          "neither": 29
+        }
+      },
+      "interaction": {
+        "supported": {
+          "difference": 0.0,
+          "interval95": [
+            0.0,
+            0.0
+          ]
+        },
+        "valid": {
+          "difference": 0.06666666666666667,
+          "interval95": [
+            -0.1,
+            0.26666666666666666
+          ]
+        },
+        "assertedError": {
+          "difference": 0.0,
+          "interval95": [
+            0.0,
+            0.0
+          ]
+        },
+        "inputTokens": {
+          "difference": -3.1333333333333333,
+          "interval95": [
+            -82.86666666666666,
+            64.86666666666666
+          ]
+        },
+        "outputTokens": {
+          "difference": 5.3,
+          "interval95": [
+            -14.4,
+            26.1
+          ]
+        },
+        "totalTokens": {
+          "difference": 2.1666666666666665,
+          "interval95": [
+            -97.26666666666667,
+            88.66666666666667
+          ]
+        },
+        "seconds": {
+          "difference": 0.09562355118493239,
+          "interval95": [
+            -0.5110919103701599,
+            0.6665683739841914
+          ]
+        },
+        "calls": {
+          "difference": 0.0,
+          "interval95": [
+            -0.1,
+            0.1
+          ]
+        }
+      }
+    },
+    "panel/researcher": {
+      "originalVsBound": {
+        "read": {
+          "first": {
+            "n": 30,
+            "counts": {
+              "valid": 20,
+              "supported": 2,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.06666666666666667,
+              "valid": 0.6666666666666666,
+              "assertedError": 0.0,
+              "inputTokens": 1758.9,
+              "outputTokens": 184.86666666666667,
+              "totalTokens": 1943.7666666666667,
+              "seconds": 9.927208829143394,
+              "calls": 1.9
+            },
+            "medianSeconds": 8.615429499419406,
+            "actions": {
+              "nearby": 15,
+              "whole": 12,
+              "finish": 3
+            }
+          },
+          "second": {
+            "n": 30,
+            "counts": {
+              "valid": 30,
+              "supported": 2,
+              "assertedError": 1
+            },
+            "means": {
+              "supported": 0.06666666666666667,
+              "valid": 1.0,
+              "assertedError": 0.03333333333333333,
+              "inputTokens": 1513.0333333333333,
+              "outputTokens": 124.5,
+              "totalTokens": 1637.5333333333333,
+              "seconds": 8.978403259627521,
+              "calls": 1.6
+            },
+            "medianSeconds": 7.767062687315047,
+            "actions": {
+              "nearby": 15,
+              "finish": 12,
+              "whole": 3
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "valid": {
+              "difference": 0.3333333333333333,
+              "interval95": [
+                0.21875,
+                0.43333333333333335
+              ]
+            },
+            "assertedError": {
+              "difference": 0.03333333333333333,
+              "interval95": [
+                0.0,
+                0.11538461538461539
+              ]
+            },
+            "inputTokens": {
+              "difference": -245.86666666666667,
+              "interval95": [
+                -333.9375,
+                -146.99910714285716
+              ]
+            },
+            "outputTokens": {
+              "difference": -60.36666666666667,
+              "interval95": [
+                -81.90638786764706,
+                -37.54151785714286
+              ]
+            },
+            "totalTokens": {
+              "difference": -306.23333333333335,
+              "interval95": [
+                -414.65015624999995,
+                -186.32108516483518
+              ]
+            },
+            "seconds": {
+              "difference": -0.948805569515874,
+              "interval95": [
+                -1.4295584435937652,
+                -0.4504400000678814
+              ]
+            },
+            "calls": {
+              "difference": -0.3,
+              "interval95": [
+                -0.40625,
+                -0.17857142857142858
+              ]
+            }
+          },
+          "bothSupported": 2,
+          "neither": 28
+        },
+        "source": {
+          "first": {
+            "n": 30,
+            "counts": {
+              "valid": 8,
+              "supported": 1,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.03333333333333333,
+              "valid": 0.26666666666666666,
+              "assertedError": 0.0,
+              "inputTokens": 1764.7666666666667,
+              "outputTokens": 314.8,
+              "totalTokens": 2079.5666666666666,
+              "seconds": 15.179877497317891,
+              "calls": 2.0
+            },
+            "medianSeconds": 12.594393688021228,
+            "actions": {
+              "malformed": 8,
+              "context": 15,
+              "nearby": 7
+            }
+          },
+          "second": {
+            "n": 30,
+            "counts": {
+              "valid": 22,
+              "supported": 1,
+              "assertedError": 1
+            },
+            "means": {
+              "supported": 0.03333333333333333,
+              "valid": 0.7333333333333333,
+              "assertedError": 0.03333333333333333,
+              "inputTokens": 1415.3333333333333,
+              "outputTokens": 222.13333333333333,
+              "totalTokens": 1637.4666666666667,
+              "seconds": 13.808262150222436,
+              "calls": 1.5666666666666667
+            },
+            "medianSeconds": 12.052450937218964,
+            "actions": {
+              "malformed": 8,
+              "finish": 13,
+              "nearby": 7,
+              "whole": 1,
+              "context": 1
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "valid": {
+              "difference": 0.4666666666666667,
+              "interval95": [
+                0.38461538461538464,
+                0.5
+              ]
+            },
+            "assertedError": {
+              "difference": 0.03333333333333333,
+              "interval95": [
+                0.0,
+                0.11538461538461539
+              ]
+            },
+            "inputTokens": {
+              "difference": -349.43333333333334,
+              "interval95": [
+                -414.09375,
+                -246.65208333333354
+              ]
+            },
+            "outputTokens": {
+              "difference": -92.66666666666667,
+              "interval95": [
+                -107.35758928571428,
+                -71.03839285714285
+              ]
+            },
+            "totalTokens": {
+              "difference": -442.1,
+              "interval95": [
+                -518.5940378289474,
+                -319.16354166666673
+              ]
+            },
+            "seconds": {
+              "difference": -1.3716153470954546,
+              "interval95": [
+                -1.8743764726575076,
+                -0.7634914730591096
+              ]
+            },
+            "calls": {
+              "difference": -0.43333333333333335,
+              "interval95": [
+                -0.5,
+                -0.32142857142857145
+              ]
+            }
+          },
+          "bothSupported": 1,
+          "neither": 29
+        }
+      },
+      "readVsSource": {
+        "original": {
+          "first": {
+            "n": 30,
+            "counts": {
+              "valid": 20,
+              "supported": 2,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.06666666666666667,
+              "valid": 0.6666666666666666,
+              "assertedError": 0.0,
+              "inputTokens": 1758.9,
+              "outputTokens": 184.86666666666667,
+              "totalTokens": 1943.7666666666667,
+              "seconds": 9.927208829143394,
+              "calls": 1.9
+            },
+            "medianSeconds": 8.615429499419406,
+            "actions": {
+              "nearby": 15,
+              "whole": 12,
+              "finish": 3
+            }
+          },
+          "second": {
+            "n": 30,
+            "counts": {
+              "valid": 8,
+              "supported": 1,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.03333333333333333,
+              "valid": 0.26666666666666666,
+              "assertedError": 0.0,
+              "inputTokens": 1764.7666666666667,
+              "outputTokens": 314.8,
+              "totalTokens": 2079.5666666666666,
+              "seconds": 15.179877497317891,
+              "calls": 2.0
+            },
+            "medianSeconds": 12.594393688021228,
+            "actions": {
+              "malformed": 8,
+              "context": 15,
+              "nearby": 7
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": -0.03333333333333333,
+              "interval95": [
+                -0.11538461538461539,
+                0.0
+              ]
+            },
+            "valid": {
+              "difference": -0.4,
+              "interval95": [
+                -0.5588235294117647,
+                -0.23333333333333334
+              ]
+            },
+            "assertedError": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "inputTokens": {
+              "difference": 5.866666666666666,
+              "interval95": [
+                -93.21517857142857,
+                103.75234374999997
+              ]
+            },
+            "outputTokens": {
+              "difference": 129.93333333333334,
+              "interval95": [
+                102.96428571428571,
+                155.0
+              ]
+            },
+            "totalTokens": {
+              "difference": 135.8,
+              "interval95": [
+                31.664583333333336,
+                236.40692708333333
+              ]
+            },
+            "seconds": {
+              "difference": 5.252668668174495,
+              "interval95": [
+                4.307714214323288,
+                6.203828409952665
+              ]
+            },
+            "calls": {
+              "difference": 0.1,
+              "interval95": [
+                0.0,
+                0.1875
+              ]
+            }
+          },
+          "bothSupported": 1,
+          "neither": 28
+        },
+        "bound": {
+          "first": {
+            "n": 30,
+            "counts": {
+              "valid": 30,
+              "supported": 2,
+              "assertedError": 1
+            },
+            "means": {
+              "supported": 0.06666666666666667,
+              "valid": 1.0,
+              "assertedError": 0.03333333333333333,
+              "inputTokens": 1513.0333333333333,
+              "outputTokens": 124.5,
+              "totalTokens": 1637.5333333333333,
+              "seconds": 8.978403259627521,
+              "calls": 1.6
+            },
+            "medianSeconds": 7.767062687315047,
+            "actions": {
+              "nearby": 15,
+              "finish": 12,
+              "whole": 3
+            }
+          },
+          "second": {
+            "n": 30,
+            "counts": {
+              "valid": 22,
+              "supported": 1,
+              "assertedError": 1
+            },
+            "means": {
+              "supported": 0.03333333333333333,
+              "valid": 0.7333333333333333,
+              "assertedError": 0.03333333333333333,
+              "inputTokens": 1415.3333333333333,
+              "outputTokens": 222.13333333333333,
+              "totalTokens": 1637.4666666666667,
+              "seconds": 13.808262150222436,
+              "calls": 1.5666666666666667
+            },
+            "medianSeconds": 12.052450937218964,
+            "actions": {
+              "malformed": 8,
+              "finish": 13,
+              "nearby": 7,
+              "whole": 1,
+              "context": 1
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": -0.03333333333333333,
+              "interval95": [
+                -0.11538461538461539,
+                0.0
+              ]
+            },
+            "valid": {
+              "difference": -0.26666666666666666,
+              "interval95": [
+                -0.4,
+                -0.13333333333333333
+              ]
+            },
+            "assertedError": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "inputTokens": {
+              "difference": -97.7,
+              "interval95": [
+                -191.4675,
+                -13.820798319327771
+              ]
+            },
+            "outputTokens": {
+              "difference": 97.63333333333334,
+              "interval95": [
+                80.03846153846153,
+                116.3
+              ]
+            },
+            "totalTokens": {
+              "difference": -0.06666666666666667,
+              "interval95": [
+                -88.66833333333334,
+                74.5392857142857
+              ]
+            },
+            "seconds": {
+              "difference": 4.829858890594915,
+              "interval95": [
+                3.9412546784399423,
+                5.787098074454059
+              ]
+            },
+            "calls": {
+              "difference": -0.03333333333333333,
+              "interval95": [
+                -0.11538461538461539,
+                0.0
+              ]
+            }
+          },
+          "bothSupported": 1,
+          "neither": 28
+        }
+      },
+      "interaction": {
+        "supported": {
+          "difference": 0.0,
+          "interval95": [
+            0.0,
+            0.0
+          ]
+        },
+        "valid": {
+          "difference": 0.13333333333333333,
+          "interval95": [
+            0.03571428571428571,
+            0.23333333333333334
+          ]
+        },
+        "assertedError": {
+          "difference": 0.0,
+          "interval95": [
+            0.0,
+            0.0
+          ]
+        },
+        "inputTokens": {
+          "difference": -103.56666666666666,
+          "interval95": [
+            -195.06666666666666,
+            -18.0599759615385
+          ]
+        },
+        "outputTokens": {
+          "difference": -32.3,
+          "interval95": [
+            -50.09375,
+            -13.530468750000011
+          ]
+        },
+        "totalTokens": {
+          "difference": -135.86666666666667,
+          "interval95": [
+            -243.03200980392157,
+            -33.33303571428572
+          ]
+        },
+        "seconds": {
+          "difference": -0.42280977757958077,
+          "interval95": [
+            -0.8738503230658223,
+            0.03878260233420088
+          ]
+        },
+        "calls": {
+          "difference": -0.13333333333333333,
+          "interval95": [
+            -0.23333333333333334,
+            -0.03571428571428571
+          ]
+        }
+      }
+    },
+    "tier/large": {
+      "originalVsBound": {
+        "read": {
+          "first": {
+            "n": 45,
+            "counts": {
+              "valid": 44,
+              "supported": 10,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.2222222222222222,
+              "valid": 0.9777777777777777,
+              "assertedError": 0.0,
+              "inputTokens": 1993.7111111111112,
+              "outputTokens": 136.86666666666667,
+              "totalTokens": 2130.5777777777776,
+              "seconds": 15.369179213781738,
+              "calls": 2.0
+            },
+            "medianSeconds": 13.813147332984954,
+            "actions": {
+              "nearby": 44,
+              "malformed": 1
+            }
+          },
+          "second": {
+            "n": 45,
+            "counts": {
+              "valid": 44,
+              "supported": 10,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.2222222222222222,
+              "valid": 0.9777777777777777,
+              "assertedError": 0.0,
+              "inputTokens": 1993.7111111111112,
+              "outputTokens": 136.86666666666667,
+              "totalTokens": 2130.5777777777776,
+              "seconds": 15.706848542402602,
+              "calls": 2.0
+            },
+            "medianSeconds": 14.077866499312222,
+            "actions": {
+              "nearby": 44,
+              "malformed": 1
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "valid": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "assertedError": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "inputTokens": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "outputTokens": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "totalTokens": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "seconds": {
+              "difference": 0.3376693286208643,
+              "interval95": [
+                -0.021341980212486268,
+                0.5912353549805335
+              ]
+            },
+            "calls": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "bothSupported": 10,
+          "neither": 35
+        },
+        "source": {
+          "first": {
+            "n": 45,
+            "counts": {
+              "valid": 29,
+              "supported": 8,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.17777777777777778,
+              "valid": 0.6444444444444445,
+              "assertedError": 0.0,
+              "inputTokens": 1899.0,
+              "outputTokens": 237.0888888888889,
+              "totalTokens": 2136.088888888889,
+              "seconds": 21.334428372244453,
+              "calls": 2.0
+            },
+            "medianSeconds": 20.851531541440636,
+            "actions": {
+              "nearby": 25,
+              "malformed": 14,
+              "context": 3,
+              "calculate": 3
+            }
+          },
+          "second": {
+            "n": 45,
+            "counts": {
+              "valid": 31,
+              "supported": 8,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.17777777777777778,
+              "valid": 0.6888888888888889,
+              "assertedError": 0.0,
+              "inputTokens": 1903.3333333333333,
+              "outputTokens": 237.11111111111111,
+              "totalTokens": 2140.4444444444443,
+              "seconds": 21.81002983138379,
+              "calls": 2.0
+            },
+            "medianSeconds": 21.661263374611735,
+            "actions": {
+              "nearby": 25,
+              "malformed": 14,
+              "context": 3,
+              "calculate": 3
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "valid": {
+              "difference": 0.044444444444444446,
+              "interval95": [
+                0.0,
+                0.11363636363636363
+              ]
+            },
+            "assertedError": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "inputTokens": {
+              "difference": 4.333333333333333,
+              "interval95": [
+                0.0,
+                11.774431818181794
+              ]
+            },
+            "outputTokens": {
+              "difference": 0.022222222222222223,
+              "interval95": [
+                -0.19148936170212766,
+                0.26666666666666666
+              ]
+            },
+            "totalTokens": {
+              "difference": 4.355555555555555,
+              "interval95": [
+                0.0,
+                11.977272727272727
+              ]
+            },
+            "seconds": {
+              "difference": 0.47560145913933716,
+              "interval95": [
+                0.04014462945298816,
+                0.8372960085241374
+              ]
+            },
+            "calls": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "bothSupported": 8,
+          "neither": 37
+        }
+      },
+      "readVsSource": {
+        "original": {
+          "first": {
+            "n": 45,
+            "counts": {
+              "valid": 44,
+              "supported": 10,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.2222222222222222,
+              "valid": 0.9777777777777777,
+              "assertedError": 0.0,
+              "inputTokens": 1993.7111111111112,
+              "outputTokens": 136.86666666666667,
+              "totalTokens": 2130.5777777777776,
+              "seconds": 15.369179213781738,
+              "calls": 2.0
+            },
+            "medianSeconds": 13.813147332984954,
+            "actions": {
+              "nearby": 44,
+              "malformed": 1
+            }
+          },
+          "second": {
+            "n": 45,
+            "counts": {
+              "valid": 29,
+              "supported": 8,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.17777777777777778,
+              "valid": 0.6444444444444445,
+              "assertedError": 0.0,
+              "inputTokens": 1899.0,
+              "outputTokens": 237.0888888888889,
+              "totalTokens": 2136.088888888889,
+              "seconds": 21.334428372244453,
+              "calls": 2.0
+            },
+            "medianSeconds": 20.851531541440636,
+            "actions": {
+              "nearby": 25,
+              "malformed": 14,
+              "context": 3,
+              "calculate": 3
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": -0.044444444444444446,
+              "interval95": [
+                -0.11363636363636363,
+                0.0
+              ]
+            },
+            "valid": {
+              "difference": -0.3333333333333333,
+              "interval95": [
+                -0.4883720930232558,
+                -0.18181818181818182
+              ]
+            },
+            "assertedError": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "inputTokens": {
+              "difference": -94.71111111111111,
+              "interval95": [
+                -174.3758022774327,
+                -18.020627470355745
+              ]
+            },
+            "outputTokens": {
+              "difference": 100.22222222222223,
+              "interval95": [
+                81.06918604651163,
+                120.36398989898989
+              ]
+            },
+            "totalTokens": {
+              "difference": 5.511111111111111,
+              "interval95": [
+                -67.09154334038055,
+                75.42009605662284
+              ]
+            },
+            "seconds": {
+              "difference": 5.965249158462717,
+              "interval95": [
+                4.752317916036842,
+                7.198742532138201
+              ]
+            },
+            "calls": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "bothSupported": 8,
+          "neither": 35
+        },
+        "bound": {
+          "first": {
+            "n": 45,
+            "counts": {
+              "valid": 44,
+              "supported": 10,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.2222222222222222,
+              "valid": 0.9777777777777777,
+              "assertedError": 0.0,
+              "inputTokens": 1993.7111111111112,
+              "outputTokens": 136.86666666666667,
+              "totalTokens": 2130.5777777777776,
+              "seconds": 15.706848542402602,
+              "calls": 2.0
+            },
+            "medianSeconds": 14.077866499312222,
+            "actions": {
+              "nearby": 44,
+              "malformed": 1
+            }
+          },
+          "second": {
+            "n": 45,
+            "counts": {
+              "valid": 31,
+              "supported": 8,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.17777777777777778,
+              "valid": 0.6888888888888889,
+              "assertedError": 0.0,
+              "inputTokens": 1903.3333333333333,
+              "outputTokens": 237.11111111111111,
+              "totalTokens": 2140.4444444444443,
+              "seconds": 21.81002983138379,
+              "calls": 2.0
+            },
+            "medianSeconds": 21.661263374611735,
+            "actions": {
+              "nearby": 25,
+              "malformed": 14,
+              "context": 3,
+              "calculate": 3
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": -0.044444444444444446,
+              "interval95": [
+                -0.11363636363636363,
+                0.0
+              ]
+            },
+            "valid": {
+              "difference": -0.28888888888888886,
+              "interval95": [
+                -0.4318181818181818,
+                -0.15217391304347827
+              ]
+            },
+            "assertedError": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "inputTokens": {
+              "difference": -90.37777777777778,
+              "interval95": [
+                -168.77396464646466,
+                -15.543478260869565
+              ]
+            },
+            "outputTokens": {
+              "difference": 100.24444444444444,
+              "interval95": [
+                81.14277408637874,
+                120.37799242424242
+              ]
+            },
+            "totalTokens": {
+              "difference": 9.866666666666667,
+              "interval95": [
+                -60.3733942687747,
+                77.78406620553358
+              ]
+            },
+            "seconds": {
+              "difference": 6.103181288981189,
+              "interval95": [
+                5.022513931218308,
+                7.194766432995799
+              ]
+            },
+            "calls": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "bothSupported": 8,
+          "neither": 35
+        }
+      },
+      "interaction": {
+        "supported": {
+          "difference": 0.0,
+          "interval95": [
+            0.0,
+            0.0
+          ]
+        },
+        "valid": {
+          "difference": 0.044444444444444446,
+          "interval95": [
+            0.0,
+            0.11363636363636363
+          ]
+        },
+        "assertedError": {
+          "difference": 0.0,
+          "interval95": [
+            0.0,
+            0.0
+          ]
+        },
+        "inputTokens": {
+          "difference": 4.333333333333333,
+          "interval95": [
+            0.0,
+            11.774431818181794
+          ]
+        },
+        "outputTokens": {
+          "difference": 0.022222222222222223,
+          "interval95": [
+            -0.19148936170212766,
+            0.26666666666666666
+          ]
+        },
+        "totalTokens": {
+          "difference": 4.355555555555555,
+          "interval95": [
+            0.0,
+            11.977272727272727
+          ]
+        },
+        "seconds": {
+          "difference": 0.13793213051847286,
+          "interval95": [
+            -0.24153320669422065,
+            0.46740659082710234
+          ]
+        },
+        "calls": {
+          "difference": 0.0,
+          "interval95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "tier/small": {
+      "originalVsBound": {
+        "read": {
+          "first": {
+            "n": 45,
+            "counts": {
+              "valid": 30,
+              "supported": 1,
+              "assertedError": 1
+            },
+            "means": {
+              "supported": 0.022222222222222223,
+              "valid": 0.6666666666666666,
+              "assertedError": 0.022222222222222223,
+              "inputTokens": 1225.6,
+              "outputTokens": 183.04444444444445,
+              "totalTokens": 1408.6444444444444,
+              "seconds": 3.7272313352881206,
+              "calls": 1.4666666666666666
+            },
+            "medianSeconds": 2.4750290839001536,
+            "actions": {
+              "finish": 24,
+              "whole": 21
+            }
+          },
+          "second": {
+            "n": 45,
+            "counts": {
+              "valid": 45,
+              "supported": 2,
+              "assertedError": 2
+            },
+            "means": {
+              "supported": 0.044444444444444446,
+              "valid": 1.0,
+              "assertedError": 0.044444444444444446,
+              "inputTokens": 1029.7333333333333,
+              "outputTokens": 131.15555555555557,
+              "totalTokens": 1160.888888888889,
+              "seconds": 2.835568224204083,
+              "calls": 1.2222222222222223
+            },
+            "medianSeconds": 2.3310720836743712,
+            "actions": {
+              "finish": 35,
+              "whole": 10
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": 0.022222222222222223,
+              "interval95": [
+                0.0,
+                0.06976744186046512
+              ]
+            },
+            "valid": {
+              "difference": 0.3333333333333333,
+              "interval95": [
+                0.2222222222222222,
+                0.4523809523809524
+              ]
+            },
+            "assertedError": {
+              "difference": 0.022222222222222223,
+              "interval95": [
+                0.0,
+                0.06976744186046512
+              ]
+            },
+            "inputTokens": {
+              "difference": -195.86666666666667,
+              "interval95": [
+                -278.80464729370004,
+                -113.67209302325585
+              ]
+            },
+            "outputTokens": {
+              "difference": -51.888888888888886,
+              "interval95": [
+                -73.932435770751,
+                -31.085824275362334
+              ]
+            },
+            "totalTokens": {
+              "difference": -247.75555555555556,
+              "interval95": [
+                -351.50113636363636,
+                -146.44160940803386
+              ]
+            },
+            "seconds": {
+              "difference": -0.8916631110840374,
+              "interval95": [
+                -1.331380675443268,
+                -0.4556406268771515
+              ]
+            },
+            "calls": {
+              "difference": -0.24444444444444444,
+              "interval95": [
+                -0.34782608695652173,
+                -0.13953488372093023
+              ]
+            }
+          },
+          "bothSupported": 1,
+          "neither": 43
+        },
+        "source": {
+          "first": {
+            "n": 45,
+            "counts": {
+              "valid": 18,
+              "supported": 1,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.022222222222222223,
+              "valid": 0.4,
+              "assertedError": 0.0,
+              "inputTokens": 1674.911111111111,
+              "outputTokens": 345.0,
+              "totalTokens": 2019.911111111111,
+              "seconds": 6.536663573949287,
+              "calls": 2.0
+            },
+            "medianSeconds": 6.7367481254041195,
+            "actions": {
+              "context": 43,
+              "malformed": 2
+            }
+          },
+          "second": {
+            "n": 45,
+            "counts": {
+              "valid": 43,
+              "supported": 1,
+              "assertedError": 3
+            },
+            "means": {
+              "supported": 0.022222222222222223,
+              "valid": 0.9555555555555556,
+              "assertedError": 0.06666666666666667,
+              "inputTokens": 1350.7555555555555,
+              "outputTokens": 261.0888888888889,
+              "totalTokens": 1611.8444444444444,
+              "seconds": 5.241635864848892,
+              "calls": 1.5777777777777777
+            },
+            "medianSeconds": 4.853439915925264,
+            "actions": {
+              "finish": 19,
+              "context": 23,
+              "malformed": 2,
+              "whole": 1
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": 0.0,
+              "interval95": [
+                0.0,
+                0.0
+              ]
+            },
+            "valid": {
+              "difference": 0.5555555555555556,
+              "interval95": [
+                0.4318181818181818,
+                0.6739130434782609
+              ]
+            },
+            "assertedError": {
+              "difference": 0.06666666666666667,
+              "interval95": [
+                0.0,
+                0.14285714285714285
+              ]
+            },
+            "inputTokens": {
+              "difference": -324.15555555555557,
+              "interval95": [
+                -419.85110960144925,
+                -226.44356060606063
+              ]
+            },
+            "outputTokens": {
+              "difference": -83.91111111111111,
+              "interval95": [
+                -107.40918972332015,
+                -59.88579545454546
+              ]
+            },
+            "totalTokens": {
+              "difference": -408.06666666666666,
+              "interval95": [
+                -526.0010869565217,
+                -288.46459948320415
+              ]
+            },
+            "seconds": {
+              "difference": -1.2950277091003954,
+              "interval95": [
+                -1.7800703316000897,
+                -0.7934284393163633
+              ]
+            },
+            "calls": {
+              "difference": -0.4222222222222222,
+              "interval95": [
+                -0.5348837209302325,
+                -0.3023255813953488
+              ]
+            }
+          },
+          "bothSupported": 1,
+          "neither": 44
+        }
+      },
+      "readVsSource": {
+        "original": {
+          "first": {
+            "n": 45,
+            "counts": {
+              "valid": 30,
+              "supported": 1,
+              "assertedError": 1
+            },
+            "means": {
+              "supported": 0.022222222222222223,
+              "valid": 0.6666666666666666,
+              "assertedError": 0.022222222222222223,
+              "inputTokens": 1225.6,
+              "outputTokens": 183.04444444444445,
+              "totalTokens": 1408.6444444444444,
+              "seconds": 3.7272313352881206,
+              "calls": 1.4666666666666666
+            },
+            "medianSeconds": 2.4750290839001536,
+            "actions": {
+              "finish": 24,
+              "whole": 21
+            }
+          },
+          "second": {
+            "n": 45,
+            "counts": {
+              "valid": 18,
+              "supported": 1,
+              "assertedError": 0
+            },
+            "means": {
+              "supported": 0.022222222222222223,
+              "valid": 0.4,
+              "assertedError": 0.0,
+              "inputTokens": 1674.911111111111,
+              "outputTokens": 345.0,
+              "totalTokens": 2019.911111111111,
+              "seconds": 6.536663573949287,
+              "calls": 2.0
+            },
+            "medianSeconds": 6.7367481254041195,
+            "actions": {
+              "context": 43,
+              "malformed": 2
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": 0.0,
+              "interval95": [
+                -0.06666666666666667,
+                0.06666666666666667
+              ]
+            },
+            "valid": {
+              "difference": -0.26666666666666666,
+              "interval95": [
+                -0.43478260869565216,
+                -0.08888888888888889
+              ]
+            },
+            "assertedError": {
+              "difference": -0.022222222222222223,
+              "interval95": [
+                -0.06818181818181818,
+                0.0
+              ]
+            },
+            "inputTokens": {
+              "difference": 449.31111111111113,
+              "interval95": [
+                294.76704545454544,
+                585.9551136363636
+              ]
+            },
+            "outputTokens": {
+              "difference": 161.95555555555555,
+              "interval95": [
+                126.02272727272727,
+                195.30469367588933
+              ]
+            },
+            "totalTokens": {
+              "difference": 611.2666666666667,
+              "interval95": [
+                434.51758454106283,
+                768.5581439393939
+              ]
+            },
+            "seconds": {
+              "difference": 2.8094322386611665,
+              "interval95": [
+                2.185279785195275,
+                3.390669787700512
+              ]
+            },
+            "calls": {
+              "difference": 0.5333333333333333,
+              "interval95": [
+                0.4090909090909091,
+                0.6511627906976745
+              ]
+            }
+          },
+          "bothSupported": 0,
+          "neither": 43
+        },
+        "bound": {
+          "first": {
+            "n": 45,
+            "counts": {
+              "valid": 45,
+              "supported": 2,
+              "assertedError": 2
+            },
+            "means": {
+              "supported": 0.044444444444444446,
+              "valid": 1.0,
+              "assertedError": 0.044444444444444446,
+              "inputTokens": 1029.7333333333333,
+              "outputTokens": 131.15555555555557,
+              "totalTokens": 1160.888888888889,
+              "seconds": 2.835568224204083,
+              "calls": 1.2222222222222223
+            },
+            "medianSeconds": 2.3310720836743712,
+            "actions": {
+              "finish": 35,
+              "whole": 10
+            }
+          },
+          "second": {
+            "n": 45,
+            "counts": {
+              "valid": 43,
+              "supported": 1,
+              "assertedError": 3
+            },
+            "means": {
+              "supported": 0.022222222222222223,
+              "valid": 0.9555555555555556,
+              "assertedError": 0.06666666666666667,
+              "inputTokens": 1350.7555555555555,
+              "outputTokens": 261.0888888888889,
+              "totalTokens": 1611.8444444444444,
+              "seconds": 5.241635864848892,
+              "calls": 1.5777777777777777
+            },
+            "medianSeconds": 4.853439915925264,
+            "actions": {
+              "finish": 19,
+              "context": 23,
+              "malformed": 2,
+              "whole": 1
+            }
+          },
+          "paired": {
+            "supported": {
+              "difference": -0.022222222222222223,
+              "interval95": [
+                -0.06976744186046512,
+                0.0
+              ]
+            },
+            "valid": {
+              "difference": -0.044444444444444446,
+              "interval95": [
+                -0.1111111111111111,
+                0.0
+              ]
+            },
+            "assertedError": {
+              "difference": 0.022222222222222223,
+              "interval95": [
+                0.0,
+                0.06818181818181818
+              ]
+            },
+            "inputTokens": {
+              "difference": 321.02222222222224,
+              "interval95": [
+                144.00938104448744,
+                473.3210227272727
+              ]
+            },
+            "outputTokens": {
+              "difference": 129.93333333333334,
+              "interval95": [
+                97.41195652173914,
+                161.15734848484846
+              ]
+            },
+            "totalTokens": {
+              "difference": 450.9555555555556,
+              "interval95": [
+                251.03670212765957,
+                625.1479813664595
+              ]
+            },
+            "seconds": {
+              "difference": 2.4060676406448085,
+              "interval95": [
+                1.7883970288252953,
+                2.985967686621548
+              ]
+            },
+            "calls": {
+              "difference": 0.35555555555555557,
+              "interval95": [
+                0.20454545454545456,
+                0.48936170212765956
+              ]
+            }
+          },
+          "bothSupported": 1,
+          "neither": 43
+        }
+      },
+      "interaction": {
+        "supported": {
+          "difference": -0.022222222222222223,
+          "interval95": [
+            -0.06976744186046512,
+            0.0
+          ]
+        },
+        "valid": {
+          "difference": 0.2222222222222222,
+          "interval95": [
+            0.046511627906976744,
+            0.38636363636363635
+          ]
+        },
+        "assertedError": {
+          "difference": 0.044444444444444446,
+          "interval95": [
+            0.0,
+            0.1111111111111111
+          ]
+        },
+        "inputTokens": {
+          "difference": -128.2888888888889,
+          "interval95": [
+            -233.06747584541063,
+            -22.177403100775198
+          ]
+        },
+        "outputTokens": {
+          "difference": -32.022222222222226,
+          "interval95": [
+            -58.95666666666666,
+            -3.3777777777777778
+          ]
+        },
+        "totalTokens": {
+          "difference": -160.3111111111111,
+          "interval95": [
+            -289.8900362318841,
+            -28.565605179704054
+          ]
+        },
+        "seconds": {
+          "difference": -0.4033645980163581,
+          "interval95": [
+            -0.9187769444333919,
+            0.13396267422146385
+          ]
+        },
+        "calls": {
+          "difference": -0.17777777777777778,
+          "interval95": [
+            -0.3111111111111111,
+            -0.044444444444444446
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Governing passages · Answer comparisons</title>
+<style>
+:root{font:16px/1.55 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172e37;background:#fafbf9}
+*{box-sizing:border-box}body{margin:0}main{max-width:89rem;margin:0 auto;padding:2.3rem clamp(1rem,4vw,4rem) 3rem}
+h1{font-size:clamp(1.7rem,4vw,3.3rem);line-height:1.05;letter-spacing:-.045em;margin:0 0 1rem}
+h2{font:600 clamp(1.2rem,2.1vw,1.6rem)/1.35 Georgia,serif;margin:1.3rem 0}
+h3{font-size:1.05rem;margin:0 0 .25rem}p{margin:.5rem 0 .9rem}header{border-bottom:1px solid #a1b2b1;padding-bottom:1.2rem}
+.controls{display:flex;gap:1.2rem;flex-wrap:wrap;margin:1.25rem 0}.controls label{display:flex;flex-flow:column;gap:.2rem;font-weight:600}
+select{font:inherit;background:white;border:1px solid #a6b1b3;color:inherit;padding:.4rem .8rem;border-radius:.3rem;max-width:100%}
+.twocol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:start}
+section{border:1px solid #cbd5d1;background:#fff;border-radius:.5rem;padding:1rem 1.2rem}.answer{white-space:pre-wrap;overflow-wrap:anywhere}
+small{color:#455b62}.score{font-weight:700;color:#1a5250}.score[data-full="false"]{color:#764919}details{margin-top:1rem}summary{cursor:pointer;font-weight:650}
+.source{margin-top:.7rem;border-top:1px solid #dde5e1;padding-top:.55rem;overflow-wrap:anywhere;font-family:Georgia,serif}
+.source a,.source strong{font-family:ui-monospace,monospace;font-size:.85rem;color:#145659}.source strong{display:block;color:#465b61}
+footer{margin-top:1.5rem;color:#455b62}.explanation{max-width:70ch}@media(max-width:48rem){.twocol{grid-template-columns:1fr}}
+</style>
+<main>
+<header><h1>Governing passages</h1><p>Compare two answers to the same question. Both readers start with the same hits and spend the same evidence budget.</p></header>
+<div class="controls"><label>Library and question<select id="question"></select></label><label>Answering model<select id="model"><option value="luna">GPT-6-Luna</option><option value="sol">GPT-6.2-Sol</option></select></label></div>
+<h2 id="asked"></h2><div class="twocol" id="compare"></div>
+<details><summary>Expected answer</summary><p id="key"></p></details>
+<details><summary>Source relationships the reader used</summary><div id="relations"></div></details>
+<footer class="explanation">Full support requires a correct answer with evidence for every material claim. Times and tokens cover model requests, including the additional selection call where used. Token totals include cached input. Source links lead to the publisher. Each excerpt shown here comes from the archived version used for the test.</footer>
+</main>
+<script type="application/json" id="dataset">/*EVIDENCE_DATA*/</script>
+<script>
+const {cases, opening}=JSON.parse(document.getElementById("dataset").textContent);
+const select=document.getElementById("question"),model=document.getElementById("model");
+const el=(tag,body,cls)=>{const node=document.createElement(tag);if(body!==undefined)node.textContent=body;if(cls)node.className=cls;return node};
+for(let i=0;i<cases.length;i++){const c=cases[i],o=el("option",c.panel+" · "+c.id+" · "+(c.question.length>88?c.question.slice(0,85)+"…":c.question));o.value=i;select.append(o)}
+select.value=opening;
+const aliases={"First reader":"first","Revised reader":"revised","Small-model selector":"selector"};
+const [panelArg,idArg,modelArg]=location.hash.slice(1).split("/");
+const linkedCase=cases.findIndex(c=>aliases[c.panel]===panelArg&&c.id===idArg);
+if(linkedCase>=0)select.value=linkedCase;
+if(["luna","sol"].includes(modelArg))model.value=modelArg;
+function refresh(){
+ const c=cases[select.value];document.getElementById("asked").textContent=c.question;document.getElementById("key").textContent=c.key;
+ const links=document.getElementById("relations");links.replaceChildren();
+ for(const r of c.relations){links.append(el("p",r.seed+" → "+r.target+" ("+r.type+")"))}
+ if(!c.relations.length)links.append(el("p","The reader kept nearby text for this question."));
+ const columns=document.getElementById("compare");columns.replaceChildren();
+ for(const [arm,title] of [["nearby","Nearby text"],["governing","Governing passage"]]){
+  const v=c.arms[arm],m=v.models[model.value],col=el("section");col.append(el("h3",title));
+  const status=el("p",m.supported?"Fully supported":m.correct?"Correct answer with incomplete support":"Incomplete or incorrect answer","score");status.dataset.full=m.supported;col.append(status);
+  col.append(el("p",m.answer,"answer"),el("small",m.seconds.toFixed(2)+" s · "+m.tokens.toLocaleString()+" model tokens · "+v.evidenceTokens+" evidence tokens"));
+  const sources=el("details");sources.append(el("summary","Read the evidence ("+v.sources.length+" source lines)"));
+  for(const s of v.sources){const div=el("div",undefined,"source");const addr=el("a",s.citation);
+   if(s.url&&/^https?:\/\//.test(s.url)){addr.href=s.url;addr.rel="noreferrer"}div.append(addr,el("strong",s.base?"Initial hit":"Added context"),el("p",s.text+(s.partial?" […]":"")));sources.append(div)}
+  const grade=el("details");grade.append(el("summary","Why the reviewer scored it this way"),el("p",m.reason));
+  col.append(sources,grade);columns.append(col);
+ }
+}
+function changed(){
+ refresh();const c=cases[select.value];location.hash=aliases[c.panel]+"/"+c.id+"/"+model.value;
+}
+select.onchange=changed;model.onchange=changed;refresh();
+</script></html>

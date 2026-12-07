@@ -1,0 +1,20 @@
+# What the mixed-workspace test tells the library
+
+**Keep short passages as the default for discovering which files matter.** Across 208 hidden questions on two workplace libraries, plain 190-token passages found every required original file on 157 questions at the primary 1,900-token allowance. A reader that returned complete original rows or blocks with their headers, and also searched source fields, found them on 146. The ordinary reader had 11 unique successes in that comparison. The richer reader had none. The difference was −5.3 percentage points, with a 95% scenario-cluster interval of −12.0 to −1.8 against the strongest of six ordinary controls. This result concerns file discovery. No downstream model answers were generated or graded. [Full primary comparison](whole/readout.md)
+
+| Search scope and evidence allowance | Best ordinary reader | Row or block plus original context | Context plus source-field index |
+|---|---:|---:|---:|
+| Whole persona, 900 tokens | 146 | 113 | 142 |
+| **Whole persona, 1,900 tokens** | **157** | **135** | **146** |
+| Whole persona, 5,000 tokens | 176 | 173 | 166 |
+| Given the correct scenario folder, 900 tokens | 172 | 164 | 166 |
+| **Given the correct scenario folder, 1,900 tokens** | **184** | **185** | **178** |
+| Given the correct scenario folder, 5,000 tokens | 193 | 195 | 195 |
+
+Every entry has the same denominator of 208 questions. The given-folder condition measures a service that already knows the right workspace area. It raised short-passage success from 157 to 184. With that information, the row-and-context reader gained one case over the best control at 1,900 tokens, with a 95% interval of −3.6 to +2.9 percentage points. The field-index reader lost six. Wider limits allowed more sources to fit, yet the two-case scoped gain at 5,000 does not establish a general advantage. [Given-folder results](scenario/summary.json)
+
+**Why this matters for the design.** On one question the reader first had to discover which workbook contained a named field, then calculate its row count. Short passages covered nine files and found the workbook. The richer reader spent its allowance across five files and missed it. Across all questions, the field-index reader consumed virtually the same visible tokens as short passages and took 35 versus 28 milliseconds median locally. A reasonable design to test is to keep cross-file search broad and offer the verified structured read after choosing a file. This study measured the first step. Per-question primary receipts
+
+**What was tested.** The two libraries contain 127 original native files from a simulated product team and a backend team. Ingestion, indexes and reader policies were frozen before accessing any of the 35 and 173 hidden questions. The full official question commitments matched. Both policies received identical source bytes, paths and display allowance, with the entire persona available in the primary test. Seven graph questions each reference at least one artifact absent from the declared inputs. They remain in the denominator. Strict original-text checks were possible on only three questions with independently recoverable substantive answer strings inside the published quote. At 1,900 tokens, short passages returned 3/3 and the field-index reader 2/3; with the right folder supplied, all readers returned 3/3. [Input provenance](../../worksurface-input/readout.md) · [Experimental protocol](../../../../demo/library_transfer/workspace_build/protocol.md)
+
+**Scoring correction.** Publisher graph paths encode a relation between two nodes. The first evaluator treated the relation label as a missing filename. The corrected scorer verifies every edge against the publisher graph and requires every original file node. Returning those files earns file-discovery credit. It does not prove the original source bytes document that dependency or that the returned passages support an answer. Both runs used identical frozen packets. [Initial diagnostic](first-pass-graph-label-as-name/summary.json) · [Corrected primary scores](whole/summary.json)

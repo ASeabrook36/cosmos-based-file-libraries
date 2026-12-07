@@ -1,0 +1,1430 @@
+[
+  {
+    "id": "I01",
+    "question": "A dispatch recorded 07:00 UTC on 1 November 2026 in America/Havana. Recreating the same instant with IANA release 2026e and then 2026f, what local time and UTC offset does each show?",
+    "category": "edition_comparison",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "I01C1",
+        "fact": "2026e shows 02:00, UTC−05:00.",
+        "evidence": [
+          {
+            "file": "northamerica-2026e.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026e — northamerica"
+          },
+          {
+            "file": "northamerica-2026e.md",
+            "start": 143,
+            "end": 143,
+            "quote": "## Zone America/Havana"
+          },
+          {
+            "file": "northamerica-2026e.md",
+            "start": 145,
+            "end": 145,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "northamerica-2026e.md",
+            "start": 148,
+            "end": 149,
+            "quote": "|  | -5:29:36 | - | HMT | 1925 Jul 19 12:00 |\n|  | -5:00 | Cuba | C%sT |  |"
+          },
+          {
+            "file": "northamerica-2026e.md",
+            "start": 99,
+            "end": 99,
+            "quote": "## Rule Cuba"
+          },
+          {
+            "file": "northamerica-2026e.md",
+            "start": 101,
+            "end": 101,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "northamerica-2026e.md",
+            "start": 140,
+            "end": 140,
+            "quote": "| Cuba | 2012 | max | - | Nov | Sun>=1 | 0:00s | 0 | S |"
+          }
+        ]
+      },
+      {
+        "id": "I01C2",
+        "fact": "2026f shows 03:00, UTC−04:00.",
+        "evidence": [
+          {
+            "file": "northamerica-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — northamerica"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 145,
+            "end": 145,
+            "quote": "## Zone America/Havana"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 147,
+            "end": 147,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 150,
+            "end": 151,
+            "quote": "|  | -5:29:36 | - | HMT | 1925 Jul 19 12:00 |\n|  | -5:00 | Cuba | C%sT |  |"
+          },
+          {
+            "file": "news-2026f.md",
+            "start": 1,
+            "end": 3,
+            "quote": "# IANA Time Zone Database 2026f — NEWS\n\n## Release 2026f - 2026-10-27 23:16:49 -0700"
+          },
+          {
+            "file": "news-2026f.md",
+            "start": 14,
+            "end": 15,
+            "quote": "Cuba will not fall back to -05 on 2026-11-01 and instead plans to\nmaintain -04 through 2027-11-07."
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 99,
+            "end": 99,
+            "quote": "## Rule Cuba"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 101,
+            "end": 101,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 140,
+            "end": 140,
+            "quote": "| Cuba | 2012 | 2025 | - | Nov | Sun>=1 | 0:00s | 0 | S |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 142,
+            "end": 142,
+            "quote": "| Cuba | 2027 | max | - | Nov | Sun>=1 | 0:00s | 0 | S |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 141,
+            "end": 141,
+            "quote": "| Cuba | 2013 | 2026 | - | Mar | Sun>=8 | 0:00s | 1:00 | D |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 143,
+            "end": 143,
+            "quote": "| Cuba | 2028 | max | - | Mar | Sun>=8 | 0:00s | 1:00 | D |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I02",
+    "question": "An America/Havana offset monitor sampled at 04:30 UTC and 07:00 UTC on 14 March 2027. Which offset did release 2026e apply at each sample, and what pair would 2026f report?",
+    "category": "edition_comparison",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "I02C1",
+        "fact": "2026e gives UTC−05:00 for the 04:30 UTC sample and UTC−04:00 for the 07:00 UTC sample.",
+        "evidence": [
+          {
+            "file": "northamerica-2026e.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026e — northamerica"
+          },
+          {
+            "file": "northamerica-2026e.md",
+            "start": 143,
+            "end": 143,
+            "quote": "## Zone America/Havana"
+          },
+          {
+            "file": "northamerica-2026e.md",
+            "start": 145,
+            "end": 145,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "northamerica-2026e.md",
+            "start": 148,
+            "end": 149,
+            "quote": "|  | -5:29:36 | - | HMT | 1925 Jul 19 12:00 |\n|  | -5:00 | Cuba | C%sT |  |"
+          },
+          {
+            "file": "northamerica-2026e.md",
+            "start": 99,
+            "end": 99,
+            "quote": "## Rule Cuba"
+          },
+          {
+            "file": "northamerica-2026e.md",
+            "start": 101,
+            "end": 101,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "northamerica-2026e.md",
+            "start": 140,
+            "end": 140,
+            "quote": "| Cuba | 2012 | max | - | Nov | Sun>=1 | 0:00s | 0 | S |"
+          },
+          {
+            "file": "northamerica-2026e.md",
+            "start": 141,
+            "end": 141,
+            "quote": "| Cuba | 2013 | max | - | Mar | Sun>=8 | 0:00s | 1:00 | D |"
+          }
+        ]
+      },
+      {
+        "id": "I02C2",
+        "fact": "2026f gives UTC−04:00 at both samples.",
+        "evidence": [
+          {
+            "file": "northamerica-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — northamerica"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 145,
+            "end": 145,
+            "quote": "## Zone America/Havana"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 147,
+            "end": 147,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 150,
+            "end": 151,
+            "quote": "|  | -5:29:36 | - | HMT | 1925 Jul 19 12:00 |\n|  | -5:00 | Cuba | C%sT |  |"
+          },
+          {
+            "file": "news-2026f.md",
+            "start": 1,
+            "end": 3,
+            "quote": "# IANA Time Zone Database 2026f — NEWS\n\n## Release 2026f - 2026-10-27 23:16:49 -0700"
+          },
+          {
+            "file": "news-2026f.md",
+            "start": 14,
+            "end": 15,
+            "quote": "Cuba will not fall back to -05 on 2026-11-01 and instead plans to\nmaintain -04 through 2027-11-07."
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 99,
+            "end": 99,
+            "quote": "## Rule Cuba"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 101,
+            "end": 101,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 140,
+            "end": 140,
+            "quote": "| Cuba | 2012 | 2025 | - | Nov | Sun>=1 | 0:00s | 0 | S |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 142,
+            "end": 142,
+            "quote": "| Cuba | 2027 | max | - | Nov | Sun>=1 | 0:00s | 0 | S |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 141,
+            "end": 141,
+            "quote": "| Cuba | 2013 | 2026 | - | Mar | Sun>=8 | 0:00s | 1:00 | D |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 143,
+            "end": 143,
+            "quote": "| Cuba | 2028 | max | - | Mar | Sun>=8 | 0:00s | 1:00 | D |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I03",
+    "question": "A São Paulo archive card carries the instant 12:00 UTC on 31 March 1965. Which local time does America/Sao_Paulo produce in each of releases 2026e and 2026f?",
+    "category": "edition_comparison",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "I03C1",
+        "fact": "2026e produces 09:00 local.",
+        "evidence": [
+          {
+            "file": "southamerica-2026e.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026e — southamerica"
+          },
+          {
+            "file": "southamerica-2026e.md",
+            "start": 111,
+            "end": 111,
+            "quote": "## Zone America/Sao_Paulo"
+          },
+          {
+            "file": "southamerica-2026e.md",
+            "start": 113,
+            "end": 113,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "southamerica-2026e.md",
+            "start": 117,
+            "end": 118,
+            "quote": "|  | -3:00 | 1:00 | %z | 1964 |\n|  | -3:00 | Brazil | %z |  |"
+          },
+          {
+            "file": "southamerica-2026e.md",
+            "start": 49,
+            "end": 49,
+            "quote": "## Rule Brazil"
+          },
+          {
+            "file": "southamerica-2026e.md",
+            "start": 51,
+            "end": 51,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "southamerica-2026e.md",
+            "start": 62,
+            "end": 62,
+            "quote": "| Brazil | 1965 | only | - | Jan | 31 | 0:00 | 1:00 | - |"
+          },
+          {
+            "file": "southamerica-2026e.md",
+            "start": 63,
+            "end": 63,
+            "quote": "| Brazil | 1965 | only | - | Mar | 31 | 0:00 | 0 | - |"
+          }
+        ]
+      },
+      {
+        "id": "I03C2",
+        "fact": "2026f produces 10:00 local.",
+        "evidence": [
+          {
+            "file": "southamerica-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — southamerica"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 112,
+            "end": 112,
+            "quote": "## Zone America/Sao_Paulo"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 114,
+            "end": 114,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 118,
+            "end": 119,
+            "quote": "|  | -3:00 | 1:00 | %z | 1964 |\n|  | -3:00 | Brazil | %z |  |"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 49,
+            "end": 49,
+            "quote": "## Rule Brazil"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 51,
+            "end": 51,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 62,
+            "end": 62,
+            "quote": "| Brazil | 1965 | only | - | Jan | 31 | 0:00 | 1:00 | - |"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 63,
+            "end": 63,
+            "quote": "| Brazil | 1965 | only | - | Mar | 31 | 24:00 | 0 | - |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I04",
+    "question": "An editor converts 02:30 UTC on 1 March 1966 in America/Sao_Paulo and must file the result by local date. What local date and clock time are produced by 2026e and by 2026f?",
+    "category": "edition_comparison",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "I04C1",
+        "fact": "2026e gives 28 February 1966 at 23:30.",
+        "evidence": [
+          {
+            "file": "southamerica-2026e.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026e — southamerica"
+          },
+          {
+            "file": "southamerica-2026e.md",
+            "start": 111,
+            "end": 111,
+            "quote": "## Zone America/Sao_Paulo"
+          },
+          {
+            "file": "southamerica-2026e.md",
+            "start": 113,
+            "end": 113,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "southamerica-2026e.md",
+            "start": 117,
+            "end": 118,
+            "quote": "|  | -3:00 | 1:00 | %z | 1964 |\n|  | -3:00 | Brazil | %z |  |"
+          },
+          {
+            "file": "southamerica-2026e.md",
+            "start": 49,
+            "end": 49,
+            "quote": "## Rule Brazil"
+          },
+          {
+            "file": "southamerica-2026e.md",
+            "start": 51,
+            "end": 51,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "southamerica-2026e.md",
+            "start": 64,
+            "end": 64,
+            "quote": "| Brazil | 1965 | only | - | Dec | 1 | 0:00 | 1:00 | - |"
+          },
+          {
+            "file": "southamerica-2026e.md",
+            "start": 65,
+            "end": 65,
+            "quote": "| Brazil | 1966 | 1968 | - | Mar | 1 | 0:00 | 0 | - |"
+          }
+        ]
+      },
+      {
+        "id": "I04C2",
+        "fact": "2026f gives 1 March 1966 at 00:30.",
+        "evidence": [
+          {
+            "file": "southamerica-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — southamerica"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 112,
+            "end": 112,
+            "quote": "## Zone America/Sao_Paulo"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 114,
+            "end": 114,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 118,
+            "end": 119,
+            "quote": "|  | -3:00 | 1:00 | %z | 1964 |\n|  | -3:00 | Brazil | %z |  |"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 49,
+            "end": 49,
+            "quote": "## Rule Brazil"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 51,
+            "end": 51,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 64,
+            "end": 64,
+            "quote": "| Brazil | 1965 | only | - | Nov | 30 | 24:00 | 1:00 | - |"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 65,
+            "end": 65,
+            "quote": "| Brazil | 1966 | only | - | Mar | 1 | 1:00 | 0 | - |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I05",
+    "question": "Using release 2026f, compare Australia/Sydney and Australia/Lord_Howe at 00:00 UTC on 15 January and again on 15 July 2026. Give both UTC offsets on each date.",
+    "category": "near_neighbour",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "I05C1",
+        "fact": "On 15 January both Sydney and Lord Howe have offset UTC+11:00.",
+        "evidence": [
+          {
+            "file": "australasia-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — australasia"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 53,
+            "end": 53,
+            "quote": "## Zone Australia/Sydney"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 55,
+            "end": 55,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 58,
+            "end": 59,
+            "quote": "|  | 10:00 | Aus | AE%sT | 1971 |\n|  | 10:00 | AN | AE%sT |  |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 32,
+            "end": 32,
+            "quote": "## Rule AN"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 34,
+            "end": 34,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 51,
+            "end": 51,
+            "quote": "| AN | 2008 | max | - | Oct | Sun>=1 | 2:00s | 1:00 | D |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 80,
+            "end": 80,
+            "quote": "## Zone Australia/Lord_Howe"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 82,
+            "end": 82,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 86,
+            "end": 87,
+            "quote": "|  | 10:30 | LH | %z | 1985 Jul |\n|  | 10:30 | LH | %z |  |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 61,
+            "end": 61,
+            "quote": "## Rule LH"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 63,
+            "end": 63,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 78,
+            "end": 78,
+            "quote": "| LH | 2008 | max | - | Oct | Sun>=1 | 2:00 | 0:30 | - |"
+          }
+        ]
+      },
+      {
+        "id": "I05C2",
+        "fact": "On 15 July Sydney is UTC+10:00 and Lord Howe is UTC+10:30.",
+        "evidence": [
+          {
+            "file": "australasia-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — australasia"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 53,
+            "end": 53,
+            "quote": "## Zone Australia/Sydney"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 55,
+            "end": 55,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 58,
+            "end": 59,
+            "quote": "|  | 10:00 | Aus | AE%sT | 1971 |\n|  | 10:00 | AN | AE%sT |  |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 32,
+            "end": 32,
+            "quote": "## Rule AN"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 34,
+            "end": 34,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 50,
+            "end": 50,
+            "quote": "| AN | 2008 | max | - | Apr | Sun>=1 | 2:00s | 0 | S |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 80,
+            "end": 80,
+            "quote": "## Zone Australia/Lord_Howe"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 82,
+            "end": 82,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 86,
+            "end": 87,
+            "quote": "|  | 10:30 | LH | %z | 1985 Jul |\n|  | 10:30 | LH | %z |  |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 61,
+            "end": 61,
+            "quote": "## Rule LH"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 63,
+            "end": 63,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 77,
+            "end": 77,
+            "quote": "| LH | 2008 | max | - | Apr | Sun>=1 | 2:00 | 0 | - |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I06",
+    "question": "One transmission is logged at 11:30 UTC on 15 July 2026. In release 2026f, what local clock time and calendar date belong on the Auckland and Chatham Islands copies?",
+    "category": "near_neighbour",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "I06C1",
+        "fact": "Pacific/Auckland is 23:30 on 15 July.",
+        "evidence": [
+          {
+            "file": "australasia-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — australasia"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 204,
+            "end": 204,
+            "quote": "## Zone Pacific/Auckland"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 206,
+            "end": 206,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 209,
+            "end": 210,
+            "quote": "|  | 11:30 | NZ | NZ%sT | 1946 Jan 1 |\n|  | 12:00 | NZ | NZ%sT |  |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 192,
+            "end": 192,
+            "quote": "## Rule NZ"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 194,
+            "end": 194,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 196,
+            "end": 196,
+            "quote": "| NZ | 2008 | max | - | Apr | Sun>=1 | 2:00s | 0 | S |"
+          }
+        ]
+      },
+      {
+        "id": "I06C2",
+        "fact": "Pacific/Chatham is 00:15 on 16 July.",
+        "evidence": [
+          {
+            "file": "australasia-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — australasia"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 212,
+            "end": 212,
+            "quote": "## Zone Pacific/Chatham"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 214,
+            "end": 214,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 217,
+            "end": 218,
+            "quote": "|  | 12:15 | - | %z | 1946 Jan 1 |\n|  | 12:45 | Chatham | %z |  |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 198,
+            "end": 198,
+            "quote": "## Rule Chatham"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 200,
+            "end": 200,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 202,
+            "end": 202,
+            "quote": "| Chatham | 2008 | max | - | Apr | Sun>=1 | 2:45s | 0 | - |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I07",
+    "question": "A Chilean dispatch system stores 12:00 UTC on 15 July 2026. Which local hour does release 2026f produce in America/Santiago and which in America/Coyhaique?",
+    "category": "near_neighbour",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "I07C1",
+        "fact": "Santiago displays 08:00.",
+        "evidence": [
+          {
+            "file": "southamerica-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — southamerica"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 162,
+            "end": 162,
+            "quote": "## Zone America/Santiago"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 164,
+            "end": 164,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 178,
+            "end": 179,
+            "quote": "|  | -5:00 | - | %z | 1947 May 21 23:00 |\n|  | -4:00 | Chile | %z |  |"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 121,
+            "end": 121,
+            "quote": "## Rule Chile"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 123,
+            "end": 123,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 157,
+            "end": 157,
+            "quote": "| Chile | 2019 | max | - | Apr | Sun>=2 | 3:00u | 0 | - |"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 160,
+            "end": 160,
+            "quote": "| Chile | 2023 | max | - | Sep | Sun>=2 | 4:00u | 1:00 | - |"
+          }
+        ]
+      },
+      {
+        "id": "I07C2",
+        "fact": "Coyhaique displays 09:00.",
+        "evidence": [
+          {
+            "file": "southamerica-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — southamerica"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 181,
+            "end": 181,
+            "quote": "## Zone America/Coyhaique"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 183,
+            "end": 183,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "southamerica-2026f.md",
+            "start": 197,
+            "end": 198,
+            "quote": "|  | -4:00 | Chile | %z | 2025 Mar 20 |\n|  | -3:00 | - | %z |  |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I08",
+    "question": "Two saved zone names in 2026f are Australia/LHI and NZ-CHAT. Which target does the backward-compatibility file give for each?",
+    "category": "ordinary_lookup",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "I08C1",
+        "fact": "Australia/LHI points to Australia/Lord_Howe.",
+        "evidence": [
+          {
+            "file": "backward-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — backward"
+          },
+          {
+            "file": "backward-2026f.md",
+            "start": 3,
+            "end": 3,
+            "quote": "## Links and zones for backward compatibility"
+          },
+          {
+            "file": "backward-2026f.md",
+            "start": 5,
+            "end": 5,
+            "quote": "| TARGET | LINK-NAME |"
+          },
+          {
+            "file": "backward-2026f.md",
+            "start": 8,
+            "end": 8,
+            "quote": "| Australia/Lord_Howe | Australia/LHI |"
+          }
+        ]
+      },
+      {
+        "id": "I08C2",
+        "fact": "NZ-CHAT points to Pacific/Chatham.",
+        "evidence": [
+          {
+            "file": "backward-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — backward"
+          },
+          {
+            "file": "backward-2026f.md",
+            "start": 3,
+            "end": 3,
+            "quote": "## Links and zones for backward compatibility"
+          },
+          {
+            "file": "backward-2026f.md",
+            "start": 5,
+            "end": 5,
+            "quote": "| TARGET | LINK-NAME |"
+          },
+          {
+            "file": "backward-2026f.md",
+            "start": 16,
+            "end": 16,
+            "quote": "| Pacific/Chatham | NZ-CHAT |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I09",
+    "question": "In the 2026f zone1970 table, what country code and what exact compact coordinates are recorded for Pacific/Chatham?",
+    "category": "ordinary_lookup",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "I09C1",
+        "fact": "The country code is NZ.",
+        "evidence": [
+          {
+            "file": "zone1970-tab-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — zone1970.tab"
+          },
+          {
+            "file": "zone1970-tab-2026f.md",
+            "start": 39,
+            "end": 39,
+            "quote": "| country-codes | coordinates | TZ | comments |"
+          },
+          {
+            "file": "zone1970-tab-2026f.md",
+            "start": 52,
+            "end": 52,
+            "quote": "| NZ | -4357-17633 | Pacific/Chatham | Chatham Islands |"
+          }
+        ]
+      },
+      {
+        "id": "I09C2",
+        "fact": "The coordinates are -4357-17633.",
+        "evidence": [
+          {
+            "file": "zone1970-tab-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — zone1970.tab"
+          },
+          {
+            "file": "zone1970-tab-2026f.md",
+            "start": 39,
+            "end": 39,
+            "quote": "| country-codes | coordinates | TZ | comments |"
+          },
+          {
+            "file": "zone1970-tab-2026f.md",
+            "start": 52,
+            "end": 52,
+            "quote": "| NZ | -4357-17633 | Pacific/Chatham | Chatham Islands |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I10",
+    "question": "A legacy logger configured as Australia/LHI stamps an event at 14:15 UTC on 15 July 2026. Which local date and time should the display show under 2026f?",
+    "category": "cross_record",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "I10C1",
+        "fact": "The display is 00:45 on 16 July 2026.",
+        "evidence": [
+          {
+            "file": "backward-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — backward"
+          },
+          {
+            "file": "backward-2026f.md",
+            "start": 3,
+            "end": 3,
+            "quote": "## Links and zones for backward compatibility"
+          },
+          {
+            "file": "backward-2026f.md",
+            "start": 5,
+            "end": 5,
+            "quote": "| TARGET | LINK-NAME |"
+          },
+          {
+            "file": "backward-2026f.md",
+            "start": 8,
+            "end": 8,
+            "quote": "| Australia/Lord_Howe | Australia/LHI |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — australasia"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 80,
+            "end": 80,
+            "quote": "## Zone Australia/Lord_Howe"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 82,
+            "end": 82,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 86,
+            "end": 87,
+            "quote": "|  | 10:30 | LH | %z | 1985 Jul |\n|  | 10:30 | LH | %z |  |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 61,
+            "end": 61,
+            "quote": "## Rule LH"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 63,
+            "end": 63,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 77,
+            "end": 77,
+            "quote": "| LH | 2008 | max | - | Apr | Sun>=1 | 2:00 | 0 | - |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 78,
+            "end": 78,
+            "quote": "| LH | 2008 | max | - | Oct | Sun>=1 | 2:00 | 0:30 | - |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I11",
+    "question": "A ticket from either Chicago or Havana says only “CST, 12:00 local, 15 January 2026.” Under release 2026f, can that identify a unique UTC instant? Give the UTC time for each possible origin.",
+    "category": "ambiguous_input",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "I11C1",
+        "fact": "No. The local time and CST label are compatible with both origins and different UTC instants.",
+        "evidence": [
+          {
+            "file": "northamerica-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — northamerica"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 145,
+            "end": 145,
+            "quote": "## Zone America/Havana"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 147,
+            "end": 147,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 150,
+            "end": 151,
+            "quote": "|  | -5:29:36 | - | HMT | 1925 Jul 19 12:00 |\n|  | -5:00 | Cuba | C%sT |  |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 99,
+            "end": 99,
+            "quote": "## Rule Cuba"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 101,
+            "end": 101,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 140,
+            "end": 140,
+            "quote": "| Cuba | 2012 | 2025 | - | Nov | Sun>=1 | 0:00s | 0 | S |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 141,
+            "end": 141,
+            "quote": "| Cuba | 2013 | 2026 | - | Mar | Sun>=8 | 0:00s | 1:00 | D |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 32,
+            "end": 32,
+            "quote": "## Zone America/Chicago"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 34,
+            "end": 34,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 42,
+            "end": 43,
+            "quote": "|  | -6:00 | Chicago | C%sT | 1967 |\n|  | -6:00 | US | C%sT |  |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 3,
+            "end": 3,
+            "quote": "## Rule US"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 5,
+            "end": 5,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 19,
+            "end": 19,
+            "quote": "| US | 2007 | max | - | Nov | Sun>=1 | 2:00 | 0 | S |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 18,
+            "end": 18,
+            "quote": "| US | 2007 | max | - | Mar | Sun>=8 | 2:00 | 1:00 | D |"
+          }
+        ]
+      },
+      {
+        "id": "I11C2",
+        "fact": "For Havana it is 17:00 UTC on 15 January.",
+        "evidence": [
+          {
+            "file": "northamerica-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — northamerica"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 145,
+            "end": 145,
+            "quote": "## Zone America/Havana"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 147,
+            "end": 147,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 150,
+            "end": 151,
+            "quote": "|  | -5:29:36 | - | HMT | 1925 Jul 19 12:00 |\n|  | -5:00 | Cuba | C%sT |  |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 99,
+            "end": 99,
+            "quote": "## Rule Cuba"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 101,
+            "end": 101,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 140,
+            "end": 140,
+            "quote": "| Cuba | 2012 | 2025 | - | Nov | Sun>=1 | 0:00s | 0 | S |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 141,
+            "end": 141,
+            "quote": "| Cuba | 2013 | 2026 | - | Mar | Sun>=8 | 0:00s | 1:00 | D |"
+          }
+        ]
+      },
+      {
+        "id": "I11C3",
+        "fact": "For Chicago it is 18:00 UTC on 15 January.",
+        "evidence": [
+          {
+            "file": "northamerica-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — northamerica"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 32,
+            "end": 32,
+            "quote": "## Zone America/Chicago"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 34,
+            "end": 34,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 42,
+            "end": 43,
+            "quote": "|  | -6:00 | Chicago | C%sT | 1967 |\n|  | -6:00 | US | C%sT |  |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 3,
+            "end": 3,
+            "quote": "## Rule US"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 5,
+            "end": 5,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 19,
+            "end": 19,
+            "quote": "| US | 2007 | max | - | Nov | Sun>=1 | 2:00 | 0 | S |"
+          },
+          {
+            "file": "northamerica-2026f.md",
+            "start": 18,
+            "end": 18,
+            "quote": "| US | 2007 | max | - | Mar | Sun>=8 | 2:00 | 1:00 | D |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I12",
+    "question": "A Sydney field card records 02:15 local on 5 April 2026, without an offset or daylight/standard designation. Under 2026f is that time unique? List the possible UTC date and time for the entry.",
+    "category": "ambiguous_input",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "I12C1",
+        "fact": "It is ambiguous because the local clock repeats that time.",
+        "evidence": [
+          {
+            "file": "australasia-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — australasia"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 53,
+            "end": 53,
+            "quote": "## Zone Australia/Sydney"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 55,
+            "end": 55,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 58,
+            "end": 59,
+            "quote": "|  | 10:00 | Aus | AE%sT | 1971 |\n|  | 10:00 | AN | AE%sT |  |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 32,
+            "end": 32,
+            "quote": "## Rule AN"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 34,
+            "end": 34,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 50,
+            "end": 50,
+            "quote": "| AN | 2008 | max | - | Apr | Sun>=1 | 2:00s | 0 | S |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 51,
+            "end": 51,
+            "quote": "| AN | 2008 | max | - | Oct | Sun>=1 | 2:00s | 1:00 | D |"
+          },
+          {
+            "file": "zic-input-2026f.md",
+            "start": 79,
+            "end": 83,
+            "quote": "forms may be followed by the letter w if the given time is local\nor “wall clock” time, s if the given time is standard time\nwithout any adjustment for daylight saving, or u (or g or z) if\nthe given time is universal time; in the absence of an\nindicator, local (wall clock) time is assumed.  These forms"
+          }
+        ]
+      },
+      {
+        "id": "I12C2",
+        "fact": "The possible instants are 15:15 UTC and 16:15 UTC on 4 April 2026.",
+        "evidence": [
+          {
+            "file": "australasia-2026f.md",
+            "start": 1,
+            "end": 1,
+            "quote": "# IANA Time Zone Database 2026f — australasia"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 53,
+            "end": 53,
+            "quote": "## Zone Australia/Sydney"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 55,
+            "end": 55,
+            "quote": "| NAME | STDOFF | RULES | FORMAT | [UNTIL] |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 58,
+            "end": 59,
+            "quote": "|  | 10:00 | Aus | AE%sT | 1971 |\n|  | 10:00 | AN | AE%sT |  |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 32,
+            "end": 32,
+            "quote": "## Rule AN"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 34,
+            "end": 34,
+            "quote": "| NAME | FROM | TO | - | IN | ON | AT | SAVE | LETTER/S |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 50,
+            "end": 50,
+            "quote": "| AN | 2008 | max | - | Apr | Sun>=1 | 2:00s | 0 | S |"
+          },
+          {
+            "file": "australasia-2026f.md",
+            "start": 51,
+            "end": 51,
+            "quote": "| AN | 2008 | max | - | Oct | Sun>=1 | 2:00s | 1:00 | D |"
+          },
+          {
+            "file": "zic-input-2026f.md",
+            "start": 79,
+            "end": 83,
+            "quote": "forms may be followed by the letter w if the given time is local\nor “wall clock” time, s if the given time is standard time\nwithout any adjustment for daylight saving, or u (or g or z) if\nthe given time is universal time; in the absence of an\nindicator, local (wall clock) time is assumed.  These forms"
+          }
+        ]
+      }
+    ]
+  }
+]

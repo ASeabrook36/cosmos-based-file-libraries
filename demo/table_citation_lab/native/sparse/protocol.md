@@ -1,0 +1,7 @@
+# Bounded native citation presentation
+
+The dense arm labels every returned row whose complete governing headers are also visible. The sparse arm sees all the same source passages, in the same order. It offers at most four labels on each search.
+
+Selection examines literal values in the delivered rows, including the native first column, and compares them with the question. A complete matching text field, a first-column numeric key, or two distinct numeric values can nominate a row. Every matched value contributes a weight equal to the reciprocal of the number of delivered candidate rows containing it. The reader takes the highest scoring groups in order and stops before the first tie that would exceed four. No question list, gold value, source name, model call, or external lookup participates. Short labels are issued only to selected rows. Source lines remain independently citable.
+
+Freeze the rule and the new native-coordinate questions before generating packets. Keep the earlier three-file comparison separate. Run the same two subscription models on dense and sparse packets, in counterbalanced order. Grade the resulting answers blind after opening answer-bound citations. Report delivered gold rows, eligible labels, supplied labels, labels actually cited, fully supported and correct answers, tokens and descriptive times. A withheld label and a lost answer are different outcomes. Rates and population questions are edition-specific.

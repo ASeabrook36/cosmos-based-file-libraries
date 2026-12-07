@@ -1,0 +1,208 @@
+[
+  {
+    "id": "P01",
+    "question": "For the A4Plus media definition, what width and length in points does CUPS specify?",
+    "answer": "A4Plus is 595 pt wide and 936 pt long.",
+    "facts": [
+      {
+        "text": "A4Plus is 595 pt wide and 936 pt long.",
+        "evidence": [
+          {
+            "document": "media-sizes.md",
+            "quote": "| Media name | Display text | Width (pt) | Length (pt) |"
+          },
+          {
+            "document": "media-sizes.md",
+            "quote": "| A4Plus | A4 Oversize | 595 | 936 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P02",
+    "question": "The A4Extra and A4Plus entries both say A4 Oversize. Which one is longer, and by how many points?",
+    "answer": "A4Plus is 22 pt longer: its length is 936 pt versus 914 pt for A4Extra.",
+    "facts": [
+      {
+        "text": "A4Plus is 22 pt longer: its length is 936 pt versus 914 pt for A4Extra.",
+        "evidence": [
+          {
+            "document": "media-sizes.md",
+            "quote": "| Media name | Display text | Width (pt) | Length (pt) |"
+          },
+          {
+            "document": "media-sizes.md",
+            "quote": "| A4Plus | A4 Oversize | 595 | 936 |"
+          },
+          {
+            "document": "media-sizes.md",
+            "quote": "| A4Extra | A4 Oversize | 667 | 914 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P03",
+    "question": "I found two definitions named B1 for JIS B1. Do their widths agree, and which lengths appear?",
+    "answer": "Both widths are 2064 pt. The two lengths are 2918 pt and 2920 pt.",
+    "facts": [
+      {
+        "text": "Both widths are 2064 pt. The two lengths are 2918 pt and 2920 pt.",
+        "evidence": [
+          {
+            "document": "media-sizes.md",
+            "quote": "| Media name | Display text | Width (pt) | Length (pt) |"
+          },
+          {
+            "document": "media-sizes.md",
+            "quote": "| B1 | JIS B1 | 2064 | 2918 |"
+          },
+          {
+            "document": "media-sizes.md",
+            "quote": "| B1 | JIS B1 | 2064 | 2920 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P04",
+    "question": "What width and length are specified for the Shipping Address label and for the Return Address label?",
+    "answer": "The Shipping Address label is 167 pt wide by 288 pt long. The Return Address label is 54 pt wide by 144 pt long.",
+    "facts": [
+      {
+        "text": "The Shipping Address label is 167 pt wide by 288 pt long.",
+        "evidence": [
+          {
+            "document": "media-sizes.md",
+            "quote": "| Media name | Display text | Width (pt) | Length (pt) |"
+          },
+          {
+            "document": "media-sizes.md",
+            "quote": "| w167h288 | Shipping Address | 167 | 288 |"
+          }
+        ]
+      },
+      {
+        "text": "The Return Address label is 54 pt wide by 144 pt long.",
+        "evidence": [
+          {
+            "document": "media-sizes.md",
+            "quote": "| Media name | Display text | Width (pt) | Length (pt) |"
+          },
+          {
+            "document": "media-sizes.md",
+            "quote": "| w54h144 | Return Address | 54 | 144 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P05",
+    "question": "In the LetterExtra.Transverse definition, what numbers go in the width and length fields?",
+    "answer": "LetterExtra.Transverse has width 864 pt and length 684 pt.",
+    "facts": [
+      {
+        "text": "LetterExtra.Transverse has width 864 pt and length 684 pt.",
+        "evidence": [
+          {
+            "document": "media-sizes.md",
+            "quote": "| Media name | Display text | Width (pt) | Length (pt) |"
+          },
+          {
+            "document": "media-sizes.md",
+            "quote": "| LetterExtra.Transverse | US Letter Oversize Long Edge | 864 | 684 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P06",
+    "question": "Is the PRC32KBig sheet larger than PRC32K according to the standard media definitions? Give both dimensions.",
+    "answer": "No. PRC32KBig and PRC32K are both 275 pt wide and 428 pt long.",
+    "facts": [
+      {
+        "text": "No. PRC32KBig and PRC32K are both 275 pt wide and 428 pt long.",
+        "evidence": [
+          {
+            "document": "media-sizes.md",
+            "quote": "| Media name | Display text | Width (pt) | Length (pt) |"
+          },
+          {
+            "document": "media-sizes.md",
+            "quote": "| PRC32KBig | PRC32K Oversize | 275 | 428 |"
+          },
+          {
+            "document": "media-sizes.md",
+            "quote": "| PRC32K | PRC32K | 275 | 428 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P07",
+    "question": "For PhotoLabel, can I read the paper weight in grams per square metre from the media table? What width and length does its entry give?",
+    "answer": "No paper weight is supplied. The fields are the media name, display text, width and length only. PhotoLabel is 288 pt wide and 468 pt long.",
+    "facts": [
+      {
+        "text": "No paper weight is supplied. The fields are the media name, display text, width and length only.",
+        "evidence": [
+          {
+            "document": "media-sizes.md",
+            "quote": "| Media name | Display text | Width (pt) | Length (pt) |"
+          },
+          {
+            "document": "media-sizes.md",
+            "quote": "| PhotoLabel | Photo Labels | 288 | 468 |"
+          }
+        ]
+      },
+      {
+        "text": "PhotoLabel is 288 pt wide and 468 pt long.",
+        "evidence": [
+          {
+            "document": "media-sizes.md",
+            "quote": "| Media name | Display text | Width (pt) | Length (pt) |"
+          },
+          {
+            "document": "media-sizes.md",
+            "quote": "| PhotoLabel | Photo Labels | 288 | 468 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P08",
+    "question": "For the FanFoldGerman, FanFoldGermanLegal and FanFoldUS media entries, which has the greatest width, and what is that width?",
+    "answer": "FanFoldUS is widest at 1071 pt. Both German variants are 612 pt wide.",
+    "facts": [
+      {
+        "text": "FanFoldUS is widest at 1071 pt. Both German variants are 612 pt wide.",
+        "evidence": [
+          {
+            "document": "media-sizes.md",
+            "quote": "| Media name | Display text | Width (pt) | Length (pt) |"
+          },
+          {
+            "document": "media-sizes.md",
+            "quote": "| FanFoldGerman | European Fanfold | 612 | 864 |"
+          },
+          {
+            "document": "media-sizes.md",
+            "quote": "| FanFoldGermanLegal | European Fanfold Legal | 612 | 936 |"
+          },
+          {
+            "document": "media-sizes.md",
+            "quote": "| FanFoldUS | US Fanfold | 1071 | 792 |"
+          }
+        ]
+      }
+    ]
+  }
+]

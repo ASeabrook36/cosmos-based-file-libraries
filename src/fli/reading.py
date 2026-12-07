@@ -454,6 +454,7 @@ async def read_documents(
         sections, representation = await load_sections(searcher, blobs, library_id, doc, cost)
         all_sections = sections
         selected_scope = (scopes or {}).get(document_id, {})
+        summary_scope = selected_scope
         from fli.granular_source import navigation
 
         tree = navigation(sections) if sections and "sourceNavigation" in sections[0] else None
@@ -470,6 +471,9 @@ async def read_documents(
                 ) from exc
         if mode == "selected":
             structure = None
+            read_authored_section = selected_scope.get("evidenceScope") == "containing_section"
+            if read_authored_section and not tree:
+                raise ApiError(409, "source_scope_unavailable", "authored passage sections unavailable")
             if selected_scope.get("nodeIds") and doc.get("structure"):
                 descriptor = doc["structure"]
                 try:
@@ -481,6 +485,16 @@ async def read_documents(
             sections = await select_sections(
                 searcher, library_id, doc, sections, selected_scope, cost, assets, structure
             )
+            if read_authored_section:
+                # The evidence read above verified each chunk's complete location against the
+                # immutable source atom. Resolve its owner here, never from a search title.
+                from fli.granular_source import node_indexes
+
+                owners = list(dict.fromkeys(section["location"]["nodeId"] for section in sections))
+                if "n0" in owners:
+                    raise ApiError(409, "source_scope_unavailable", "a selected passage has no authored section")
+                summary_scope = {"nodeIds": owners, "nodeScope": "section"}
+                sections = [all_sections[i] for i in node_indexes(tree, owners, subtree=False)]
         elif mode == "outline":
             if tree:
                 from fli.granular_navigation import outline_entries
@@ -528,7 +542,7 @@ async def read_documents(
         if tree and mode == "selected":
             from fli.granular_navigation import selection_summary
 
-            item["selectionSummary"] = selection_summary(tree, selected_scope, len(sections))
+            item["selectionSummary"] = selection_summary(tree, summary_scope, len(sections))
         if view != "raw":
             descriptor = doc.get("fullText") or {}
             item["documentTokens"] = descriptor.get("compactSectionsTokenCount", descriptor.get("tokenCount"))

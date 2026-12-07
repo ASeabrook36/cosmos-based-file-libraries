@@ -1,0 +1,237 @@
+{
+  "purpose": "Supplementary local whole-witness diagnostic for the eight TAT-QA panel-A items without official coordinates. Requirements were written against the frozen publisher table/text projections and checked against upstream answer derivations. No native model result or individual finance packet was consulted in selecting witnesses. This is separate from the 32-item upstream-coordinate metric.",
+  "questions": [
+    {
+      "id": "finance-0cffd7308bbe",
+      "question": "Source: Financial statement 39fda147. What is the average Research, development and engineering expense for December 31, 2018 and 2019?",
+      "answer": "5631086",
+      "facts": [
+        {
+          "text": "5631086",
+          "evidence": [
+            {
+              "document": "finance-0020ffacf9.md",
+              "start_line": 2,
+              "end_line": 2,
+              "quote": "|  | Years ended December 31, |  |  |  |"
+            },
+            {
+              "document": "finance-0020ffacf9.md",
+              "start_line": 3,
+              "end_line": 3,
+              "quote": "|  | 2019 | 2018 | $ Difference | % Difference |"
+            },
+            {
+              "document": "finance-0020ffacf9.md",
+              "start_line": 5,
+              "end_line": 5,
+              "quote": "| Research, development and engineering expense | 7,496,012 | 3,766,160 | 3,729,852 | 99.0% |"
+            }
+          ]
+        }
+      ],
+      "reason": "Use the dated columns and R&D row: (7,496,012 + 3,766,160) / 2 = 5,631,086.",
+      "sourceSHA256": "9caabcac3ebbf274b59450ea312b871451f8ce7fd716630c3155c88e68fa1fbe"
+    },
+    {
+      "id": "finance-6b275efafa80",
+      "question": "Source: Financial statement 39fda147. How much was research, development and engineering expense associated with the legacy business of GP during the year ended December 31, 2019?",
+      "answer": "$2.7 million",
+      "facts": [
+        {
+          "text": "$2.7 million",
+          "evidence": [
+            {
+              "document": "finance-0020ffacf9.md",
+              "start_line": 9,
+              "end_line": 9,
+              "quote": "$2.7 million of research, development and engineering expense associated with the legacy business of GP during the year ended December 31, 2019."
+            }
+          ]
+        }
+      ],
+      "reason": "The GP sentence fragment states amount, owner and fiscal year. The other subsidiary is a distractor.",
+      "sourceSHA256": "9caabcac3ebbf274b59450ea312b871451f8ce7fd716630c3155c88e68fa1fbe"
+    },
+    {
+      "id": "finance-61f7380bb55a",
+      "question": "Source: Financial statement 8db2d2a5. What was the telecommunication - installation in 2019?",
+      "answer": "33.2 million",
+      "facts": [
+        {
+          "text": "33.2 million",
+          "evidence": [
+            {
+              "document": "finance-007452563a.md",
+              "start_line": 3,
+              "end_line": 3,
+              "quote": "|  | 2019 | 2018 |"
+            },
+            {
+              "document": "finance-007452563a.md",
+              "start_line": 5,
+              "end_line": 5,
+              "quote": "| Telecommunication - Installation | 33.2 | 41.5 |"
+            },
+            {
+              "document": "finance-007452563a.md",
+              "start_line": 16,
+              "end_line": 16,
+              "quote": "The following table disaggregates GMSL's revenue by market (in millions):"
+            }
+          ]
+        }
+      ],
+      "reason": "The date header, installation row, and remote unit label establish 33.2 million.",
+      "sourceSHA256": "432f7cf9487316a5b7fa8848b04e1821c7b8f2ffe81b9f9b8c778829c31377ee"
+    },
+    {
+      "id": "finance-6b38a4e03717",
+      "question": "Source: Financial statement 8db2d2a5. What is the average telecommunications installation?",
+      "answer": "37.35 million",
+      "facts": [
+        {
+          "text": "37.35 million",
+          "evidence": [
+            {
+              "document": "finance-007452563a.md",
+              "start_line": 3,
+              "end_line": 3,
+              "quote": "|  | 2019 | 2018 |"
+            },
+            {
+              "document": "finance-007452563a.md",
+              "start_line": 5,
+              "end_line": 5,
+              "quote": "| Telecommunication - Installation | 33.2 | 41.5 |"
+            },
+            {
+              "document": "finance-007452563a.md",
+              "start_line": 16,
+              "end_line": 16,
+              "quote": "The following table disaggregates GMSL's revenue by market (in millions):"
+            }
+          ]
+        }
+      ],
+      "reason": "Use both available years and the units: (33.2 + 41.5) / 2 = 37.35 million.",
+      "sourceSHA256": "432f7cf9487316a5b7fa8848b04e1821c7b8f2ffe81b9f9b8c778829c31377ee"
+    },
+    {
+      "id": "finance-0eee87052570",
+      "question": "Source: Financial statement 53eec737. What was the change in deferred compensation between 2018 and 2019?",
+      "answer": "881 thousand",
+      "facts": [
+        {
+          "text": "881 thousand",
+          "evidence": [
+            {
+              "document": "finance-03a54914bb.md",
+              "start_line": 2,
+              "end_line": 2,
+              "quote": "| (In thousands) | 2019 | 2018 |"
+            },
+            {
+              "document": "finance-03a54914bb.md",
+              "start_line": 7,
+              "end_line": 7,
+              "quote": "| Deferred compensation | 5,660 | 4,779 |"
+            }
+          ]
+        }
+      ],
+      "reason": "The unit/date row sets 2019 and 2018; deferred compensation increased 5,660 − 4,779 = 881 thousand.",
+      "sourceSHA256": "6720f2fdede9a552fa7f4123b7ef2fcac6ddfcd86aee80e00efbbfe7e70981fa"
+    },
+    {
+      "id": "finance-1788b2dcdb46",
+      "question": "Source: Financial statement 53eec737. What were the deferred tax assets accrued expenses for 2019?",
+      "answer": "2,330 thousand",
+      "facts": [
+        {
+          "text": "2,330 thousand",
+          "evidence": [
+            {
+              "document": "finance-03a54914bb.md",
+              "start_line": 2,
+              "end_line": 2,
+              "quote": "| (In thousands) | 2019 | 2018 |"
+            },
+            {
+              "document": "finance-03a54914bb.md",
+              "start_line": 3,
+              "end_line": 3,
+              "quote": "| Deferred tax assets |  |  |"
+            },
+            {
+              "document": "finance-03a54914bb.md",
+              "start_line": 5,
+              "end_line": 5,
+              "quote": "| Accrued expenses | 2,330 | 2,850 |"
+            }
+          ]
+        }
+      ],
+      "reason": "Date and units plus the assets category and accrued-expense row establish 2,330 thousand in 2019.",
+      "sourceSHA256": "6720f2fdede9a552fa7f4123b7ef2fcac6ddfcd86aee80e00efbbfe7e70981fa"
+    },
+    {
+      "id": "finance-041e98fd2383",
+      "question": "Source: Financial statement 65cde743. What were the components considered when calculating the Profit or loss for the period from continuing operations?",
+      "answer": "Earnings before taxes EBT, Income taxes",
+      "facts": [
+        {
+          "text": "Earnings before taxes EBT, Income taxes",
+          "evidence": [
+            {
+              "document": "finance-048a067d8d.md",
+              "start_line": 9,
+              "end_line": 9,
+              "quote": "| Earnings before taxes EBT | 576 | 709 |"
+            },
+            {
+              "document": "finance-048a067d8d.md",
+              "start_line": 10,
+              "end_line": 10,
+              "quote": "| Income taxes | −216 | −298 |"
+            },
+            {
+              "document": "finance-048a067d8d.md",
+              "start_line": 11,
+              "end_line": 11,
+              "quote": "| Profit or loss for the period from continuing operations | 359 | 411 |"
+            }
+          ]
+        }
+      ],
+      "reason": "The successive EBT, income-tax, and target subtotal rows support the two named components. Rounded values differ by one in the earlier column.",
+      "sourceSHA256": "89af6f4a0b16ebfc71a6fbb0d46e7dff0fcfa6b7660d7879f8974848d2e93056"
+    },
+    {
+      "id": "finance-38c097481766",
+      "question": "Source: Financial statement 65cde743. What was the adjustment of the values in FY18 in accordance to?",
+      "answer": "Adjustment of previous year according to explanation in notes",
+      "facts": [
+        {
+          "text": "Adjustment of previous year according to explanation in notes",
+          "evidence": [
+            {
+              "document": "finance-048a067d8d.md",
+              "start_line": 2,
+              "end_line": 2,
+              "quote": "| € million | 2017/2018 | 2018/2019 |"
+            },
+            {
+              "document": "finance-048a067d8d.md",
+              "start_line": 15,
+              "end_line": 15,
+              "quote": "1 Adjustment of previous year according to explanation in notes."
+            }
+          ]
+        }
+      ],
+      "reason": "The header identifies the earlier fiscal year and the note says the adjustment followed the explanation in the notes. The excerpt supplies no underlying accounting change.",
+      "sourceSHA256": "89af6f4a0b16ebfc71a6fbb0d46e7dff0fcfa6b7660d7879f8974848d2e93056"
+    }
+  ]
+}

@@ -382,7 +382,11 @@ async def test_docx_structure_preserves_heading_ancestry_body_tables_and_bounded
     doc = await s.documents.get(lib, doc_id)
     assert doc["status"] == "ready"
     graph = await load(s.blobs, doc["structure"]["blobPath"])
-    assert graph["adapter"] == "docx-heading-body-v1"
+    assert graph["adapter"] == "docx-heading-body-v2"
+    assert doc["extraction"]["extractionVersion"].endswith("+docx-outline-v1")
+    assert doc["extraction"]["chunkingVersion"].endswith("+source-structure-v1+docx-heading-body-v2")
+    heading_chunk = next(piece for piece in s.chunks.items.values() if piece["location"]["paragraph"] == 1)
+    assert heading_chunk["heading"] == heading_chunk["text"] == "Report"
     assert graph["nodes"][-1]["parentId"] == "n2"
     sections = json.loads(await s.blobs.download(doc["fullText"]["blobPath"]))
     text = "".join(section["text"] for section in sections)

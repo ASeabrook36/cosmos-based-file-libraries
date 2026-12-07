@@ -1,0 +1,3353 @@
+{
+  "primary": {
+    "all": {
+      "pairs": 32,
+      "accuracy": {
+        "complete": {
+          "follow": 30,
+          "inline": 32,
+          "both": 30,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 2
+        },
+        "correct": {
+          "follow": 29,
+          "inline": 32,
+          "both": 29,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 3
+        },
+        "supported": {
+          "follow": 29,
+          "inline": 32,
+          "both": 29,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 3
+        }
+      },
+      "wholeSessions": {
+        "followups": {
+          "pairs": 32,
+          "followSum": 9,
+          "inlineSum": 10,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 5,
+          "equal": 23,
+          "inlineHigher": 4
+        },
+        "modelDecisions": {
+          "pairs": 32,
+          "followSum": 41,
+          "inlineSum": 42,
+          "followMedian": 1.0,
+          "inlineMedian": 1.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 5,
+          "equal": 23,
+          "inlineHigher": 4
+        },
+        "sessionMs": {
+          "pairs": 32,
+          "followSum": 236846.299543,
+          "inlineSum": 226393.037461,
+          "followMedian": 5585.3535625,
+          "inlineMedian": 4944.452313,
+          "medianPairedChange": 12.677291999999397,
+          "inlineLower": 15,
+          "equal": 0,
+          "inlineHigher": 17
+        },
+        "sessionTokens": {
+          "pairs": 32,
+          "followSum": 574788,
+          "inlineSum": 537464,
+          "followMedian": 11456.0,
+          "inlineMedian": 11414.0,
+          "medianPairedChange": -5.0,
+          "inlineLower": 20,
+          "equal": 1,
+          "inlineHigher": 11
+        },
+        "promptTokens": {
+          "pairs": 32,
+          "followSum": 35843,
+          "inlineSum": 37748,
+          "followMedian": 855.5,
+          "inlineMedian": 882.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 5,
+          "equal": 17,
+          "inlineHigher": 10
+        },
+        "viewTokens": {
+          "pairs": 32,
+          "followSum": 8893,
+          "inlineSum": 9545,
+          "followMedian": 258.5,
+          "inlineMedian": 288.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 3,
+          "equal": 17,
+          "inlineHigher": 12
+        },
+        "inputTokens": {
+          "pairs": 32,
+          "followSum": 569518,
+          "inlineSum": 532999,
+          "followMedian": 11319.5,
+          "inlineMedian": 11324.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 8,
+          "equal": 15,
+          "inlineHigher": 9
+        },
+        "outputTokens": {
+          "pairs": 32,
+          "followSum": 5270,
+          "inlineSum": 4465,
+          "followMedian": 136.0,
+          "inlineMedian": 86.5,
+          "medianPairedChange": -6.5,
+          "inlineLower": 21,
+          "equal": 1,
+          "inlineHigher": 10
+        },
+        "cachedInputTokens": {
+          "pairs": 32,
+          "followSum": 389632,
+          "inlineSum": 334080,
+          "followMedian": 10240.0,
+          "inlineMedian": 10240.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 12,
+          "equal": 13,
+          "inlineHigher": 7
+        },
+        "openingLocalMs": {
+          "pairs": 32,
+          "followSum": 10.207626,
+          "inlineSum": 20.385373,
+          "followMedian": 0.3239375,
+          "inlineMedian": 0.607979,
+          "medianPairedChange": 0.27314550000000004,
+          "inlineLower": 1,
+          "equal": 0,
+          "inlineHigher": 31
+        },
+        "openingTokens": {
+          "pairs": 32,
+          "followSum": 8168,
+          "inlineSum": 8840,
+          "followMedian": 230.5,
+          "inlineMedian": 237.5,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 24,
+          "inlineHigher": 8
+        },
+        "manualFollows": {
+          "pairs": 32,
+          "followSum": 7,
+          "inlineSum": 7,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 4,
+          "equal": 24,
+          "inlineHigher": 4
+        }
+      },
+      "bothCompleteTimeToEvidence": {
+        "elapsedMs": {
+          "pairs": 30,
+          "followSum": 9.629459,
+          "inlineSum": 19.173961,
+          "followMedian": 0.3250415,
+          "inlineMedian": 0.608271,
+          "medianPairedChange": 0.2630835,
+          "inlineLower": 1,
+          "equal": 0,
+          "inlineHigher": 29
+        },
+        "step": {
+          "pairs": 30,
+          "followSum": 0,
+          "inlineSum": 0,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 30,
+          "inlineHigher": 0
+        },
+        "providerTokensToIssue": {
+          "pairs": 30,
+          "followSum": 0,
+          "inlineSum": 0,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 30,
+          "inlineHigher": 0
+        },
+        "providerTokensThroughProcessing": {
+          "pairs": 30,
+          "followSum": 424425,
+          "inlineSum": 375917,
+          "followMedian": 11385.0,
+          "inlineMedian": 11383.5,
+          "medianPairedChange": -8.0,
+          "inlineLower": 20,
+          "equal": 1,
+          "inlineHigher": 9
+        },
+        "viewTokensDelivered": {
+          "pairs": 30,
+          "followSum": 7512,
+          "inlineSum": 7920,
+          "followMedian": 228.0,
+          "inlineMedian": 233.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 24,
+          "inlineHigher": 6
+        }
+      },
+      "atOpening": {
+        "follow": 30,
+        "inline": 32
+      }
+    },
+    "ordinaryOpeningIncomplete": {
+      "pairs": 2,
+      "accuracy": {
+        "complete": {
+          "follow": 0,
+          "inline": 2,
+          "both": 0,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 2
+        },
+        "correct": {
+          "follow": 0,
+          "inline": 2,
+          "both": 0,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 2
+        },
+        "supported": {
+          "follow": 0,
+          "inline": 2,
+          "both": 0,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 2
+        }
+      },
+      "wholeSessions": {
+        "followups": {
+          "pairs": 2,
+          "followSum": 1,
+          "inlineSum": 0,
+          "followMedian": 0.5,
+          "inlineMedian": 0.0,
+          "medianPairedChange": -0.5,
+          "inlineLower": 1,
+          "equal": 1,
+          "inlineHigher": 0
+        },
+        "modelDecisions": {
+          "pairs": 2,
+          "followSum": 3,
+          "inlineSum": 2,
+          "followMedian": 1.5,
+          "inlineMedian": 1.0,
+          "medianPairedChange": -0.5,
+          "inlineLower": 1,
+          "equal": 1,
+          "inlineHigher": 0
+        },
+        "sessionMs": {
+          "pairs": 2,
+          "followSum": 21019.836876,
+          "inlineSum": 13289.685000000001,
+          "followMedian": 10509.918438,
+          "inlineMedian": 6644.842500000001,
+          "medianPairedChange": -3865.0759380000004,
+          "inlineLower": 1,
+          "equal": 0,
+          "inlineHigher": 1
+        },
+        "sessionTokens": {
+          "pairs": 2,
+          "followSum": 34837,
+          "inlineSum": 23347,
+          "followMedian": 17418.5,
+          "inlineMedian": 11673.5,
+          "medianPairedChange": -5745.0,
+          "inlineLower": 1,
+          "equal": 0,
+          "inlineHigher": 1
+        },
+        "promptTokens": {
+          "pairs": 2,
+          "followSum": 2900,
+          "inlineSum": 2148,
+          "followMedian": 1450.0,
+          "inlineMedian": 1074.0,
+          "medianPairedChange": -376.0,
+          "inlineLower": 1,
+          "equal": 0,
+          "inlineHigher": 1
+        },
+        "viewTokens": {
+          "pairs": 2,
+          "followSum": 725,
+          "inlineSum": 920,
+          "followMedian": 362.5,
+          "inlineMedian": 460.0,
+          "medianPairedChange": 97.5,
+          "inlineLower": 0,
+          "equal": 0,
+          "inlineHigher": 2
+        },
+        "inputTokens": {
+          "pairs": 2,
+          "followSum": 34204,
+          "inlineSum": 23010,
+          "followMedian": 17102.0,
+          "inlineMedian": 11505.0,
+          "medianPairedChange": -5597.0,
+          "inlineLower": 1,
+          "equal": 0,
+          "inlineHigher": 1
+        },
+        "outputTokens": {
+          "pairs": 2,
+          "followSum": 633,
+          "inlineSum": 337,
+          "followMedian": 316.5,
+          "inlineMedian": 168.5,
+          "medianPairedChange": -148.0,
+          "inlineLower": 1,
+          "equal": 0,
+          "inlineHigher": 1
+        },
+        "cachedInputTokens": {
+          "pairs": 2,
+          "followSum": 20480,
+          "inlineSum": 20480,
+          "followMedian": 10240.0,
+          "inlineMedian": 10240.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 2,
+          "inlineHigher": 0
+        },
+        "openingLocalMs": {
+          "pairs": 2,
+          "followSum": 0.593209,
+          "inlineSum": 1.2236669999999998,
+          "followMedian": 0.2966045,
+          "inlineMedian": 0.6118334999999999,
+          "medianPairedChange": 0.315229,
+          "inlineLower": 0,
+          "equal": 0,
+          "inlineHigher": 2
+        },
+        "openingTokens": {
+          "pairs": 2,
+          "followSum": 656,
+          "inlineSum": 920,
+          "followMedian": 328.0,
+          "inlineMedian": 460.0,
+          "medianPairedChange": 132.0,
+          "inlineLower": 0,
+          "equal": 0,
+          "inlineHigher": 2
+        },
+        "manualFollows": {
+          "pairs": 2,
+          "followSum": 1,
+          "inlineSum": 0,
+          "followMedian": 0.5,
+          "inlineMedian": 0.0,
+          "medianPairedChange": -0.5,
+          "inlineLower": 1,
+          "equal": 1,
+          "inlineHigher": 0
+        }
+      },
+      "bothCompleteTimeToEvidence": {
+        "elapsedMs": {
+          "pairs": 0,
+          "followSum": 0,
+          "inlineSum": 0,
+          "inlineLower": 0,
+          "equal": 0,
+          "inlineHigher": 0
+        },
+        "step": {
+          "pairs": 0,
+          "followSum": 0,
+          "inlineSum": 0,
+          "inlineLower": 0,
+          "equal": 0,
+          "inlineHigher": 0
+        },
+        "providerTokensToIssue": {
+          "pairs": 0,
+          "followSum": 0,
+          "inlineSum": 0,
+          "inlineLower": 0,
+          "equal": 0,
+          "inlineHigher": 0
+        },
+        "providerTokensThroughProcessing": {
+          "pairs": 0,
+          "followSum": 0,
+          "inlineSum": 0,
+          "inlineLower": 0,
+          "equal": 0,
+          "inlineHigher": 0
+        },
+        "viewTokensDelivered": {
+          "pairs": 0,
+          "followSum": 0,
+          "inlineSum": 0,
+          "inlineLower": 0,
+          "equal": 0,
+          "inlineHigher": 0
+        }
+      },
+      "atOpening": {
+        "follow": 0,
+        "inline": 2
+      }
+    },
+    "ordinaryOpeningComplete": {
+      "pairs": 30,
+      "accuracy": {
+        "complete": {
+          "follow": 30,
+          "inline": 30,
+          "both": 30,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 0
+        },
+        "correct": {
+          "follow": 29,
+          "inline": 30,
+          "both": 29,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 1
+        },
+        "supported": {
+          "follow": 29,
+          "inline": 30,
+          "both": 29,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 1
+        }
+      },
+      "wholeSessions": {
+        "followups": {
+          "pairs": 30,
+          "followSum": 8,
+          "inlineSum": 10,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 4,
+          "equal": 22,
+          "inlineHigher": 4
+        },
+        "modelDecisions": {
+          "pairs": 30,
+          "followSum": 38,
+          "inlineSum": 40,
+          "followMedian": 1.0,
+          "inlineMedian": 1.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 4,
+          "equal": 22,
+          "inlineHigher": 4
+        },
+        "sessionMs": {
+          "pairs": 30,
+          "followSum": 215826.46266699999,
+          "inlineSum": 213103.352461,
+          "followMedian": 5526.7627919999995,
+          "inlineMedian": 4851.418604500001,
+          "medianPairedChange": 12.677291999999397,
+          "inlineLower": 14,
+          "equal": 0,
+          "inlineHigher": 16
+        },
+        "sessionTokens": {
+          "pairs": 30,
+          "followSum": 539951,
+          "inlineSum": 514117,
+          "followMedian": 11430.0,
+          "inlineMedian": 11394.0,
+          "medianPairedChange": -5.0,
+          "inlineLower": 19,
+          "equal": 1,
+          "inlineHigher": 10
+        },
+        "promptTokens": {
+          "pairs": 30,
+          "followSum": 32943,
+          "inlineSum": 35600,
+          "followMedian": 846.0,
+          "inlineMedian": 861.5,
+          "medianPairedChange": 0.0,
+          "inlineLower": 4,
+          "equal": 17,
+          "inlineHigher": 9
+        },
+        "viewTokens": {
+          "pairs": 30,
+          "followSum": 8168,
+          "inlineSum": 8625,
+          "followMedian": 247.5,
+          "inlineMedian": 265.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 3,
+          "equal": 17,
+          "inlineHigher": 10
+        },
+        "inputTokens": {
+          "pairs": 30,
+          "followSum": 535314,
+          "inlineSum": 509989,
+          "followMedian": 11299.0,
+          "inlineMedian": 11316.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 7,
+          "equal": 15,
+          "inlineHigher": 8
+        },
+        "outputTokens": {
+          "pairs": 30,
+          "followSum": 4637,
+          "inlineSum": 4128,
+          "followMedian": 130.5,
+          "inlineMedian": 84.0,
+          "medianPairedChange": -6.5,
+          "inlineLower": 20,
+          "equal": 1,
+          "inlineHigher": 9
+        },
+        "cachedInputTokens": {
+          "pairs": 30,
+          "followSum": 369152,
+          "inlineSum": 313600,
+          "followMedian": 10240.0,
+          "inlineMedian": 10240.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 12,
+          "equal": 11,
+          "inlineHigher": 7
+        },
+        "openingLocalMs": {
+          "pairs": 30,
+          "followSum": 9.614417,
+          "inlineSum": 19.161706,
+          "followMedian": 0.3239375,
+          "inlineMedian": 0.607979,
+          "medianPairedChange": 0.2629795,
+          "inlineLower": 1,
+          "equal": 0,
+          "inlineHigher": 29
+        },
+        "openingTokens": {
+          "pairs": 30,
+          "followSum": 7512,
+          "inlineSum": 7920,
+          "followMedian": 228.0,
+          "inlineMedian": 233.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 24,
+          "inlineHigher": 6
+        },
+        "manualFollows": {
+          "pairs": 30,
+          "followSum": 6,
+          "inlineSum": 7,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 3,
+          "equal": 23,
+          "inlineHigher": 4
+        }
+      },
+      "bothCompleteTimeToEvidence": {
+        "elapsedMs": {
+          "pairs": 30,
+          "followSum": 9.629459,
+          "inlineSum": 19.173961,
+          "followMedian": 0.3250415,
+          "inlineMedian": 0.608271,
+          "medianPairedChange": 0.2630835,
+          "inlineLower": 1,
+          "equal": 0,
+          "inlineHigher": 29
+        },
+        "step": {
+          "pairs": 30,
+          "followSum": 0,
+          "inlineSum": 0,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 30,
+          "inlineHigher": 0
+        },
+        "providerTokensToIssue": {
+          "pairs": 30,
+          "followSum": 0,
+          "inlineSum": 0,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 30,
+          "inlineHigher": 0
+        },
+        "providerTokensThroughProcessing": {
+          "pairs": 30,
+          "followSum": 424425,
+          "inlineSum": 375917,
+          "followMedian": 11385.0,
+          "inlineMedian": 11383.5,
+          "medianPairedChange": -8.0,
+          "inlineLower": 20,
+          "equal": 1,
+          "inlineHigher": 9
+        },
+        "viewTokensDelivered": {
+          "pairs": 30,
+          "followSum": 7512,
+          "inlineSum": 7920,
+          "followMedian": 228.0,
+          "inlineMedian": 233.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 24,
+          "inlineHigher": 6
+        }
+      },
+      "atOpening": {
+        "follow": 30,
+        "inline": 30
+      }
+    },
+    "bothCorrectAndFullySupported": {
+      "pairs": 29,
+      "accuracy": {
+        "complete": {
+          "follow": 29,
+          "inline": 29,
+          "both": 29,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 0
+        },
+        "correct": {
+          "follow": 29,
+          "inline": 29,
+          "both": 29,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 0
+        },
+        "supported": {
+          "follow": 29,
+          "inline": 29,
+          "both": 29,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 0
+        }
+      },
+      "wholeSessions": {
+        "followups": {
+          "pairs": 29,
+          "followSum": 7,
+          "inlineSum": 10,
+          "followMedian": 0,
+          "inlineMedian": 0,
+          "medianPairedChange": 0,
+          "inlineLower": 3,
+          "equal": 22,
+          "inlineHigher": 4
+        },
+        "modelDecisions": {
+          "pairs": 29,
+          "followSum": 36,
+          "inlineSum": 39,
+          "followMedian": 1,
+          "inlineMedian": 1,
+          "medianPairedChange": 0,
+          "inlineLower": 3,
+          "equal": 22,
+          "inlineHigher": 4
+        },
+        "sessionMs": {
+          "pairs": 29,
+          "followSum": 200251.472375,
+          "inlineSum": 201768.679212,
+          "followMedian": 5514.145792,
+          "inlineMedian": 4812.827083,
+          "medianPairedChange": 18.32854199999929,
+          "inlineLower": 13,
+          "equal": 0,
+          "inlineHigher": 16
+        },
+        "sessionTokens": {
+          "pairs": 29,
+          "followSum": 493215,
+          "inlineSum": 491133,
+          "followMedian": 11417,
+          "inlineMedian": 11391,
+          "medianPairedChange": -4,
+          "inlineLower": 18,
+          "equal": 1,
+          "inlineHigher": 10
+        },
+        "promptTokens": {
+          "pairs": 29,
+          "followSum": 31029,
+          "inlineSum": 34779,
+          "followMedian": 841,
+          "inlineMedian": 882,
+          "medianPairedChange": 0,
+          "inlineLower": 3,
+          "equal": 17,
+          "inlineHigher": 9
+        },
+        "viewTokens": {
+          "pairs": 29,
+          "followSum": 7707,
+          "inlineSum": 8401,
+          "followMedian": 242,
+          "inlineMedian": 288,
+          "medianPairedChange": 0,
+          "inlineLower": 2,
+          "equal": 17,
+          "inlineHigher": 10
+        },
+        "inputTokens": {
+          "pairs": 29,
+          "followSum": 488974,
+          "inlineSum": 487266,
+          "followMedian": 11291,
+          "inlineMedian": 11316,
+          "medianPairedChange": 0,
+          "inlineLower": 6,
+          "equal": 15,
+          "inlineHigher": 8
+        },
+        "outputTokens": {
+          "pairs": 29,
+          "followSum": 4241,
+          "inlineSum": 3867,
+          "followMedian": 126,
+          "inlineMedian": 84,
+          "medianPairedChange": -6,
+          "inlineLower": 19,
+          "equal": 1,
+          "inlineHigher": 9
+        },
+        "cachedInputTokens": {
+          "pairs": 29,
+          "followSum": 325248,
+          "inlineSum": 292224,
+          "followMedian": 10240,
+          "inlineMedian": 10240,
+          "medianPairedChange": 0,
+          "inlineLower": 11,
+          "equal": 11,
+          "inlineHigher": 7
+        },
+        "openingLocalMs": {
+          "pairs": 29,
+          "followSum": 9.427083,
+          "inlineSum": 18.827956,
+          "followMedian": 0.3245,
+          "inlineMedian": 0.613542,
+          "medianPairedChange": 0.26916699999999993,
+          "inlineLower": 1,
+          "equal": 0,
+          "inlineHigher": 28
+        },
+        "openingTokens": {
+          "pairs": 29,
+          "followSum": 7288,
+          "inlineSum": 7696,
+          "followMedian": 228,
+          "inlineMedian": 233,
+          "medianPairedChange": 0,
+          "inlineLower": 0,
+          "equal": 23,
+          "inlineHigher": 6
+        },
+        "manualFollows": {
+          "pairs": 29,
+          "followSum": 6,
+          "inlineSum": 7,
+          "followMedian": 0,
+          "inlineMedian": 0,
+          "medianPairedChange": 0,
+          "inlineLower": 3,
+          "equal": 22,
+          "inlineHigher": 4
+        }
+      },
+      "bothCompleteTimeToEvidence": {
+        "elapsedMs": {
+          "pairs": 29,
+          "followSum": 9.442,
+          "inlineSum": 18.839961,
+          "followMedian": 0.325208,
+          "inlineMedian": 0.613792,
+          "medianPairedChange": 0.269125,
+          "inlineLower": 1,
+          "equal": 0,
+          "inlineHigher": 28
+        },
+        "step": {
+          "pairs": 29,
+          "followSum": 0,
+          "inlineSum": 0,
+          "followMedian": 0,
+          "inlineMedian": 0,
+          "medianPairedChange": 0,
+          "inlineLower": 0,
+          "equal": 29,
+          "inlineHigher": 0
+        },
+        "providerTokensToIssue": {
+          "pairs": 29,
+          "followSum": 0,
+          "inlineSum": 0,
+          "followMedian": 0,
+          "inlineMedian": 0,
+          "medianPairedChange": 0,
+          "inlineLower": 0,
+          "equal": 29,
+          "inlineHigher": 0
+        },
+        "providerTokensThroughProcessing": {
+          "pairs": 29,
+          "followSum": 401010,
+          "inlineSum": 352933,
+          "followMedian": 11381,
+          "inlineMedian": 11377,
+          "medianPairedChange": -6,
+          "inlineLower": 19,
+          "equal": 1,
+          "inlineHigher": 9
+        },
+        "viewTokensDelivered": {
+          "pairs": 29,
+          "followSum": 7288,
+          "inlineSum": 7696,
+          "followMedian": 228,
+          "inlineMedian": 233,
+          "medianPairedChange": 0,
+          "inlineLower": 0,
+          "equal": 23,
+          "inlineHigher": 6
+        }
+      },
+      "atOpening": {
+        "follow": 29,
+        "inline": 29
+      }
+    },
+    "bothSessionsProtocolComplete": {
+      "pairs": 31,
+      "accuracy": {
+        "complete": {
+          "follow": 29,
+          "inline": 31,
+          "both": 29,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 2
+        },
+        "correct": {
+          "follow": 29,
+          "inline": 31,
+          "both": 29,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 2
+        },
+        "supported": {
+          "follow": 29,
+          "inline": 31,
+          "both": 29,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 2
+        }
+      },
+      "wholeSessions": {
+        "followups": {
+          "pairs": 31,
+          "followSum": 8,
+          "inlineSum": 10,
+          "followMedian": 0,
+          "inlineMedian": 0,
+          "medianPairedChange": 0,
+          "inlineLower": 4,
+          "equal": 23,
+          "inlineHigher": 4
+        },
+        "modelDecisions": {
+          "pairs": 31,
+          "followSum": 39,
+          "inlineSum": 41,
+          "followMedian": 1,
+          "inlineMedian": 1,
+          "medianPairedChange": 0,
+          "inlineLower": 4,
+          "equal": 23,
+          "inlineHigher": 4
+        },
+        "sessionMs": {
+          "pairs": 31,
+          "followSum": 221271.309251,
+          "inlineSum": 215058.364212,
+          "followMedian": 5539.379792,
+          "inlineMedian": 4890.010126,
+          "medianPairedChange": 18.32854199999929,
+          "inlineLower": 14,
+          "equal": 0,
+          "inlineHigher": 17
+        },
+        "sessionTokens": {
+          "pairs": 31,
+          "followSum": 528052,
+          "inlineSum": 514480,
+          "followMedian": 11443,
+          "inlineMedian": 11397,
+          "medianPairedChange": -4,
+          "inlineLower": 19,
+          "equal": 1,
+          "inlineHigher": 11
+        },
+        "promptTokens": {
+          "pairs": 31,
+          "followSum": 33929,
+          "inlineSum": 36927,
+          "followMedian": 851,
+          "inlineMedian": 882,
+          "medianPairedChange": 0,
+          "inlineLower": 4,
+          "equal": 17,
+          "inlineHigher": 10
+        },
+        "viewTokens": {
+          "pairs": 31,
+          "followSum": 8432,
+          "inlineSum": 9321,
+          "followMedian": 253,
+          "inlineMedian": 288,
+          "medianPairedChange": 0,
+          "inlineLower": 2,
+          "equal": 17,
+          "inlineHigher": 12
+        },
+        "inputTokens": {
+          "pairs": 31,
+          "followSum": 523178,
+          "inlineSum": 510276,
+          "followMedian": 11307,
+          "inlineMedian": 11316,
+          "medianPairedChange": 0,
+          "inlineLower": 7,
+          "equal": 15,
+          "inlineHigher": 9
+        },
+        "outputTokens": {
+          "pairs": 31,
+          "followSum": 4874,
+          "inlineSum": 4204,
+          "followMedian": 135,
+          "inlineMedian": 84,
+          "medianPairedChange": -6,
+          "inlineLower": 20,
+          "equal": 1,
+          "inlineHigher": 10
+        },
+        "cachedInputTokens": {
+          "pairs": 31,
+          "followSum": 345728,
+          "inlineSum": 312704,
+          "followMedian": 10240,
+          "inlineMedian": 10240,
+          "medianPairedChange": 0,
+          "inlineLower": 11,
+          "equal": 13,
+          "inlineHigher": 7
+        },
+        "openingLocalMs": {
+          "pairs": 31,
+          "followSum": 10.020292,
+          "inlineSum": 20.051623,
+          "followMedian": 0.3245,
+          "inlineMedian": 0.613542,
+          "medianPairedChange": 0.2771240000000001,
+          "inlineLower": 1,
+          "equal": 0,
+          "inlineHigher": 30
+        },
+        "openingTokens": {
+          "pairs": 31,
+          "followSum": 7944,
+          "inlineSum": 8616,
+          "followMedian": 233,
+          "inlineMedian": 242,
+          "medianPairedChange": 0,
+          "inlineLower": 0,
+          "equal": 23,
+          "inlineHigher": 8
+        },
+        "manualFollows": {
+          "pairs": 31,
+          "followSum": 7,
+          "inlineSum": 7,
+          "followMedian": 0,
+          "inlineMedian": 0,
+          "medianPairedChange": 0,
+          "inlineLower": 4,
+          "equal": 23,
+          "inlineHigher": 4
+        }
+      },
+      "bothCompleteTimeToEvidence": {
+        "elapsedMs": {
+          "pairs": 29,
+          "followSum": 9.442,
+          "inlineSum": 18.839961,
+          "followMedian": 0.325208,
+          "inlineMedian": 0.613792,
+          "medianPairedChange": 0.269125,
+          "inlineLower": 1,
+          "equal": 0,
+          "inlineHigher": 28
+        },
+        "step": {
+          "pairs": 29,
+          "followSum": 0,
+          "inlineSum": 0,
+          "followMedian": 0,
+          "inlineMedian": 0,
+          "medianPairedChange": 0,
+          "inlineLower": 0,
+          "equal": 29,
+          "inlineHigher": 0
+        },
+        "providerTokensToIssue": {
+          "pairs": 29,
+          "followSum": 0,
+          "inlineSum": 0,
+          "followMedian": 0,
+          "inlineMedian": 0,
+          "medianPairedChange": 0,
+          "inlineLower": 0,
+          "equal": 29,
+          "inlineHigher": 0
+        },
+        "providerTokensThroughProcessing": {
+          "pairs": 29,
+          "followSum": 401010,
+          "inlineSum": 352933,
+          "followMedian": 11381,
+          "inlineMedian": 11377,
+          "medianPairedChange": -6,
+          "inlineLower": 19,
+          "equal": 1,
+          "inlineHigher": 9
+        },
+        "viewTokensDelivered": {
+          "pairs": 29,
+          "followSum": 7288,
+          "inlineSum": 7696,
+          "followMedian": 228,
+          "inlineMedian": 233,
+          "medianPairedChange": 0,
+          "inlineLower": 0,
+          "equal": 23,
+          "inlineHigher": 6
+        }
+      },
+      "atOpening": {
+        "follow": 29,
+        "inline": 31
+      }
+    }
+  },
+  "transfer": {
+    "all": {
+      "pairs": 32,
+      "accuracy": {
+        "complete": {
+          "follow": 26,
+          "inline": 32,
+          "both": 26,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 6
+        },
+        "correct": {
+          "follow": 23,
+          "inline": 32,
+          "both": 23,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 9
+        },
+        "supported": {
+          "follow": 23,
+          "inline": 32,
+          "both": 23,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 9
+        }
+      },
+      "wholeSessions": {
+        "followups": {
+          "pairs": 32,
+          "followSum": 25,
+          "inlineSum": 9,
+          "followMedian": 1.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 14,
+          "equal": 16,
+          "inlineHigher": 2
+        },
+        "modelDecisions": {
+          "pairs": 32,
+          "followSum": 57,
+          "inlineSum": 41,
+          "followMedian": 2.0,
+          "inlineMedian": 1.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 14,
+          "equal": 16,
+          "inlineHigher": 2
+        },
+        "sessionMs": {
+          "pairs": 32,
+          "followSum": 379727.05263,
+          "inlineSum": 257265.76138,
+          "followMedian": 11762.422938,
+          "inlineMedian": 6807.0350415,
+          "medianPairedChange": -2340.2616245,
+          "inlineLower": 24,
+          "equal": 0,
+          "inlineHigher": 8
+        },
+        "sessionTokens": {
+          "pairs": 32,
+          "followSum": 870680,
+          "inlineSum": 562889,
+          "followMedian": 28642.0,
+          "inlineMedian": 11544.0,
+          "medianPairedChange": -26.5,
+          "inlineLower": 17,
+          "equal": 0,
+          "inlineHigher": 15
+        },
+        "promptTokens": {
+          "pairs": 32,
+          "followSum": 50409,
+          "inlineSum": 38253,
+          "followMedian": 1770.5,
+          "inlineMedian": 924.5,
+          "medianPairedChange": -5.0,
+          "inlineLower": 16,
+          "equal": 7,
+          "inlineHigher": 9
+        },
+        "viewTokens": {
+          "pairs": 32,
+          "followSum": 8883,
+          "inlineSum": 10350,
+          "followMedian": 283.0,
+          "inlineMedian": 304.5,
+          "medianPairedChange": 0.0,
+          "inlineLower": 12,
+          "equal": 7,
+          "inlineHigher": 13
+        },
+        "inputTokens": {
+          "pairs": 32,
+          "followSum": 862540,
+          "inlineSum": 557145,
+          "followMedian": 28414.0,
+          "inlineMedian": 11367.5,
+          "medianPairedChange": 0.0,
+          "inlineLower": 14,
+          "equal": 4,
+          "inlineHigher": 14
+        },
+        "outputTokens": {
+          "pairs": 32,
+          "followSum": 8140,
+          "inlineSum": 5744,
+          "followMedian": 263.0,
+          "inlineMedian": 173.5,
+          "medianPairedChange": -42.0,
+          "inlineLower": 23,
+          "equal": 0,
+          "inlineHigher": 9
+        },
+        "cachedInputTokens": {
+          "pairs": 32,
+          "followSum": 717184,
+          "inlineSum": 450176,
+          "followMedian": 20864.0,
+          "inlineMedian": 10240.0,
+          "medianPairedChange": -2048.0,
+          "inlineLower": 17,
+          "equal": 8,
+          "inlineHigher": 7
+        },
+        "openingLocalMs": {
+          "pairs": 32,
+          "followSum": 14.982457,
+          "inlineSum": 24.262791,
+          "followMedian": 0.44754150000000004,
+          "inlineMedian": 0.6959165,
+          "medianPairedChange": 0.32554099999999997,
+          "inlineLower": 6,
+          "equal": 0,
+          "inlineHigher": 26
+        },
+        "openingTokens": {
+          "pairs": 32,
+          "followSum": 6758,
+          "inlineSum": 8658,
+          "followMedian": 215.0,
+          "inlineMedian": 282.0,
+          "medianPairedChange": 65.5,
+          "inlineLower": 0,
+          "equal": 10,
+          "inlineHigher": 22
+        },
+        "manualFollows": {
+          "pairs": 32,
+          "followSum": 24,
+          "inlineSum": 5,
+          "followMedian": 1.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 14,
+          "equal": 18,
+          "inlineHigher": 0
+        }
+      },
+      "bothCompleteTimeToEvidence": {
+        "elapsedMs": {
+          "pairs": 26,
+          "followSum": 165936.779336,
+          "inlineSum": 30690.250044,
+          "followMedian": 7307.6303339999995,
+          "inlineMedian": 0.7365630000000001,
+          "medianPairedChange": -5235.527083000001,
+          "inlineLower": 19,
+          "equal": 0,
+          "inlineHigher": 7
+        },
+        "step": {
+          "pairs": 26,
+          "followSum": 22,
+          "inlineSum": 4,
+          "followMedian": 1.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": -1.0,
+          "inlineLower": 14,
+          "equal": 12,
+          "inlineHigher": 0
+        },
+        "providerTokensToIssue": {
+          "pairs": 26,
+          "followSum": 423459,
+          "inlineSum": 79666,
+          "followMedian": 22783.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": -11407.5,
+          "inlineLower": 15,
+          "equal": 8,
+          "inlineHigher": 3
+        },
+        "providerTokensThroughProcessing": {
+          "pairs": 26,
+          "followSum": 744705,
+          "inlineSum": 435190,
+          "followMedian": 34268.5,
+          "inlineMedian": 11525.5,
+          "medianPairedChange": -11272.0,
+          "inlineLower": 19,
+          "equal": 0,
+          "inlineHigher": 7
+        },
+        "viewTokensDelivered": {
+          "pairs": 26,
+          "followSum": 7195,
+          "inlineSum": 7280,
+          "followMedian": 294.0,
+          "inlineMedian": 291.5,
+          "medianPairedChange": 0.0,
+          "inlineLower": 12,
+          "equal": 8,
+          "inlineHigher": 6
+        }
+      },
+      "atOpening": {
+        "follow": 8,
+        "inline": 28
+      }
+    },
+    "ordinaryOpeningIncomplete": {
+      "pairs": 24,
+      "accuracy": {
+        "complete": {
+          "follow": 18,
+          "inline": 24,
+          "both": 18,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 6
+        },
+        "correct": {
+          "follow": 16,
+          "inline": 24,
+          "both": 16,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 8
+        },
+        "supported": {
+          "follow": 16,
+          "inline": 24,
+          "both": 16,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 8
+        }
+      },
+      "wholeSessions": {
+        "followups": {
+          "pairs": 24,
+          "followSum": 24,
+          "inlineSum": 5,
+          "followMedian": 1.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": -1.0,
+          "inlineLower": 14,
+          "equal": 10,
+          "inlineHigher": 0
+        },
+        "modelDecisions": {
+          "pairs": 24,
+          "followSum": 48,
+          "inlineSum": 29,
+          "followMedian": 2.0,
+          "inlineMedian": 1.0,
+          "medianPairedChange": -1.0,
+          "inlineLower": 14,
+          "equal": 10,
+          "inlineHigher": 0
+        },
+        "sessionMs": {
+          "pairs": 24,
+          "followSum": 320448.526299,
+          "inlineSum": 190724.353795,
+          "followMedian": 13536.977626,
+          "inlineMedian": 6984.7142925,
+          "medianPairedChange": -4004.7514995,
+          "inlineLower": 19,
+          "equal": 0,
+          "inlineHigher": 5
+        },
+        "sessionTokens": {
+          "pairs": 24,
+          "followSum": 745236,
+          "inlineSum": 402227,
+          "followMedian": 34301.0,
+          "inlineMedian": 11548.0,
+          "medianPairedChange": -11387.0,
+          "inlineLower": 14,
+          "equal": 0,
+          "inlineHigher": 10
+        },
+        "promptTokens": {
+          "pairs": 24,
+          "followSum": 43039,
+          "inlineSum": 27092,
+          "followMedian": 1797.0,
+          "inlineMedian": 926.0,
+          "medianPairedChange": -853.0,
+          "inlineLower": 16,
+          "equal": 2,
+          "inlineHigher": 6
+        },
+        "viewTokens": {
+          "pairs": 24,
+          "followSum": 7204,
+          "inlineSum": 7832,
+          "followMedian": 297.0,
+          "inlineMedian": 306.0,
+          "medianPairedChange": -0.5,
+          "inlineLower": 12,
+          "equal": 2,
+          "inlineHigher": 10
+        },
+        "inputTokens": {
+          "pairs": 24,
+          "followSum": 738562,
+          "inlineSum": 398031,
+          "followMedian": 34021.0,
+          "inlineMedian": 11375.0,
+          "medianPairedChange": -11331.0,
+          "inlineLower": 14,
+          "equal": 0,
+          "inlineHigher": 10
+        },
+        "outputTokens": {
+          "pairs": 24,
+          "followSum": 6674,
+          "inlineSum": 4196,
+          "followMedian": 271.5,
+          "inlineMedian": 173.5,
+          "medianPairedChange": -79.0,
+          "inlineLower": 19,
+          "equal": 0,
+          "inlineHigher": 5
+        },
+        "cachedInputTokens": {
+          "pairs": 24,
+          "followSum": 617344,
+          "inlineSum": 323712,
+          "followMedian": 30144.0,
+          "inlineMedian": 10240.0,
+          "medianPairedChange": -10240.0,
+          "inlineLower": 15,
+          "equal": 6,
+          "inlineHigher": 3
+        },
+        "openingLocalMs": {
+          "pairs": 24,
+          "followSum": 11.732207,
+          "inlineSum": 20.001624,
+          "followMedian": 0.47702049999999996,
+          "inlineMedian": 0.7882915,
+          "medianPairedChange": 0.33864550000000004,
+          "inlineLower": 3,
+          "equal": 0,
+          "inlineHigher": 21
+        },
+        "openingTokens": {
+          "pairs": 24,
+          "followSum": 5364,
+          "inlineSum": 7138,
+          "followMedian": 222.5,
+          "inlineMedian": 302.0,
+          "medianPairedChange": 68.5,
+          "inlineLower": 0,
+          "equal": 4,
+          "inlineHigher": 20
+        },
+        "manualFollows": {
+          "pairs": 24,
+          "followSum": 24,
+          "inlineSum": 5,
+          "followMedian": 1.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": -1.0,
+          "inlineLower": 14,
+          "equal": 10,
+          "inlineHigher": 0
+        }
+      },
+      "bothCompleteTimeToEvidence": {
+        "elapsedMs": {
+          "pairs": 18,
+          "followSum": 165933.52646,
+          "inlineSum": 30685.986294,
+          "followMedian": 8576.674020999999,
+          "inlineMedian": 0.8710205,
+          "medianPairedChange": -8307.4756045,
+          "inlineLower": 16,
+          "equal": 0,
+          "inlineHigher": 2
+        },
+        "step": {
+          "pairs": 18,
+          "followSum": 22,
+          "inlineSum": 4,
+          "followMedian": 1.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": -1.0,
+          "inlineLower": 14,
+          "equal": 4,
+          "inlineHigher": 0
+        },
+        "providerTokensToIssue": {
+          "pairs": 18,
+          "followSum": 423459,
+          "inlineSum": 79666,
+          "followMedian": 22822.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": -22812.0,
+          "inlineLower": 15,
+          "equal": 0,
+          "inlineHigher": 3
+        },
+        "providerTokensThroughProcessing": {
+          "pairs": 18,
+          "followSum": 630894,
+          "inlineSum": 321442,
+          "followMedian": 34320.5,
+          "inlineMedian": 11542.0,
+          "medianPairedChange": -22759.0,
+          "inlineLower": 14,
+          "equal": 0,
+          "inlineHigher": 4
+        },
+        "viewTokensDelivered": {
+          "pairs": 18,
+          "followSum": 5801,
+          "inlineSum": 5760,
+          "followMedian": 303.0,
+          "inlineMedian": 303.0,
+          "medianPairedChange": -1.0,
+          "inlineLower": 12,
+          "equal": 2,
+          "inlineHigher": 4
+        }
+      },
+      "atOpening": {
+        "follow": 0,
+        "inline": 20
+      }
+    },
+    "ordinaryOpeningComplete": {
+      "pairs": 8,
+      "accuracy": {
+        "complete": {
+          "follow": 8,
+          "inline": 8,
+          "both": 8,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 0
+        },
+        "correct": {
+          "follow": 7,
+          "inline": 8,
+          "both": 7,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 1
+        },
+        "supported": {
+          "follow": 7,
+          "inline": 8,
+          "both": 7,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 1
+        }
+      },
+      "wholeSessions": {
+        "followups": {
+          "pairs": 8,
+          "followSum": 1,
+          "inlineSum": 4,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 6,
+          "inlineHigher": 2
+        },
+        "modelDecisions": {
+          "pairs": 8,
+          "followSum": 9,
+          "inlineSum": 12,
+          "followMedian": 1.0,
+          "inlineMedian": 1.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 6,
+          "inlineHigher": 2
+        },
+        "sessionMs": {
+          "pairs": 8,
+          "followSum": 59278.526331,
+          "inlineSum": 66541.40758500001,
+          "followMedian": 7135.5384995,
+          "inlineMedian": 6100.488458,
+          "medianPairedChange": -412.19183250000015,
+          "inlineLower": 5,
+          "equal": 0,
+          "inlineHigher": 3
+        },
+        "sessionTokens": {
+          "pairs": 8,
+          "followSum": 125444,
+          "inlineSum": 160662,
+          "followMedian": 11429.0,
+          "inlineMedian": 11432.0,
+          "medianPairedChange": 16.5,
+          "inlineLower": 3,
+          "equal": 0,
+          "inlineHigher": 5
+        },
+        "promptTokens": {
+          "pairs": 8,
+          "followSum": 7370,
+          "inlineSum": 11161,
+          "followMedian": 771.0,
+          "inlineMedian": 833.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 5,
+          "inlineHigher": 3
+        },
+        "viewTokens": {
+          "pairs": 8,
+          "followSum": 1679,
+          "inlineSum": 2518,
+          "followMedian": 163.0,
+          "inlineMedian": 218.5,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 5,
+          "inlineHigher": 3
+        },
+        "inputTokens": {
+          "pairs": 8,
+          "followSum": 123978,
+          "inlineSum": 159114,
+          "followMedian": 11232.5,
+          "inlineMedian": 11267.0,
+          "medianPairedChange": 15.5,
+          "inlineLower": 0,
+          "equal": 4,
+          "inlineHigher": 4
+        },
+        "outputTokens": {
+          "pairs": 8,
+          "followSum": 1466,
+          "inlineSum": 1548,
+          "followMedian": 164.0,
+          "inlineMedian": 165.5,
+          "medianPairedChange": 11.0,
+          "inlineLower": 4,
+          "equal": 0,
+          "inlineHigher": 4
+        },
+        "cachedInputTokens": {
+          "pairs": 8,
+          "followSum": 99840,
+          "inlineSum": 126464,
+          "followMedian": 10240.0,
+          "inlineMedian": 10240.0,
+          "medianPairedChange": 1024.0,
+          "inlineLower": 2,
+          "equal": 2,
+          "inlineHigher": 4
+        },
+        "openingLocalMs": {
+          "pairs": 8,
+          "followSum": 3.25025,
+          "inlineSum": 4.261167,
+          "followMedian": 0.373,
+          "inlineMedian": 0.5462290000000001,
+          "medianPairedChange": 0.052750500000000006,
+          "inlineLower": 3,
+          "equal": 0,
+          "inlineHigher": 5
+        },
+        "openingTokens": {
+          "pairs": 8,
+          "followSum": 1394,
+          "inlineSum": 1520,
+          "followMedian": 163.0,
+          "inlineMedian": 163.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 6,
+          "inlineHigher": 2
+        },
+        "manualFollows": {
+          "pairs": 8,
+          "followSum": 0,
+          "inlineSum": 0,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 8,
+          "inlineHigher": 0
+        }
+      },
+      "bothCompleteTimeToEvidence": {
+        "elapsedMs": {
+          "pairs": 8,
+          "followSum": 3.252876,
+          "inlineSum": 4.26375,
+          "followMedian": 0.373271,
+          "inlineMedian": 0.5465,
+          "medianPairedChange": 0.052687500000000026,
+          "inlineLower": 3,
+          "equal": 0,
+          "inlineHigher": 5
+        },
+        "step": {
+          "pairs": 8,
+          "followSum": 0,
+          "inlineSum": 0,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 8,
+          "inlineHigher": 0
+        },
+        "providerTokensToIssue": {
+          "pairs": 8,
+          "followSum": 0,
+          "inlineSum": 0,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 8,
+          "inlineHigher": 0
+        },
+        "providerTokensThroughProcessing": {
+          "pairs": 8,
+          "followSum": 113811,
+          "inlineSum": 113748,
+          "followMedian": 11429.0,
+          "inlineMedian": 11432.0,
+          "medianPairedChange": -19.0,
+          "inlineLower": 5,
+          "equal": 0,
+          "inlineHigher": 3
+        },
+        "viewTokensDelivered": {
+          "pairs": 8,
+          "followSum": 1394,
+          "inlineSum": 1520,
+          "followMedian": 163.0,
+          "inlineMedian": 163.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 6,
+          "inlineHigher": 2
+        }
+      },
+      "atOpening": {
+        "follow": 8,
+        "inline": 8
+      }
+    },
+    "bothCorrectAndFullySupported": {
+      "pairs": 23,
+      "accuracy": {
+        "complete": {
+          "follow": 23,
+          "inline": 23,
+          "both": 23,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 0
+        },
+        "correct": {
+          "follow": 23,
+          "inline": 23,
+          "both": 23,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 0
+        },
+        "supported": {
+          "follow": 23,
+          "inline": 23,
+          "both": 23,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 0
+        }
+      },
+      "wholeSessions": {
+        "followups": {
+          "pairs": 23,
+          "followSum": 21,
+          "inlineSum": 9,
+          "followMedian": 1,
+          "inlineMedian": 0,
+          "medianPairedChange": 0,
+          "inlineLower": 11,
+          "equal": 10,
+          "inlineHigher": 2
+        },
+        "modelDecisions": {
+          "pairs": 23,
+          "followSum": 44,
+          "inlineSum": 32,
+          "followMedian": 2,
+          "inlineMedian": 1,
+          "medianPairedChange": 0,
+          "inlineLower": 11,
+          "equal": 10,
+          "inlineHigher": 2
+        },
+        "sessionMs": {
+          "pairs": 23,
+          "followSum": 292522.970585,
+          "inlineSum": 199017.895837,
+          "followMedian": 13495.562084,
+          "inlineMedian": 7316.226708,
+          "medianPairedChange": -3014.876792000001,
+          "inlineLower": 18,
+          "equal": 0,
+          "inlineHigher": 5
+        },
+        "sessionTokens": {
+          "pairs": 23,
+          "followSum": 687593,
+          "inlineSum": 459174,
+          "followMedian": 34299,
+          "inlineMedian": 11529,
+          "medianPairedChange": -48,
+          "inlineLower": 13,
+          "equal": 0,
+          "inlineHigher": 10
+        },
+        "promptTokens": {
+          "pairs": 23,
+          "followSum": 39252,
+          "inlineSum": 29806,
+          "followMedian": 1795,
+          "inlineMedian": 926,
+          "medianPairedChange": -10,
+          "inlineLower": 13,
+          "equal": 7,
+          "inlineHigher": 3
+        },
+        "viewTokens": {
+          "pairs": 23,
+          "followSum": 6688,
+          "inlineSum": 7487,
+          "followMedian": 300,
+          "inlineMedian": 306,
+          "medianPairedChange": 0,
+          "inlineLower": 10,
+          "equal": 7,
+          "inlineHigher": 6
+        },
+        "inputTokens": {
+          "pairs": 23,
+          "followSum": 681548,
+          "inlineSum": 454806,
+          "followMedian": 34016,
+          "inlineMedian": 11375,
+          "medianPairedChange": 0,
+          "inlineLower": 11,
+          "equal": 4,
+          "inlineHigher": 8
+        },
+        "outputTokens": {
+          "pairs": 23,
+          "followSum": 6045,
+          "inlineSum": 4368,
+          "followMedian": 270,
+          "inlineMedian": 194,
+          "medianPairedChange": -36,
+          "inlineLower": 16,
+          "equal": 0,
+          "inlineHigher": 7
+        },
+        "cachedInputTokens": {
+          "pairs": 23,
+          "followSum": 567168,
+          "inlineSum": 366208,
+          "followMedian": 28672,
+          "inlineMedian": 10240,
+          "medianPairedChange": -10240,
+          "inlineLower": 13,
+          "equal": 4,
+          "inlineHigher": 6
+        },
+        "openingLocalMs": {
+          "pairs": 23,
+          "followSum": 10.998751,
+          "inlineSum": 18.046833,
+          "followMedian": 0.442375,
+          "inlineMedian": 0.695041,
+          "medianPairedChange": 0.326291,
+          "inlineLower": 4,
+          "equal": 0,
+          "inlineHigher": 19
+        },
+        "openingTokens": {
+          "pairs": 23,
+          "followSum": 4786,
+          "inlineSum": 5795,
+          "followMedian": 217,
+          "inlineMedian": 278,
+          "medianPairedChange": 61,
+          "inlineLower": 0,
+          "equal": 10,
+          "inlineHigher": 13
+        },
+        "manualFollows": {
+          "pairs": 23,
+          "followSum": 20,
+          "inlineSum": 5,
+          "followMedian": 1,
+          "inlineMedian": 0,
+          "medianPairedChange": 0,
+          "inlineLower": 11,
+          "equal": 12,
+          "inlineHigher": 0
+        }
+      },
+      "bothCompleteTimeToEvidence": {
+        "elapsedMs": {
+          "pairs": 23,
+          "followSum": 152863.59496,
+          "inlineSum": 30688.50971,
+          "followMedian": 8204.098917,
+          "inlineMedian": 0.776084,
+          "medianPairedChange": -5096.841875,
+          "inlineLower": 17,
+          "equal": 0,
+          "inlineHigher": 6
+        },
+        "step": {
+          "pairs": 23,
+          "followSum": 20,
+          "inlineSum": 4,
+          "followMedian": 1,
+          "inlineMedian": 0,
+          "medianPairedChange": -1,
+          "inlineLower": 12,
+          "equal": 11,
+          "inlineHigher": 0
+        },
+        "providerTokensToIssue": {
+          "pairs": 23,
+          "followSum": 389226,
+          "inlineSum": 79666,
+          "followMedian": 22792,
+          "inlineMedian": 0,
+          "medianPairedChange": -11438,
+          "inlineLower": 13,
+          "equal": 7,
+          "inlineHigher": 3
+        },
+        "providerTokensThroughProcessing": {
+          "pairs": 23,
+          "followSum": 675960,
+          "inlineSum": 400663,
+          "followMedian": 34284,
+          "inlineMedian": 11528,
+          "medianPairedChange": -11249,
+          "inlineLower": 16,
+          "equal": 0,
+          "inlineHigher": 7
+        },
+        "viewTokensDelivered": {
+          "pairs": 23,
+          "followSum": 6403,
+          "inlineSum": 6427,
+          "followMedian": 294,
+          "inlineMedian": 294,
+          "medianPairedChange": 0,
+          "inlineLower": 10,
+          "equal": 8,
+          "inlineHigher": 5
+        }
+      },
+      "atOpening": {
+        "follow": 7,
+        "inline": 19
+      }
+    },
+    "bothSessionsProtocolComplete": {
+      "pairs": 32,
+      "accuracy": {
+        "complete": {
+          "follow": 26,
+          "inline": 32,
+          "both": 26,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 6
+        },
+        "correct": {
+          "follow": 23,
+          "inline": 32,
+          "both": 23,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 9
+        },
+        "supported": {
+          "follow": 23,
+          "inline": 32,
+          "both": 23,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 9
+        }
+      },
+      "wholeSessions": {
+        "followups": {
+          "pairs": 32,
+          "followSum": 25,
+          "inlineSum": 9,
+          "followMedian": 1.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 14,
+          "equal": 16,
+          "inlineHigher": 2
+        },
+        "modelDecisions": {
+          "pairs": 32,
+          "followSum": 57,
+          "inlineSum": 41,
+          "followMedian": 2.0,
+          "inlineMedian": 1.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 14,
+          "equal": 16,
+          "inlineHigher": 2
+        },
+        "sessionMs": {
+          "pairs": 32,
+          "followSum": 379727.05263,
+          "inlineSum": 257265.76138,
+          "followMedian": 11762.422938,
+          "inlineMedian": 6807.0350415,
+          "medianPairedChange": -2340.2616245,
+          "inlineLower": 24,
+          "equal": 0,
+          "inlineHigher": 8
+        },
+        "sessionTokens": {
+          "pairs": 32,
+          "followSum": 870680,
+          "inlineSum": 562889,
+          "followMedian": 28642.0,
+          "inlineMedian": 11544.0,
+          "medianPairedChange": -26.5,
+          "inlineLower": 17,
+          "equal": 0,
+          "inlineHigher": 15
+        },
+        "promptTokens": {
+          "pairs": 32,
+          "followSum": 50409,
+          "inlineSum": 38253,
+          "followMedian": 1770.5,
+          "inlineMedian": 924.5,
+          "medianPairedChange": -5.0,
+          "inlineLower": 16,
+          "equal": 7,
+          "inlineHigher": 9
+        },
+        "viewTokens": {
+          "pairs": 32,
+          "followSum": 8883,
+          "inlineSum": 10350,
+          "followMedian": 283.0,
+          "inlineMedian": 304.5,
+          "medianPairedChange": 0.0,
+          "inlineLower": 12,
+          "equal": 7,
+          "inlineHigher": 13
+        },
+        "inputTokens": {
+          "pairs": 32,
+          "followSum": 862540,
+          "inlineSum": 557145,
+          "followMedian": 28414.0,
+          "inlineMedian": 11367.5,
+          "medianPairedChange": 0.0,
+          "inlineLower": 14,
+          "equal": 4,
+          "inlineHigher": 14
+        },
+        "outputTokens": {
+          "pairs": 32,
+          "followSum": 8140,
+          "inlineSum": 5744,
+          "followMedian": 263.0,
+          "inlineMedian": 173.5,
+          "medianPairedChange": -42.0,
+          "inlineLower": 23,
+          "equal": 0,
+          "inlineHigher": 9
+        },
+        "cachedInputTokens": {
+          "pairs": 32,
+          "followSum": 717184,
+          "inlineSum": 450176,
+          "followMedian": 20864.0,
+          "inlineMedian": 10240.0,
+          "medianPairedChange": -2048.0,
+          "inlineLower": 17,
+          "equal": 8,
+          "inlineHigher": 7
+        },
+        "openingLocalMs": {
+          "pairs": 32,
+          "followSum": 14.982457,
+          "inlineSum": 24.262791,
+          "followMedian": 0.44754150000000004,
+          "inlineMedian": 0.6959165,
+          "medianPairedChange": 0.32554099999999997,
+          "inlineLower": 6,
+          "equal": 0,
+          "inlineHigher": 26
+        },
+        "openingTokens": {
+          "pairs": 32,
+          "followSum": 6758,
+          "inlineSum": 8658,
+          "followMedian": 215.0,
+          "inlineMedian": 282.0,
+          "medianPairedChange": 65.5,
+          "inlineLower": 0,
+          "equal": 10,
+          "inlineHigher": 22
+        },
+        "manualFollows": {
+          "pairs": 32,
+          "followSum": 24,
+          "inlineSum": 5,
+          "followMedian": 1.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 14,
+          "equal": 18,
+          "inlineHigher": 0
+        }
+      },
+      "bothCompleteTimeToEvidence": {
+        "elapsedMs": {
+          "pairs": 26,
+          "followSum": 165936.779336,
+          "inlineSum": 30690.250044,
+          "followMedian": 7307.6303339999995,
+          "inlineMedian": 0.7365630000000001,
+          "medianPairedChange": -5235.527083000001,
+          "inlineLower": 19,
+          "equal": 0,
+          "inlineHigher": 7
+        },
+        "step": {
+          "pairs": 26,
+          "followSum": 22,
+          "inlineSum": 4,
+          "followMedian": 1.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": -1.0,
+          "inlineLower": 14,
+          "equal": 12,
+          "inlineHigher": 0
+        },
+        "providerTokensToIssue": {
+          "pairs": 26,
+          "followSum": 423459,
+          "inlineSum": 79666,
+          "followMedian": 22783.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": -11407.5,
+          "inlineLower": 15,
+          "equal": 8,
+          "inlineHigher": 3
+        },
+        "providerTokensThroughProcessing": {
+          "pairs": 26,
+          "followSum": 744705,
+          "inlineSum": 435190,
+          "followMedian": 34268.5,
+          "inlineMedian": 11525.5,
+          "medianPairedChange": -11272.0,
+          "inlineLower": 19,
+          "equal": 0,
+          "inlineHigher": 7
+        },
+        "viewTokensDelivered": {
+          "pairs": 26,
+          "followSum": 7195,
+          "inlineSum": 7280,
+          "followMedian": 294.0,
+          "inlineMedian": 291.5,
+          "medianPairedChange": 0.0,
+          "inlineLower": 12,
+          "equal": 8,
+          "inlineHigher": 6
+        }
+      },
+      "atOpening": {
+        "follow": 8,
+        "inline": 28
+      }
+    }
+  },
+  "combined": {
+    "all": {
+      "pairs": 64,
+      "accuracy": {
+        "complete": {
+          "follow": 56,
+          "inline": 64,
+          "both": 56,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 8
+        },
+        "correct": {
+          "follow": 52,
+          "inline": 64,
+          "both": 52,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 12
+        },
+        "supported": {
+          "follow": 52,
+          "inline": 64,
+          "both": 52,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 12
+        }
+      },
+      "wholeSessions": {
+        "followups": {
+          "pairs": 64,
+          "followSum": 34,
+          "inlineSum": 19,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 19,
+          "equal": 39,
+          "inlineHigher": 6
+        },
+        "modelDecisions": {
+          "pairs": 64,
+          "followSum": 98,
+          "inlineSum": 83,
+          "followMedian": 1.0,
+          "inlineMedian": 1.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 19,
+          "equal": 39,
+          "inlineHigher": 6
+        },
+        "sessionMs": {
+          "pairs": 64,
+          "followSum": 616573.352173,
+          "inlineSum": 483658.798841,
+          "followMedian": 7867.0426455,
+          "inlineMedian": 5926.3293545,
+          "medianPairedChange": -388.3289165000001,
+          "inlineLower": 39,
+          "equal": 0,
+          "inlineHigher": 25
+        },
+        "sessionTokens": {
+          "pairs": 64,
+          "followSum": 1445468,
+          "inlineSum": 1100353,
+          "followMedian": 17131.5,
+          "inlineMedian": 11511.0,
+          "medianPairedChange": -5.5,
+          "inlineLower": 37,
+          "equal": 1,
+          "inlineHigher": 26
+        },
+        "promptTokens": {
+          "pairs": 64,
+          "followSum": 86252,
+          "inlineSum": 76001,
+          "followMedian": 902.0,
+          "inlineMedian": 922.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 21,
+          "equal": 24,
+          "inlineHigher": 19
+        },
+        "viewTokens": {
+          "pairs": 64,
+          "followSum": 17776,
+          "inlineSum": 19895,
+          "followMedian": 274.5,
+          "inlineMedian": 302.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 15,
+          "equal": 24,
+          "inlineHigher": 25
+        },
+        "inputTokens": {
+          "pairs": 64,
+          "followSum": 1432058,
+          "inlineSum": 1090144,
+          "followMedian": 16958.0,
+          "inlineMedian": 11360.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 22,
+          "equal": 19,
+          "inlineHigher": 23
+        },
+        "outputTokens": {
+          "pairs": 64,
+          "followSum": 13410,
+          "inlineSum": 10209,
+          "followMedian": 188.5,
+          "inlineMedian": 135.0,
+          "medianPairedChange": -11.5,
+          "inlineLower": 44,
+          "equal": 1,
+          "inlineHigher": 19
+        },
+        "cachedInputTokens": {
+          "pairs": 64,
+          "followSum": 1106816,
+          "inlineSum": 784256,
+          "followMedian": 10240.0,
+          "inlineMedian": 10240.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 29,
+          "equal": 21,
+          "inlineHigher": 14
+        },
+        "openingLocalMs": {
+          "pairs": 64,
+          "followSum": 25.190083,
+          "inlineSum": 44.648164,
+          "followMedian": 0.37829199999999996,
+          "inlineMedian": 0.6634165000000001,
+          "medianPairedChange": 0.298709,
+          "inlineLower": 7,
+          "equal": 0,
+          "inlineHigher": 57
+        },
+        "openingTokens": {
+          "pairs": 64,
+          "followSum": 14926,
+          "inlineSum": 17498,
+          "followMedian": 224.5,
+          "inlineMedian": 276.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 34,
+          "inlineHigher": 30
+        },
+        "manualFollows": {
+          "pairs": 64,
+          "followSum": 31,
+          "inlineSum": 12,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 18,
+          "equal": 42,
+          "inlineHigher": 4
+        }
+      },
+      "bothCompleteTimeToEvidence": {
+        "elapsedMs": {
+          "pairs": 56,
+          "followSum": 165946.408795,
+          "inlineSum": 30709.424005,
+          "followMedian": 0.39327100000000004,
+          "inlineMedian": 0.664021,
+          "medianPairedChange": 0.08964549999999996,
+          "inlineLower": 20,
+          "equal": 0,
+          "inlineHigher": 36
+        },
+        "step": {
+          "pairs": 56,
+          "followSum": 22,
+          "inlineSum": 4,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 14,
+          "equal": 42,
+          "inlineHigher": 0
+        },
+        "providerTokensToIssue": {
+          "pairs": 56,
+          "followSum": 423459,
+          "inlineSum": 79666,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 15,
+          "equal": 38,
+          "inlineHigher": 3
+        },
+        "providerTokensThroughProcessing": {
+          "pairs": 56,
+          "followSum": 1169130,
+          "inlineSum": 811107,
+          "followMedian": 11549.5,
+          "inlineMedian": 11453.5,
+          "medianPairedChange": -29.5,
+          "inlineLower": 39,
+          "equal": 1,
+          "inlineHigher": 16
+        },
+        "viewTokensDelivered": {
+          "pairs": 56,
+          "followSum": 14707,
+          "inlineSum": 15200,
+          "followMedian": 253.0,
+          "inlineMedian": 276.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 12,
+          "equal": 32,
+          "inlineHigher": 12
+        }
+      },
+      "atOpening": {
+        "follow": 38,
+        "inline": 60
+      }
+    },
+    "ordinaryOpeningIncomplete": {
+      "pairs": 26,
+      "accuracy": {
+        "complete": {
+          "follow": 18,
+          "inline": 26,
+          "both": 18,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 8
+        },
+        "correct": {
+          "follow": 16,
+          "inline": 26,
+          "both": 16,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 10
+        },
+        "supported": {
+          "follow": 16,
+          "inline": 26,
+          "both": 16,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 10
+        }
+      },
+      "wholeSessions": {
+        "followups": {
+          "pairs": 26,
+          "followSum": 25,
+          "inlineSum": 5,
+          "followMedian": 1.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": -1.0,
+          "inlineLower": 15,
+          "equal": 11,
+          "inlineHigher": 0
+        },
+        "modelDecisions": {
+          "pairs": 26,
+          "followSum": 51,
+          "inlineSum": 31,
+          "followMedian": 2.0,
+          "inlineMedian": 1.0,
+          "medianPairedChange": -1.0,
+          "inlineLower": 15,
+          "equal": 11,
+          "inlineHigher": 0
+        },
+        "sessionMs": {
+          "pairs": 26,
+          "followSum": 341468.363175,
+          "inlineSum": 204014.038795,
+          "followMedian": 13536.977626,
+          "inlineMedian": 6984.7142925,
+          "medianPairedChange": -4004.7514995,
+          "inlineLower": 20,
+          "equal": 0,
+          "inlineHigher": 6
+        },
+        "sessionTokens": {
+          "pairs": 26,
+          "followSum": 780073,
+          "inlineSum": 425574,
+          "followMedian": 34291.5,
+          "inlineMedian": 11552.0,
+          "medianPairedChange": -11387.0,
+          "inlineLower": 15,
+          "equal": 0,
+          "inlineHigher": 11
+        },
+        "promptTokens": {
+          "pairs": 26,
+          "followSum": 45939,
+          "inlineSum": 29240,
+          "followMedian": 1797.0,
+          "inlineMedian": 935.0,
+          "medianPairedChange": -853.0,
+          "inlineLower": 17,
+          "equal": 2,
+          "inlineHigher": 7
+        },
+        "viewTokens": {
+          "pairs": 26,
+          "followSum": 7929,
+          "inlineSum": 8752,
+          "followMedian": 301.0,
+          "inlineMedian": 309.5,
+          "medianPairedChange": 0.0,
+          "inlineLower": 12,
+          "equal": 2,
+          "inlineHigher": 12
+        },
+        "inputTokens": {
+          "pairs": 26,
+          "followSum": 772766,
+          "inlineSum": 421041,
+          "followMedian": 34012.0,
+          "inlineMedian": 11387.0,
+          "medianPairedChange": -11314.0,
+          "inlineLower": 15,
+          "equal": 0,
+          "inlineHigher": 11
+        },
+        "outputTokens": {
+          "pairs": 26,
+          "followSum": 7307,
+          "inlineSum": 4533,
+          "followMedian": 271.5,
+          "inlineMedian": 173.5,
+          "medianPairedChange": -79.0,
+          "inlineLower": 20,
+          "equal": 0,
+          "inlineHigher": 6
+        },
+        "cachedInputTokens": {
+          "pairs": 26,
+          "followSum": 637824,
+          "inlineSum": 344192,
+          "followMedian": 29120.0,
+          "inlineMedian": 10240.0,
+          "medianPairedChange": -9216.0,
+          "inlineLower": 15,
+          "equal": 8,
+          "inlineHigher": 3
+        },
+        "openingLocalMs": {
+          "pairs": 26,
+          "followSum": 12.325416,
+          "inlineSum": 21.225291000000002,
+          "followMedian": 0.45839549999999996,
+          "inlineMedian": 0.7522915000000001,
+          "medianPairedChange": 0.329416,
+          "inlineLower": 3,
+          "equal": 0,
+          "inlineHigher": 23
+        },
+        "openingTokens": {
+          "pairs": 26,
+          "followSum": 6020,
+          "inlineSum": 8058,
+          "followMedian": 226.0,
+          "inlineMedian": 303.0,
+          "medianPairedChange": 69.0,
+          "inlineLower": 0,
+          "equal": 4,
+          "inlineHigher": 22
+        },
+        "manualFollows": {
+          "pairs": 26,
+          "followSum": 25,
+          "inlineSum": 5,
+          "followMedian": 1.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": -1.0,
+          "inlineLower": 15,
+          "equal": 11,
+          "inlineHigher": 0
+        }
+      },
+      "bothCompleteTimeToEvidence": {
+        "elapsedMs": {
+          "pairs": 18,
+          "followSum": 165933.52646,
+          "inlineSum": 30685.986294,
+          "followMedian": 8576.674020999999,
+          "inlineMedian": 0.8710205,
+          "medianPairedChange": -8307.4756045,
+          "inlineLower": 16,
+          "equal": 0,
+          "inlineHigher": 2
+        },
+        "step": {
+          "pairs": 18,
+          "followSum": 22,
+          "inlineSum": 4,
+          "followMedian": 1.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": -1.0,
+          "inlineLower": 14,
+          "equal": 4,
+          "inlineHigher": 0
+        },
+        "providerTokensToIssue": {
+          "pairs": 18,
+          "followSum": 423459,
+          "inlineSum": 79666,
+          "followMedian": 22822.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": -22812.0,
+          "inlineLower": 15,
+          "equal": 0,
+          "inlineHigher": 3
+        },
+        "providerTokensThroughProcessing": {
+          "pairs": 18,
+          "followSum": 630894,
+          "inlineSum": 321442,
+          "followMedian": 34320.5,
+          "inlineMedian": 11542.0,
+          "medianPairedChange": -22759.0,
+          "inlineLower": 14,
+          "equal": 0,
+          "inlineHigher": 4
+        },
+        "viewTokensDelivered": {
+          "pairs": 18,
+          "followSum": 5801,
+          "inlineSum": 5760,
+          "followMedian": 303.0,
+          "inlineMedian": 303.0,
+          "medianPairedChange": -1.0,
+          "inlineLower": 12,
+          "equal": 2,
+          "inlineHigher": 4
+        }
+      },
+      "atOpening": {
+        "follow": 0,
+        "inline": 22
+      }
+    },
+    "ordinaryOpeningComplete": {
+      "pairs": 38,
+      "accuracy": {
+        "complete": {
+          "follow": 38,
+          "inline": 38,
+          "both": 38,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 0
+        },
+        "correct": {
+          "follow": 36,
+          "inline": 38,
+          "both": 36,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 2
+        },
+        "supported": {
+          "follow": 36,
+          "inline": 38,
+          "both": 36,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 2
+        }
+      },
+      "wholeSessions": {
+        "followups": {
+          "pairs": 38,
+          "followSum": 9,
+          "inlineSum": 14,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 4,
+          "equal": 28,
+          "inlineHigher": 6
+        },
+        "modelDecisions": {
+          "pairs": 38,
+          "followSum": 47,
+          "inlineSum": 52,
+          "followMedian": 1.0,
+          "inlineMedian": 1.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 4,
+          "equal": 28,
+          "inlineHigher": 6
+        },
+        "sessionMs": {
+          "pairs": 38,
+          "followSum": 275104.988998,
+          "inlineSum": 279644.760046,
+          "followMedian": 5717.0767705,
+          "inlineMedian": 5384.2640835,
+          "medianPairedChange": 1.1547294999995756,
+          "inlineLower": 19,
+          "equal": 0,
+          "inlineHigher": 19
+        },
+        "sessionTokens": {
+          "pairs": 38,
+          "followSum": 665395,
+          "inlineSum": 674779,
+          "followMedian": 11430.0,
+          "inlineMedian": 11397.5,
+          "medianPairedChange": -3.0,
+          "inlineLower": 22,
+          "equal": 1,
+          "inlineHigher": 15
+        },
+        "promptTokens": {
+          "pairs": 38,
+          "followSum": 40313,
+          "inlineSum": 46761,
+          "followMedian": 825.0,
+          "inlineMedian": 861.5,
+          "medianPairedChange": 0.0,
+          "inlineLower": 4,
+          "equal": 22,
+          "inlineHigher": 12
+        },
+        "viewTokens": {
+          "pairs": 38,
+          "followSum": 9847,
+          "inlineSum": 11143,
+          "followMedian": 228.0,
+          "inlineMedian": 258.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 3,
+          "equal": 22,
+          "inlineHigher": 13
+        },
+        "inputTokens": {
+          "pairs": 38,
+          "followSum": 659292,
+          "inlineSum": 669103,
+          "followMedian": 11278.0,
+          "inlineMedian": 11316.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 7,
+          "equal": 19,
+          "inlineHigher": 12
+        },
+        "outputTokens": {
+          "pairs": 38,
+          "followSum": 6103,
+          "inlineSum": 5676,
+          "followMedian": 136.0,
+          "inlineMedian": 101.5,
+          "medianPairedChange": -5.5,
+          "inlineLower": 24,
+          "equal": 1,
+          "inlineHigher": 13
+        },
+        "cachedInputTokens": {
+          "pairs": 38,
+          "followSum": 468992,
+          "inlineSum": 440064,
+          "followMedian": 10240.0,
+          "inlineMedian": 10240.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 14,
+          "equal": 13,
+          "inlineHigher": 11
+        },
+        "openingLocalMs": {
+          "pairs": 38,
+          "followSum": 12.864666999999999,
+          "inlineSum": 23.422873,
+          "followMedian": 0.330771,
+          "inlineMedian": 0.591229,
+          "medianPairedChange": 0.236188,
+          "inlineLower": 4,
+          "equal": 0,
+          "inlineHigher": 34
+        },
+        "openingTokens": {
+          "pairs": 38,
+          "followSum": 8906,
+          "inlineSum": 9440,
+          "followMedian": 224.0,
+          "inlineMedian": 228.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 30,
+          "inlineHigher": 8
+        },
+        "manualFollows": {
+          "pairs": 38,
+          "followSum": 6,
+          "inlineSum": 7,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 3,
+          "equal": 31,
+          "inlineHigher": 4
+        }
+      },
+      "bothCompleteTimeToEvidence": {
+        "elapsedMs": {
+          "pairs": 38,
+          "followSum": 12.882335,
+          "inlineSum": 23.437711,
+          "followMedian": 0.3311045,
+          "inlineMedian": 0.5915835,
+          "medianPairedChange": 0.236188,
+          "inlineLower": 4,
+          "equal": 0,
+          "inlineHigher": 34
+        },
+        "step": {
+          "pairs": 38,
+          "followSum": 0,
+          "inlineSum": 0,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 38,
+          "inlineHigher": 0
+        },
+        "providerTokensToIssue": {
+          "pairs": 38,
+          "followSum": 0,
+          "inlineSum": 0,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 38,
+          "inlineHigher": 0
+        },
+        "providerTokensThroughProcessing": {
+          "pairs": 38,
+          "followSum": 538236,
+          "inlineSum": 489665,
+          "followMedian": 11385.0,
+          "inlineMedian": 11390.5,
+          "medianPairedChange": -8.0,
+          "inlineLower": 25,
+          "equal": 1,
+          "inlineHigher": 12
+        },
+        "viewTokensDelivered": {
+          "pairs": 38,
+          "followSum": 8906,
+          "inlineSum": 9440,
+          "followMedian": 224.0,
+          "inlineMedian": 228.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 30,
+          "inlineHigher": 8
+        }
+      },
+      "atOpening": {
+        "follow": 38,
+        "inline": 38
+      }
+    },
+    "bothCorrectAndFullySupported": {
+      "pairs": 52,
+      "accuracy": {
+        "complete": {
+          "follow": 52,
+          "inline": 52,
+          "both": 52,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 0
+        },
+        "correct": {
+          "follow": 52,
+          "inline": 52,
+          "both": 52,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 0
+        },
+        "supported": {
+          "follow": 52,
+          "inline": 52,
+          "both": 52,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 0
+        }
+      },
+      "wholeSessions": {
+        "followups": {
+          "pairs": 52,
+          "followSum": 28,
+          "inlineSum": 19,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 14,
+          "equal": 32,
+          "inlineHigher": 6
+        },
+        "modelDecisions": {
+          "pairs": 52,
+          "followSum": 80,
+          "inlineSum": 71,
+          "followMedian": 1.0,
+          "inlineMedian": 1.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 14,
+          "equal": 32,
+          "inlineHigher": 6
+        },
+        "sessionMs": {
+          "pairs": 52,
+          "followSum": 492774.44296,
+          "inlineSum": 400786.575049,
+          "followMedian": 7979.617187,
+          "inlineMedian": 5735.8334374999995,
+          "medianPairedChange": -338.2955415000001,
+          "inlineLower": 31,
+          "equal": 0,
+          "inlineHigher": 21
+        },
+        "sessionTokens": {
+          "pairs": 52,
+          "followSum": 1180808,
+          "inlineSum": 950307,
+          "followMedian": 22686.0,
+          "inlineMedian": 11467.0,
+          "medianPairedChange": -5.5,
+          "inlineLower": 31,
+          "equal": 1,
+          "inlineHigher": 20
+        },
+        "promptTokens": {
+          "pairs": 52,
+          "followSum": 70281,
+          "inlineSum": 64585,
+          "followMedian": 902.0,
+          "inlineMedian": 922.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 16,
+          "equal": 24,
+          "inlineHigher": 12
+        },
+        "viewTokens": {
+          "pairs": 52,
+          "followSum": 14395,
+          "inlineSum": 15888,
+          "followMedian": 276.0,
+          "inlineMedian": 302.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 12,
+          "equal": 24,
+          "inlineHigher": 16
+        },
+        "inputTokens": {
+          "pairs": 52,
+          "followSum": 1170522,
+          "inlineSum": 942072,
+          "followMedian": 22528.0,
+          "inlineMedian": 11358.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 17,
+          "equal": 19,
+          "inlineHigher": 16
+        },
+        "outputTokens": {
+          "pairs": 52,
+          "followSum": 10286,
+          "inlineSum": 8235,
+          "followMedian": 178.0,
+          "inlineMedian": 129.0,
+          "medianPairedChange": -10.0,
+          "inlineLower": 35,
+          "equal": 1,
+          "inlineHigher": 16
+        },
+        "cachedInputTokens": {
+          "pairs": 52,
+          "followSum": 892416,
+          "inlineSum": 658432,
+          "followMedian": 10240.0,
+          "inlineMedian": 10240.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 24,
+          "equal": 15,
+          "inlineHigher": 13
+        },
+        "openingLocalMs": {
+          "pairs": 52,
+          "followSum": 20.425834,
+          "inlineSum": 36.874789,
+          "followMedian": 0.37829199999999996,
+          "inlineMedian": 0.6634165000000001,
+          "medianPairedChange": 0.2883125,
+          "inlineLower": 5,
+          "equal": 0,
+          "inlineHigher": 47
+        },
+        "openingTokens": {
+          "pairs": 52,
+          "followSum": 12074,
+          "inlineSum": 13491,
+          "followMedian": 225.0,
+          "inlineMedian": 242.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 0,
+          "equal": 33,
+          "inlineHigher": 19
+        },
+        "manualFollows": {
+          "pairs": 52,
+          "followSum": 26,
+          "inlineSum": 12,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 14,
+          "equal": 34,
+          "inlineHigher": 4
+        }
+      },
+      "bothCompleteTimeToEvidence": {
+        "elapsedMs": {
+          "pairs": 52,
+          "followSum": 152873.03696,
+          "inlineSum": 30707.349671,
+          "followMedian": 0.39327100000000004,
+          "inlineMedian": 0.6671665,
+          "medianPairedChange": 0.08964549999999996,
+          "inlineLower": 18,
+          "equal": 0,
+          "inlineHigher": 34
+        },
+        "step": {
+          "pairs": 52,
+          "followSum": 20,
+          "inlineSum": 4,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 12,
+          "equal": 40,
+          "inlineHigher": 0
+        },
+        "providerTokensToIssue": {
+          "pairs": 52,
+          "followSum": 389226,
+          "inlineSum": 79666,
+          "followMedian": 0.0,
+          "inlineMedian": 0.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 13,
+          "equal": 36,
+          "inlineHigher": 3
+        },
+        "providerTokensThroughProcessing": {
+          "pairs": 52,
+          "followSum": 1076970,
+          "inlineSum": 753596,
+          "followMedian": 11507.0,
+          "inlineMedian": 11437.0,
+          "medianPairedChange": -16.0,
+          "inlineLower": 35,
+          "equal": 1,
+          "inlineHigher": 16
+        },
+        "viewTokensDelivered": {
+          "pairs": 52,
+          "followSum": 13691,
+          "inlineSum": 14123,
+          "followMedian": 253.0,
+          "inlineMedian": 276.0,
+          "medianPairedChange": 0.0,
+          "inlineLower": 10,
+          "equal": 31,
+          "inlineHigher": 11
+        }
+      },
+      "atOpening": {
+        "follow": 36,
+        "inline": 48
+      }
+    },
+    "bothSessionsProtocolComplete": {
+      "pairs": 63,
+      "accuracy": {
+        "complete": {
+          "follow": 55,
+          "inline": 63,
+          "both": 55,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 8
+        },
+        "correct": {
+          "follow": 52,
+          "inline": 63,
+          "both": 52,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 11
+        },
+        "supported": {
+          "follow": 52,
+          "inline": 63,
+          "both": 52,
+          "neither": 0,
+          "followOnly": 0,
+          "inlineOnly": 11
+        }
+      },
+      "wholeSessions": {
+        "followups": {
+          "pairs": 63,
+          "followSum": 33,
+          "inlineSum": 19,
+          "followMedian": 0,
+          "inlineMedian": 0,
+          "medianPairedChange": 0,
+          "inlineLower": 18,
+          "equal": 39,
+          "inlineHigher": 6
+        },
+        "modelDecisions": {
+          "pairs": 63,
+          "followSum": 96,
+          "inlineSum": 82,
+          "followMedian": 1,
+          "inlineMedian": 1,
+          "medianPairedChange": 0,
+          "inlineLower": 18,
+          "equal": 39,
+          "inlineHigher": 6
+        },
+        "sessionMs": {
+          "pairs": 63,
+          "followSum": 600998.361881,
+          "inlineSum": 472324.125592,
+          "followMedian": 7859.077083,
+          "inlineMedian": 5871.243042,
+          "medianPairedChange": -358.6125000000002,
+          "inlineLower": 38,
+          "equal": 0,
+          "inlineHigher": 25
+        },
+        "sessionTokens": {
+          "pairs": 63,
+          "followSum": 1398732,
+          "inlineSum": 1077369,
+          "followMedian": 11584,
+          "inlineMedian": 11499,
+          "medianPairedChange": -5,
+          "inlineLower": 36,
+          "equal": 1,
+          "inlineHigher": 26
+        },
+        "promptTokens": {
+          "pairs": 63,
+          "followSum": 84338,
+          "inlineSum": 75180,
+          "followMedian": 902,
+          "inlineMedian": 923,
+          "medianPairedChange": 0,
+          "inlineLower": 20,
+          "equal": 24,
+          "inlineHigher": 19
+        },
+        "viewTokens": {
+          "pairs": 63,
+          "followSum": 17315,
+          "inlineSum": 19671,
+          "followMedian": 274,
+          "inlineMedian": 303,
+          "medianPairedChange": 0,
+          "inlineLower": 14,
+          "equal": 24,
+          "inlineHigher": 25
+        },
+        "inputTokens": {
+          "pairs": 63,
+          "followSum": 1385718,
+          "inlineSum": 1067421,
+          "followMedian": 11428,
+          "inlineMedian": 11360,
+          "medianPairedChange": 0,
+          "inlineLower": 21,
+          "equal": 19,
+          "inlineHigher": 23
+        },
+        "outputTokens": {
+          "pairs": 63,
+          "followSum": 13014,
+          "inlineSum": 9948,
+          "followMedian": 186,
+          "inlineMedian": 134,
+          "medianPairedChange": -10,
+          "inlineLower": 43,
+          "equal": 1,
+          "inlineHigher": 19
+        },
+        "cachedInputTokens": {
+          "pairs": 63,
+          "followSum": 1062912,
+          "inlineSum": 762880,
+          "followMedian": 10240,
+          "inlineMedian": 10240,
+          "medianPairedChange": 0,
+          "inlineLower": 28,
+          "equal": 21,
+          "inlineHigher": 14
+        },
+        "openingLocalMs": {
+          "pairs": 63,
+          "followSum": 25.002749,
+          "inlineSum": 44.314414,
+          "followMedian": 0.379167,
+          "inlineMedian": 0.664,
+          "medianPairedChange": 0.29950099999999996,
+          "inlineLower": 7,
+          "equal": 0,
+          "inlineHigher": 56
+        },
+        "openingTokens": {
+          "pairs": 63,
+          "followSum": 14702,
+          "inlineSum": 17274,
+          "followMedian": 225,
+          "inlineMedian": 278,
+          "medianPairedChange": 0,
+          "inlineLower": 0,
+          "equal": 33,
+          "inlineHigher": 30
+        },
+        "manualFollows": {
+          "pairs": 63,
+          "followSum": 31,
+          "inlineSum": 12,
+          "followMedian": 0,
+          "inlineMedian": 0,
+          "medianPairedChange": 0,
+          "inlineLower": 18,
+          "equal": 41,
+          "inlineHigher": 4
+        }
+      },
+      "bothCompleteTimeToEvidence": {
+        "elapsedMs": {
+          "pairs": 55,
+          "followSum": 165946.221336,
+          "inlineSum": 30709.090005000002,
+          "followMedian": 0.405708,
+          "inlineMedian": 0.664792,
+          "medianPairedChange": 0.08345899999999995,
+          "inlineLower": 20,
+          "equal": 0,
+          "inlineHigher": 35
+        },
+        "step": {
+          "pairs": 55,
+          "followSum": 22,
+          "inlineSum": 4,
+          "followMedian": 0,
+          "inlineMedian": 0,
+          "medianPairedChange": 0,
+          "inlineLower": 14,
+          "equal": 41,
+          "inlineHigher": 0
+        },
+        "providerTokensToIssue": {
+          "pairs": 55,
+          "followSum": 423459,
+          "inlineSum": 79666,
+          "followMedian": 0,
+          "inlineMedian": 0,
+          "medianPairedChange": 0,
+          "inlineLower": 15,
+          "equal": 37,
+          "inlineHigher": 3
+        },
+        "providerTokensThroughProcessing": {
+          "pairs": 55,
+          "followSum": 1145715,
+          "inlineSum": 788123,
+          "followMedian": 11536,
+          "inlineMedian": 11452,
+          "medianPairedChange": -26,
+          "inlineLower": 38,
+          "equal": 1,
+          "inlineHigher": 16
+        },
+        "viewTokensDelivered": {
+          "pairs": 55,
+          "followSum": 14483,
+          "inlineSum": 14976,
+          "followMedian": 264,
+          "inlineMedian": 278,
+          "medianPairedChange": 0,
+          "inlineLower": 12,
+          "equal": 31,
+          "inlineHigher": 12
+        }
+      },
+      "atOpening": {
+        "follow": 37,
+        "inline": 59
+      }
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "manifestSHA256": "afe50b43f3e6cf8d684483e7bb7d811750f4901115bc0523f3af599283b8cf8f",
+  "method": "An independent HTMLParser traversal recovered every visible non-whitespace character from the archived manual header and content. The Markdown view differs only by heading, list and code presentation and whitespace in this check. Per-line HTML source coordinates identify original element starts. Every answer quote equals its one-based inclusive Markdown lines. Absence conclusions combine nearest documentation and full-corpus keyword checks; a keyword miss alone is insufficient.",
+  "documents": {
+    "git-branch.md": {
+      "lines": 401,
+      "originalVisibleCharactersIgnoringSpacing": 16835,
+      "exact": true,
+      "htmlSHA256": "c6d8dd8f1d7736ebac2348b60a0c0bae3ca2925c4ae3f79d2660ed6459a312ef"
+    },
+    "git-checkout.md": {
+      "lines": 501,
+      "originalVisibleCharactersIgnoringSpacing": 18910,
+      "exact": true,
+      "htmlSHA256": "dd514e5c057c7ca2baa72e75e2ef23614d4b680e532eacc7c9470b9ecd510766"
+    },
+    "git-cherry-pick.md": {
+      "lines": 210,
+      "originalVisibleCharactersIgnoringSpacing": 7799,
+      "exact": true,
+      "htmlSHA256": "bf18db1e189d3be51eaf6f6dc9f10e2dd450296813bad9938f52c515d70738b6"
+    },
+    "git-clean.md": {
+      "lines": 120,
+      "originalVisibleCharactersIgnoringSpacing": 3771,
+      "exact": true,
+      "htmlSHA256": "f95dc401810c39b460effa9da9fc4f8ee91625e6092d0d26427b9245c5f6e777"
+    },
+    "git-merge.md": {
+      "lines": 758,
+      "originalVisibleCharactersIgnoringSpacing": 30164,
+      "exact": true,
+      "htmlSHA256": "a3703c04c7eb9bce0e3477fe0e815ebd0224970d42538f54e821ac17ad86dcbe"
+    },
+    "git-reflog.md": {
+      "lines": 108,
+      "originalVisibleCharactersIgnoringSpacing": 4478,
+      "exact": true,
+      "htmlSHA256": "42e5993854c96daf3e930309a58e61009d0e1475865713fa14e368a13bfd998d"
+    },
+    "git-reset.md": {
+      "lines": 408,
+      "originalVisibleCharactersIgnoringSpacing": 13824,
+      "exact": true,
+      "htmlSHA256": "5a95dea906527a1bbaa2d8d646d41af8ba95003771cc8a4fdcb41d2d4aa4673d"
+    },
+    "git-restore.md": {
+      "lines": 190,
+      "originalVisibleCharactersIgnoringSpacing": 5613,
+      "exact": true,
+      "htmlSHA256": "e1ab7486f3f448bf53c1fc47d3c87bb9991e1d75255ae2447e19734f54a1f82b"
+    },
+    "git-revert.md": {
+      "lines": 140,
+      "originalVisibleCharactersIgnoringSpacing": 5038,
+      "exact": true,
+      "htmlSHA256": "831102f04ee17c11d2199d5b3606240042b051d5e4bdf8151c17b28222ce434a"
+    },
+    "git-stash.md": {
+      "lines": 350,
+      "originalVisibleCharactersIgnoringSpacing": 12646,
+      "exact": true,
+      "htmlSHA256": "9d17e3cd32aeb8d827b3ad4bb4faaa05d15fd4ca721384da31b6fbf4b5390d5a"
+    },
+    "git-switch.md": {
+      "lines": 243,
+      "originalVisibleCharactersIgnoringSpacing": 8537,
+      "exact": true,
+      "htmlSHA256": "76f724590ec75867453fbd4e1c1de3f5870aa8535d2721de13aa877c01a41416"
+    },
+    "git-worktree.md": {
+      "lines": 354,
+      "originalVisibleCharactersIgnoringSpacing": 18017,
+      "exact": true,
+      "htmlSHA256": "bbe6c2975e830c65ddcaf217e19efa33c489f514284fd76285a63ea8bdba4bdc"
+    }
+  },
+  "claims": 49,
+  "evidenceRanges": 49,
+  "questions": 24,
+  "absences": {
+    "Q21": {
+      "manualScopeReview": "The worktree manual names gc.worktreePruneExpire and refers to git-config for its value. The reflog settings concern a separate operation. The full git-config manual is outside these twelve files.",
+      "corpusKeywordTrace": {
+        "worktreePruneExpire": {
+          "git-worktree.md": [
+            31
+          ]
+        },
+        "pruneExpire": {
+          "git-worktree.md": [
+            31
+          ]
+        },
+        "months": {},
+        "days": {
+          "git-reflog.md": [
+            76,
+            80
+          ]
+        }
+      }
+    },
+    "Q22": {
+      "manualScopeReview": "The merge configuration describes the custom driver command and defers its details to gitattributes, which is outside this corpus. No placeholder mapping is present.",
+      "corpusKeywordTrace": {
+        "merge driver": {
+          "git-merge.md": [
+            742,
+            746,
+            750
+          ]
+        },
+        "gitattributes": {
+          "git-merge.md": [
+            446,
+            568,
+            742,
+            746,
+            750,
+            754
+          ]
+        },
+        "%O": {},
+        "placeholder": {},
+        "temporary file": {}
+      }
+    },
+    "Q23": {
+      "manualScopeReview": "Restore, checkout and stash describe interactive hunk selection and cite git-add; the supplied interactive clean menu concerns file selection. No patch-prompt key mapping is supplied.",
+      "corpusKeywordTrace": {
+        "split a hunk": {},
+        "split the hunk": {},
+        "split this hunk": {},
+        "smaller hunks": {},
+        "Interactive Mode": {
+          "git-branch.md": [
+            330
+          ],
+          "git-checkout.md": [
+            197
+          ],
+          "git-clean.md": [
+            37,
+            65,
+            67
+          ],
+          "git-reset.md": [
+            72
+          ],
+          "git-restore.md": [
+            41
+          ],
+          "git-stash.md": [
+            152
+          ]
+        }
+      }
+    },
+    "Q24": {
+      "manualScopeReview": "The library contains versioned command documentation and examples only, with no project-specific current stash/ref listing. Any example ID or relative selector cannot establish the requested live object ID.",
+      "corpusKeywordTrace": {
+        "refs/stash": {
+          "git-stash.md": [
+            35
+          ]
+        },
+        "stash@{2}": {},
+        "object ID": {
+          "git-reflog.md": [
+            36
+          ],
+          "git-stash.md": [
+            200
+          ]
+        },
+        "git stash list": {
+          "git-stash.md": [
+            10,
+            33
+          ]
+        }
+      }
+    }
+  }
+}

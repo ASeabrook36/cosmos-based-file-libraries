@@ -1,0 +1,9 @@
+# Publisher edition identity in original metadata
+
+The historical WCA library revealed six edition lines under a shared title. Each uses an opening tag followed by a repeated human-readable field label. The prospective historical WCA comparison was already frozen before this observation. Treat any WCA score change from this new adapter as development evidence.
+
+Parse a publisher's document-wide declaration in the bounded front of its source. Recognize explicit version, edition or revision fields on original lines, HTML meta elements, complete XML-style fields, opening-only elements with a repeated field label, and top-level single-line scalars in delimited YAML or TOML. A bare publication timestamp and a relative version link have different meanings. Stop at substantive text. Refuse conflicting values, unresolved tags, missing fields and unsupported locations.
+
+Use the same three ranked passages, MCP schema and answer/judge prompts as the sealed historical WCA comparison. Add original version lines when the question asks about dates or editions or when the ranked sources actually include different declared versions with the same authored title. Retain the existing wire, UTF-8 and source-range caps. Date matching and chronological policy selection remain the answerer's responsibility.
+
+Qualify against 24 independently composed, shuffled parser cases, including equivalent syntaxes and negatives, plus source-byte, heading, scope, ambiguity and actual MCP tests. Re-answer all 21 WCA questions twice on each original model. Compare the new arm against the unchanged historic baselines, report both directions and matched opening hashes, and account for extra source and model input tokens. Deployment, production spend and a separate unfamiliar-library confirmation require independent evidence.

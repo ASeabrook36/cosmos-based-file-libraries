@@ -1,0 +1,1120 @@
+[
+  {
+    "id": "C01",
+    "question": "The only provisional hold in a full evening row at Lark Kiln was first entered in the booking ledger at 23:59 local on 30 June 2026. Its receiving appointment was moved at 08:10 local on 1 July without cancelling the reservation. The new appointment is at 11:30 local on 10 July 2026. Which handbook edition governs the hold, and is 10:00 local on 10 July still within its release window?",
+    "category": "version_clock",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C01C1",
+        "fact": "The first binder edition governs because the appointment change preserved the original 30 June 2026 entry.",
+        "evidence": [
+          {
+            "file": "carts-01.md",
+            "start": 1,
+            "end": 5,
+            "quote": "# Road Wardrobe Coordinator’s Handbook\n\n**First binder edition · Issued 26 January 2026 · For reservations first entered from 1 February 2026**\n\nThe wardrobe moves complete loan sets between venues. One place is one complete set, whether it travels in a trunk, a flat road case or a costume case. Keep the pieces of a set together. The booking ledger gives each reservation an original entry time, a sequence number and a receiving appointment. A changed appointment keeps the original entry time. A cancelled reservation entered afresh receives a new time and number."
+          },
+          {
+            "file": "carts-03.md",
+            "start": 1,
+            "end": 5,
+            "quote": "# Wardrobe Instruments Register\n\n**Clerk’s copy closed 12 October 2026 · Dates and times use the cooperative’s local clock**\n\nThis register identifies which signed issue governs a booking and gives the coverage of the Copper Slip trial. Keep the earlier binder on the shelf for reservations that still cite it. The clerk records the issue dates and signatures here. The applicable binder supplies the room limits, displacement rules and dispatch instructions."
+          },
+          {
+            "file": "carts-03.md",
+            "start": 9,
+            "end": 12,
+            "quote": "| Instrument as filed | Issue date | Standing on 12 October | Coverage or file location |\n| --- | --- | --- | --- |\n| Road Wardrobe Coordinator’s Handbook, first binder edition | 26 January 2026 | Replaced for new reservations from 1 July | Original entries from 1 February through 30 June 2026, both dates inclusive |\n| Road Wardrobe Coordinator’s Handbook, second binder edition | 24 June 2026 | Current | Original entries at or after 00:00 on 1 July 2026 |"
+          }
+        ]
+      },
+      {
+        "id": "C01C2",
+        "fact": "Yes. The first binder edition includes the minute exactly 90 minutes before the receiving appointment, which is 10:00 local on 10 July 2026.",
+        "evidence": [
+          {
+            "file": "carts-01.md",
+            "start": 1,
+            "end": 3,
+            "quote": "# Road Wardrobe Coordinator’s Handbook\n\n**First binder edition · Issued 26 January 2026 · For reservations first entered from 1 February 2026**"
+          },
+          {
+            "file": "carts-01.md",
+            "start": 17,
+            "end": 17,
+            "quote": "When a firm request would take a row over its limit, the Booking Desk may release the most recently entered provisional hold in that production and room. For reservations entered in the same minute, release the higher sequence number first. Firm reservations retain their places. A provisional hold can be released through the minute exactly 90 minutes before its receiving appointment. After that minute its place stays with the hold. Check the next eligible provisional hold if the latest one has passed its release time. If none can be released, waitlist the firm request. Give the displaced booker the first free place for that production on the next day the same venue takes wardrobe. Keep the offer open until the desk closes that day and write the outcome beside the original reservation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C02",
+    "question": "On 6 July 2026, the Booking Desk reviews a Lantern Under the Floor evening reservation at Reed Court. The old booking was entered at 16:20 local on 29 June 2026 and cancelled at 23:58 on 30 June. A fresh reservation was entered at 00:00 on 1 July. What was the issue date of the edition governing the fresh reservation, and what was its evening limit at Reed Court in complete loan sets?",
+    "category": "version_clock",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C02C1",
+        "fact": "The governing edition was issued on 24 June 2026.",
+        "evidence": [
+          {
+            "file": "carts-02.md",
+            "start": 5,
+            "end": 5,
+            "quote": "Use the instruments register to select the binder edition from the original reservation entry. Copy that time and its sequence number forward when a booking moves. A cancellation followed by a fresh reservation creates a new entry. Road intake is the minute the road coordinator first accepts the physical case into the dispatch queue and records its tag. A move between racks or a corrected destination keeps that intake entry. Use local time for both clocks."
+          },
+          {
+            "file": "carts-03.md",
+            "start": 9,
+            "end": 10,
+            "quote": "| Instrument as filed | Issue date | Standing on 12 October | Coverage or file location |\n| --- | --- | --- | --- |"
+          },
+          {
+            "file": "carts-03.md",
+            "start": 12,
+            "end": 12,
+            "quote": "| Road Wardrobe Coordinator’s Handbook, second binder edition | 24 June 2026 | Current | Original entries at or after 00:00 on 1 July 2026 |"
+          }
+        ]
+      },
+      {
+        "id": "C02C2",
+        "fact": "The Lantern Under the Floor evening limit at Reed Court was three complete loan sets.",
+        "evidence": [
+          {
+            "file": "carts-03.md",
+            "start": 12,
+            "end": 12,
+            "quote": "| Road Wardrobe Coordinator’s Handbook, second binder edition | 24 June 2026 | Current | Original entries at or after 00:00 on 1 July 2026 |"
+          },
+          {
+            "file": "carts-02.md",
+            "start": 9,
+            "end": 11,
+            "quote": "| Production label | Day room limit (places) | Evening room limit (places) |\n| --- | ---: | ---: |\n| Lantern Under the Floor | 2 | 3 |"
+          },
+          {
+            "file": "carts-02.md",
+            "start": 15,
+            "end": 15,
+            "quote": "One place holds one complete set for the production and call named in the reservation. Count day and evening places independently. Send a blank or disputed call to the Booking Desk before assigning stock. A firm request can displace a provisional hold in the same row only when more than 120 minutes remain before the hold’s receiving appointment. Release the latest eligible hold by original entry minute and, within that minute, highest sequence number. Firm places and holds within 120 minutes stay assigned. Waitlist the new request if there is no eligible hold. Offer a displaced booker the first open same-production place at either call at that venue within the next two calendar days. If both days are full, offer a priority hold for its next published visit there."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C03",
+    "question": "The booking ledger records the original reservation for WR-568, a reversible backdrop booked for Lark Kiln, at 11:00 local on 3 September 2026. The road coordinator first accepted the case into the dispatch queue and recorded its tag at 23:59 local on 27 September 2026. On 28 September, the case is still awaiting handover at 09:25 local following its planned dispatch at 09:05. The Road Desk has verified a signed Workshop fold card permitting the reverse fold for WR-568. The named Sill House return-cage receiver has accepted the case for an estimated arrival at 14:10 local that day. Which event and timestamp place WR-568 within the adopted Copper Slip trial window, and where may the Road Desk send it under the return-leg provision?",
+    "category": "scope_exception",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C03C1",
+        "fact": "The recorded road intake at 23:59 local on 27 September 2026 fell within the trial window, so the case retained its trial status for dispatch on 28 September.",
+        "evidence": [
+          {
+            "file": "carts-02.md",
+            "start": 1,
+            "end": 5,
+            "quote": "# Road Wardrobe Coordinator’s Handbook\n\n**Second binder edition · Consolidated printing of 2 September 2026 · Includes the Copper Slip trial leaf**\n\nUse the instruments register to select the binder edition from the original reservation entry. Copy that time and its sequence number forward when a booking moves. A cancellation followed by a fresh reservation creates a new entry. Road intake is the minute the road coordinator first accepts the physical case into the dispatch queue and records its tag. A move between racks or a corrected destination keeps that intake entry. Use local time for both clocks."
+          },
+          {
+            "file": "carts-02.md",
+            "start": 21,
+            "end": 21,
+            "quote": "For second-edition cases covered by the adopted Copper Slip notice, a late reversible backdrop case may instead go directly back to Sill House on its circuit’s return leg. Use the receiving venue originally booked and the recorded road intake to check the notice. The Road Desk must have the Sill receiver’s acceptance, arrival at or before close, and a signed Workshop fold card permitting the reverse fold for that case. Workshop owns the fold decision and the original card. If any condition is missing, use ordinary relief. Enter the actual destination, acceptance and fold-card reference on the booking line, then tell the originally booked receiver where the set went."
+          },
+          {
+            "file": "carts-03.md",
+            "start": 1,
+            "end": 5,
+            "quote": "# Wardrobe Instruments Register\n\n**Clerk’s copy closed 12 October 2026 · Dates and times use the cooperative’s local clock**\n\nThis register identifies which signed issue governs a booking and gives the coverage of the Copper Slip trial. Keep the earlier binder on the shelf for reservations that still cite it. The clerk records the issue dates and signatures here. The applicable binder supplies the room limits, displacement rules and dispatch instructions."
+          },
+          {
+            "file": "carts-03.md",
+            "start": 9,
+            "end": 14,
+            "quote": "| Instrument as filed | Issue date | Standing on 12 October | Coverage or file location |\n| --- | --- | --- | --- |\n| Road Wardrobe Coordinator’s Handbook, first binder edition | 26 January 2026 | Replaced for new reservations from 1 July | Original entries from 1 February through 30 June 2026, both dates inclusive |\n| Road Wardrobe Coordinator’s Handbook, second binder edition | 24 June 2026 | Current | Original entries at or after 00:00 on 1 July 2026 |\n| Copper Slip, adopted notice | 26 August 2026 | Trial closed to new intakes | Signed notice with the clerk, operating leaf in the consolidated second binder |\n| Copper Slip, consolidated binder printing | 2 September 2026 | Current shelf copy of second binder | Includes the adopted operating leaf and keeps the second binder’s 1 July reservation start |"
+          },
+          {
+            "file": "carts-03.md",
+            "start": 17,
+            "end": 17,
+            "quote": "The adopted notice bears the cooperative clerk’s and circuit convenor’s signatures. Its two booked receiving venues are **Lark Kiln** and **Rill Loft**. Its road intake window opens at 00:00 on 7 September 2026 and closes immediately before 00:00 on 28 September 2026. The last included calendar day is 27 September. A covered intake keeps its trial status if dispatch or handover takes place after the window closes. The second binder’s own reservation coverage still applies. The draft has a similar heading and carries a public comment line in place of an adoption signature."
+          }
+        ]
+      },
+      {
+        "id": "C03C2",
+        "fact": "The Road Desk may send WR-568 directly to the Sill House return cage on circuit B7’s return leg.",
+        "evidence": [
+          {
+            "file": "carts-02.md",
+            "start": 1,
+            "end": 5,
+            "quote": "# Road Wardrobe Coordinator’s Handbook\n\n**Second binder edition · Consolidated printing of 2 September 2026 · Includes the Copper Slip trial leaf**\n\nUse the instruments register to select the binder edition from the original reservation entry. Copy that time and its sequence number forward when a booking moves. A cancellation followed by a fresh reservation creates a new entry. Road intake is the minute the road coordinator first accepts the physical case into the dispatch queue and records its tag. A move between racks or a corrected destination keeps that intake entry. Use local time for both clocks."
+          },
+          {
+            "file": "carts-02.md",
+            "start": 17,
+            "end": 21,
+            "quote": "## Late dispatch and relief\n\nUse the planned dispatch minute printed on the run sheet. A case becomes late at exactly 20 minutes past that time if it is still awaiting handover, or if handover occurs at that minute or later. Record handover to the carrier when it happens. For a late case, use the next stop on the same fixed circuit only with a named receiver’s acceptance and an estimated arrival at or before receiving close. Otherwise hold the case at dispatch and have the Booking Desk rebook it.\n\nFor second-edition cases covered by the adopted Copper Slip notice, a late reversible backdrop case may instead go directly back to Sill House on its circuit’s return leg. Use the receiving venue originally booked and the recorded road intake to check the notice. The Road Desk must have the Sill receiver’s acceptance, arrival at or before close, and a signed Workshop fold card permitting the reverse fold for that case. Workshop owns the fold decision and the original card. If any condition is missing, use ordinary relief. Enter the actual destination, acceptance and fold-card reference on the booking line, then tell the originally booked receiver where the set went."
+          },
+          {
+            "file": "carts-03.md",
+            "start": 9,
+            "end": 14,
+            "quote": "| Instrument as filed | Issue date | Standing on 12 October | Coverage or file location |\n| --- | --- | --- | --- |\n| Road Wardrobe Coordinator’s Handbook, first binder edition | 26 January 2026 | Replaced for new reservations from 1 July | Original entries from 1 February through 30 June 2026, both dates inclusive |\n| Road Wardrobe Coordinator’s Handbook, second binder edition | 24 June 2026 | Current | Original entries at or after 00:00 on 1 July 2026 |\n| Copper Slip, adopted notice | 26 August 2026 | Trial closed to new intakes | Signed notice with the clerk, operating leaf in the consolidated second binder |\n| Copper Slip, consolidated binder printing | 2 September 2026 | Current shelf copy of second binder | Includes the adopted operating leaf and keeps the second binder’s 1 July reservation start |"
+          },
+          {
+            "file": "carts-03.md",
+            "start": 17,
+            "end": 17,
+            "quote": "The adopted notice bears the cooperative clerk’s and circuit convenor’s signatures. Its two booked receiving venues are **Lark Kiln** and **Rill Loft**. Its road intake window opens at 00:00 on 7 September 2026 and closes immediately before 00:00 on 28 September 2026. The last included calendar day is 27 September. A covered intake keeps its trial status if dispatch or handover takes place after the window closes. The second binder’s own reservation coverage still applies. The draft has a similar heading and carries a public comment line in place of an adoption signature."
+          },
+          {
+            "file": "carts-04.md",
+            "start": 1,
+            "end": 5,
+            "quote": "# September Road Calls for the Bracken Reach Circuit Rooms\n\n**Regional operating bulletin · Released 4 September 2026 · Posted at Sill House dispatch**\n\nThe planned dispatch minute is the loading appointment at Sill House. The receiving windows below apply at the booked destination. Window endpoints are inclusive. These are one-way calls out of the dispatch room, with carrier stops in the order printed in the directory. Match the case tag to its booking and use the production and room on the booking ledger when checking places. All dates are in September 2026 and all times are local."
+          },
+          {
+            "file": "carts-04.md",
+            "start": 9,
+            "end": 10,
+            "quote": "| Date | Case tag | Circuit | Booked receiver | Planned dispatch (hh:mm) | Receiving opens (hh:mm) | Receiving closes (hh:mm) |\n| --- | --- | --- | --- | --- | --- | --- |"
+          },
+          {
+            "file": "carts-04.md",
+            "start": 29,
+            "end": 29,
+            "quote": "| 28 Sep | WR-568 | B7 | Lark Kiln | 09:05 | 09:50 | 10:45 |"
+          },
+          {
+            "file": "carts-04.md",
+            "start": 34,
+            "end": 34,
+            "quote": "On 12 September use Rill Loft’s courtyard doors. The street hatch is closed for shutter work. On 18 September Hinge Granary has a floor fitting through 16:30 and cannot accept relief cargo before that minute. Confirm a named receiver and a closing time directly if using it as a relief stop on that call. The listed Lark Kiln receiving hours apply to its own booked case that afternoon. On 27 September Reed Court closes its doors at 14:00 and takes no relief cargo later in the day. On 28 September Sill House’s return cage has a receiver from 12:15 through 14:10. The Road Desk still needs that receiver to accept an individual case."
+          },
+          {
+            "file": "carts-05.md",
+            "start": 1,
+            "end": 5,
+            "quote": "# Circuit Carriers and Wardrobe Desk Directory\n\n**Routing clerk’s issue · 2 September 2026 · Kept beside the dispatch call book**\n\nRead the circuit from the run sheet’s circuit column. The table lists booked carrier stops in travel order. Each carrier returns to Sill House after its second stop. The return leg is available for diversion only where the staff binder authorizes that movement and the return receiver accepts it. Give the carrier the case tag and destination using the full venue name. A building contact can accept a delivery only for the door and window they are staffing."
+          },
+          {
+            "file": "carts-05.md",
+            "start": 9,
+            "end": 11,
+            "quote": "| Circuit | Carrier crew | Dispatch point | First stop | Second stop | Return point |\n| --- | --- | --- | --- | --- | --- |\n| B7 | Sedge Wheel | Sill House | Lark Kiln | Hinge Granary | Sill House |"
+          },
+          {
+            "file": "carts-05.md",
+            "start": 15,
+            "end": 15,
+            "quote": "The booking ledger may say Kiln, Granary or Loft in its venue field. Those names mean Lark Kiln, Hinge Granary and Rill Loft respectively. The Loft’s courtyard doors and street hatch serve the same booked venue. The Sill House loading room and Sill House return cage are staffed separately. Use the return cage receiver for an acceptance on an inbound leg."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C04",
+    "question": "At an October review, the Road Desk reconstructs a 28 September 2026 call. A reversible backdrop booked for Lark Kiln on B7 was originally reserved at 11:15 local on 4 September. The coordinator accepted and tagged it in the dispatch queue at exactly 00:00 on 28 September. It was still on the rack at 10:20 that morning, with a planned dispatch of 10:00. The desk had a signed Workshop card permitting the reverse fold for that case and acceptance from the named Sill House return-cage receiver for arrival at 13:30. A named Hinge Granary receiver had also accepted it for arrival at 11:40, ahead of the confirmed 12:15 close. Where should the Road Desk have sent the case?",
+    "category": "scope_exception",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C04C1",
+        "fact": "The Road Desk should have sent the case to Hinge Granary.",
+        "evidence": [
+          {
+            "file": "carts-03.md",
+            "start": 12,
+            "end": 13,
+            "quote": "| Road Wardrobe Coordinator’s Handbook, second binder edition | 24 June 2026 | Current | Original entries at or after 00:00 on 1 July 2026 |\n| Copper Slip, adopted notice | 26 August 2026 | Trial closed to new intakes | Signed notice with the clerk, operating leaf in the consolidated second binder |"
+          },
+          {
+            "file": "carts-03.md",
+            "start": 17,
+            "end": 17,
+            "quote": "The adopted notice bears the cooperative clerk’s and circuit convenor’s signatures. Its two booked receiving venues are **Lark Kiln** and **Rill Loft**. Its road intake window opens at 00:00 on 7 September 2026 and closes immediately before 00:00 on 28 September 2026. The last included calendar day is 27 September. A covered intake keeps its trial status if dispatch or handover takes place after the window closes. The second binder’s own reservation coverage still applies. The draft has a similar heading and carries a public comment line in place of an adoption signature."
+          },
+          {
+            "file": "carts-02.md",
+            "start": 19,
+            "end": 21,
+            "quote": "Use the planned dispatch minute printed on the run sheet. A case becomes late at exactly 20 minutes past that time if it is still awaiting handover, or if handover occurs at that minute or later. Record handover to the carrier when it happens. For a late case, use the next stop on the same fixed circuit only with a named receiver’s acceptance and an estimated arrival at or before receiving close. Otherwise hold the case at dispatch and have the Booking Desk rebook it.\n\nFor second-edition cases covered by the adopted Copper Slip notice, a late reversible backdrop case may instead go directly back to Sill House on its circuit’s return leg. Use the receiving venue originally booked and the recorded road intake to check the notice. The Road Desk must have the Sill receiver’s acceptance, arrival at or before close, and a signed Workshop fold card permitting the reverse fold for that case. Workshop owns the fold decision and the original card. If any condition is missing, use ordinary relief. Enter the actual destination, acceptance and fold-card reference on the booking line, then tell the originally booked receiver where the set went."
+          },
+          {
+            "file": "carts-05.md",
+            "start": 9,
+            "end": 11,
+            "quote": "| Circuit | Carrier crew | Dispatch point | First stop | Second stop | Return point |\n| --- | --- | --- | --- | --- | --- |\n| B7 | Sedge Wheel | Sill House | Lark Kiln | Hinge Granary | Sill House |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C05",
+    "question": "At 18:00 local on 10 September 2026, the Booking Desk has a firm request for a full Lantern Under the Floor evening row at Rill Loft. All three places are provisional, and the original entries and receiving appointments are unchanged. Sequence 41 was entered at 09:00 on 10 September and has a 20:00 appointment that day. Sequences 35 and 36 were both entered at 09:00 on 9 September and have appointments on 10 September at 20:30 and 20:15 respectively. Which provisional hold should the desk release?",
+    "category": "scope_exception",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C05C1",
+        "fact": "The Booking Desk should release sequence 36.",
+        "evidence": [
+          {
+            "file": "carts-03.md",
+            "start": 12,
+            "end": 12,
+            "quote": "| Road Wardrobe Coordinator’s Handbook, second binder edition | 24 June 2026 | Current | Original entries at or after 00:00 on 1 July 2026 |"
+          },
+          {
+            "file": "carts-02.md",
+            "start": 15,
+            "end": 15,
+            "quote": "One place holds one complete set for the production and call named in the reservation. Count day and evening places independently. Send a blank or disputed call to the Booking Desk before assigning stock. A firm request can displace a provisional hold in the same row only when more than 120 minutes remain before the hold’s receiving appointment. Release the latest eligible hold by original entry minute and, within that minute, highest sequence number. Firm places and holds within 120 minutes stay assigned. Waitlist the new request if there is no eligible hold. Offer a displaced booker the first open same-production place at either call at that venue within the next two calendar days. If both days are full, offer a priority hold for its next published visit there."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C06",
+    "question": "On 18 September 2026, the Road Desk has WR-507, a trunk originally reserved at 10:00 local on 20 August. The case is still on the rack at 14:25, and the posted dispatch is 14:05. On the same circuit, a named Hinge Granary receiver has agreed to take relief cargo from 16:30 through 17:00. The carrier can only arrive there at 16:29 and cannot wait. Where should the Road Desk keep or send WR-507?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C06C1",
+        "fact": "The Road Desk should hold WR-507 at Sill House dispatch.",
+        "evidence": [
+          {
+            "file": "carts-03.md",
+            "start": 12,
+            "end": 12,
+            "quote": "| Road Wardrobe Coordinator’s Handbook, second binder edition | 24 June 2026 | Current | Original entries at or after 00:00 on 1 July 2026 |"
+          },
+          {
+            "file": "carts-02.md",
+            "start": 19,
+            "end": 21,
+            "quote": "Use the planned dispatch minute printed on the run sheet. A case becomes late at exactly 20 minutes past that time if it is still awaiting handover, or if handover occurs at that minute or later. Record handover to the carrier when it happens. For a late case, use the next stop on the same fixed circuit only with a named receiver’s acceptance and an estimated arrival at or before receiving close. Otherwise hold the case at dispatch and have the Booking Desk rebook it.\n\nFor second-edition cases covered by the adopted Copper Slip notice, a late reversible backdrop case may instead go directly back to Sill House on its circuit’s return leg. Use the receiving venue originally booked and the recorded road intake to check the notice. The Road Desk must have the Sill receiver’s acceptance, arrival at or before close, and a signed Workshop fold card permitting the reverse fold for that case. Workshop owns the fold decision and the original card. If any condition is missing, use ordinary relief. Enter the actual destination, acceptance and fold-card reference on the booking line, then tell the originally booked receiver where the set went."
+          },
+          {
+            "file": "carts-04.md",
+            "start": 9,
+            "end": 10,
+            "quote": "| Date | Case tag | Circuit | Booked receiver | Planned dispatch (hh:mm) | Receiving opens (hh:mm) | Receiving closes (hh:mm) |\n| --- | --- | --- | --- | --- | --- | --- |"
+          },
+          {
+            "file": "carts-04.md",
+            "start": 23,
+            "end": 23,
+            "quote": "| 18 Sep | WR-507 | B7 | Lark Kiln | 14:05 | 14:50 | 15:55 |"
+          },
+          {
+            "file": "carts-04.md",
+            "start": 34,
+            "end": 34,
+            "quote": "On 12 September use Rill Loft’s courtyard doors. The street hatch is closed for shutter work. On 18 September Hinge Granary has a floor fitting through 16:30 and cannot accept relief cargo before that minute. Confirm a named receiver and a closing time directly if using it as a relief stop on that call. The listed Lark Kiln receiving hours apply to its own booked case that afternoon. On 27 September Reed Court closes its doors at 14:00 and takes no relief cargo later in the day. On 28 September Sill House’s return cage has a receiver from 12:15 through 14:10. The Road Desk still needs that receiver to accept an individual case."
+          },
+          {
+            "file": "carts-05.md",
+            "start": 9,
+            "end": 11,
+            "quote": "| Circuit | Carrier crew | Dispatch point | First stop | Second stop | Return point |\n| --- | --- | --- | --- | --- | --- |\n| B7 | Sedge Wheel | Sill House | Lark Kiln | Hinge Granary | Sill House |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C07",
+    "question": "The Road Desk is preparing the 12 September 2026 call for WR-453. The original reservation was entered at 10:00 local on 20 August 2026, the planned dispatch is 08:40 local on 12 September, and the carrier has yet to take the case. At what local minute would the case first count as late if it stayed on the rack, and which door should the carrier use for the booked delivery to Rill Loft?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C07C1",
+        "fact": "WR-453 first counts as late at 09:00 local if it is still on the rack.",
+        "evidence": [
+          {
+            "file": "carts-03.md",
+            "start": 12,
+            "end": 12,
+            "quote": "| Road Wardrobe Coordinator’s Handbook, second binder edition | 24 June 2026 | Current | Original entries at or after 00:00 on 1 July 2026 |"
+          },
+          {
+            "file": "carts-02.md",
+            "start": 19,
+            "end": 19,
+            "quote": "Use the planned dispatch minute printed on the run sheet. A case becomes late at exactly 20 minutes past that time if it is still awaiting handover, or if handover occurs at that minute or later. Record handover to the carrier when it happens. For a late case, use the next stop on the same fixed circuit only with a named receiver’s acceptance and an estimated arrival at or before receiving close. Otherwise hold the case at dispatch and have the Booking Desk rebook it."
+          },
+          {
+            "file": "carts-04.md",
+            "start": 9,
+            "end": 10,
+            "quote": "| Date | Case tag | Circuit | Booked receiver | Planned dispatch (hh:mm) | Receiving opens (hh:mm) | Receiving closes (hh:mm) |\n| --- | --- | --- | --- | --- | --- | --- |"
+          },
+          {
+            "file": "carts-04.md",
+            "start": 18,
+            "end": 18,
+            "quote": "| 12 Sep | WR-453 | D4 | Rill Loft | 08:40 | 09:15 | 10:20 |"
+          }
+        ]
+      },
+      {
+        "id": "C07C2",
+        "fact": "The carrier should use Rill Loft’s courtyard doors for the 12 September delivery.",
+        "evidence": [
+          {
+            "file": "carts-04.md",
+            "start": 34,
+            "end": 34,
+            "quote": "On 12 September use Rill Loft’s courtyard doors. The street hatch is closed for shutter work. On 18 September Hinge Granary has a floor fitting through 16:30 and cannot accept relief cargo before that minute. Confirm a named receiver and a closing time directly if using it as a relief stop on that call. The listed Lark Kiln receiving hours apply to its own booked case that afternoon. On 27 September Reed Court closes its doors at 14:00 and takes no relief cargo later in the day. On 28 September Sill House’s return cage has a receiver from 12:15 through 14:10. The Road Desk still needs that receiver to accept an individual case."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C08",
+    "question": "A Sill House clerk is handling a delay for WR-441, whose run sheet shows B7 in the circuit column. A colleague points to a bare B7 on the duty board. Which carrier crew does the run-sheet entry identify, and which duty holder does the duty-board entry identify?",
+    "category": "table_lookup",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C08C1",
+        "fact": "The B7 circuit entry identifies the Sedge Wheel carrier crew.",
+        "evidence": [
+          {
+            "file": "carts-05.md",
+            "start": 9,
+            "end": 11,
+            "quote": "| Circuit | Carrier crew | Dispatch point | First stop | Second stop | Return point |\n| --- | --- | --- | --- | --- | --- |\n| B7 | Sedge Wheel | Sill House | Lark Kiln | Hinge Granary | Sill House |"
+          }
+        ]
+      },
+      {
+        "id": "C08C2",
+        "fact": "The bare B7 duty-board entry identifies the keys steward.",
+        "evidence": [
+          {
+            "file": "carts-05.md",
+            "start": 19,
+            "end": 20,
+            "quote": "| Entry on the duty board | Where to reach the duty holder | What the duty holder records |\n| --- | --- | --- |"
+          },
+          {
+            "file": "carts-05.md",
+            "start": 23,
+            "end": 23,
+            "quote": "| B7 | Key board inside the Sill House wardrobe store | Loan and return of the spare fitting-room keys |"
+          },
+          {
+            "file": "carts-05.md",
+            "start": 26,
+            "end": 26,
+            "quote": "A bare B7 on the duty board calls for the keys steward. The same mark in the circuit column calls for Sedge Wheel. In a written message about a delay, include the carrier name and case tag so the loading room can reach the right duty holder. If a venue gives an acceptance to the Booking Desk, pass the receiver’s name, appointment and door to the Road Desk for entry before departure. Send fold permission queries to Workshop with the case tag and the face names stitched to the backdrop."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C09",
+    "question": "The receiving desk is confirming the posted 21 September 2026 call for WR-529. Which venue is booked to receive the case, and what local time does its receiving window close?",
+    "category": "table_lookup",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C09C1",
+        "fact": "Flint Annex is the booked receiving venue for WR-529.",
+        "evidence": [
+          {
+            "file": "carts-04.md",
+            "start": 9,
+            "end": 10,
+            "quote": "| Date | Case tag | Circuit | Booked receiver | Planned dispatch (hh:mm) | Receiving opens (hh:mm) | Receiving closes (hh:mm) |\n| --- | --- | --- | --- | --- | --- | --- |"
+          },
+          {
+            "file": "carts-04.md",
+            "start": 25,
+            "end": 25,
+            "quote": "| 21 Sep | WR-529 | F2 | Flint Annex | 09:35 | 10:50 | 12:25 |"
+          }
+        ]
+      },
+      {
+        "id": "C09C2",
+        "fact": "The posted receiving window for WR-529 closes at 12:25 local.",
+        "evidence": [
+          {
+            "file": "carts-04.md",
+            "start": 5,
+            "end": 5,
+            "quote": "The planned dispatch minute is the loading appointment at Sill House. The receiving windows below apply at the booked destination. Window endpoints are inclusive. These are one-way calls out of the dispatch room, with carrier stops in the order printed in the directory. Match the case tag to its booking and use the production and room on the booking ledger when checking places. All dates are in September 2026 and all times are local."
+          },
+          {
+            "file": "carts-04.md",
+            "start": 9,
+            "end": 10,
+            "quote": "| Date | Case tag | Circuit | Booked receiver | Planned dispatch (hh:mm) | Receiving opens (hh:mm) | Receiving closes (hh:mm) |\n| --- | --- | --- | --- | --- | --- | --- |"
+          },
+          {
+            "file": "carts-04.md",
+            "start": 25,
+            "end": 25,
+            "quote": "| 21 Sep | WR-529 | F2 | Flint Annex | 09:35 | 10:50 | 12:25 |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C10",
+    "question": "On 5 October 2026, a case enters the Sill House dispatch queue at 08:20 local. The carrier unloads it at the return cage at 12:40, and Workshop takes custody at 13:05. The case is due to depart again on the same booking. What minute should Workshop record for bench custody, and what minute should the Road Desk retain as road intake?",
+    "category": "detail_control",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C10C1",
+        "fact": "Workshop should record 13:05 as the bench custody minute.",
+        "evidence": [
+          {
+            "file": "carts-07.md",
+            "start": 5,
+            "end": 5,
+            "quote": "When a carrier unloads at Sill House, the named receiver accepts the case at the return cage and records the actual unloading minute on the carrier docket. The workshop receipt begins when the bench takes custody. Write that minute on the bench slip, even if the case has waited in the cage. Road intake belongs to the dispatch queue at the start of a movement. Preserve that earlier entry when a case comes back for inspection or departs again on the same booking."
+          }
+        ]
+      },
+      {
+        "id": "C10C2",
+        "fact": "The Road Desk should retain 08:20 as the road intake minute.",
+        "evidence": [
+          {
+            "file": "carts-07.md",
+            "start": 5,
+            "end": 5,
+            "quote": "When a carrier unloads at Sill House, the named receiver accepts the case at the return cage and records the actual unloading minute on the carrier docket. The workshop receipt begins when the bench takes custody. Write that minute on the bench slip, even if the case has waited in the cage. Road intake belongs to the dispatch queue at the start of a movement. Preserve that earlier entry when a case comes back for inspection or departs again on the same booking."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C11",
+    "question": "At the Sill House bench on 6 October 2026, the Workshop steward checks a returned reversible backdrop with a green tie. The only available fold card is signed and permits a reverse fold, but its tag belongs to a different case. The Road Desk calls for the fold decision. What permission status should Workshop report, and where should Workshop put the set?",
+    "category": "detail_control",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C11C1",
+        "fact": "Workshop should report the reverse-fold permission as unverified.",
+        "evidence": [
+          {
+            "file": "carts-07.md",
+            "start": 20,
+            "end": 20,
+            "quote": "The Workshop steward decides whether the reverse fold is permitted and signs that decision on the fold card. Give the Road Desk the reference to the signed card and the permission it records when the desk asks about a case. A green tie means the pieces were counted at the bench. Consult the signed card for fold permission even when the case has a green tie. If a card is missing, illegible or tied to another case tag, report the permission as unverified and put the set in the inspection bay. For a return awaiting a new booking, tell the Booking Desk when the count is complete and whether the set is available for the next published call. Keep the receiving docket with the bench slip until the booking ledger shows where the complete set went."
+          }
+        ]
+      },
+      {
+        "id": "C11C2",
+        "fact": "Workshop should put the set in the inspection bay.",
+        "evidence": [
+          {
+            "file": "carts-07.md",
+            "start": 20,
+            "end": 20,
+            "quote": "The Workshop steward decides whether the reverse fold is permitted and signs that decision on the fold card. Give the Road Desk the reference to the signed card and the permission it records when the desk asks about a case. A green tie means the pieces were counted at the bench. Consult the signed card for fold permission even when the case has a green tie. If a card is missing, illegible or tied to another case tag, report the permission as unverified and put the set in the inspection bay. For a return awaiting a new booking, tell the Booking Desk when the count is complete and whether the set is available for the next published call. Keep the receiving docket with the bench slip until the booking ledger shows where the complete set went."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C12",
+    "question": "Dispatch is reconciling the 11 September 2026 call for WR-441. From the records in this collection, at what local minute did the carrier actually take possession of the case?",
+    "category": "missing_answer",
+    "unanswerable": true,
+    "claims": [
+      {
+        "id": "C12C1",
+        "fact": "The actual handover minute for WR-441 cannot be determined from the collection.",
+        "abstention": true,
+        "evidence": [
+          {
+            "file": "carts-04.md",
+            "start": 9,
+            "end": 10,
+            "quote": "| Date | Case tag | Circuit | Booked receiver | Planned dispatch (hh:mm) | Receiving opens (hh:mm) | Receiving closes (hh:mm) |\n| --- | --- | --- | --- | --- | --- | --- |"
+          },
+          {
+            "file": "carts-04.md",
+            "start": 17,
+            "end": 17,
+            "quote": "| 11 Sep | WR-441 | B7 | Lark Kiln | 13:30 | 14:15 | 15:20 |"
+          },
+          {
+            "file": "carts-03.md",
+            "start": 21,
+            "end": 21,
+            "quote": "Read the original reservation line before using the date on a reprinted booking card. For a missing original entry time, the ledger clerk can check the bound daily sheets by reservation sequence. Route a reservation from before 1 February to the clerk’s prior-issue file. Pending a date check, keep the existing assignment and hold any disputed movement at dispatch. A carrier handover docket may establish handover time. For road intake, consult the intake strip or the coordinator who accepted the case. If that entry cannot be established, use the ordinary provisions of the applicable binder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C13",
+    "question": "A warden first entered an empty house-number mounting in the inspection book on 31 May 2031 and confirmed that the address still used the number. The ward counter stamped the signed loss claim on 16 July, day 46. The clerk is reviewing it on 29 July. Which edition governs the loss, and was the claim lodged in time?",
+    "category": "version_clock",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C13C1",
+        "fact": "The Spring Edition governs the 31 May loss.",
+        "evidence": [
+          {
+            "file": "plaques-02.md",
+            "start": 20,
+            "end": 20,
+            "quote": "For events through 31 May, apply the Spring Edition’s event rules and evidence requirements. Its day 60 limit remains inclusive, with an absolute last receipt date of 15 July. Claims already received in time keep that status while the clerk checks their fitting records."
+          }
+        ]
+      },
+      {
+        "id": "C13C2",
+        "fact": "The claim was lodged late because the absolute last receipt date was 15 July.",
+        "evidence": [
+          {
+            "file": "plaques-03.md",
+            "start": 7,
+            "end": 7,
+            "quote": "The Assembly approved the Summer Edition for issue on 13 May and commencement on 1 June. The spring binder remains the counter authority for claim events through 31 May. For those events, the last permitted receipt is day 60 or 15 July, whichever comes first. Receipt by either permitted counter on the last date is timely. Staff shall keep adjudicating claims already received in time after 15 July. The Assembly retained the spring binder on the shelf beside the summer binder. The spring transfer instructions cease to govern movements from 1 June."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C14",
+    "question": "On 31 May 2031, the receiving warden filed a requisition for plaque 54 at Reed Lane 54. The intact plaque is in a Rillbank store. Both wardens sign the stock-book transfer before the plaque is moved on 1 June. Which edition governs the movement, and may the plaque be transferred to fill the requisition?",
+    "category": "version_clock",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C14C1",
+        "fact": "The Summer Edition governs the 1 June movement.",
+        "evidence": [
+          {
+            "file": "plaques-02.md",
+            "start": 3,
+            "end": 3,
+            "quote": "Issued 13 May 2031 by the Bench Assembly. In force from 1 June 2031. Signed by Tessa Brindle, bench convenor, and Orin Pell, ward clerk."
+          },
+          {
+            "file": "plaques-03.md",
+            "start": 7,
+            "end": 7,
+            "quote": "The Assembly approved the Summer Edition for issue on 13 May and commencement on 1 June. The spring binder remains the counter authority for claim events through 31 May. For those events, the last permitted receipt is day 60 or 15 July, whichever comes first. Receipt by either permitted counter on the last date is timely. Staff shall keep adjudicating claims already received in time after 15 July. The Assembly retained the spring binder on the shelf beside the summer binder. The spring transfer instructions cease to govern movements from 1 June."
+          }
+        ]
+      },
+      {
+        "id": "C14C2",
+        "fact": "The wardens may transfer plaque 54 to Reed Lane 54.",
+        "evidence": [
+          {
+            "file": "plaques-02.md",
+            "start": 7,
+            "end": 7,
+            "quote": "On or after commencement, an intact house-number plaque may move between wards in the same service district once both wardens sign the stock-book transfer. The receiving requisition must carry the number fired on the plaque. Use the district lookup for the mounting site, even when another ward holds the piece for collection. An intact transfer uses existing stock and gives no allowance."
+          },
+          {
+            "file": "plaques-05.md",
+            "start": 9,
+            "end": 9,
+            "quote": "| Mounting position | Mounting ward | Service district | Usual counter |"
+          },
+          {
+            "file": "plaques-05.md",
+            "start": 11,
+            "end": 12,
+            "quote": "| Reed Lane 1–39 inclusive | Rillbank | Low Cut | Arch Room |\n| Reed Lane 40–88 inclusive | Sedge Gate | Low Cut | Sedge Loft |"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C15",
+    "question": "On 20 July 2031, a warden first records glaze separation on a direction tile still mounted in the retaining wall of the Cinder Stair landing between steps 16 and 17. The signed claim includes the stock mark, the condition entry and a photograph dated 20 July. The ward counter is shut on 24 August, day 35, so the Exchange clerk at Kiln Yard stamps the claim that day. The ward files it on 26 August. Was the claim received in time, and which receipt date should the ward file?",
+    "category": "scope_exception",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C15C1",
+        "fact": "The claim was received in time on day 35.",
+        "evidence": [
+          {
+            "file": "plaques-05.md",
+            "start": 21,
+            "end": 21,
+            "quote": "Count the Cinder Stair steps up from the paved foot. The landing between steps 16 and 17 belongs to Cinder Steps, including the tile set into its retaining wall. Record a side of wall for every Sluice Walk tile. Its walkway name alone leaves the ward unsettled. The Lower Market Arch pier is the masonry that carries the fitting, even when the face points toward the other ward."
+          },
+          {
+            "file": "plaques-04.md",
+            "start": 7,
+            "end": 9,
+            "quote": "The pilot covers glaze separation on glazed direction tiles that are still mounted when the warden first records the condition. The mounting must lie in Rillbank or Cinder Steps ward. Eligible condition entries are dated from 10 June through 20 July 2031, both dates included. Determine the ward from the mounting position using the district lookup sheet. A tile collected, stored or forwarded through either ward keeps the ward of its mounting.\n\nFor a qualifying event, count the first dated condition entry as day zero and accept the signed claim through day 35 inclusive. Claims may arrive after 20 July within that individual window. The ward counter stamps receipt. If the counter is shut, the Exchange clerk at Kiln Yard may stamp it instead. Claims received at the latter counter can travel with the next stock return. Keep the original receipt date when filing them at the ward."
+          },
+          {
+            "file": "plaques-04.md",
+            "start": 11,
+            "end": 13,
+            "quote": "| Claim particulars | Counter entry |\n| --- | --- |\n| Stock mark, first condition date, and dated photograph or rubbing | Copy to the summer claim line |"
+          },
+          {
+            "file": "plaques-03.md",
+            "start": 24,
+            "end": 25,
+            "quote": "| 20 July | Last eligible pilot event date |\n| 24 August | Day 35 for a pilot event dated 20 July |"
+          }
+        ]
+      },
+      {
+        "id": "C15C2",
+        "fact": "The ward should file 24 August 2031 as the receipt date.",
+        "evidence": [
+          {
+            "file": "plaques-04.md",
+            "start": 9,
+            "end": 9,
+            "quote": "For a qualifying event, count the first dated condition entry as day zero and accept the signed claim through day 35 inclusive. Claims may arrive after 20 July within that individual window. The ward counter stamps receipt. If the counter is shut, the Exchange clerk at Kiln Yard may stamp it instead. Claims received at the latter counter can travel with the next stock return. Keep the original receipt date when filing them at the ward."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C16",
+    "question": "On 12 June 2031, a warden first records glaze separation on a still-mounted glazed direction tile listed in the ward stock book. It is fitted to the east pier of Lower Market Arch, its arrow points toward Rillbank, and an old forwarding slip reads “Arch.” The warden photographs the same separation again on 20 June 2031. Sedge Loft stamps the signed claim on 10 July 2031. The claim includes the stock mark, the first condition entry, and both dated photographs. Which ward governs the claim, does the Still-Mounted Glaze Pilot extend its receipt window, and which date starts that window? Give the last timely receipt date and say whether the claim was lodged in time.",
+    "category": "scope_exception",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C16C1",
+        "fact": "Sedge Gate is the governing mounting ward.",
+        "evidence": [
+          {
+            "file": "plaques-05.md",
+            "start": 3,
+            "end": 3,
+            "quote": "Desk sheets corrected to 4 June 2031 by Mara Venn, keeper of the Exchange district sheets. The mounting assignments below apply to positions in use from 1 March. The counter names also appear on earlier stock labels, which remain in use until the boxes are relabelled."
+          },
+          {
+            "file": "plaques-05.md",
+            "start": 7,
+            "end": 9,
+            "quote": "Look up the mounted object by its street position. Use the service district column when checking a summer transfer between wards. Use the mounting ward column for any rule that names particular wards. A ward’s counter may collate returns for a neighboring ward, and the stamp may name the counter building.\n\n| Mounting position | Mounting ward | Service district | Usual counter |"
+          },
+          {
+            "file": "plaques-05.md",
+            "start": 18,
+            "end": 18,
+            "quote": "| Lower Market Arch, east pier | Sedge Gate | Low Cut | Sedge Loft |"
+          },
+          {
+            "file": "plaques-05.md",
+            "start": 21,
+            "end": 21,
+            "quote": "Count the Cinder Stair steps up from the paved foot. The landing between steps 16 and 17 belongs to Cinder Steps, including the tile set into its retaining wall. Record a side of wall for every Sluice Walk tile. Its walkway name alone leaves the ward unsettled. The Lower Market Arch pier is the masonry that carries the fitting, even when the face points toward the other ward."
+          }
+        ]
+      },
+      {
+        "id": "C16C2",
+        "fact": "The Still-Mounted Glaze Pilot does not extend the receipt window for this Sedge Gate mounting.",
+        "evidence": [
+          {
+            "file": "plaques-04.md",
+            "start": 1,
+            "end": 3,
+            "quote": "# Still-Mounted Glaze Pilot\n\nLocal circular issued 7 June 2031 to the Rillbank and Cinder Steps wardens by the Bench Assembly. Authorized at the sitting of 6 June. Signed for issue by Tessa Brindle, bench convenor, and Orin Pell, ward clerk."
+          },
+          {
+            "file": "plaques-04.md",
+            "start": 7,
+            "end": 9,
+            "quote": "The pilot covers glaze separation on glazed direction tiles that are still mounted when the warden first records the condition. The mounting must lie in Rillbank or Cinder Steps ward. Eligible condition entries are dated from 10 June through 20 July 2031, both dates included. Determine the ward from the mounting position using the district lookup sheet. A tile collected, stored or forwarded through either ward keeps the ward of its mounting.\n\nFor a qualifying event, count the first dated condition entry as day zero and accept the signed claim through day 35 inclusive. Claims may arrive after 20 July within that individual window. The ward counter stamps receipt. If the counter is shut, the Exchange clerk at Kiln Yard may stamp it instead. Claims received at the latter counter can travel with the next stock return. Keep the original receipt date when filing them at the ward."
+          }
+        ]
+      },
+      {
+        "id": "C16C3",
+        "fact": "The first condition entry on 12 June 2031 is day zero.",
+        "evidence": [
+          {
+            "file": "plaques-02.md",
+            "start": 1,
+            "end": 3,
+            "quote": "# Street-Label Exchange Handbook · Summer Edition\n\nIssued 13 May 2031 by the Bench Assembly. In force from 1 June 2031. Signed by Tessa Brindle, bench convenor, and Orin Pell, ward clerk."
+          },
+          {
+            "file": "plaques-02.md",
+            "start": 9,
+            "end": 11,
+            "quote": "Use the table for events from 1 June involving mounted pieces on a ward stock line. Draw limits are per event. Enter all affected stock marks on one claim when a crew damages several pieces in a single lift.\n\n| Object | Claim event | Maximum draw | Event date and evidence |"
+          },
+          {
+            "file": "plaques-02.md",
+            "start": 16,
+            "end": 18,
+            "quote": "| Glazed direction tile | Glaze separation while still mounted | 2 tiles | Date of the first warden’s condition entry, with the tile mark and a dated photograph or rubbing |\n\nThe event date is day zero. Lodge through day 21 inclusive. A loss claim may first be lodged on day 7 once the follow-up has been entered. Use the ward counter or, when it is shut, the Exchange clerk at Kiln Yard. The receiving stamp establishes the claim date. A signed Assembly circular can extend the receipt window for the events it names."
+          }
+        ]
+      },
+      {
+        "id": "C16C4",
+        "fact": "The last timely receipt date was 3 July 2031, day 21.",
+        "evidence": [
+          {
+            "file": "plaques-02.md",
+            "start": 16,
+            "end": 18,
+            "quote": "| Glazed direction tile | Glaze separation while still mounted | 2 tiles | Date of the first warden’s condition entry, with the tile mark and a dated photograph or rubbing |\n\nThe event date is day zero. Lodge through day 21 inclusive. A loss claim may first be lodged on day 7 once the follow-up has been entered. Use the ward counter or, when it is shut, the Exchange clerk at Kiln Yard. The receiving stamp establishes the claim date. A signed Assembly circular can extend the receipt window for the events it names."
+          }
+        ]
+      },
+      {
+        "id": "C16C5",
+        "fact": "The claim stamped on 10 July 2031 was lodged late.",
+        "evidence": [
+          {
+            "file": "plaques-02.md",
+            "start": 16,
+            "end": 18,
+            "quote": "| Glazed direction tile | Glaze separation while still mounted | 2 tiles | Date of the first warden’s condition entry, with the tile mark and a dated photograph or rubbing |\n\nThe event date is day zero. Lodge through day 21 inclusive. A loss claim may first be lodged on day 7 once the follow-up has been entered. Use the ward counter or, when it is shut, the Exchange clerk at Kiln Yard. The receiving stamp establishes the claim date. A signed Assembly circular can extend the receipt window for the events it names."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C17",
+    "question": "At Reed Lane 54, the warden first records the empty mounting of a house-number plaque on 1 July 2031. The warden checks again on 7 July, day 6, and records that the plaque is still missing. The warden brings the signed claim and both inspection entries to the ward counter on 8 July, day 7. Why is the signed claim still unready to lodge that day?",
+    "category": "scope_exception",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C17C1",
+        "fact": "The day-6 check was too early to satisfy the required follow-up confirming continued loss on or after day 7.",
+        "evidence": [
+          {
+            "file": "plaques-02.md",
+            "start": 13,
+            "end": 13,
+            "quote": "| Ceramic house-number plaque | Loss from a mounted address | 1 plaque | First dated inspection of the empty mounting, with a follow-up inspection on or after day 7 confirming continued loss |"
+          },
+          {
+            "file": "plaques-02.md",
+            "start": 18,
+            "end": 18,
+            "quote": "The event date is day zero. Lodge through day 21 inclusive. A loss claim may first be lodged on day 7 once the follow-up has been entered. Use the ward counter or, when it is shut, the Exchange clerk at Kiln Yard. The receiving stamp establishes the claim date. A signed Assembly circular can extend the receipt window for the events it names."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C18",
+    "question": "At the 28 July 2031 review of tile K-18, what status should the face-change proposal show? If the counter fills an otherwise eligible breakage claim from the reserve stock while that proposal is open, what face should it issue?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C18C1",
+        "fact": "The K-18 proposal remains awaiting papers.",
+        "evidence": [
+          {
+            "file": "plaques-03.md",
+            "start": 29,
+            "end": 29,
+            "quote": "On 28 July the clerk checked the face-change proposals against the Wayfinding bench index. The proposal for tile K-18 remains awaiting papers. The index lists two candidate faces and gives no signed approval or sketch reference. The bench secretary has yet to locate the signed route sketch in the fitting packet. The counter may use the current stock line for an otherwise eligible allowance claim while the proposal stays open."
+          }
+        ]
+      },
+      {
+        "id": "C18C2",
+        "fact": "The counter should issue the current Basin Walk arrow face.",
+        "evidence": [
+          {
+            "file": "plaques-02.md",
+            "start": 31,
+            "end": 31,
+            "quote": "When the reference is missing, enter the proposal as awaiting papers. A broken fitting can have an allowance claim and a proposal open at the same time. Use the existing approved face for any immediate issue."
+          },
+          {
+            "file": "plaques-07.md",
+            "start": 7,
+            "end": 7,
+            "quote": "| Parcel | Seal date | Counter received | Receiving counter | Contents | Pieces | Gross mass (kg) |"
+          },
+          {
+            "file": "plaques-07.md",
+            "start": 20,
+            "end": 20,
+            "quote": "| KY-252 | 17 June | 19 June | Arch Room | Direction tile K-18, Basin Walk arrow | 1 | 0.84 |"
+          },
+          {
+            "file": "plaques-07.md",
+            "start": 34,
+            "end": 34,
+            "quote": "The box for KY-252 bore the current Basin Walk face for K-18 and went onto the Arch Room reserve shelf. The label identifies the face actually packed. The Wayfinding bench holds the proposal papers for any change. KY-259 arrived on 16 July with a creased corner and an intact tile. Stair Store kept the split paper liner for the packing clerk and returned the box on the empty crate run."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C19",
+    "question": "The stock desk is reconciling parcel KY-256 after Arch Room signed for it on 2 July 2031 and Sedge Loft signed the forwarding slip on 4 July. What mounting ward belongs in the stock book for the destination on the forwarding slip? If an allowance claim is linked to the parcel, what record establishes the claim’s lodging date?",
+    "category": "cross_document",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C19C1",
+        "fact": "The mounting ward is Sedge Gate.",
+        "evidence": [
+          {
+            "file": "plaques-07.md",
+            "start": 32,
+            "end": 32,
+            "quote": "The Arch Room signed for KY-256 on 2 July and forwarded it sealed to Sedge Loft. The second slip was signed at Sedge Loft on 4 July and gives the destination as the Sluice Walk canal parapet. Keep that slip with the original Arch Room receipt. The ward stock book will record the eventual fitting date."
+          },
+          {
+            "file": "plaques-05.md",
+            "start": 9,
+            "end": 9,
+            "quote": "| Mounting position | Mounting ward | Service district | Usual counter |"
+          },
+          {
+            "file": "plaques-05.md",
+            "start": 14,
+            "end": 14,
+            "quote": "| Sluice Walk, canal parapet | Sedge Gate | Low Cut | Arch Room |"
+          }
+        ]
+      },
+      {
+        "id": "C19C2",
+        "fact": "The receiving stamp on the signed claim or its detachable stub establishes the lodging date.",
+        "evidence": [
+          {
+            "file": "plaques-07.md",
+            "start": 36,
+            "end": 36,
+            "quote": "Counter slips acknowledge custody of stock. To establish when an allowance claim was lodged, use the receiving stamp on the signed claim or its detachable stub. If a slip arrives without a parcel number, match the seal and contents to the packing copy before adding a ledger line. If a forwarded box turns up while its first slip is still missing, record the second receipt on the forwarding flap and leave the first receipt date open. The runner can confirm the handover from the signed copy kept at the first counter."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C20",
+    "question": "The packing clerk is reviewing the creased box that reached Stair Store with the Landing arrow tile intact on 16 July 2031. What gross mass was recorded for the parcel, in what unit, and what packing materials does that measurement include?",
+    "category": "table_lookup",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C20C1",
+        "fact": "The parcel’s gross mass was 0.91 kg.",
+        "evidence": [
+          {
+            "file": "plaques-07.md",
+            "start": 7,
+            "end": 7,
+            "quote": "| Parcel | Seal date | Counter received | Receiving counter | Contents | Pieces | Gross mass (kg) |"
+          },
+          {
+            "file": "plaques-07.md",
+            "start": 27,
+            "end": 27,
+            "quote": "| KY-259 | 14 July | 16 July | Stair Store | Direction tile D-49, Landing arrow | 1 | 0.91 |"
+          }
+        ]
+      },
+      {
+        "id": "C20C2",
+        "fact": "The gross mass includes the wrapping and box.",
+        "evidence": [
+          {
+            "file": "plaques-07.md",
+            "start": 3,
+            "end": 3,
+            "quote": "Dispatch leaf closed 28 July 2031 by Sella Dorr, packing clerk. All dates in the ledger are in 2031. Entries follow the order in which the receiving slips came back to Kiln Yard. Each row counts one sealed parcel. The piece count gives the number of finished ceramics, and gross mass includes the wrapping and box."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C21",
+    "question": "The workshop desk is matching the April 2031 consultation comments to the broad left-arrow sample with the satin glaze. What quantity and unit were listed for that face, and what production approval status did the quantity have?",
+    "category": "table_lookup",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C21C1",
+        "fact": "The listed quantity for the broad left arrow with satin glaze was 8 pieces.",
+        "evidence": [
+          {
+            "file": "plaques-06.md",
+            "start": 9,
+            "end": 9,
+            "quote": "| Sample label | Face or finish | Proposed quantity (pieces) | Shelf |"
+          },
+          {
+            "file": "plaques-06.md",
+            "start": 14,
+            "end": 14,
+            "quote": "| D-5 | Broad left arrow, satin glaze | 8 | Blue rack |"
+          }
+        ]
+      },
+      {
+        "id": "C21C2",
+        "fact": "The quantity was a draft proposal without production release.",
+        "evidence": [
+          {
+            "file": "plaques-06.md",
+            "start": 3,
+            "end": 3,
+            "quote": "Workshop circular circulated 9 April 2031 by Elin Rusk, mould keeper. Draft for comment. Returned to the correspondence binder on 28 April with the comments attached. The bench has given no production release for these sample quantities."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C22",
+    "question": "I’m filling in the counter archive’s three date fields for the Summer Edition. On what dates did the Assembly approve it, did it issue, and did it take effect?",
+    "category": "detail_control",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C22C1",
+        "fact": "The Assembly approved the Summer Edition on 12 May 2031.",
+        "evidence": [
+          {
+            "file": "plaques-03.md",
+            "start": 5,
+            "end": 7,
+            "quote": "## Sitting of 12 May\n\nThe Assembly approved the Summer Edition for issue on 13 May and commencement on 1 June. The spring binder remains the counter authority for claim events through 31 May. For those events, the last permitted receipt is day 60 or 15 July, whichever comes first. Receipt by either permitted counter on the last date is timely. Staff shall keep adjudicating claims already received in time after 15 July. The Assembly retained the spring binder on the shelf beside the summer binder. The spring transfer instructions cease to govern movements from 1 June."
+          },
+          {
+            "file": "plaques-03.md",
+            "start": 15,
+            "end": 15,
+            "quote": "| Date in 2031 | Calendar entry |"
+          }
+        ]
+      },
+      {
+        "id": "C22C2",
+        "fact": "The Summer Edition was issued on 13 May 2031.",
+        "evidence": [
+          {
+            "file": "plaques-02.md",
+            "start": 3,
+            "end": 3,
+            "quote": "Issued 13 May 2031 by the Bench Assembly. In force from 1 June 2031. Signed by Tessa Brindle, bench convenor, and Orin Pell, ward clerk."
+          }
+        ]
+      },
+      {
+        "id": "C22C3",
+        "fact": "The Summer Edition took effect on 1 June 2031.",
+        "evidence": [
+          {
+            "file": "plaques-02.md",
+            "start": 3,
+            "end": 3,
+            "quote": "Issued 13 May 2031 by the Bench Assembly. In force from 1 June 2031. Signed by Tessa Brindle, bench convenor, and Orin Pell, ward clerk."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C23",
+    "question": "I’m preparing a spring lift-breakage claim for a direction tile whose mark is illegible, though part of the mark is still visible. What should I send the clerk from the tile itself, and what detail should I copy from the ward stock book?",
+    "category": "detail_control",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C23C1",
+        "fact": "Send the clerk a rubbing of the remaining mark.",
+        "evidence": [
+          {
+            "file": "plaques-01.md",
+            "start": 23,
+            "end": 23,
+            "quote": "When a tile mark is illegible, send the clerk a rubbing of the remaining mark and copy the fitting position from the ward stock book. The clerk should hold the draw until the original fitting can be identified. Enter the receipt date when the signed claim arrives so that later identification can be matched to it. Keep the rubbing with the claim, away from the loose stock labels."
+          }
+        ]
+      },
+      {
+        "id": "C23C2",
+        "fact": "Copy the fitting position from the ward stock book.",
+        "evidence": [
+          {
+            "file": "plaques-01.md",
+            "start": 23,
+            "end": 23,
+            "quote": "When a tile mark is illegible, send the clerk a rubbing of the remaining mark and copy the fitting position from the ward stock book. The clerk should hold the draw until the original fitting can be identified. Enter the receipt date when the signed claim arrives so that later identification can be matched to it. Keep the rubbing with the claim, away from the loose stock labels."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C24",
+    "question": "The two counter slips for KY-256 are on file, and I’m closing the stock movement entry for tile D-45. What date can I enter for when the tile was actually fitted on the Sluice Walk canal parapet?",
+    "category": "missing_answer",
+    "unanswerable": true,
+    "claims": [
+      {
+        "id": "C24C1",
+        "fact": "The actual fitting date cannot be determined from the available records.",
+        "abstention": true,
+        "evidence": [
+          {
+            "file": "plaques-07.md",
+            "start": 24,
+            "end": 24,
+            "quote": "| KY-256 | 1 July | 2 July | Arch Room | Direction tile D-45, Parapet Walk arrow | 1 | 0.86 |"
+          },
+          {
+            "file": "plaques-07.md",
+            "start": 32,
+            "end": 32,
+            "quote": "The Arch Room signed for KY-256 on 2 July and forwarded it sealed to Sedge Loft. The second slip was signed at Sedge Loft on 4 July and gives the destination as the Sluice Walk canal parapet. Keep that slip with the original Arch Room receipt. The ward stock book will record the eventual fitting date."
+          }
+        ]
+      }
+    ]
+  }
+]

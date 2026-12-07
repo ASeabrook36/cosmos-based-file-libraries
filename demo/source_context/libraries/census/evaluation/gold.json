@@ -1,0 +1,880 @@
+[
+  {
+    "id": "C01",
+    "question": "In the 2024 annual resident-population estimates (POP) table, what was Vermont's population on July 1, 2022?",
+    "category": "routine",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C01C1",
+        "fact": "Vintage 2024 POP gives Vermont's July 1, 2022 resident population as 648,142.",
+        "evidence": [
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:G2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020 to July 1, 2024\""
+          },
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A4=\"Geographic Area\" | B3:B4=\"April 1, 2020 Estimates Base\" | C3:G3=\"Population Estimate (as of July 1)\""
+          },
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "C4=\"2020\" | D4=\"2021\" | E4=\"2022\" | F4=\"2023\" | G4=\"2024\""
+          },
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 55,
+            "end": 55,
+            "quote": "A55=\".Vermont\" | B55=\"643082\" | C55=\"642977\" | D55=\"647210\" | E55=\"648142\" | F55=\"648708\" | G55=\"648493\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C02",
+    "question": "I'm using the Vintage 2025 POP workbook for Nebraska. What does it give for the April 1, 2020 estimates base and for the July 1, 2020 estimate, separately?",
+    "category": "base_vs_july",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C02C1",
+        "fact": "Vintage 2025 POP gives Nebraska's April 1, 2020 estimates base as 1,961,980.",
+        "evidence": [
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:H2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020\\n to July 1, 2025\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A4=\"Geographic Area\" | B3:B4=\"April 1, 2020 Estimates Base\" | C3:H3=\"Population Estimate (as of July 1)\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 37,
+            "end": 37,
+            "quote": "A37=\".Nebraska\" | B37=\"1961980\" | C37=\"1963318\" | D37=\"1964697\" | E37=\"1972595\" | F37=\"1988172\" | G37=\"2005591\" | H37=\"2018006\""
+          }
+        ]
+      },
+      {
+        "id": "C02C2",
+        "fact": "Vintage 2025 POP gives Nebraska's July 1, 2020 resident population as 1,963,318.",
+        "evidence": [
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:H2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020\\n to July 1, 2025\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A4=\"Geographic Area\" | B3:B4=\"April 1, 2020 Estimates Base\" | C3:H3=\"Population Estimate (as of July 1)\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "C4=\"2020\" | D4=\"2021\" | E4=\"2022\" | F4=\"2023\" | G4=\"2024\" | H4=\"2025\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 37,
+            "end": 37,
+            "quote": "A37=\".Nebraska\" | B37=\"1961980\" | C37=\"1963318\" | D37=\"1964697\" | E37=\"1972595\" | F37=\"1988172\" | G37=\"2005591\" | H37=\"2018006\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C03",
+    "question": "According to the 2025 change-and-rankings workbook (CHG), how many people did South Dakota gain from July 2024 to July 2025? How many did it gain over the entire interval from the April 2020 base to July 2025?",
+    "category": "annual_vs_cumulative",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C03C1",
+        "fact": "Vintage 2025 CHG gives South Dakota's July 1, 2024 to July 1, 2025 numeric population change as 7,984.",
+        "evidence": [
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:W2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:H4=\"Population Estimate \\n(as of July 1)\" | I3:O3=\"National Ranking of Regions and States\" | P3:Q4=\"Change, July 1, 2024 to July 1,2025\" | R3:S4=\"Change, April 1, 2020 to July 1,2025\" | T3:W3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | H5=\"2025\" | J5=\"2020\" | K5=\"2021\" | L5=\"2022\" | M5=\"2023\" | N5=\"2024\" | O5=\"2025\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\" | V5=\"Number\" | W5=\"Percent\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 52,
+            "end": 52,
+            "quote": "A52=\".South Dakota\" | B52=\"886656\" | C52=\"887808\" | D52=\"896303\" | E52=\"909156\" | F52=\"917739\" | G52=\"927110\" | H52=\"935094\" | I52=\"46\" | J52=\"46\" | K52=\"46\" | L52=\"46\" | M52=\"46\" | N52=\"46\" | O52=\"46\" | P52=\"7984\" | Q52=\"0.8611707348642555\" | R52=\"48438\" | S52=\"5.462998051104375\" | T52=\"34\" | U52=\"12\" | V52=\"33\" | W52=\"13\""
+          }
+        ]
+      },
+      {
+        "id": "C03C2",
+        "fact": "Vintage 2025 CHG gives South Dakota's April 1, 2020 base to July 1, 2025 numeric population change as 48,438.",
+        "evidence": [
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:W2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:H4=\"Population Estimate \\n(as of July 1)\" | I3:O3=\"National Ranking of Regions and States\" | P3:Q4=\"Change, July 1, 2024 to July 1,2025\" | R3:S4=\"Change, April 1, 2020 to July 1,2025\" | T3:W3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | H5=\"2025\" | J5=\"2020\" | K5=\"2021\" | L5=\"2022\" | M5=\"2023\" | N5=\"2024\" | O5=\"2025\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\" | V5=\"Number\" | W5=\"Percent\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 52,
+            "end": 52,
+            "quote": "A52=\".South Dakota\" | B52=\"886656\" | C52=\"887808\" | D52=\"896303\" | E52=\"909156\" | F52=\"917739\" | G52=\"927110\" | H52=\"935094\" | I52=\"46\" | J52=\"46\" | K52=\"46\" | L52=\"46\" | M52=\"46\" | N52=\"46\" | O52=\"46\" | P52=\"7984\" | Q52=\"0.8611707348642555\" | R52=\"48438\" | S52=\"5.462998051104375\" | T52=\"34\" | U52=\"12\" | V52=\"33\" | W52=\"13\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C04",
+    "question": "In the 2024 CHG workbook, how did Alabama's population change over the year ending July 1, 2024, in people and in percent? Give the percentage to one decimal place.",
+    "category": "number_vs_percent",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C04C1",
+        "fact": "Vintage 2024 CHG gives Alabama's July 1, 2023 to July 1, 2024 numeric population change as 40,026.",
+        "evidence": [
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:U2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2024\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:G4=\"Population Estimate \\n(as of July 1)\" | H3:M3=\"National Ranking of Regions and States\" | N3:O4=\"Change, July 1, 2023 to July 1,2024\" | P3:Q4=\"Change, April 1, 2020 to July 1,2024\" | R3:U3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | I5=\"2020\" | J5=\"2021\" | K5=\"2022\" | L5=\"2023\" | M5=\"2024\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 11,
+            "end": 11,
+            "quote": "A11=\".Alabama\" | B11=\"5025369\" | C11=\"5033094\" | D11=\"5049196\" | E11=\"5076181\" | F11=\"5117673\" | G11=\"5157699\" | H11=\"24\" | I11=\"24\" | J11=\"24\" | K11=\"24\" | L11=\"24\" | M11=\"24\" | N11=\"40026\" | O11=\"0.7821132768740793\" | P11=\"132330\" | Q11=\"2.633239469579249\" | R11=\"24\" | S11=\"23\" | T11=\"17\" | U11=\"18\""
+          }
+        ]
+      },
+      {
+        "id": "C04C2",
+        "fact": "Vintage 2024 CHG gives Alabama's July 1, 2023 to July 1, 2024 percentage population change as +0.8%.",
+        "evidence": [
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:U2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2024\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:G4=\"Population Estimate \\n(as of July 1)\" | H3:M3=\"National Ranking of Regions and States\" | N3:O4=\"Change, July 1, 2023 to July 1,2024\" | P3:Q4=\"Change, April 1, 2020 to July 1,2024\" | R3:U3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | I5=\"2020\" | J5=\"2021\" | K5=\"2022\" | L5=\"2023\" | M5=\"2024\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 11,
+            "end": 11,
+            "quote": "A11=\".Alabama\" | B11=\"5025369\" | C11=\"5033094\" | D11=\"5049196\" | E11=\"5076181\" | F11=\"5117673\" | G11=\"5157699\" | H11=\"24\" | I11=\"24\" | J11=\"24\" | K11=\"24\" | L11=\"24\" | M11=\"24\" | N11=\"40026\" | O11=\"0.7821132768740793\" | P11=\"132330\" | Q11=\"2.633239469579249\" | R11=\"24\" | S11=\"23\" | T11=\"17\" | U11=\"18\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C05",
+    "question": "Using the 2025 CHG workbook, give both Washington state's July 2024 resident population and its national population rank for that same July.",
+    "category": "level_vs_rank",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C05C1",
+        "fact": "Vintage 2025 CHG gives Washington's July 1, 2024 resident population as 7,927,958.",
+        "evidence": [
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:W2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:H4=\"Population Estimate \\n(as of July 1)\" | I3:O3=\"National Ranking of Regions and States\" | P3:Q4=\"Change, July 1, 2024 to July 1,2025\" | R3:S4=\"Change, April 1, 2020 to July 1,2025\" | T3:W3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | H5=\"2025\" | J5=\"2020\" | K5=\"2021\" | L5=\"2022\" | M5=\"2023\" | N5=\"2024\" | O5=\"2025\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\" | V5=\"Number\" | W5=\"Percent\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 58,
+            "end": 58,
+            "quote": "A58=\".Washington\" | B58=\"7707519\" | C58=\"7726812\" | D58=\"7744316\" | E58=\"7786828\" | F58=\"7838655\" | G58=\"7927958\" | H58=\"8001020\" | I58=\"13\" | J58=\"13\" | K58=\"13\" | L58=\"13\" | M58=\"13\" | N58=\"13\" | O58=\"13\" | P58=\"73062\" | Q58=\"0.9215740043022428\" | R58=\"293501\" | S58=\"3.807982828196726\" | T58=\"6\" | U58=\"7\" | V58=\"8\" | W58=\"16\""
+          }
+        ]
+      },
+      {
+        "id": "C05C2",
+        "fact": "Vintage 2025 CHG gives Washington's national rank by July 1, 2024 resident population as 13.",
+        "evidence": [
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:W2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:H4=\"Population Estimate \\n(as of July 1)\" | I3:O3=\"National Ranking of Regions and States\" | P3:Q4=\"Change, July 1, 2024 to July 1,2025\" | R3:S4=\"Change, April 1, 2020 to July 1,2025\" | T3:W3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "I4:I5=\"April 1, 2020 Population Estimates Base\" | J4:O4=\"Population Estimate \\n(as of July 1)\" | T4:U4=\"Change, July 1, 2024 to July 1,2025\" | V4:W4=\"Change, April 1, 2020 to July 1,2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | H5=\"2025\" | J5=\"2020\" | K5=\"2021\" | L5=\"2022\" | M5=\"2023\" | N5=\"2024\" | O5=\"2025\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\" | V5=\"Number\" | W5=\"Percent\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 58,
+            "end": 58,
+            "quote": "A58=\".Washington\" | B58=\"7707519\" | C58=\"7726812\" | D58=\"7744316\" | E58=\"7786828\" | F58=\"7838655\" | G58=\"7927958\" | H58=\"8001020\" | I58=\"13\" | J58=\"13\" | K58=\"13\" | L58=\"13\" | M58=\"13\" | N58=\"13\" | O58=\"13\" | P58=\"73062\" | Q58=\"0.9215740043022428\" | R58=\"293501\" | S58=\"3.807982828196726\" | T58=\"6\" | U58=\"7\" | V58=\"8\" | W58=\"16\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C06",
+    "question": "What national ranks does the Vintage 2024 CHG workbook assign Indiana for July 2023–July 2024 growth, first by the number of people gained and then by percentage growth?",
+    "category": "number_vs_percent",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C06C1",
+        "fact": "Vintage 2024 CHG gives Indiana's national rank by July 1, 2023 to July 1, 2024 numeric population change as 22.",
+        "evidence": [
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:U2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2024\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:G4=\"Population Estimate \\n(as of July 1)\" | H3:M3=\"National Ranking of Regions and States\" | N3:O4=\"Change, July 1, 2023 to July 1,2024\" | P3:Q4=\"Change, April 1, 2020 to July 1,2024\" | R3:U3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "H4:H5=\"April 1, 2020 Population Estimates Base\" | I4:M4=\"Population Estimate \\n(as of July 1)\" | R4:S4=\"Change, July 1, 2023 to July 1,2024\" | T4:U4=\"Change, April 1, 2020 to July 1,2024\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | I5=\"2020\" | J5=\"2021\" | K5=\"2022\" | L5=\"2023\" | M5=\"2024\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 25,
+            "end": 25,
+            "quote": "A25=\".Indiana\" | B25=\"6786587\" | C25=\"6790497\" | D25=\"6815907\" | E25=\"6844545\" | F25=\"6880131\" | G25=\"6924275\" | H25=\"17\" | I25=\"17\" | J25=\"17\" | K25=\"17\" | L25=\"17\" | M25=\"17\" | N25=\"44144\" | O25=\"0.6416156901663645\" | P25=\"137688\" | Q25=\"2.028825387488586\" | R25=\"22\" | S25=\"31\" | T25=\"15\" | U25=\"25\""
+          }
+        ]
+      },
+      {
+        "id": "C06C2",
+        "fact": "Vintage 2024 CHG gives Indiana's national rank by July 1, 2023 to July 1, 2024 percentage population change as 31.",
+        "evidence": [
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:U2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2024\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:G4=\"Population Estimate \\n(as of July 1)\" | H3:M3=\"National Ranking of Regions and States\" | N3:O4=\"Change, July 1, 2023 to July 1,2024\" | P3:Q4=\"Change, April 1, 2020 to July 1,2024\" | R3:U3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "H4:H5=\"April 1, 2020 Population Estimates Base\" | I4:M4=\"Population Estimate \\n(as of July 1)\" | R4:S4=\"Change, July 1, 2023 to July 1,2024\" | T4:U4=\"Change, April 1, 2020 to July 1,2024\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | I5=\"2020\" | J5=\"2021\" | K5=\"2022\" | L5=\"2023\" | M5=\"2024\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 25,
+            "end": 25,
+            "quote": "A25=\".Indiana\" | B25=\"6786587\" | C25=\"6790497\" | D25=\"6815907\" | E25=\"6844545\" | F25=\"6880131\" | G25=\"6924275\" | H25=\"17\" | I25=\"17\" | J25=\"17\" | K25=\"17\" | L25=\"17\" | M25=\"17\" | N25=\"44144\" | O25=\"0.6416156901663645\" | P25=\"137688\" | Q25=\"2.028825387488586\" | R25=\"22\" | S25=\"31\" | T25=\"15\" | U25=\"25\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C07",
+    "question": "What July 1, 2024 population did the Bureau report for Arkansas in its 2024 POP workbook, and what value did it publish for that same day in the 2025 POP workbook?",
+    "category": "vintage",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C07C1",
+        "fact": "Vintage 2024 POP gives Arkansas's July 1, 2024 resident population as 3,088,354.",
+        "evidence": [
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:G2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020 to July 1, 2024\""
+          },
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A4=\"Geographic Area\" | B3:B4=\"April 1, 2020 Estimates Base\" | C3:G3=\"Population Estimate (as of July 1)\""
+          },
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "C4=\"2020\" | D4=\"2021\" | E4=\"2022\" | F4=\"2023\" | G4=\"2024\""
+          },
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 13,
+            "end": 13,
+            "quote": "A13=\".Arkansas\" | B13=\"3011553\" | C13=\"3014546\" | D13=\"3026870\" | E13=\"3047704\" | F13=\"3069463\" | G13=\"3088354\""
+          }
+        ]
+      },
+      {
+        "id": "C07C2",
+        "fact": "Vintage 2025 POP gives Arkansas's July 1, 2024 resident population as 3,096,080.",
+        "evidence": [
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:H2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020\\n to July 1, 2025\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A4=\"Geographic Area\" | B3:B4=\"April 1, 2020 Estimates Base\" | C3:H3=\"Population Estimate (as of July 1)\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "C4=\"2020\" | D4=\"2021\" | E4=\"2022\" | F4=\"2023\" | G4=\"2024\" | H4=\"2025\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 13,
+            "end": 13,
+            "quote": "A13=\".Arkansas\" | B13=\"3011530\" | C13=\"3014399\" | D13=\"3027127\" | E13=\"3047429\" | F13=\"3069856\" | G13=\"3096080\" | H13=\"3114791\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C08",
+    "question": "I'm reconciling the two change-and-rankings workbooks for Arizona. What July 1, 2023 population is printed in the 2024 CHG edition and what is printed for that date in the 2025 CHG edition?",
+    "category": "vintage",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C08C1",
+        "fact": "Vintage 2024 CHG gives Arizona's July 1, 2023 resident population as 7,473,027.",
+        "evidence": [
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:U2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2024\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:G4=\"Population Estimate \\n(as of July 1)\" | H3:M3=\"National Ranking of Regions and States\" | N3:O4=\"Change, July 1, 2023 to July 1,2024\" | P3:Q4=\"Change, April 1, 2020 to July 1,2024\" | R3:U3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | I5=\"2020\" | J5=\"2021\" | K5=\"2022\" | L5=\"2023\" | M5=\"2024\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 13,
+            "end": 13,
+            "quote": "A13=\".Arizona\" | B13=\"7158110\" | C13=\"7187135\" | D13=\"7274078\" | E13=\"7377566\" | F13=\"7473027\" | G13=\"7582384\" | H13=\"14\" | I13=\"14\" | J13=\"14\" | K13=\"14\" | L13=\"14\" | M13=\"14\" | N13=\"109357\" | O13=\"1.463356147381777\" | P13=\"424274\" | Q13=\"5.927179101746131\" | R13=\"8\" | S13=\"10\" | T13=\"5\" | U13=\"7\""
+          }
+        ]
+      },
+      {
+        "id": "C08C2",
+        "fact": "Vintage 2025 CHG gives Arizona's July 1, 2023 resident population as 7,452,073.",
+        "evidence": [
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:W2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:H4=\"Population Estimate \\n(as of July 1)\" | I3:O3=\"National Ranking of Regions and States\" | P3:Q4=\"Change, July 1, 2024 to July 1,2025\" | R3:S4=\"Change, April 1, 2020 to July 1,2025\" | T3:W3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | H5=\"2025\" | J5=\"2020\" | K5=\"2021\" | L5=\"2022\" | M5=\"2023\" | N5=\"2024\" | O5=\"2025\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\" | V5=\"Number\" | W5=\"Percent\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 13,
+            "end": 13,
+            "quote": "A13=\".Arizona\" | B13=\"7158104\" | C13=\"7186647\" | D13=\"7274022\" | E13=\"7370065\" | F13=\"7452073\" | G13=\"7556424\" | H13=\"7623818\" | I13=\"14\" | J13=\"14\" | K13=\"14\" | L13=\"14\" | M13=\"14\" | N13=\"14\" | O13=\"14\" | P13=\"67394\" | Q13=\"0.8918768983847386\" | R13=\"465714\" | S13=\"6.506108321421427\" | T13=\"7\" | U13=\"8\" | V13=\"5\" | W13=\"8\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C09",
+    "question": "Did New York gain or lose population in each of the two change periods in Vintage 2024 CHG? Give the signed percent for July 2023 to July 2024 and for the April 2020 base to July 2024, rounded to one decimal place.",
+    "category": "annual_vs_cumulative",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C09C1",
+        "fact": "Vintage 2024 CHG gives New York's July 1, 2023 to July 1, 2024 percentage population change as +0.7%.",
+        "evidence": [
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:U2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2024\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:G4=\"Population Estimate \\n(as of July 1)\" | H3:M3=\"National Ranking of Regions and States\" | N3:O4=\"Change, July 1, 2023 to July 1,2024\" | P3:Q4=\"Change, April 1, 2020 to July 1,2024\" | R3:U3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | I5=\"2020\" | J5=\"2021\" | K5=\"2022\" | L5=\"2023\" | M5=\"2024\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 43,
+            "end": 43,
+            "quote": "A43=\".New York\" | B43=\"20203772\" | C43=\"20105171\" | D43=\"19848276\" | E43=\"19703747\" | F43=\"19737367\" | G43=\"19867248\" | H43=\"4\" | I43=\"4\" | J43=\"4\" | K43=\"4\" | L43=\"4\" | M43=\"4\" | N43=\"129881\" | O43=\"0.6580462328131204\" | P43=\"-336524\" | Q43=\"-1.6656493648809736\" | R43=\"5\" | S43=\"29\" | T43=\"51\" | U43=\"51\""
+          }
+        ]
+      },
+      {
+        "id": "C09C2",
+        "fact": "Vintage 2024 CHG gives New York's April 1, 2020 base to July 1, 2024 percentage population change as -1.7%.",
+        "evidence": [
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:U2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2024\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:G4=\"Population Estimate \\n(as of July 1)\" | H3:M3=\"National Ranking of Regions and States\" | N3:O4=\"Change, July 1, 2023 to July 1,2024\" | P3:Q4=\"Change, April 1, 2020 to July 1,2024\" | R3:U3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | I5=\"2020\" | J5=\"2021\" | K5=\"2022\" | L5=\"2023\" | M5=\"2024\" | N5=\"Number\" | O5=\"Percent\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\""
+          },
+          {
+            "file": "census24-chg.xlsx.md",
+            "start": 43,
+            "end": 43,
+            "quote": "A43=\".New York\" | B43=\"20203772\" | C43=\"20105171\" | D43=\"19848276\" | E43=\"19703747\" | F43=\"19737367\" | G43=\"19867248\" | H43=\"4\" | I43=\"4\" | J43=\"4\" | K43=\"4\" | L43=\"4\" | M43=\"4\" | N43=\"129881\" | O43=\"0.6580462328131204\" | P43=\"-336524\" | Q43=\"-1.6656493648809736\" | R43=\"5\" | S43=\"29\" | T43=\"51\" | U43=\"51\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C10",
+    "question": "For Massachusetts, what July 2025 population does the Vintage 2025 POP table give, and in what month and year did the Bureau release that table?",
+    "category": "release_vs_estimate",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C10C1",
+        "fact": "Vintage 2025 POP gives Massachusetts's July 1, 2025 resident population as 7,154,084.",
+        "evidence": [
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:H2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020\\n to July 1, 2025\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A4=\"Geographic Area\" | B3:B4=\"April 1, 2020 Estimates Base\" | C3:H3=\"Population Estimate (as of July 1)\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "C4=\"2020\" | D4=\"2021\" | E4=\"2022\" | F4=\"2023\" | G4=\"2024\" | H4=\"2025\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 31,
+            "end": 31,
+            "quote": "A31=\".Massachusetts\" | B31=\"7033112\" | C31=\"6985320\" | D31=\"6996721\" | E31=\"7025465\" | F31=\"7073479\" | G31=\"7138560\" | H31=\"7154084\""
+          }
+        ]
+      },
+      {
+        "id": "C10C2",
+        "fact": "The Vintage 2025 POP table was released in January 2026.",
+        "evidence": [
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:H2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020\\n to July 1, 2025\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 68,
+            "end": 68,
+            "quote": "A68:H68=\"Release Date: January 2026\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C11",
+    "question": "In the 2025 CHG estimates, what were Iowa's national ranks by percentage change for the year from July 2024 to July 2025 and for the period from the April 2020 base through July 2025?",
+    "category": "annual_vs_cumulative",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C11C1",
+        "fact": "Vintage 2025 CHG gives Iowa's national rank by July 1, 2024 to July 1, 2025 percentage population change as 38.",
+        "evidence": [
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:W2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:H4=\"Population Estimate \\n(as of July 1)\" | I3:O3=\"National Ranking of Regions and States\" | P3:Q4=\"Change, July 1, 2024 to July 1,2025\" | R3:S4=\"Change, April 1, 2020 to July 1,2025\" | T3:W3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "I4:I5=\"April 1, 2020 Population Estimates Base\" | J4:O4=\"Population Estimate \\n(as of July 1)\" | T4:U4=\"Change, July 1, 2024 to July 1,2025\" | V4:W4=\"Change, April 1, 2020 to July 1,2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | H5=\"2025\" | J5=\"2020\" | K5=\"2021\" | L5=\"2022\" | M5=\"2023\" | N5=\"2024\" | O5=\"2025\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\" | V5=\"Number\" | W5=\"Percent\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 26,
+            "end": 26,
+            "quote": "A26=\".Iowa\" | B26=\"3190582\" | C26=\"3191081\" | D26=\"3199037\" | E26=\"3201890\" | F26=\"3214739\" | G26=\"3230454\" | H26=\"3238387\" | I26=\"31\" | J26=\"31\" | K26=\"31\" | L26=\"31\" | M26=\"31\" | N26=\"32\" | O26=\"32\" | P26=\"7933\" | Q26=\"0.24556919863276183\" | R26=\"47805\" | S26=\"1.4983159812222346\" | T26=\"35\" | U26=\"38\" | V26=\"34\" | W26=\"33\""
+          }
+        ]
+      },
+      {
+        "id": "C11C2",
+        "fact": "Vintage 2025 CHG gives Iowa's national rank by April 1, 2020 base to July 1, 2025 percentage population change as 33.",
+        "evidence": [
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:W2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:H4=\"Population Estimate \\n(as of July 1)\" | I3:O3=\"National Ranking of Regions and States\" | P3:Q4=\"Change, July 1, 2024 to July 1,2025\" | R3:S4=\"Change, April 1, 2020 to July 1,2025\" | T3:W3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "I4:I5=\"April 1, 2020 Population Estimates Base\" | J4:O4=\"Population Estimate \\n(as of July 1)\" | T4:U4=\"Change, July 1, 2024 to July 1,2025\" | V4:W4=\"Change, April 1, 2020 to July 1,2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | H5=\"2025\" | J5=\"2020\" | K5=\"2021\" | L5=\"2022\" | M5=\"2023\" | N5=\"2024\" | O5=\"2025\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\" | V5=\"Number\" | W5=\"Percent\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 26,
+            "end": 26,
+            "quote": "A26=\".Iowa\" | B26=\"3190582\" | C26=\"3191081\" | D26=\"3199037\" | E26=\"3201890\" | F26=\"3214739\" | G26=\"3230454\" | H26=\"3238387\" | I26=\"31\" | J26=\"31\" | K26=\"31\" | L26=\"31\" | M26=\"31\" | N26=\"32\" | O26=\"32\" | P26=\"7933\" | Q26=\"0.24556919863276183\" | R26=\"47805\" | S26=\"1.4983159812222346\" | T26=\"35\" | U26=\"38\" | V26=\"34\" | W26=\"33\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C12",
+    "question": "What April 1, 2020 estimates base for the District of Columbia appears in each POP workbook? Label the Vintage 2024 and Vintage 2025 values.",
+    "category": "vintage",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C12C1",
+        "fact": "Vintage 2024 POP gives District of Columbia's April 1, 2020 estimates base as 689,545.",
+        "evidence": [
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:G2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020 to July 1, 2024\""
+          },
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A4=\"Geographic Area\" | B3:B4=\"April 1, 2020 Estimates Base\" | C3:G3=\"Population Estimate (as of July 1)\""
+          },
+          {
+            "file": "census24-pop.xlsx.md",
+            "start": 18,
+            "end": 18,
+            "quote": "A18=\".District of Columbia\" | B18=\"689545\" | C18=\"670917\" | D18=\"669256\" | E18=\"676725\" | F18=\"687324\" | G18=\"702250\""
+          }
+        ]
+      },
+      {
+        "id": "C12C2",
+        "fact": "Vintage 2025 POP gives District of Columbia's April 1, 2020 estimates base as 689,544.",
+        "evidence": [
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:H2=\"Annual Estimates of the Resident Population for the United States, Regions, States, District of Columbia, and Puerto Rico: April 1, 2020\\n to July 1, 2025\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A4=\"Geographic Area\" | B3:B4=\"April 1, 2020 Estimates Base\" | C3:H3=\"Population Estimate (as of July 1)\""
+          },
+          {
+            "file": "census25-pop.xlsx.md",
+            "start": 18,
+            "end": 18,
+            "quote": "A18=\".District of Columbia\" | B18=\"689544\" | C18=\"670958\" | D18=\"669637\" | E18=\"674501\" | F18=\"682559\" | G18=\"691310\" | H18=\"693645\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C13",
+    "question": "Using these workbooks, how many New Mexico residents were age 65 or older on July 1, 2025?",
+    "category": "missing_answer",
+    "unanswerable": true,
+    "claims": [
+      {
+        "id": "C13C1",
+        "fact": "The four workbooks give all-age population totals and changes. They do not provide a 65-or-older count for New Mexico.",
+        "evidence": [],
+        "abstention": true
+      }
+    ]
+  },
+  {
+    "id": "C14",
+    "question": "What July 1, 2024 population do these four workbooks give for Lancaster County, Nebraska?",
+    "category": "missing_answer",
+    "unanswerable": true,
+    "claims": [
+      {
+        "id": "C14C1",
+        "fact": "The tables cover the United States, regions, states, the District of Columbia and Puerto Rico. They do not report a value for Lancaster County.",
+        "evidence": [],
+        "abstention": true
+      }
+    ]
+  },
+  {
+    "id": "C15",
+    "question": "How many people lived in Rhode Island on July 1, 2026, according to these vintage workbooks?",
+    "category": "missing_answer",
+    "unanswerable": true,
+    "claims": [
+      {
+        "id": "C15C1",
+        "fact": "The latest reference date in these workbooks is July 1, 2025. They cannot establish a population estimate for July 1, 2026.",
+        "evidence": [],
+        "abstention": true
+      }
+    ]
+  },
+  {
+    "id": "C16",
+    "question": "In the Vintage 2025 CHG table, does Puerto Rico have a reported national rank by number of people gained from July 2024 to July 2025? What does the table say its rank cell means?",
+    "category": "scope_exception",
+    "unanswerable": false,
+    "claims": [
+      {
+        "id": "C16C1",
+        "fact": "Puerto Rico has no reported national annual numeric-change rank. Its (X) marker means not applicable.",
+        "evidence": [
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 2,
+            "end": 2,
+            "quote": "A2:W2=\"Annual and Cumulative Estimates of Resident Population Change for the United States, Regions, States, District of Columbia, and Puerto Rico and Region and State Rankings: April 1, 2020 to July 1, 2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 3,
+            "end": 3,
+            "quote": "A3:A5=\".Geographic Area\" | B3:B5=\"April 1, 2020 Population Estimates Base\" | C3:H4=\"Population Estimate \\n(as of July 1)\" | I3:O3=\"National Ranking of Regions and States\" | P3:Q4=\"Change, July 1, 2024 to July 1,2025\" | R3:S4=\"Change, April 1, 2020 to July 1,2025\" | T3:W3=\"National Ranking of Regions and States\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 4,
+            "end": 4,
+            "quote": "I4:I5=\"April 1, 2020 Population Estimates Base\" | J4:O4=\"Population Estimate \\n(as of July 1)\" | T4:U4=\"Change, July 1, 2024 to July 1,2025\" | V4:W4=\"Change, April 1, 2020 to July 1,2025\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 5,
+            "end": 5,
+            "quote": "C5=\"2020\" | D5=\"2021\" | E5=\"2022\" | F5=\"2023\" | G5=\"2024\" | H5=\"2025\" | J5=\"2020\" | K5=\"2021\" | L5=\"2022\" | M5=\"2023\" | N5=\"2024\" | O5=\"2025\" | P5=\"Number\" | Q5=\"Percent\" | R5=\"Number\" | S5=\"Percent\" | T5=\"Number\" | U5=\"Percent\" | V5=\"Number\" | W5=\"Percent\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 63,
+            "end": 63,
+            "quote": "A63=\"Puerto Rico\" | B63=\"3285874\" | C63=\"3281591\" | D63=\"3262731\" | E63=\"3220148\" | F63=\"3203794\" | G63=\"3202521\" | H63=\"3184835\" | I63=\"(X)\" | J63=\"(X)\" | K63=\"(X)\" | L63=\"(X)\" | M63=\"(X)\" | N63=\"(X)\" | O63=\"(X)\" | P63=\"-17686\" | Q63=\"-0.5522524286335672\" | R63=\"-101039\" | S63=\"-3.074950530665509\" | T63=\"(X)\" | U63=\"(X)\" | V63=\"(X)\" | W63=\"(X)\""
+          },
+          {
+            "file": "census25-chg.xlsx.md",
+            "start": 65,
+            "end": 65,
+            "quote": "A65:W65=\"(X) Not applicable.  \""
+          }
+        ]
+      }
+    ]
+  }
+]

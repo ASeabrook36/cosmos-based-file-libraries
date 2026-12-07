@@ -62,12 +62,15 @@ def _docx(data: bytes) -> Iterator[Visual]:
     from docx.oxml.ns import qn
     from docx.text.paragraph import Paragraph
 
+    from .docx_outline import DocxOutline
+
     doc = Document(io.BytesIO(data))
+    outline = DocxOutline(doc)
     heading = None
     paras = list(doc.element.body.iter(qn("w:p")))
     for i, element in enumerate(paras):
         para = Paragraph(element, doc)
-        if para.style and (para.style.name.startswith("Heading") or para.style.name == "Title"):
+        if element.getparent() is doc.element.body and outline.level(para, flat_extraction=True) is not None:
             heading = para.text.strip() or heading
         nearby = "\n".join(Paragraph(p, doc).text for p in paras[max(0, i - 1) : i + 3])[:2000]
         for blip in element.iter(qn("a:blip")):

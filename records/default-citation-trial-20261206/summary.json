@@ -1,0 +1,353 @@
+{
+  "primaryAnswers": 40,
+  "all": {
+    "n": 40,
+    "literalCorrect": 34,
+    "verifiedCorrect": 34,
+    "literalSupported": 31,
+    "verifiedSupported": 32,
+    "gains": 1,
+    "losses": 0,
+    "answersWithLinks": 3,
+    "distinctLinks": 4
+  },
+  "byKind": {
+    "mixed": {
+      "n": 12,
+      "literalCorrect": 8,
+      "verifiedCorrect": 8,
+      "literalSupported": 8,
+      "verifiedSupported": 8,
+      "gains": 0,
+      "losses": 0,
+      "answersWithLinks": 1,
+      "distinctLinks": 2
+    },
+    "prose": {
+      "n": 14,
+      "literalCorrect": 13,
+      "verifiedCorrect": 13,
+      "literalSupported": 13,
+      "verifiedSupported": 13,
+      "gains": 0,
+      "losses": 0,
+      "answersWithLinks": 0,
+      "distinctLinks": 0
+    },
+    "table": {
+      "n": 14,
+      "literalCorrect": 13,
+      "verifiedCorrect": 13,
+      "literalSupported": 10,
+      "verifiedSupported": 11,
+      "gains": 1,
+      "losses": 0,
+      "answersWithLinks": 2,
+      "distinctLinks": 2
+    }
+  },
+  "byModel": {
+    "luna": {
+      "all": {
+        "n": 20,
+        "literalCorrect": 16,
+        "verifiedCorrect": 16,
+        "literalSupported": 14,
+        "verifiedSupported": 14,
+        "gains": 0,
+        "losses": 0,
+        "answersWithLinks": 1,
+        "distinctLinks": 1
+      },
+      "byKind": {
+        "mixed": {
+          "n": 6,
+          "literalCorrect": 3,
+          "verifiedCorrect": 3,
+          "literalSupported": 3,
+          "verifiedSupported": 3,
+          "gains": 0,
+          "losses": 0,
+          "answersWithLinks": 0,
+          "distinctLinks": 0
+        },
+        "prose": {
+          "n": 7,
+          "literalCorrect": 6,
+          "verifiedCorrect": 6,
+          "literalSupported": 6,
+          "verifiedSupported": 6,
+          "gains": 0,
+          "losses": 0,
+          "answersWithLinks": 0,
+          "distinctLinks": 0
+        },
+        "table": {
+          "n": 7,
+          "literalCorrect": 7,
+          "verifiedCorrect": 7,
+          "literalSupported": 5,
+          "verifiedSupported": 5,
+          "gains": 0,
+          "losses": 0,
+          "answersWithLinks": 1,
+          "distinctLinks": 1
+        }
+      },
+      "timing": {
+        "wallSeconds": {
+          "n": 20,
+          "median": 8.469000000000001,
+          "min": 6.966,
+          "max": 15.189
+        },
+        "cliSeconds": {
+          "n": 20,
+          "median": 8.788294770987704,
+          "min": 7.311907083261758,
+          "max": 15.49634400010109
+        },
+        "hostSeconds": {
+          "n": 20,
+          "median": 0.006069645751267672,
+          "min": 8.358294144272804e-05,
+          "max": 0.007845832966268063
+        },
+        "evidenceCalls": {
+          "n": 20,
+          "median": 1.0,
+          "min": 1,
+          "max": 4
+        },
+        "providerTokens": {
+          "n": 20,
+          "median": 38701.0,
+          "min": 37153,
+          "max": 87135
+        },
+        "inputTokens": {
+          "n": 20,
+          "median": 38518.5,
+          "min": 36955,
+          "max": 86654
+        },
+        "outputTokens": {
+          "n": 20,
+          "median": 182.0,
+          "min": 125,
+          "max": 481
+        }
+      },
+      "callsTaken": {
+        "1": 17,
+        "2": 2,
+        "4": 1
+      },
+      "totalProviderTokens": 853711
+    },
+    "sol": {
+      "all": {
+        "n": 20,
+        "literalCorrect": 18,
+        "verifiedCorrect": 18,
+        "literalSupported": 17,
+        "verifiedSupported": 18,
+        "gains": 1,
+        "losses": 0,
+        "answersWithLinks": 2,
+        "distinctLinks": 3
+      },
+      "byKind": {
+        "mixed": {
+          "n": 6,
+          "literalCorrect": 5,
+          "verifiedCorrect": 5,
+          "literalSupported": 5,
+          "verifiedSupported": 5,
+          "gains": 0,
+          "losses": 0,
+          "answersWithLinks": 1,
+          "distinctLinks": 2
+        },
+        "prose": {
+          "n": 7,
+          "literalCorrect": 7,
+          "verifiedCorrect": 7,
+          "literalSupported": 7,
+          "verifiedSupported": 7,
+          "gains": 0,
+          "losses": 0,
+          "answersWithLinks": 0,
+          "distinctLinks": 0
+        },
+        "table": {
+          "n": 7,
+          "literalCorrect": 6,
+          "verifiedCorrect": 6,
+          "literalSupported": 5,
+          "verifiedSupported": 6,
+          "gains": 1,
+          "losses": 0,
+          "answersWithLinks": 1,
+          "distinctLinks": 1
+        }
+      },
+      "timing": {
+        "wallSeconds": {
+          "n": 20,
+          "median": 12.629000000000001,
+          "min": 8.586,
+          "max": 32.515
+        },
+        "cliSeconds": {
+          "n": 20,
+          "median": 12.963223229395226,
+          "min": 8.936527708079666,
+          "max": 32.866220084019005
+        },
+        "hostSeconds": {
+          "n": 20,
+          "median": 0.006123604020103812,
+          "min": 7.204106077551842e-05,
+          "max": 0.016875125002115965
+        },
+        "evidenceCalls": {
+          "n": 20,
+          "median": 2.0,
+          "min": 1,
+          "max": 4
+        },
+        "providerTokens": {
+          "n": 20,
+          "median": 62439.0,
+          "min": 43568,
+          "max": 130064
+        },
+        "inputTokens": {
+          "n": 20,
+          "median": 62114.0,
+          "min": 43436,
+          "max": 129613
+        },
+        "outputTokens": {
+          "n": 20,
+          "median": 224.0,
+          "min": 127,
+          "max": 451
+        }
+      },
+      "callsTaken": {
+        "1": 9,
+        "2": 7,
+        "4": 1,
+        "3": 3
+      },
+      "totalProviderTokens": 1359615
+    }
+  },
+  "pairedPresenterDeltaMs": {
+    "n": 40,
+    "median": 4.905208013951778,
+    "min": 0.022999942302703857,
+    "max": 5.363041535019875
+  },
+  "savedTracePairedDeltaMs": {
+    "n": 40,
+    "median": 4.910311999999999,
+    "min": 0.023375000000000007,
+    "max": 5.4295420000000005
+  },
+  "livePairs": {
+    "verified": {
+      "wallSeconds": {
+        "n": 6,
+        "median": 9.755500000000001,
+        "min": 7.38,
+        "max": 16.51
+      },
+      "cliSeconds": {
+        "n": 6,
+        "median": 10.11608854145743,
+        "min": 7.7109762080945075,
+        "max": 16.825064207892865
+      },
+      "hostSeconds": {
+        "n": 6,
+        "median": 0.0011859170626848936,
+        "min": 7.204106077551842e-05,
+        "max": 0.0062474580481648445
+      },
+      "evidenceCalls": {
+        "n": 6,
+        "median": 1.0,
+        "min": 1,
+        "max": 3
+      },
+      "providerTokens": {
+        "n": 6,
+        "median": 44983.0,
+        "min": 38265,
+        "max": 106171
+      },
+      "inputTokens": {
+        "n": 6,
+        "median": 44819.5,
+        "min": 38083,
+        "max": 105801
+      },
+      "outputTokens": {
+        "n": 6,
+        "median": 187.5,
+        "min": 134,
+        "max": 370
+      }
+    },
+    "literal": {
+      "wallSeconds": {
+        "n": 6,
+        "median": 9.3765,
+        "min": 7.351,
+        "max": 12.879
+      },
+      "cliSeconds": {
+        "n": 6,
+        "median": 9.725241041509435,
+        "min": 7.6754438751377165,
+        "max": 13.195138707756996
+      },
+      "hostSeconds": {
+        "n": 6,
+        "median": 3.5623088479042053e-06,
+        "min": 2.5420449674129486e-06,
+        "max": 1.987488940358162e-05
+      },
+      "evidenceCalls": {
+        "n": 6,
+        "median": 1.0,
+        "min": 1,
+        "max": 2
+      },
+      "providerTokens": {
+        "n": 6,
+        "median": 44994.0,
+        "min": 39104,
+        "max": 64986
+      },
+      "inputTokens": {
+        "n": 6,
+        "median": 44818.0,
+        "min": 38933,
+        "max": 64725
+      },
+      "outputTokens": {
+        "n": 6,
+        "median": 194.5,
+        "min": 115,
+        "max": 281
+      }
+    }
+  },
+  "reviewContexts": 25,
+  "distinctBlindCases": 43,
+  "adjudications": 1
+}

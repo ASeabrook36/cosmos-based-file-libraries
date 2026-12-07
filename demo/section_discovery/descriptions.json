@@ -1,0 +1,194 @@
+{
+  "documents": {
+    "git-branch.md": {
+      "source_sha256": "0eacf7ecc41975fb98050a6c9e1665d23c2195c07407c2e60f4d7fff7ba5c1ac",
+      "sections": {
+        "n1": "The page heading identifies this document as the git-branch(1) manual page.",
+        "n2": "The NAME section identifies git-branch as the command for listing, creating, or deleting branches.",
+        "n3": "Shows git branch syntax for listing and filtering branches, creating branches, setting or removing upstreams, renaming, copying, deleting, and editing descriptions.",
+        "n4": "Explains branch listing and worktree markers, wildcard and commit filters, creation from a start point or merge base, upstream tracking, and how renaming, copying, and deletion affect reflogs.",
+        "n5": "Defines git branch flags and arguments for force operations, reflogs, listing and formatting, upstream tracking, experimental submodule branch creation, and branch names and start points.",
+        "n6": "Covers configuration for paging and sorting branch listings, automatic upstream tracking and rebase setup, and per-branch remotes, merge settings, and descriptions.",
+        "n7": "Shows how to create and switch to a branch from a tag, delete remote-tracking branches, force-delete a local branch, and list branches from a specific remote.",
+        "n8": "Shows how git switch -c creates and switches to a branch, and explains the uses and combination rules for --contains, --no-contains, --merged, and --no-merged.",
+        "n9": "Points to git-check-ref-format, git-fetch, git-remote, and the Git User’s Manual explanation of what a branch is.",
+        "n10": "The GIT section identifies git-branch as part of the git(1) suite."
+      }
+    },
+    "git-checkout.md": {
+      "source_sha256": "43ec95fc17f5e93773bd40c7563d16f69d7898ece6ef054ffda87dc0f8a0035c",
+      "sections": {
+        "n1": "This heading identifies the manual page for the git-checkout(1) command.",
+        "n2": "The NAME section identifies git-checkout as the command for switching branches or restoring working tree files.",
+        "n3": "The synopsis lists command forms for switching or creating branches, detaching HEAD, restoring paths, reading pathspecs from a file, and selecting patches.",
+        "n4": "Explains branch switching, remote tracking, branch creation and reset, detached HEAD, and file restoration from a commit or the index, including conflicts and interactive hunk selection.",
+        "n5": "Details checkout flags and arguments for branch creation, remote tracking, merge conflicts, patch selection, sparse checkout, worktrees, submodules, overlay mode, and pathspec input.",
+        "n6": "Uses commit diagrams to show how detached HEAD works and explains how to keep commits with a branch or tag or find them in the reflog.",
+        "n7": "Explains how checkout interprets an argument as a branch, commit, or path and how the double dash forces path interpretation.",
+        "n8": "The Examples heading marks the start of the manual’s git checkout examples.",
+        "n9": "Shows how to switch to master, restore Makefile from an earlier commit, recover hello.c from the index, and match C files with a quoted pattern.",
+        "n10": "Shows how git checkout -m tries a three-way merge when local changes block a branch switch and how git diff displays those changes afterward.",
+        "n11": "Shows a merge conflict during git checkout -m and how to inspect it with git diff, edit the file, and mark it resolved with git add.",
+        "n12": "Covers checkout configuration for choosing a preferred remote, setting the default for branch guessing, and controlling parallel checkout workers and the file-count threshold.",
+        "n13": "The See Also section points to the git-switch(1) and git-restore(1) manual pages.",
+        "n14": "The Git section identifies git-checkout as part of the git(1) suite."
+      }
+    },
+    "git-cherry-pick.md": {
+      "source_sha256": "991980defdfe40ad21da2f0be0328f69beaa6db2e931ed3daf0697751afe3819",
+      "sections": {
+        "n1": "The top-level heading identifies this document as the git-cherry-pick(1) manual page.",
+        "n2": "Names git-cherry-pick and summarizes its purpose as applying changes introduced by existing commits.",
+        "n3": "Shows the syntax for picking commits with optional flags and for using --continue, --skip, --abort, or --quit.",
+        "n4": "Explains the clean working tree requirement, how cherry-pick records new commits, and how conflicts affect HEAD, CHERRY_PICK_HEAD, the index, and working tree files.",
+        "n5": "Covers commit selection, message editing and attribution, merge parents, no-commit mode, signing, fast-forwarding, empty and redundant commits, merge strategies, and rerere updates.",
+        "n6": "Explains how to resume a sequence, skip a commit, clear the .git/sequencer state, or restore the state from before the sequence.",
+        "n7": "Shows how to pick branch tips, individual commits, and ranges, apply changes without committing, fast-forward, read commits from stdin, and retry a backport with -Xpatience.",
+        "n8": "The See Also section points readers to the related git-revert(1) manual page.",
+        "n9": "Identifies the git-cherry-pick manual page as part of the git(1) suite."
+      }
+    },
+    "git-clean.md": {
+      "source_sha256": "5b73e73724e206336c3cc77841a2f1e37466947abe4c8a5fa56cc397788843ed",
+      "sections": {
+        "n1": "The title heading identifies this document as the git-clean(1) manual page.",
+        "n2": "Identifies git-clean as the command that removes untracked files from the working tree.",
+        "n3": "Shows the git clean command syntax, including its flags, optional exclude pattern, and optional pathspec arguments.",
+        "n4": "Explains how git clean recursively removes untracked files from the current directory, how -x includes ignored files, and how pathspecs limit removal.",
+        "n5": "Covers flags for untracked directories, force requirements for nested repositories, interactive cleaning, dry runs, quiet output, exclude patterns, and handling ignored files.",
+        "n6": "Shows how to use the interactive menu to clean, filter by pattern, select by number or range, confirm each deletion, quit, or get help.",
+        "n7": "Explains that clean.requireForce defaults to true and requires -f for file deletion.",
+        "n8": "The See Also section points readers to the gitignore(5) manual page.",
+        "n9": "The Git section identifies this command as part of the git(1) suite."
+      }
+    },
+    "git-merge.md": {
+      "source_sha256": "8597c5132e8d92e5cd2e207f9d479f5d2056888fb069186a3cf22e20233f2a02",
+      "sections": {
+        "n1": "This heading identifies the document as the git-merge(1) manual page for Git.",
+        "n2": "The NAME section identifies git-merge as the command that joins two or more development histories.",
+        "n3": "The synopsis shows git merge syntax with options and commit arguments, plus the separate --continue, --abort, and --quit forms.",
+        "n4": "A topic and master branch example shows how git merge combines changes, sets ORIG_HEAD, and handles interrupted merges and uncommitted work.",
+        "n5": "Git merge options cover commit creation and messages, fast-forwards, squash, signatures, hooks, strategies, autostash, rerere, and ways to finish or stop a merge.",
+        "n6": "Pre-merge checks cover overlapping uncommitted changes, differences between the index and HEAD, and the early exit when all named commits are already ancestors of HEAD.",
+        "n7": "A fast-forward updates HEAD and the index to a descendant commit without creating a merge commit, and --no-ff disables this behavior.",
+        "n8": "A true merge creates a commit with both branch heads as parents, and conflicts are recorded through MERGE_HEAD, index stages, conflict markers, and ort’s AUTO_MERGE.",
+        "n9": "Merging annotated tags can use tag messages and signature checks in merge commit templates, with examples of unwrapping a tag or using --ff-only.",
+        "n10": "Examples show how Git marks conflicting edits in the working tree and how diff3 and zdiff3 display the common ancestor’s text.",
+        "n11": "Conflict resolution covers aborting or editing and staging files, with git mergetool, diffs, and index stages for inspecting the conflicting versions.",
+        "n12": "Three examples show an octopus merge of fixes and enhancements, an ours strategy merge of obsolete, and a maint merge using --no-commit.",
+        "n13": "This section describes strategy selection with -s and -X, the ort, recursive, resolve, octopus, ours, and subtree strategies, and how three-way merges handle reverted changes.",
+        "n14": "Merge settings cover per-branch defaults, conflict styles, upstream selection, fast-forwards, signatures, messages, rename detection, autostash, output, built-in merge tools, and custom drivers.",
+        "n15": "Related manual pages include git-pull, git-fmt-merge-msg, gitattributes, git-reset, git-diff, git-ls-files, git-add, git-rm, and git-mergetool.",
+        "n16": "The GIT section identifies git-merge as part of the git(1) suite."
+      }
+    },
+    "git-reflog.md": {
+      "source_sha256": "e67dd0f1ed79fc25234e4221c4d186d4c5f02f78007c9d5b060117207eade791",
+      "sections": {
+        "n1": "The title identifies this document as the manual page for git-reflog(1).",
+        "n2": "The NAME section identifies git-reflog as the command for managing reflog information.",
+        "n3": "Lists command syntax for git reflog show, list, exists, write, delete, drop, and expire, including their arguments and option flags.",
+        "n4": "Explains how local reflogs record reference updates, how to refer to past values, and what each git reflog subcommand does.",
+        "n5": "The OPTIONS heading marks the part of the manual devoted to command options.",
+        "n6": "States that git reflog show accepts all the options available to git log.",
+        "n7": "Lists the git reflog delete flags --updateref, --rewrite, -n, --dry-run, and --verbose, which have the same meanings as with expire.",
+        "n8": "Explains how --all drops reflogs for every reference across worktrees and how --single-worktree limits the operation to the current worktree.",
+        "n9": "Covers expire options for reference and worktree scope, age and reachability limits, expiration defaults, reference updates, entry rewrites, broken commits, dry runs, and verbose output.",
+        "n10": "The GIT section identifies this manual page as part of the git(1) suite."
+      }
+    },
+    "git-reset.md": {
+      "source_sha256": "ff82816441ed30689780875e30da8ae5b15250b69dd4d52ddf622033ec457c44",
+      "sections": {
+        "n1": "The heading identifies this document as the manual page for the git-reset(1) command.",
+        "n2": "The NAME section identifies git-reset as the command that sets HEAD or the index to a known state.",
+        "n3": "Shows git reset syntax for commit reset modes, pathspecs supplied directly or from a file, and interactive patch mode.",
+        "n4": "Explains how reset modes affect HEAD, the index, and the working tree, and covers ORIG_HEAD, submodule resets, and unstaging by path or patch.",
+        "n5": "Lists options for quiet output, index refresh, pathspecs and their file delimiters, diff context, and marking the end of options.",
+        "n6": "Shows how to unstage changes, redo or split commits, move commits to a topic branch, undo merges or pulls, and resume interrupted work.",
+        "n7": "Tables compare how reset modes affect the working tree, index, and HEAD across file states, including unmerged entries and cases where resets are disallowed.",
+        "n8": "The GIT section identifies git-reset as part of the git(1) suite."
+      }
+    },
+    "git-restore.md": {
+      "source_sha256": "ff3fd8dfafe8f50075ab4fa7ec9929499862e6b2b3f986cee876cc1f97830374",
+      "sections": {
+        "n1": "The title heading identifies this document as the git-restore(1) manual page.",
+        "n2": "The NAME section identifies git-restore as the command for restoring working tree files.",
+        "n3": "Shows git restore syntax for listing paths directly, reading pathspecs from a file, and using interactive patch mode.",
+        "n4": "Explains restoring the working tree or index, when HEAD or the index supplies the contents, and when tracked paths are removed.",
+        "n5": "Lists options for restore sources and destinations, interactive hunks, diff context, progress, merge conflicts, sparse checkouts, submodules, overlay behavior, and pathspecs.",
+        "n6": "Shows how to restore files from another commit or the index, match C files with a quoted glob, and restore staged or working tree contents.",
+        "n7": "The SEE ALSO section points to the git-checkout(1) and git-reset(1) manual pages.",
+        "n8": "The GIT section identifies git-restore as part of the git(1) suite."
+      }
+    },
+    "git-revert.md": {
+      "source_sha256": "4bf18bef9c9ecaf7be7d9b49456200f35fd68b4aad14099868e2d329ff4c5d97",
+      "sections": {
+        "n1": "The title heading identifies this document as the manual page for git-revert(1).",
+        "n2": "The NAME section identifies git-revert and states its purpose of reverting existing commits.",
+        "n3": "The synopsis shows how to pass commits and flags to git revert or use --continue, --skip, --abort, or --quit.",
+        "n4": "The description covers how git revert reverses earlier changes in new commits, requires a clean working tree, and differs from git reset and git restore.",
+        "n5": "Options cover commit selection, message editing and cleanup, merge parent selection and its effects, --no-commit, signing, merge strategies, rerere updates, and reference formatting.",
+        "n6": "The sequencer subcommands cover resuming after conflicts, skipping the current commit, clearing sequencer state, and returning to the state before the sequence.",
+        "n7": "The examples show how to revert HEAD~3 in a new commit and apply a range of reversals to the working tree and index with -n.",
+        "n8": "The discussion recommends explaining why a commit was reverted and shortening repetitive subject lines when reverting earlier reverts.",
+        "n9": "The configuration section describes how setting revert.reference to true enables --reference by default.",
+        "n10": "The See Also section points readers to the related git-cherry-pick(1) manual page.",
+        "n11": "The Git section identifies git revert as part of the git(1) suite."
+      }
+    },
+    "git-stash.md": {
+      "source_sha256": "08ff81ad64f02e3501521426041571359e50107cc2ea4e3dd404c75662ccbd9f",
+      "sections": {
+        "n1": "The title heading identifies this document as the git-stash(1) manual page.",
+        "n2": "The NAME section identifies git-stash as the command that puts aside changes in a dirty working directory.",
+        "n3": "Shows the command-line syntax, arguments, and flags for git stash subcommands, including push, show, apply, export, and import.",
+        "n4": "Explains what git stash saves, how to list, inspect, and restore changes, and how refs/stash and reflog syntax identify entries.",
+        "n5": "Explains what each git stash subcommand does, including conflict handling, restoring changes on a new branch, and transferring stashes.",
+        "n6": "Details options for untracked and ignored files, index handling, patch and staged modes, diff context, pathspecs, quiet output, and export.",
+        "n7": "Uses a commit ancestry diagram to show how a stash records the working tree and index and relates both to HEAD.",
+        "n8": "Shows how to stash changes before pulling or fixing an urgent issue, test partial commits, save unrelated changes, and look for dropped stashes.",
+        "n9": "Lists the defaults for stash.index and the settings that control whether git stash show includes untracked files, a patch, or a diffstat.",
+        "n10": "Points to the related manual pages for git checkout, commit, reflog, reset, and switch.",
+        "n11": "The GIT section identifies git-stash as part of the git(1) suite."
+      }
+    },
+    "git-switch.md": {
+      "source_sha256": "a292bb0aeeb5b0cab611225fc5b8a04ace2191c47f38e1ab080d019c696a92b5",
+      "sections": {
+        "n1": "The heading identifies this document as the manual page for git-switch(1).",
+        "n2": "The NAME section identifies git-switch as the Git command for switching branches.",
+        "n3": "The synopsis shows command forms for switching branches, detaching HEAD, creating or resetting a branch from an optional start point, and creating an orphan branch.",
+        "n4": "Explains how switching branches updates the working tree and index, where new commits go, and when local changes can block the switch.",
+        "n5": "Covers branch and start-point arguments, previous-branch shortcuts, branch creation, detached HEAD, remote guessing and tracking, local changes and conflicts, progress, orphan branches, worktrees, and submodules.",
+        "n6": "Examples show switching and returning to branches, merging local changes with -m, creating branches from commits or remotes, and saving work from a detached HEAD.",
+        "n7": "Describes checkout.defaultRemote for choosing among matching remotes, checkout.guess for branch guessing, and the worker count and file threshold settings for parallel checkout.",
+        "n8": "The See Also section points to the git-checkout(1) and git-branch(1) manual pages.",
+        "n9": "The Git section identifies git-switch as part of the git(1) suite."
+      }
+    },
+    "git-worktree.md": {
+      "source_sha256": "da8ec1168e8339026ff12df08ff1dc07c34e0856e8c235fb7e8209547cdc2cba",
+      "sections": {
+        "n1": "The title heading identifies this document as the manual page for git-worktree(1).",
+        "n2": "The NAME section identifies git-worktree as the Git command for managing multiple working trees.",
+        "n3": "The synopsis shows command syntax, arguments, and flags for git worktree add, list, lock, move, prune, remove, repair, and unlock.",
+        "n4": "Introduces main and linked worktrees, shows how to create branch or detached HEAD checkouts, and explains pruning stale metadata and locking worktrees.",
+        "n5": "Explains the worktree subcommands, including how add selects branches, what list reports, and how repair reconnects worktrees after manual moves.",
+        "n6": "Covers force safeguards, branch and checkout options, relative paths, locking, prune and list flags, and ways to identify a worktree by path.",
+        "n7": "Explains which Git refs are shared or specific to a worktree and how to access them through main-worktree and worktrees paths.",
+        "n8": "Explains shared repository configuration, how to enable extensions.worktreeConfig, and where core.bare, core.worktree, and sparse checkout settings belong.",
+        "n9": "Describes linked worktree metadata, how Git resolves paths using $GIT_DIR and $GIT_COMMON_DIR, and how manual moves, locks, and per-worktree configuration are handled.",
+        "n10": "Shows the default column layout for git worktree list and how verbose output displays reasons for locked and prunable worktrees.",
+        "n11": "Describes porcelain records and attributes, NUL termination with -z, and how Git quotes lock reasons that contain unusual characters.",
+        "n12": "Shows how to create a temporary linked worktree for an emergency fix, commit the fix, and remove the worktree before resuming a refactor.",
+        "n13": "Describes how worktree.guessRemote selects an upstream branch and how worktree.useRelativePaths affects worktree links and compatibility with older Git versions.",
+        "n14": "Notes that multiple checkout is experimental, submodule support is incomplete, and multiple checkouts of a superproject are discouraged.",
+        "n15": "The GIT section identifies this manual page as part of the git(1) suite."
+      }
+    }
+  }
+}

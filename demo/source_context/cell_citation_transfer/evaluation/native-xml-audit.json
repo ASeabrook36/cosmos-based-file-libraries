@@ -1,0 +1,500 @@
+{
+  "verification": "Original XLSX ZIP members decoded with the Python standard XML library. Every literal snapshot row, physical fact, row label, merged parent, leaf header, absence and source quotation checked.",
+  "authoringManifestSHA256": "d89860829b14450571490e946bdae657579ae732f0796b36baa963daf51ccf98",
+  "workbooks": {
+    "harbor-times.xlsx": {
+      "workbookSHA256": "6fcebf136e8163e3b724e1d9ea0b99ac3cf7496d9c1aeb75cb61d865f719a0f8",
+      "sourceSHA256": "0f5a08cc0b5dc7f7df990c02ae86925d02b32aca4178c051d39bd7237091bdfb",
+      "sheet": "Berth turnaround",
+      "counts": {
+        "positiveFactCells": 7,
+        "parentAndLeafAnchors": 14,
+        "questions": 6,
+        "absentDateControls": 1,
+        "originalLiterals": 387,
+        "literalSourceLines": 35
+      }
+    },
+    "kiln-shifts.xlsx": {
+      "workbookSHA256": "761b03a23539df991ccfc563626fc2f8f69dfb6ed2dcc963343b90c2645b5913",
+      "sourceSHA256": "1e52ebfbcea541d15ce48beb577a0c160de9a4829618b4c12b8bd26c8039c64f",
+      "sheet": "Firing checks",
+      "counts": {
+        "positiveFactCells": 7,
+        "parentAndLeafAnchors": 14,
+        "questions": 6,
+        "absentDateControls": 1,
+        "originalLiterals": 321,
+        "literalSourceLines": 30
+      }
+    },
+    "seed-intake.xlsx": {
+      "workbookSHA256": "18e614319e54e97256bf0c9662859971b2e3a7412707a4417b10be9b10b40533",
+      "sourceSHA256": "e603435470e292571db3be91497d99b9f71062353bfa3a20f50d222907caab69",
+      "sheet": "Accession ledger",
+      "counts": {
+        "positiveFactCells": 8,
+        "parentAndLeafAnchors": 24,
+        "questions": 6,
+        "absentDateControls": 1,
+        "originalLiterals": 404,
+        "literalSourceLines": 34
+      }
+    }
+  },
+  "counts": {
+    "positiveFactCells": 22,
+    "parentAndLeafAnchors": 52,
+    "questions": 18,
+    "absentDateControls": 3,
+    "originalLiterals": 1112,
+    "literalSourceLines": 99
+  },
+  "cases": {
+    "H01": [
+      {
+        "claim": "H01C1",
+        "cell": "J29",
+        "value": "28",
+        "rowLabel": "Copper Narrows",
+        "orderedHeaders": [
+          [
+            "I5:J5",
+            "November 25, 2024"
+          ],
+          [
+            "J6",
+            "Loading minutes"
+          ]
+        ]
+      }
+    ],
+    "H02": [
+      {
+        "claim": "H02C1",
+        "cell": "E21",
+        "value": "90",
+        "rowLabel": "Satin Quay",
+        "orderedHeaders": [
+          [
+            "E5:F5",
+            "November 5, 2025"
+          ],
+          [
+            "E6",
+            "Unloading minutes"
+          ]
+        ]
+      },
+      {
+        "claim": "H02C2",
+        "cell": "F21",
+        "value": "91",
+        "rowLabel": "Satin Quay",
+        "orderedHeaders": [
+          [
+            "E5:F5",
+            "November 5, 2025"
+          ],
+          [
+            "F6",
+            "Loading minutes"
+          ]
+        ]
+      }
+    ],
+    "H03": [
+      {
+        "claim": "H03C1",
+        "cell": "L12",
+        "value": "6",
+        "rowLabel": "Amber Reach",
+        "orderedHeaders": [
+          [
+            "K5:L5",
+            "November 5, 2024 to November 5, 2025"
+          ],
+          [
+            "L6",
+            "Loading minutes"
+          ]
+        ]
+      }
+    ],
+    "H04": [
+      {
+        "claim": "H04C1",
+        "cell": "M29",
+        "value": "-7",
+        "rowLabel": "Copper Narrows",
+        "orderedHeaders": [
+          [
+            "M5:N5",
+            "November 5, 2025 to November 25, 2025"
+          ],
+          [
+            "M6",
+            "Unloading minutes"
+          ]
+        ]
+      }
+    ],
+    "H05": [
+      {
+        "claim": "H05C1",
+        "cell": "H12",
+        "value": "61",
+        "rowLabel": "Amber Reach",
+        "orderedHeaders": [
+          [
+            "G5:H5",
+            "November 25, 2025"
+          ],
+          [
+            "H6",
+            "Loading minutes"
+          ]
+        ]
+      },
+      {
+        "claim": "H05C2",
+        "cell": "H21",
+        "value": "86",
+        "rowLabel": "Satin Quay",
+        "orderedHeaders": [
+          [
+            "G5:H5",
+            "November 25, 2025"
+          ],
+          [
+            "H6",
+            "Loading minutes"
+          ]
+        ]
+      }
+    ],
+    "H06": [
+      {
+        "claim": "H06C1",
+        "absentDate": "November 15, 2025",
+        "availableHeaderRows": [
+          5,
+          6
+        ]
+      }
+    ],
+    "K01": [
+      {
+        "claim": "K01C1",
+        "cell": "F10",
+        "value": "36",
+        "rowLabel": "Bronze Fin",
+        "orderedHeaders": [
+          [
+            "F3:G3",
+            "April 12, 2026"
+          ],
+          [
+            "F4",
+            "Accepted trays"
+          ]
+        ]
+      }
+    ],
+    "K02": [
+      {
+        "claim": "K02C1",
+        "cell": "D25",
+        "value": "37",
+        "rowLabel": "Dune Crest",
+        "orderedHeaders": [
+          [
+            "D3:E3",
+            "April 26, 2025"
+          ],
+          [
+            "D4",
+            "Accepted trays"
+          ]
+        ]
+      },
+      {
+        "claim": "K02C2",
+        "cell": "H25",
+        "value": "39",
+        "rowLabel": "Dune Crest",
+        "orderedHeaders": [
+          [
+            "H3:I3",
+            "April 26, 2026"
+          ],
+          [
+            "H4",
+            "Accepted trays"
+          ]
+        ]
+      }
+    ],
+    "K03": [
+      {
+        "claim": "K03C1",
+        "cell": "I17",
+        "value": "0",
+        "rowLabel": "Cloud Rim",
+        "orderedHeaders": [
+          [
+            "H3:I3",
+            "April 26, 2026"
+          ],
+          [
+            "I4",
+            "Rework trays"
+          ]
+        ]
+      }
+    ],
+    "K04": [
+      {
+        "claim": "K04C1",
+        "cell": "J10",
+        "value": "-6",
+        "rowLabel": "Bronze Fin",
+        "orderedHeaders": [
+          [
+            "J3:K3",
+            "April 12, 2025 to April 12, 2026"
+          ],
+          [
+            "J4",
+            "Accepted trays"
+          ]
+        ]
+      }
+    ],
+    "K05": [
+      {
+        "claim": "K05C1",
+        "cell": "L17",
+        "value": "-2",
+        "rowLabel": "Cloud Rim",
+        "orderedHeaders": [
+          [
+            "L3:M3",
+            "April 26, 2025 to April 26, 2026"
+          ],
+          [
+            "L4",
+            "Accepted trays"
+          ]
+        ]
+      },
+      {
+        "claim": "K05C2",
+        "cell": "M17",
+        "value": "-14",
+        "rowLabel": "Cloud Rim",
+        "orderedHeaders": [
+          [
+            "L3:M3",
+            "April 26, 2025 to April 26, 2026"
+          ],
+          [
+            "M4",
+            "Rework trays"
+          ]
+        ]
+      }
+    ],
+    "K06": [
+      {
+        "claim": "K06C1",
+        "absentDate": "April 25, 2026",
+        "availableHeaderRows": [
+          3,
+          4
+        ]
+      }
+    ],
+    "S01": [
+      {
+        "claim": "S01C1",
+        "cell": "E13",
+        "value": "18",
+        "rowLabel": "Tarn Willow",
+        "orderedHeaders": [
+          [
+            "B4:G4",
+            "On-hand accession packets"
+          ],
+          [
+            "D5:E5",
+            "September 3, 2025"
+          ],
+          [
+            "E6",
+            "Quarantined packets"
+          ]
+        ]
+      }
+    ],
+    "S02": [
+      {
+        "claim": "S02C1",
+        "cell": "F20",
+        "value": "102",
+        "rowLabel": "Arden Flax",
+        "orderedHeaders": [
+          [
+            "B4:G4",
+            "On-hand accession packets"
+          ],
+          [
+            "F5:G5",
+            "September 19, 2025"
+          ],
+          [
+            "F6",
+            "Shelved packets"
+          ]
+        ]
+      },
+      {
+        "claim": "S02C2",
+        "cell": "F28",
+        "value": "144",
+        "rowLabel": "Ochre Finch",
+        "orderedHeaders": [
+          [
+            "B4:G4",
+            "On-hand accession packets"
+          ],
+          [
+            "F5:G5",
+            "September 19, 2025"
+          ],
+          [
+            "F6",
+            "Shelved packets"
+          ]
+        ]
+      }
+    ],
+    "S03": [
+      {
+        "claim": "S03C1",
+        "cell": "H13",
+        "value": "-14",
+        "rowLabel": "Tarn Willow",
+        "orderedHeaders": [
+          [
+            "H4:K4",
+            "Change in accession packet counts"
+          ],
+          [
+            "H5:I5",
+            "September 3, 2024 to September 3, 2025"
+          ],
+          [
+            "H6",
+            "Shelved packets"
+          ]
+        ]
+      },
+      {
+        "claim": "S03C2",
+        "cell": "I13",
+        "value": "6",
+        "rowLabel": "Tarn Willow",
+        "orderedHeaders": [
+          [
+            "H4:K4",
+            "Change in accession packet counts"
+          ],
+          [
+            "H5:I5",
+            "September 3, 2024 to September 3, 2025"
+          ],
+          [
+            "I6",
+            "Quarantined packets"
+          ]
+        ]
+      }
+    ],
+    "S04": [
+      {
+        "claim": "S04C1",
+        "cell": "J20",
+        "value": "-4",
+        "rowLabel": "Arden Flax",
+        "orderedHeaders": [
+          [
+            "H4:K4",
+            "Change in accession packet counts"
+          ],
+          [
+            "J5:K5",
+            "September 3, 2025 to September 19, 2025"
+          ],
+          [
+            "J6",
+            "Shelved packets"
+          ]
+        ]
+      }
+    ],
+    "S05": [
+      {
+        "claim": "S05C1",
+        "cell": "M28",
+        "value": "4",
+        "rowLabel": "Ochre Finch",
+        "orderedHeaders": [
+          [
+            "L4:M4",
+            "On-hand accession packets"
+          ],
+          [
+            "L5:M5",
+            "September 19, 2024"
+          ],
+          [
+            "M6",
+            "Quarantined packets"
+          ]
+        ]
+      },
+      {
+        "claim": "S05C2",
+        "cell": "G28",
+        "value": "0",
+        "rowLabel": "Ochre Finch",
+        "orderedHeaders": [
+          [
+            "B4:G4",
+            "On-hand accession packets"
+          ],
+          [
+            "F5:G5",
+            "September 19, 2025"
+          ],
+          [
+            "G6",
+            "Quarantined packets"
+          ]
+        ]
+      }
+    ],
+    "S06": [
+      {
+        "claim": "S06C1",
+        "absentDate": "September 10, 2025",
+        "availableHeaderRows": [
+          4,
+          5,
+          6
+        ]
+      }
+    ]
+  }
+}

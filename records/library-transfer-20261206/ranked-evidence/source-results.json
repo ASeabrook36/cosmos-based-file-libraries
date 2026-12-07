@@ -1,0 +1,6246 @@
+{
+  "groups": {
+    "900/all": {
+      "methods": {
+        "flat64": {
+          "n": 83,
+          "fullProof": 27,
+          "meanSourceTokens": 898.0963855421687
+        },
+        "nearby64": {
+          "n": 83,
+          "fullProof": 29,
+          "meanSourceTokens": 898.5783132530121
+        },
+        "header64": {
+          "n": 83,
+          "fullProof": 28,
+          "meanSourceTokens": 898.8072289156627
+        },
+        "paired64": {
+          "n": 83,
+          "fullProof": 46,
+          "meanSourceTokens": 898.710843373494
+        },
+        "separate64": {
+          "n": 83,
+          "fullProof": 30,
+          "meanSourceTokens": 898.6144578313254
+        },
+        "physical64": {
+          "n": 83,
+          "fullProof": 31,
+          "meanSourceTokens": 898.7951807228916
+        },
+        "flat": {
+          "n": 83,
+          "fullProof": 26,
+          "meanSourceTokens": 898.6024096385543
+        },
+        "nearby": {
+          "n": 83,
+          "fullProof": 30,
+          "meanSourceTokens": 899.2650602409639
+        },
+        "guarded": {
+          "n": 83,
+          "fullProof": 33,
+          "meanSourceTokens": 898.5060240963855
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 19,
+          "losses": 0,
+          "ties": 64,
+          "gainPP": 22.89,
+          "pairedClusterBootstrap95PP": [
+            15.66,
+            31.33
+          ],
+          "familiesPP": {
+            "research": 6.25,
+            "hybridqa": 45.0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            40.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 26.87,
+            "hybridqa": 2.33,
+            "government": 26.76,
+            "finance": 26.76,
+            "nq-revision": 23.75
+          },
+          "tiersPP": {
+            "source": 22.89
+          },
+          "clusters": 83
+        },
+        "nearby64": {
+          "wins": 19,
+          "losses": 2,
+          "ties": 62,
+          "gainPP": 20.48,
+          "pairedClusterBootstrap95PP": [
+            12.05,
+            28.92
+          ],
+          "familiesPP": {
+            "research": 6.25,
+            "hybridqa": 45.0,
+            "government": 0,
+            "finance": -8.33,
+            "nq-revision": -33.33
+          },
+          "familyResample95PP": [
+            -9.52,
+            38.52
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 23.88,
+            "hybridqa": -2.33,
+            "government": 23.94,
+            "finance": 25.35,
+            "nq-revision": 22.5
+          },
+          "tiersPP": {
+            "source": 20.48
+          },
+          "clusters": 83
+        },
+        "header64": {
+          "wins": 18,
+          "losses": 0,
+          "ties": 65,
+          "gainPP": 21.69,
+          "pairedClusterBootstrap95PP": [
+            14.46,
+            28.92
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 45.0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            40.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 26.87,
+            "hybridqa": 0,
+            "government": 25.35,
+            "finance": 25.35,
+            "nq-revision": 22.5
+          },
+          "tiersPP": {
+            "source": 21.69
+          },
+          "clusters": 83
+        },
+        "separate64": {
+          "wins": 17,
+          "losses": 1,
+          "ties": 65,
+          "gainPP": 19.28,
+          "pairedClusterBootstrap95PP": [
+            10.84,
+            27.71
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 40.0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            35.56
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 23.88,
+            "hybridqa": 0,
+            "government": 22.54,
+            "finance": 22.54,
+            "nq-revision": 20.0
+          },
+          "tiersPP": {
+            "source": 19.28
+          },
+          "clusters": 83
+        },
+        "physical64": {
+          "wins": 15,
+          "losses": 0,
+          "ties": 68,
+          "gainPP": 18.07,
+          "pairedClusterBootstrap95PP": [
+            10.84,
+            25.3
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 37.5,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            33.33
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 22.39,
+            "hybridqa": 0,
+            "government": 21.13,
+            "finance": 21.13,
+            "nq-revision": 18.75
+          },
+          "tiersPP": {
+            "source": 18.07
+          },
+          "clusters": 83
+        },
+        "flat": {
+          "wins": 20,
+          "losses": 0,
+          "ties": 63,
+          "gainPP": 24.1,
+          "pairedClusterBootstrap95PP": [
+            15.66,
+            32.53
+          ],
+          "familiesPP": {
+            "research": 6.25,
+            "hybridqa": 40.0,
+            "government": 8.33,
+            "finance": 8.33,
+            "nq-revision": 33.33
+          },
+          "familyResample95PP": [
+            7.35,
+            37.04
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 28.36,
+            "hybridqa": 9.3,
+            "government": 26.76,
+            "finance": 26.76,
+            "nq-revision": 23.75
+          },
+          "tiersPP": {
+            "source": 24.1
+          },
+          "clusters": 83
+        },
+        "nearby": {
+          "wins": 18,
+          "losses": 2,
+          "ties": 63,
+          "gainPP": 19.28,
+          "pairedClusterBootstrap95PP": [
+            10.84,
+            27.71
+          ],
+          "familiesPP": {
+            "research": -6.25,
+            "hybridqa": 37.5,
+            "government": 8.33,
+            "finance": 0,
+            "nq-revision": 33.33
+          },
+          "familyResample95PP": [
+            -1.69,
+            34.07
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 25.37,
+            "hybridqa": 2.33,
+            "government": 21.13,
+            "finance": 22.54,
+            "nq-revision": 18.75
+          },
+          "tiersPP": {
+            "source": 19.28
+          },
+          "clusters": 83
+        },
+        "guarded": {
+          "wins": 13,
+          "losses": 0,
+          "ties": 70,
+          "gainPP": 15.66,
+          "pairedClusterBootstrap95PP": [
+            8.43,
+            24.1
+          ],
+          "familiesPP": {
+            "research": 6.25,
+            "hybridqa": 22.5,
+            "government": 8.33,
+            "finance": 8.33,
+            "nq-revision": 33.33
+          },
+          "familyResample95PP": [
+            7.35,
+            21.48
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 17.91,
+            "hybridqa": 9.3,
+            "government": 16.9,
+            "finance": 16.9,
+            "nq-revision": 15.0
+          },
+          "tiersPP": {
+            "source": 15.66
+          },
+          "clusters": 83
+        }
+      }
+    },
+    "900/A": {
+      "methods": {
+        "flat64": {
+          "n": 42,
+          "fullProof": 16,
+          "meanSourceTokens": 898.6666666666666
+        },
+        "nearby64": {
+          "n": 42,
+          "fullProof": 17,
+          "meanSourceTokens": 898.8809523809524
+        },
+        "header64": {
+          "n": 42,
+          "fullProof": 16,
+          "meanSourceTokens": 899.1904761904761
+        },
+        "paired64": {
+          "n": 42,
+          "fullProof": 23,
+          "meanSourceTokens": 899.047619047619
+        },
+        "separate64": {
+          "n": 42,
+          "fullProof": 17,
+          "meanSourceTokens": 899.0238095238095
+        },
+        "physical64": {
+          "n": 42,
+          "fullProof": 18,
+          "meanSourceTokens": 899.1904761904761
+        },
+        "flat": {
+          "n": 42,
+          "fullProof": 14,
+          "meanSourceTokens": 898.547619047619
+        },
+        "nearby": {
+          "n": 42,
+          "fullProof": 16,
+          "meanSourceTokens": 899.7619047619048
+        },
+        "guarded": {
+          "n": 42,
+          "fullProof": 15,
+          "meanSourceTokens": 898.4285714285714
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 7,
+          "losses": 0,
+          "ties": 35,
+          "gainPP": 16.67,
+          "pairedClusterBootstrap95PP": [
+            7.14,
+            26.19
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 35.0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            30.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 20.59,
+            "hybridqa": 0,
+            "government": 19.44,
+            "finance": 19.44,
+            "nq-revision": 17.5
+          },
+          "tiersPP": {
+            "source": 16.67
+          },
+          "clusters": 42
+        },
+        "nearby64": {
+          "wins": 7,
+          "losses": 1,
+          "ties": 34,
+          "gainPP": 14.29,
+          "pairedClusterBootstrap95PP": [
+            4.76,
+            26.19
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 35.0,
+            "government": 0,
+            "finance": -16.67,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            -10.02,
+            30.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 17.65,
+            "hybridqa": -4.55,
+            "government": 16.67,
+            "finance": 19.44,
+            "nq-revision": 15.0
+          },
+          "tiersPP": {
+            "source": 14.29
+          },
+          "clusters": 42
+        },
+        "header64": {
+          "wins": 7,
+          "losses": 0,
+          "ties": 35,
+          "gainPP": 16.67,
+          "pairedClusterBootstrap95PP": [
+            7.14,
+            26.19
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 35.0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            30.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 20.59,
+            "hybridqa": 0,
+            "government": 19.44,
+            "finance": 19.44,
+            "nq-revision": 17.5
+          },
+          "tiersPP": {
+            "source": 16.67
+          },
+          "clusters": 42
+        },
+        "separate64": {
+          "wins": 7,
+          "losses": 1,
+          "ties": 34,
+          "gainPP": 14.29,
+          "pairedClusterBootstrap95PP": [
+            2.38,
+            26.19
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 30.0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            25.71
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 17.65,
+            "hybridqa": 0,
+            "government": 16.67,
+            "finance": 16.67,
+            "nq-revision": 15.0
+          },
+          "tiersPP": {
+            "source": 14.29
+          },
+          "clusters": 42
+        },
+        "physical64": {
+          "wins": 5,
+          "losses": 0,
+          "ties": 37,
+          "gainPP": 11.9,
+          "pairedClusterBootstrap95PP": [
+            4.76,
+            21.43
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 25.0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            21.43
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 14.71,
+            "hybridqa": 0,
+            "government": 13.89,
+            "finance": 13.89,
+            "nq-revision": 12.5
+          },
+          "tiersPP": {
+            "source": 11.9
+          },
+          "clusters": 42
+        },
+        "flat": {
+          "wins": 9,
+          "losses": 0,
+          "ties": 33,
+          "gainPP": 21.43,
+          "pairedClusterBootstrap95PP": [
+            9.52,
+            33.33
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 30.0,
+            "government": 16.67,
+            "finance": 16.67,
+            "nq-revision": 50.0
+          },
+          "familyResample95PP": [
+            6.25,
+            30.49
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 26.47,
+            "hybridqa": 13.64,
+            "government": 22.22,
+            "finance": 22.22,
+            "nq-revision": 20.0
+          },
+          "tiersPP": {
+            "source": 21.43
+          },
+          "clusters": 42
+        },
+        "nearby": {
+          "wins": 8,
+          "losses": 1,
+          "ties": 33,
+          "gainPP": 16.67,
+          "pairedClusterBootstrap95PP": [
+            4.76,
+            28.57
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 25.0,
+            "government": 16.67,
+            "finance": 0,
+            "nq-revision": 50.0
+          },
+          "familyResample95PP": [
+            2.94,
+            26.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 20.59,
+            "hybridqa": 9.09,
+            "government": 16.67,
+            "finance": 19.44,
+            "nq-revision": 15.0
+          },
+          "tiersPP": {
+            "source": 16.67
+          },
+          "clusters": 42
+        },
+        "guarded": {
+          "wins": 8,
+          "losses": 0,
+          "ties": 34,
+          "gainPP": 19.05,
+          "pairedClusterBootstrap95PP": [
+            9.52,
+            30.95
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 25.0,
+            "government": 16.67,
+            "finance": 16.67,
+            "nq-revision": 50.0
+          },
+          "familyResample95PP": [
+            6.25,
+            27.78
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 23.53,
+            "hybridqa": 13.64,
+            "government": 19.44,
+            "finance": 19.44,
+            "nq-revision": 17.5
+          },
+          "tiersPP": {
+            "source": 19.05
+          },
+          "clusters": 42
+        }
+      }
+    },
+    "900/research": {
+      "methods": {
+        "flat64": {
+          "n": 16,
+          "fullProof": 0,
+          "meanSourceTokens": 891.9375
+        },
+        "nearby64": {
+          "n": 16,
+          "fullProof": 0,
+          "meanSourceTokens": 896.0625
+        },
+        "header64": {
+          "n": 16,
+          "fullProof": 1,
+          "meanSourceTokens": 898.1875
+        },
+        "paired64": {
+          "n": 16,
+          "fullProof": 1,
+          "meanSourceTokens": 898.1875
+        },
+        "separate64": {
+          "n": 16,
+          "fullProof": 1,
+          "meanSourceTokens": 898.1875
+        },
+        "physical64": {
+          "n": 16,
+          "fullProof": 1,
+          "meanSourceTokens": 898.1875
+        },
+        "flat": {
+          "n": 16,
+          "fullProof": 0,
+          "meanSourceTokens": 894.8125
+        },
+        "nearby": {
+          "n": 16,
+          "fullProof": 2,
+          "meanSourceTokens": 897.75
+        },
+        "guarded": {
+          "n": 16,
+          "fullProof": 0,
+          "meanSourceTokens": 894.8125
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 15,
+          "gainPP": 6.25,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            18.75
+          ],
+          "familiesPP": {
+            "research": 6.25
+          },
+          "familyResample95PP": [
+            6.25,
+            6.25
+          ],
+          "tiersPP": {
+            "source": 6.25
+          },
+          "clusters": 16
+        },
+        "nearby64": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 15,
+          "gainPP": 6.25,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            18.75
+          ],
+          "familiesPP": {
+            "research": 6.25
+          },
+          "familyResample95PP": [
+            6.25,
+            6.25
+          ],
+          "tiersPP": {
+            "source": 6.25
+          },
+          "clusters": 16
+        },
+        "header64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 16,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "research": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 16
+        },
+        "separate64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 16,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "research": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 16
+        },
+        "physical64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 16,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "research": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 16
+        },
+        "flat": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 15,
+          "gainPP": 6.25,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            18.75
+          ],
+          "familiesPP": {
+            "research": 6.25
+          },
+          "familyResample95PP": [
+            6.25,
+            6.25
+          ],
+          "tiersPP": {
+            "source": 6.25
+          },
+          "clusters": 16
+        },
+        "nearby": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 15,
+          "gainPP": -6.25,
+          "pairedClusterBootstrap95PP": [
+            -18.75,
+            0.0
+          ],
+          "familiesPP": {
+            "research": -6.25
+          },
+          "familyResample95PP": [
+            -6.25,
+            -6.25
+          ],
+          "tiersPP": {
+            "source": -6.25
+          },
+          "clusters": 16
+        },
+        "guarded": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 15,
+          "gainPP": 6.25,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            18.75
+          ],
+          "familiesPP": {
+            "research": 6.25
+          },
+          "familyResample95PP": [
+            6.25,
+            6.25
+          ],
+          "tiersPP": {
+            "source": 6.25
+          },
+          "clusters": 16
+        }
+      }
+    },
+    "900/ordinary-only": {
+      "methods": {
+        "flat64": {
+          "n": 27,
+          "fullProof": 11,
+          "meanSourceTokens": 895.2222222222222
+        },
+        "nearby64": {
+          "n": 27,
+          "fullProof": 11,
+          "meanSourceTokens": 897.6666666666666
+        },
+        "header64": {
+          "n": 27,
+          "fullProof": 12,
+          "meanSourceTokens": 897.2962962962963
+        },
+        "paired64": {
+          "n": 27,
+          "fullProof": 12,
+          "meanSourceTokens": 897.2962962962963
+        },
+        "separate64": {
+          "n": 27,
+          "fullProof": 12,
+          "meanSourceTokens": 897.2962962962963
+        },
+        "physical64": {
+          "n": 27,
+          "fullProof": 12,
+          "meanSourceTokens": 897.2962962962963
+        },
+        "flat": {
+          "n": 27,
+          "fullProof": 10,
+          "meanSourceTokens": 896.925925925926
+        },
+        "nearby": {
+          "n": 27,
+          "fullProof": 12,
+          "meanSourceTokens": 898.6666666666666
+        },
+        "guarded": {
+          "n": 27,
+          "fullProof": 10,
+          "meanSourceTokens": 896.925925925926
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 26,
+          "gainPP": 3.7,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            11.11
+          ],
+          "familiesPP": {
+            "research": 6.67,
+            "government": 0,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            6.67
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": 6.25,
+            "finance": 3.85
+          },
+          "tiersPP": {
+            "source": 3.7
+          },
+          "clusters": 27
+        },
+        "nearby64": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 26,
+          "gainPP": 3.7,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            11.11
+          ],
+          "familiesPP": {
+            "research": 6.67,
+            "government": 0,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            6.67
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": 6.25,
+            "finance": 3.85
+          },
+          "tiersPP": {
+            "source": 3.7
+          },
+          "clusters": 27
+        },
+        "header64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 27,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0
+          },
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 27
+        },
+        "separate64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 27,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0
+          },
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 27
+        },
+        "physical64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 27,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0
+          },
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 27
+        },
+        "flat": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 25,
+          "gainPP": 7.41,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            18.52
+          ],
+          "familiesPP": {
+            "research": 6.67,
+            "government": 9.09,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            9.09
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 8.33,
+            "government": 6.25,
+            "finance": 7.69
+          },
+          "tiersPP": {
+            "source": 7.41
+          },
+          "clusters": 27
+        },
+        "nearby": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 25,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -11.11,
+            11.11
+          ],
+          "familiesPP": {
+            "research": -6.67,
+            "government": 9.09,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            -6.67,
+            9.09
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 8.33,
+            "government": -6.25,
+            "finance": 0
+          },
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 27
+        },
+        "guarded": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 25,
+          "gainPP": 7.41,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            18.52
+          ],
+          "familiesPP": {
+            "research": 6.67,
+            "government": 9.09,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            9.09
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 8.33,
+            "government": 6.25,
+            "finance": 7.69
+          },
+          "tiersPP": {
+            "source": 7.41
+          },
+          "clusters": 27
+        }
+      }
+    },
+    "900/outside-link-enrichment": {
+      "methods": {
+        "flat64": {
+          "n": 43,
+          "fullProof": 23,
+          "meanSourceTokens": 896.8372093023256
+        },
+        "nearby64": {
+          "n": 43,
+          "fullProof": 25,
+          "meanSourceTokens": 898.3023255813954
+        },
+        "header64": {
+          "n": 43,
+          "fullProof": 24,
+          "meanSourceTokens": 898.2093023255813
+        },
+        "paired64": {
+          "n": 43,
+          "fullProof": 24,
+          "meanSourceTokens": 898.2093023255813
+        },
+        "separate64": {
+          "n": 43,
+          "fullProof": 24,
+          "meanSourceTokens": 898.2093023255813
+        },
+        "physical64": {
+          "n": 43,
+          "fullProof": 24,
+          "meanSourceTokens": 898.2093023255813
+        },
+        "flat": {
+          "n": 43,
+          "fullProof": 20,
+          "meanSourceTokens": 898.0697674418604
+        },
+        "nearby": {
+          "n": 43,
+          "fullProof": 23,
+          "meanSourceTokens": 899.1395348837209
+        },
+        "guarded": {
+          "n": 43,
+          "fullProof": 20,
+          "meanSourceTokens": 898.0697674418604
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 42,
+          "gainPP": 2.33,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            6.98
+          ],
+          "familiesPP": {
+            "research": 6.25,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            5.26
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": 3.23,
+            "finance": 3.23,
+            "nq-revision": 2.5
+          },
+          "tiersPP": {
+            "source": 2.33
+          },
+          "clusters": 43
+        },
+        "nearby64": {
+          "wins": 1,
+          "losses": 2,
+          "ties": 40,
+          "gainPP": -2.33,
+          "pairedClusterBootstrap95PP": [
+            -9.3,
+            4.65
+          ],
+          "familiesPP": {
+            "research": 6.25,
+            "government": 0,
+            "finance": -8.33,
+            "nq-revision": -33.33
+          },
+          "familyResample95PP": [
+            -14.29,
+            3.92
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": -7.41,
+            "government": -3.23,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "tiersPP": {
+            "source": -2.33
+          },
+          "clusters": 43
+        },
+        "header64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 43,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 43
+        },
+        "separate64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 43,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 43
+        },
+        "physical64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 43,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 43
+        },
+        "flat": {
+          "wins": 4,
+          "losses": 0,
+          "ties": 39,
+          "gainPP": 9.3,
+          "pairedClusterBootstrap95PP": [
+            2.33,
+            18.6
+          ],
+          "familiesPP": {
+            "research": 6.25,
+            "government": 8.33,
+            "finance": 8.33,
+            "nq-revision": 33.33
+          },
+          "familyResample95PP": [
+            6.67,
+            19.05
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 11.11,
+            "government": 9.68,
+            "finance": 9.68,
+            "nq-revision": 7.5
+          },
+          "tiersPP": {
+            "source": 9.3
+          },
+          "clusters": 43
+        },
+        "nearby": {
+          "wins": 3,
+          "losses": 2,
+          "ties": 38,
+          "gainPP": 2.33,
+          "pairedClusterBootstrap95PP": [
+            -6.98,
+            11.63
+          ],
+          "familiesPP": {
+            "research": -6.25,
+            "government": 8.33,
+            "finance": 0,
+            "nq-revision": 33.33
+          },
+          "familyResample95PP": [
+            -3.92,
+            14.29
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 7.41,
+            "government": 0,
+            "finance": 3.23,
+            "nq-revision": 0
+          },
+          "tiersPP": {
+            "source": 2.33
+          },
+          "clusters": 43
+        },
+        "guarded": {
+          "wins": 4,
+          "losses": 0,
+          "ties": 39,
+          "gainPP": 9.3,
+          "pairedClusterBootstrap95PP": [
+            2.33,
+            18.6
+          ],
+          "familiesPP": {
+            "research": 6.25,
+            "government": 8.33,
+            "finance": 8.33,
+            "nq-revision": 33.33
+          },
+          "familyResample95PP": [
+            6.67,
+            19.05
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 11.11,
+            "government": 9.68,
+            "finance": 9.68,
+            "nq-revision": 7.5
+          },
+          "tiersPP": {
+            "source": 9.3
+          },
+          "clusters": 43
+        }
+      }
+    },
+    "1900/all": {
+      "methods": {
+        "flat64": {
+          "n": 83,
+          "fullProof": 34,
+          "meanSourceTokens": 1899.2289156626507
+        },
+        "nearby64": {
+          "n": 83,
+          "fullProof": 37,
+          "meanSourceTokens": 1898.433734939759
+        },
+        "header64": {
+          "n": 83,
+          "fullProof": 34,
+          "meanSourceTokens": 1898.9518072289156
+        },
+        "paired64": {
+          "n": 83,
+          "fullProof": 54,
+          "meanSourceTokens": 1898.686746987952
+        },
+        "separate64": {
+          "n": 83,
+          "fullProof": 41,
+          "meanSourceTokens": 1898.686746987952
+        },
+        "physical64": {
+          "n": 83,
+          "fullProof": 36,
+          "meanSourceTokens": 1898.4698795180723
+        },
+        "flat": {
+          "n": 83,
+          "fullProof": 36,
+          "meanSourceTokens": 1899.4698795180723
+        },
+        "nearby": {
+          "n": 83,
+          "fullProof": 33,
+          "meanSourceTokens": 1898.9518072289156
+        },
+        "guarded": {
+          "n": 83,
+          "fullProof": 43,
+          "meanSourceTokens": 1899.6385542168675
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 21,
+          "losses": 1,
+          "ties": 61,
+          "gainPP": 24.1,
+          "pairedClusterBootstrap95PP": [
+            15.66,
+            32.53
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 50.0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            44.44
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 29.85,
+            "hybridqa": 0,
+            "government": 28.17,
+            "finance": 28.17,
+            "nq-revision": 25.0
+          },
+          "tiersPP": {
+            "source": 24.1
+          },
+          "clusters": 83
+        },
+        "nearby64": {
+          "wins": 22,
+          "losses": 5,
+          "ties": 56,
+          "gainPP": 20.48,
+          "pairedClusterBootstrap95PP": [
+            10.84,
+            30.12
+          ],
+          "familiesPP": {
+            "research": -6.25,
+            "hybridqa": 50.0,
+            "government": 0,
+            "finance": -8.33,
+            "nq-revision": -33.33
+          },
+          "familyResample95PP": [
+            -12.12,
+            41.73
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 26.87,
+            "hybridqa": -6.98,
+            "government": 23.94,
+            "finance": 25.35,
+            "nq-revision": 22.5
+          },
+          "tiersPP": {
+            "source": 20.48
+          },
+          "clusters": 83
+        },
+        "header64": {
+          "wins": 20,
+          "losses": 0,
+          "ties": 63,
+          "gainPP": 24.1,
+          "pairedClusterBootstrap95PP": [
+            16.87,
+            31.33
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 50.0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            44.44
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 29.85,
+            "hybridqa": 0,
+            "government": 28.17,
+            "finance": 28.17,
+            "nq-revision": 25.0
+          },
+          "tiersPP": {
+            "source": 24.1
+          },
+          "clusters": 83
+        },
+        "separate64": {
+          "wins": 13,
+          "losses": 0,
+          "ties": 70,
+          "gainPP": 15.66,
+          "pairedClusterBootstrap95PP": [
+            8.43,
+            22.89
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 32.5,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            28.89
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 19.4,
+            "hybridqa": 0,
+            "government": 18.31,
+            "finance": 18.31,
+            "nq-revision": 16.25
+          },
+          "tiersPP": {
+            "source": 15.66
+          },
+          "clusters": 83
+        },
+        "physical64": {
+          "wins": 18,
+          "losses": 0,
+          "ties": 65,
+          "gainPP": 21.69,
+          "pairedClusterBootstrap95PP": [
+            14.46,
+            28.92
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 45.0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            40.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 26.87,
+            "hybridqa": 0,
+            "government": 25.35,
+            "finance": 25.35,
+            "nq-revision": 22.5
+          },
+          "tiersPP": {
+            "source": 21.69
+          },
+          "clusters": 83
+        },
+        "flat": {
+          "wins": 21,
+          "losses": 3,
+          "ties": 59,
+          "gainPP": 21.69,
+          "pairedClusterBootstrap95PP": [
+            13.25,
+            30.12
+          ],
+          "familiesPP": {
+            "research": -12.5,
+            "hybridqa": 50.0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            -8.33,
+            44.44
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 29.85,
+            "hybridqa": -4.65,
+            "government": 25.35,
+            "finance": 25.35,
+            "nq-revision": 22.5
+          },
+          "tiersPP": {
+            "source": 21.69
+          },
+          "clusters": 83
+        },
+        "nearby": {
+          "wins": 25,
+          "losses": 4,
+          "ties": 54,
+          "gainPP": 25.3,
+          "pairedClusterBootstrap95PP": [
+            15.66,
+            34.94
+          ],
+          "familiesPP": {
+            "research": -12.5,
+            "hybridqa": 52.5,
+            "government": 8.33,
+            "finance": 0,
+            "nq-revision": 33.33
+          },
+          "familyResample95PP": [
+            -6.35,
+            47.41
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 34.33,
+            "hybridqa": 0,
+            "government": 28.17,
+            "finance": 29.58,
+            "nq-revision": 25.0
+          },
+          "tiersPP": {
+            "source": 25.3
+          },
+          "clusters": 83
+        },
+        "guarded": {
+          "wins": 14,
+          "losses": 3,
+          "ties": 66,
+          "gainPP": 13.25,
+          "pairedClusterBootstrap95PP": [
+            4.82,
+            21.69
+          ],
+          "familiesPP": {
+            "research": -12.5,
+            "hybridqa": 32.5,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            -8.33,
+            28.89
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 19.4,
+            "hybridqa": -4.65,
+            "government": 15.49,
+            "finance": 15.49,
+            "nq-revision": 13.75
+          },
+          "tiersPP": {
+            "source": 13.25
+          },
+          "clusters": 83
+        }
+      }
+    },
+    "1900/A": {
+      "methods": {
+        "flat64": {
+          "n": 42,
+          "fullProof": 19,
+          "meanSourceTokens": 1898.8095238095239
+        },
+        "nearby64": {
+          "n": 42,
+          "fullProof": 20,
+          "meanSourceTokens": 1897.1904761904761
+        },
+        "header64": {
+          "n": 42,
+          "fullProof": 19,
+          "meanSourceTokens": 1898.6904761904761
+        },
+        "paired64": {
+          "n": 42,
+          "fullProof": 29,
+          "meanSourceTokens": 1898.4285714285713
+        },
+        "separate64": {
+          "n": 42,
+          "fullProof": 23,
+          "meanSourceTokens": 1898.4285714285713
+        },
+        "physical64": {
+          "n": 42,
+          "fullProof": 20,
+          "meanSourceTokens": 1897.8809523809523
+        },
+        "flat": {
+          "n": 42,
+          "fullProof": 20,
+          "meanSourceTokens": 1899.1190476190477
+        },
+        "nearby": {
+          "n": 42,
+          "fullProof": 18,
+          "meanSourceTokens": 1898.904761904762
+        },
+        "guarded": {
+          "n": 42,
+          "fullProof": 22,
+          "meanSourceTokens": 1899.6190476190477
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 10,
+          "losses": 0,
+          "ties": 32,
+          "gainPP": 23.81,
+          "pairedClusterBootstrap95PP": [
+            14.29,
+            33.33
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 50.0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            42.86
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 29.41,
+            "hybridqa": 0,
+            "government": 27.78,
+            "finance": 27.78,
+            "nq-revision": 25.0
+          },
+          "tiersPP": {
+            "source": 23.81
+          },
+          "clusters": 42
+        },
+        "nearby64": {
+          "wins": 10,
+          "losses": 1,
+          "ties": 31,
+          "gainPP": 21.43,
+          "pairedClusterBootstrap95PP": [
+            9.52,
+            33.33
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 50.0,
+            "government": 0,
+            "finance": -16.67,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            -10.02,
+            42.86
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 26.47,
+            "hybridqa": -4.55,
+            "government": 25.0,
+            "finance": 27.78,
+            "nq-revision": 22.5
+          },
+          "tiersPP": {
+            "source": 21.43
+          },
+          "clusters": 42
+        },
+        "header64": {
+          "wins": 10,
+          "losses": 0,
+          "ties": 32,
+          "gainPP": 23.81,
+          "pairedClusterBootstrap95PP": [
+            14.29,
+            33.33
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 50.0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            42.86
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 29.41,
+            "hybridqa": 0,
+            "government": 27.78,
+            "finance": 27.78,
+            "nq-revision": 25.0
+          },
+          "tiersPP": {
+            "source": 23.81
+          },
+          "clusters": 42
+        },
+        "separate64": {
+          "wins": 6,
+          "losses": 0,
+          "ties": 36,
+          "gainPP": 14.29,
+          "pairedClusterBootstrap95PP": [
+            4.76,
+            23.81
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 30.0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            25.71
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 17.65,
+            "hybridqa": 0,
+            "government": 16.67,
+            "finance": 16.67,
+            "nq-revision": 15.0
+          },
+          "tiersPP": {
+            "source": 14.29
+          },
+          "clusters": 42
+        },
+        "physical64": {
+          "wins": 9,
+          "losses": 0,
+          "ties": 33,
+          "gainPP": 21.43,
+          "pairedClusterBootstrap95PP": [
+            11.9,
+            30.95
+          ],
+          "familiesPP": {
+            "research": 0,
+            "hybridqa": 45.0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            38.57
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 26.47,
+            "hybridqa": 0,
+            "government": 25.0,
+            "finance": 25.0,
+            "nq-revision": 22.5
+          },
+          "tiersPP": {
+            "source": 21.43
+          },
+          "clusters": 42
+        },
+        "flat": {
+          "wins": 10,
+          "losses": 1,
+          "ties": 31,
+          "gainPP": 21.43,
+          "pairedClusterBootstrap95PP": [
+            9.52,
+            33.33
+          ],
+          "familiesPP": {
+            "research": -12.5,
+            "hybridqa": 50.0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            -9.09,
+            41.67
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 29.41,
+            "hybridqa": -4.55,
+            "government": 25.0,
+            "finance": 25.0,
+            "nq-revision": 22.5
+          },
+          "tiersPP": {
+            "source": 21.43
+          },
+          "clusters": 42
+        },
+        "nearby": {
+          "wins": 13,
+          "losses": 2,
+          "ties": 27,
+          "gainPP": 26.19,
+          "pairedClusterBootstrap95PP": [
+            11.9,
+            40.48
+          ],
+          "familiesPP": {
+            "research": -12.5,
+            "hybridqa": 50.0,
+            "government": 16.67,
+            "finance": 0,
+            "nq-revision": 50.0
+          },
+          "familyResample95PP": [
+            -3.57,
+            46.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 35.29,
+            "hybridqa": 4.55,
+            "government": 27.78,
+            "finance": 30.56,
+            "nq-revision": 25.0
+          },
+          "tiersPP": {
+            "source": 26.19
+          },
+          "clusters": 42
+        },
+        "guarded": {
+          "wins": 8,
+          "losses": 1,
+          "ties": 33,
+          "gainPP": 16.67,
+          "pairedClusterBootstrap95PP": [
+            4.76,
+            28.57
+          ],
+          "familiesPP": {
+            "research": -12.5,
+            "hybridqa": 40.0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            -9.09,
+            33.33
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 23.53,
+            "hybridqa": -4.55,
+            "government": 19.44,
+            "finance": 19.44,
+            "nq-revision": 17.5
+          },
+          "tiersPP": {
+            "source": 16.67
+          },
+          "clusters": 42
+        }
+      }
+    },
+    "1900/research": {
+      "methods": {
+        "flat64": {
+          "n": 16,
+          "fullProof": 3,
+          "meanSourceTokens": 1900
+        },
+        "nearby64": {
+          "n": 16,
+          "fullProof": 4,
+          "meanSourceTokens": 1897.5625
+        },
+        "header64": {
+          "n": 16,
+          "fullProof": 3,
+          "meanSourceTokens": 1898.3125
+        },
+        "paired64": {
+          "n": 16,
+          "fullProof": 3,
+          "meanSourceTokens": 1898.3125
+        },
+        "separate64": {
+          "n": 16,
+          "fullProof": 3,
+          "meanSourceTokens": 1898.3125
+        },
+        "physical64": {
+          "n": 16,
+          "fullProof": 3,
+          "meanSourceTokens": 1898.3125
+        },
+        "flat": {
+          "n": 16,
+          "fullProof": 5,
+          "meanSourceTokens": 1900
+        },
+        "nearby": {
+          "n": 16,
+          "fullProof": 5,
+          "meanSourceTokens": 1898
+        },
+        "guarded": {
+          "n": 16,
+          "fullProof": 5,
+          "meanSourceTokens": 1900
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 14,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -18.75,
+            18.75
+          ],
+          "familiesPP": {
+            "research": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 16
+        },
+        "nearby64": {
+          "wins": 1,
+          "losses": 2,
+          "ties": 13,
+          "gainPP": -6.25,
+          "pairedClusterBootstrap95PP": [
+            -25.0,
+            12.5
+          ],
+          "familiesPP": {
+            "research": -6.25
+          },
+          "familyResample95PP": [
+            -6.25,
+            -6.25
+          ],
+          "tiersPP": {
+            "source": -6.25
+          },
+          "clusters": 16
+        },
+        "header64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 16,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "research": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 16
+        },
+        "separate64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 16,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "research": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 16
+        },
+        "physical64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 16,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "research": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 16
+        },
+        "flat": {
+          "wins": 1,
+          "losses": 3,
+          "ties": 12,
+          "gainPP": -12.5,
+          "pairedClusterBootstrap95PP": [
+            -37.5,
+            12.5
+          ],
+          "familiesPP": {
+            "research": -12.5
+          },
+          "familyResample95PP": [
+            -12.5,
+            -12.5
+          ],
+          "tiersPP": {
+            "source": -12.5
+          },
+          "clusters": 16
+        },
+        "nearby": {
+          "wins": 1,
+          "losses": 3,
+          "ties": 12,
+          "gainPP": -12.5,
+          "pairedClusterBootstrap95PP": [
+            -37.5,
+            12.5
+          ],
+          "familiesPP": {
+            "research": -12.5
+          },
+          "familyResample95PP": [
+            -12.5,
+            -12.5
+          ],
+          "tiersPP": {
+            "source": -12.5
+          },
+          "clusters": 16
+        },
+        "guarded": {
+          "wins": 1,
+          "losses": 3,
+          "ties": 12,
+          "gainPP": -12.5,
+          "pairedClusterBootstrap95PP": [
+            -37.5,
+            12.5
+          ],
+          "familiesPP": {
+            "research": -12.5
+          },
+          "familyResample95PP": [
+            -12.5,
+            -12.5
+          ],
+          "tiersPP": {
+            "source": -12.5
+          },
+          "clusters": 16
+        }
+      }
+    },
+    "1900/ordinary-only": {
+      "methods": {
+        "flat64": {
+          "n": 27,
+          "fullProof": 14,
+          "meanSourceTokens": 1899.2962962962963
+        },
+        "nearby64": {
+          "n": 27,
+          "fullProof": 15,
+          "meanSourceTokens": 1898.5555555555557
+        },
+        "header64": {
+          "n": 27,
+          "fullProof": 14,
+          "meanSourceTokens": 1898.2222222222222
+        },
+        "paired64": {
+          "n": 27,
+          "fullProof": 14,
+          "meanSourceTokens": 1898.2222222222222
+        },
+        "separate64": {
+          "n": 27,
+          "fullProof": 14,
+          "meanSourceTokens": 1898.2222222222222
+        },
+        "physical64": {
+          "n": 27,
+          "fullProof": 14,
+          "meanSourceTokens": 1898.2222222222222
+        },
+        "flat": {
+          "n": 27,
+          "fullProof": 16,
+          "meanSourceTokens": 1899.5925925925926
+        },
+        "nearby": {
+          "n": 27,
+          "fullProof": 15,
+          "meanSourceTokens": 1899.111111111111
+        },
+        "guarded": {
+          "n": 27,
+          "fullProof": 16,
+          "meanSourceTokens": 1899.5925925925926
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 25,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -11.11,
+            11.11
+          ],
+          "familiesPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0
+          },
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 27
+        },
+        "nearby64": {
+          "wins": 1,
+          "losses": 2,
+          "ties": 24,
+          "gainPP": -3.7,
+          "pairedClusterBootstrap95PP": [
+            -14.81,
+            7.41
+          ],
+          "familiesPP": {
+            "research": -6.67,
+            "government": 0,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            -6.67,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": -6.25,
+            "finance": -3.85
+          },
+          "tiersPP": {
+            "source": -3.7
+          },
+          "clusters": 27
+        },
+        "header64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 27,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0
+          },
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 27
+        },
+        "separate64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 27,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0
+          },
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 27
+        },
+        "physical64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 27,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0
+          },
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 27
+        },
+        "flat": {
+          "wins": 1,
+          "losses": 3,
+          "ties": 23,
+          "gainPP": -7.41,
+          "pairedClusterBootstrap95PP": [
+            -22.22,
+            7.41
+          ],
+          "familiesPP": {
+            "research": -13.33,
+            "government": 0,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            -13.33,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": -12.5,
+            "finance": -7.69
+          },
+          "tiersPP": {
+            "source": -7.41
+          },
+          "clusters": 27
+        },
+        "nearby": {
+          "wins": 2,
+          "losses": 3,
+          "ties": 22,
+          "gainPP": -3.7,
+          "pairedClusterBootstrap95PP": [
+            -18.52,
+            11.11
+          ],
+          "familiesPP": {
+            "research": -13.33,
+            "government": 9.09,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            -13.33,
+            9.09
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 8.33,
+            "government": -12.5,
+            "finance": -3.85
+          },
+          "tiersPP": {
+            "source": -3.7
+          },
+          "clusters": 27
+        },
+        "guarded": {
+          "wins": 1,
+          "losses": 3,
+          "ties": 23,
+          "gainPP": -7.41,
+          "pairedClusterBootstrap95PP": [
+            -22.22,
+            7.41
+          ],
+          "familiesPP": {
+            "research": -13.33,
+            "government": 0,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            -13.33,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": -12.5,
+            "finance": -7.69
+          },
+          "tiersPP": {
+            "source": -7.41
+          },
+          "clusters": 27
+        }
+      }
+    },
+    "1900/outside-link-enrichment": {
+      "methods": {
+        "flat64": {
+          "n": 43,
+          "fullProof": 26,
+          "meanSourceTokens": 1898.9302325581396
+        },
+        "nearby64": {
+          "n": 43,
+          "fullProof": 29,
+          "meanSourceTokens": 1898.5581395348838
+        },
+        "header64": {
+          "n": 43,
+          "fullProof": 26,
+          "meanSourceTokens": 1898.7674418604652
+        },
+        "paired64": {
+          "n": 43,
+          "fullProof": 26,
+          "meanSourceTokens": 1898.5116279069769
+        },
+        "separate64": {
+          "n": 43,
+          "fullProof": 26,
+          "meanSourceTokens": 1898.5116279069769
+        },
+        "physical64": {
+          "n": 43,
+          "fullProof": 26,
+          "meanSourceTokens": 1898.5116279069769
+        },
+        "flat": {
+          "n": 43,
+          "fullProof": 28,
+          "meanSourceTokens": 1899.6744186046512
+        },
+        "nearby": {
+          "n": 43,
+          "fullProof": 26,
+          "meanSourceTokens": 1899.2558139534883
+        },
+        "guarded": {
+          "n": 43,
+          "fullProof": 28,
+          "meanSourceTokens": 1899.6744186046512
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 41,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -6.98,
+            6.98
+          ],
+          "familiesPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 43
+        },
+        "nearby64": {
+          "wins": 1,
+          "losses": 4,
+          "ties": 38,
+          "gainPP": -6.98,
+          "pairedClusterBootstrap95PP": [
+            -16.28,
+            2.33
+          ],
+          "familiesPP": {
+            "research": -6.25,
+            "government": 0,
+            "finance": -8.33,
+            "nq-revision": -33.33
+          },
+          "familyResample95PP": [
+            -16.0,
+            -2.08
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": -7.41,
+            "government": -9.68,
+            "finance": -6.45,
+            "nq-revision": -5.0
+          },
+          "tiersPP": {
+            "source": -6.98
+          },
+          "clusters": 43
+        },
+        "header64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 43,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 43
+        },
+        "separate64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 43,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 43
+        },
+        "physical64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 43,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 43
+        },
+        "flat": {
+          "wins": 1,
+          "losses": 3,
+          "ties": 39,
+          "gainPP": -4.65,
+          "pairedClusterBootstrap95PP": [
+            -13.95,
+            4.65
+          ],
+          "familiesPP": {
+            "research": -12.5,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            -10.53,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": -6.45,
+            "finance": -6.45,
+            "nq-revision": -5.0
+          },
+          "tiersPP": {
+            "source": -4.65
+          },
+          "clusters": 43
+        },
+        "nearby": {
+          "wins": 4,
+          "losses": 4,
+          "ties": 35,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -11.63,
+            11.63
+          ],
+          "familiesPP": {
+            "research": -12.5,
+            "government": 8.33,
+            "finance": 0,
+            "nq-revision": 33.33
+          },
+          "familyResample95PP": [
+            -9.8,
+            14.29
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 7.41,
+            "government": -3.23,
+            "finance": 0,
+            "nq-revision": -2.5
+          },
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 43
+        },
+        "guarded": {
+          "wins": 1,
+          "losses": 3,
+          "ties": 39,
+          "gainPP": -4.65,
+          "pairedClusterBootstrap95PP": [
+            -13.95,
+            4.65
+          ],
+          "familiesPP": {
+            "research": -12.5,
+            "government": 0,
+            "finance": 0,
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            -10.53,
+            0.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "research": 0,
+            "government": -6.45,
+            "finance": -6.45,
+            "nq-revision": -5.0
+          },
+          "tiersPP": {
+            "source": -4.65
+          },
+          "clusters": 43
+        }
+      }
+    },
+    "900/hybridqa": {
+      "methods": {
+        "flat64": {
+          "n": 40,
+          "fullProof": 4,
+          "meanSourceTokens": 899.45
+        },
+        "nearby64": {
+          "n": 40,
+          "fullProof": 4,
+          "meanSourceTokens": 898.875
+        },
+        "header64": {
+          "n": 40,
+          "fullProof": 4,
+          "meanSourceTokens": 899.45
+        },
+        "paired64": {
+          "n": 40,
+          "fullProof": 22,
+          "meanSourceTokens": 899.25
+        },
+        "separate64": {
+          "n": 40,
+          "fullProof": 6,
+          "meanSourceTokens": 899.05
+        },
+        "physical64": {
+          "n": 40,
+          "fullProof": 7,
+          "meanSourceTokens": 899.425
+        },
+        "flat": {
+          "n": 40,
+          "fullProof": 6,
+          "meanSourceTokens": 899.175
+        },
+        "nearby": {
+          "n": 40,
+          "fullProof": 7,
+          "meanSourceTokens": 899.4
+        },
+        "guarded": {
+          "n": 40,
+          "fullProof": 13,
+          "meanSourceTokens": 898.975
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 18,
+          "losses": 0,
+          "ties": 22,
+          "gainPP": 45.0,
+          "pairedClusterBootstrap95PP": [
+            30.0,
+            60.0
+          ],
+          "familiesPP": {
+            "hybridqa": 45.0
+          },
+          "familyResample95PP": [
+            45.0,
+            45.0
+          ],
+          "tiersPP": {
+            "source": 45.0
+          },
+          "clusters": 40
+        },
+        "nearby64": {
+          "wins": 18,
+          "losses": 0,
+          "ties": 22,
+          "gainPP": 45.0,
+          "pairedClusterBootstrap95PP": [
+            30.0,
+            60.0
+          ],
+          "familiesPP": {
+            "hybridqa": 45.0
+          },
+          "familyResample95PP": [
+            45.0,
+            45.0
+          ],
+          "tiersPP": {
+            "source": 45.0
+          },
+          "clusters": 40
+        },
+        "header64": {
+          "wins": 18,
+          "losses": 0,
+          "ties": 22,
+          "gainPP": 45.0,
+          "pairedClusterBootstrap95PP": [
+            30.0,
+            60.0
+          ],
+          "familiesPP": {
+            "hybridqa": 45.0
+          },
+          "familyResample95PP": [
+            45.0,
+            45.0
+          ],
+          "tiersPP": {
+            "source": 45.0
+          },
+          "clusters": 40
+        },
+        "separate64": {
+          "wins": 17,
+          "losses": 1,
+          "ties": 22,
+          "gainPP": 40.0,
+          "pairedClusterBootstrap95PP": [
+            22.5,
+            57.5
+          ],
+          "familiesPP": {
+            "hybridqa": 40.0
+          },
+          "familyResample95PP": [
+            40.0,
+            40.0
+          ],
+          "tiersPP": {
+            "source": 40.0
+          },
+          "clusters": 40
+        },
+        "physical64": {
+          "wins": 15,
+          "losses": 0,
+          "ties": 25,
+          "gainPP": 37.5,
+          "pairedClusterBootstrap95PP": [
+            22.5,
+            52.5
+          ],
+          "familiesPP": {
+            "hybridqa": 37.5
+          },
+          "familyResample95PP": [
+            37.5,
+            37.5
+          ],
+          "tiersPP": {
+            "source": 37.5
+          },
+          "clusters": 40
+        },
+        "flat": {
+          "wins": 16,
+          "losses": 0,
+          "ties": 24,
+          "gainPP": 40.0,
+          "pairedClusterBootstrap95PP": [
+            25.0,
+            55.0
+          ],
+          "familiesPP": {
+            "hybridqa": 40.0
+          },
+          "familyResample95PP": [
+            40.0,
+            40.0
+          ],
+          "tiersPP": {
+            "source": 40.0
+          },
+          "clusters": 40
+        },
+        "nearby": {
+          "wins": 15,
+          "losses": 0,
+          "ties": 25,
+          "gainPP": 37.5,
+          "pairedClusterBootstrap95PP": [
+            22.5,
+            52.5
+          ],
+          "familiesPP": {
+            "hybridqa": 37.5
+          },
+          "familyResample95PP": [
+            37.5,
+            37.5
+          ],
+          "tiersPP": {
+            "source": 37.5
+          },
+          "clusters": 40
+        },
+        "guarded": {
+          "wins": 9,
+          "losses": 0,
+          "ties": 31,
+          "gainPP": 22.5,
+          "pairedClusterBootstrap95PP": [
+            10.0,
+            35.0
+          ],
+          "familiesPP": {
+            "hybridqa": 22.5
+          },
+          "familyResample95PP": [
+            22.5,
+            22.5
+          ],
+          "tiersPP": {
+            "source": 22.5
+          },
+          "clusters": 40
+        }
+      }
+    },
+    "900/qualified": {
+      "methods": {
+        "flat64": {
+          "n": 56,
+          "fullProof": 16,
+          "meanSourceTokens": 899.4821428571429
+        },
+        "nearby64": {
+          "n": 56,
+          "fullProof": 18,
+          "meanSourceTokens": 899.0178571428571
+        },
+        "header64": {
+          "n": 56,
+          "fullProof": 16,
+          "meanSourceTokens": 899.5357142857143
+        },
+        "paired64": {
+          "n": 56,
+          "fullProof": 34,
+          "meanSourceTokens": 899.3928571428571
+        },
+        "separate64": {
+          "n": 56,
+          "fullProof": 18,
+          "meanSourceTokens": 899.25
+        },
+        "physical64": {
+          "n": 56,
+          "fullProof": 19,
+          "meanSourceTokens": 899.5178571428571
+        },
+        "flat": {
+          "n": 56,
+          "fullProof": 16,
+          "meanSourceTokens": 899.4107142857143
+        },
+        "nearby": {
+          "n": 56,
+          "fullProof": 18,
+          "meanSourceTokens": 899.5535714285714
+        },
+        "guarded": {
+          "n": 56,
+          "fullProof": 23,
+          "meanSourceTokens": 899.2678571428571
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 18,
+          "losses": 0,
+          "ties": 38,
+          "gainPP": 32.14,
+          "pairedClusterBootstrap95PP": [
+            21.43,
+            42.86
+          ],
+          "familiesPP": {
+            "hybridqa": 45.0,
+            "finance": 0,
+            "research": 0,
+            "nq-revision": 0,
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            43.55
+          ],
+          "leaveOneFamilyOutPP": {
+            "hybridqa": 0,
+            "finance": 40.0,
+            "research": 32.73,
+            "nq-revision": 33.96,
+            "government": 32.73
+          },
+          "tiersPP": {
+            "source": 32.14
+          },
+          "clusters": 56
+        },
+        "nearby64": {
+          "wins": 18,
+          "losses": 2,
+          "ties": 36,
+          "gainPP": 28.57,
+          "pairedClusterBootstrap95PP": [
+            16.07,
+            41.07
+          ],
+          "familiesPP": {
+            "hybridqa": 45.0,
+            "finance": -9.09,
+            "research": 0,
+            "nq-revision": -33.33,
+            "government": 0
+          },
+          "familyResample95PP": [
+            -22.22,
+            43.37
+          ],
+          "leaveOneFamilyOutPP": {
+            "hybridqa": -12.5,
+            "finance": 37.78,
+            "research": 29.09,
+            "nq-revision": 32.08,
+            "government": 29.09
+          },
+          "tiersPP": {
+            "source": 28.57
+          },
+          "clusters": 56
+        },
+        "header64": {
+          "wins": 18,
+          "losses": 0,
+          "ties": 38,
+          "gainPP": 32.14,
+          "pairedClusterBootstrap95PP": [
+            21.43,
+            42.86
+          ],
+          "familiesPP": {
+            "hybridqa": 45.0,
+            "finance": 0,
+            "research": 0,
+            "nq-revision": 0,
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            43.55
+          ],
+          "leaveOneFamilyOutPP": {
+            "hybridqa": 0,
+            "finance": 40.0,
+            "research": 32.73,
+            "nq-revision": 33.96,
+            "government": 32.73
+          },
+          "tiersPP": {
+            "source": 32.14
+          },
+          "clusters": 56
+        },
+        "separate64": {
+          "wins": 17,
+          "losses": 1,
+          "ties": 38,
+          "gainPP": 28.57,
+          "pairedClusterBootstrap95PP": [
+            16.07,
+            41.07
+          ],
+          "familiesPP": {
+            "hybridqa": 40.0,
+            "finance": 0,
+            "research": 0,
+            "nq-revision": 0,
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            38.71
+          ],
+          "leaveOneFamilyOutPP": {
+            "hybridqa": 0,
+            "finance": 35.56,
+            "research": 29.09,
+            "nq-revision": 30.19,
+            "government": 29.09
+          },
+          "tiersPP": {
+            "source": 28.57
+          },
+          "clusters": 56
+        },
+        "physical64": {
+          "wins": 15,
+          "losses": 0,
+          "ties": 41,
+          "gainPP": 26.79,
+          "pairedClusterBootstrap95PP": [
+            16.07,
+            37.5
+          ],
+          "familiesPP": {
+            "hybridqa": 37.5,
+            "finance": 0,
+            "research": 0,
+            "nq-revision": 0,
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            36.29
+          ],
+          "leaveOneFamilyOutPP": {
+            "hybridqa": 0,
+            "finance": 33.33,
+            "research": 27.27,
+            "nq-revision": 28.3,
+            "government": 27.27
+          },
+          "tiersPP": {
+            "source": 26.79
+          },
+          "clusters": 56
+        },
+        "flat": {
+          "wins": 18,
+          "losses": 0,
+          "ties": 38,
+          "gainPP": 32.14,
+          "pairedClusterBootstrap95PP": [
+            21.43,
+            44.64
+          ],
+          "familiesPP": {
+            "hybridqa": 40.0,
+            "finance": 9.09,
+            "research": 0,
+            "nq-revision": 33.33,
+            "government": 0
+          },
+          "familyResample95PP": [
+            6.67,
+            39.34
+          ],
+          "leaveOneFamilyOutPP": {
+            "hybridqa": 12.5,
+            "finance": 37.78,
+            "research": 32.73,
+            "nq-revision": 32.08,
+            "government": 32.73
+          },
+          "tiersPP": {
+            "source": 32.14
+          },
+          "clusters": 56
+        },
+        "nearby": {
+          "wins": 17,
+          "losses": 1,
+          "ties": 38,
+          "gainPP": 28.57,
+          "pairedClusterBootstrap95PP": [
+            16.07,
+            41.07
+          ],
+          "familiesPP": {
+            "hybridqa": 37.5,
+            "finance": 0,
+            "research": 0,
+            "nq-revision": 33.33,
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            36.89
+          ],
+          "leaveOneFamilyOutPP": {
+            "hybridqa": 6.25,
+            "finance": 35.56,
+            "research": 29.09,
+            "nq-revision": 28.3,
+            "government": 29.09
+          },
+          "tiersPP": {
+            "source": 28.57
+          },
+          "clusters": 56
+        },
+        "guarded": {
+          "wins": 11,
+          "losses": 0,
+          "ties": 45,
+          "gainPP": 19.64,
+          "pairedClusterBootstrap95PP": [
+            10.71,
+            30.36
+          ],
+          "familiesPP": {
+            "hybridqa": 22.5,
+            "finance": 9.09,
+            "research": 0,
+            "nq-revision": 33.33,
+            "government": 0
+          },
+          "familyResample95PP": [
+            6.67,
+            24.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "hybridqa": 12.5,
+            "finance": 22.22,
+            "research": 20.0,
+            "nq-revision": 18.87,
+            "government": 20.0
+          },
+          "tiersPP": {
+            "source": 19.64
+          },
+          "clusters": 56
+        }
+      }
+    },
+    "900/link-enriched": {
+      "methods": {
+        "flat64": {
+          "n": 40,
+          "fullProof": 4,
+          "meanSourceTokens": 899.45
+        },
+        "nearby64": {
+          "n": 40,
+          "fullProof": 4,
+          "meanSourceTokens": 898.875
+        },
+        "header64": {
+          "n": 40,
+          "fullProof": 4,
+          "meanSourceTokens": 899.45
+        },
+        "paired64": {
+          "n": 40,
+          "fullProof": 22,
+          "meanSourceTokens": 899.25
+        },
+        "separate64": {
+          "n": 40,
+          "fullProof": 6,
+          "meanSourceTokens": 899.05
+        },
+        "physical64": {
+          "n": 40,
+          "fullProof": 7,
+          "meanSourceTokens": 899.425
+        },
+        "flat": {
+          "n": 40,
+          "fullProof": 6,
+          "meanSourceTokens": 899.175
+        },
+        "nearby": {
+          "n": 40,
+          "fullProof": 7,
+          "meanSourceTokens": 899.4
+        },
+        "guarded": {
+          "n": 40,
+          "fullProof": 13,
+          "meanSourceTokens": 898.975
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 18,
+          "losses": 0,
+          "ties": 22,
+          "gainPP": 45.0,
+          "pairedClusterBootstrap95PP": [
+            30.0,
+            60.0
+          ],
+          "familiesPP": {
+            "hybridqa": 45.0
+          },
+          "familyResample95PP": [
+            45.0,
+            45.0
+          ],
+          "tiersPP": {
+            "source": 45.0
+          },
+          "clusters": 40
+        },
+        "nearby64": {
+          "wins": 18,
+          "losses": 0,
+          "ties": 22,
+          "gainPP": 45.0,
+          "pairedClusterBootstrap95PP": [
+            30.0,
+            60.0
+          ],
+          "familiesPP": {
+            "hybridqa": 45.0
+          },
+          "familyResample95PP": [
+            45.0,
+            45.0
+          ],
+          "tiersPP": {
+            "source": 45.0
+          },
+          "clusters": 40
+        },
+        "header64": {
+          "wins": 18,
+          "losses": 0,
+          "ties": 22,
+          "gainPP": 45.0,
+          "pairedClusterBootstrap95PP": [
+            30.0,
+            60.0
+          ],
+          "familiesPP": {
+            "hybridqa": 45.0
+          },
+          "familyResample95PP": [
+            45.0,
+            45.0
+          ],
+          "tiersPP": {
+            "source": 45.0
+          },
+          "clusters": 40
+        },
+        "separate64": {
+          "wins": 17,
+          "losses": 1,
+          "ties": 22,
+          "gainPP": 40.0,
+          "pairedClusterBootstrap95PP": [
+            22.5,
+            57.5
+          ],
+          "familiesPP": {
+            "hybridqa": 40.0
+          },
+          "familyResample95PP": [
+            40.0,
+            40.0
+          ],
+          "tiersPP": {
+            "source": 40.0
+          },
+          "clusters": 40
+        },
+        "physical64": {
+          "wins": 15,
+          "losses": 0,
+          "ties": 25,
+          "gainPP": 37.5,
+          "pairedClusterBootstrap95PP": [
+            22.5,
+            52.5
+          ],
+          "familiesPP": {
+            "hybridqa": 37.5
+          },
+          "familyResample95PP": [
+            37.5,
+            37.5
+          ],
+          "tiersPP": {
+            "source": 37.5
+          },
+          "clusters": 40
+        },
+        "flat": {
+          "wins": 16,
+          "losses": 0,
+          "ties": 24,
+          "gainPP": 40.0,
+          "pairedClusterBootstrap95PP": [
+            25.0,
+            55.0
+          ],
+          "familiesPP": {
+            "hybridqa": 40.0
+          },
+          "familyResample95PP": [
+            40.0,
+            40.0
+          ],
+          "tiersPP": {
+            "source": 40.0
+          },
+          "clusters": 40
+        },
+        "nearby": {
+          "wins": 15,
+          "losses": 0,
+          "ties": 25,
+          "gainPP": 37.5,
+          "pairedClusterBootstrap95PP": [
+            22.5,
+            52.5
+          ],
+          "familiesPP": {
+            "hybridqa": 37.5
+          },
+          "familyResample95PP": [
+            37.5,
+            37.5
+          ],
+          "tiersPP": {
+            "source": 37.5
+          },
+          "clusters": 40
+        },
+        "guarded": {
+          "wins": 9,
+          "losses": 0,
+          "ties": 31,
+          "gainPP": 22.5,
+          "pairedClusterBootstrap95PP": [
+            10.0,
+            35.0
+          ],
+          "familiesPP": {
+            "hybridqa": 22.5
+          },
+          "familyResample95PP": [
+            22.5,
+            22.5
+          ],
+          "tiersPP": {
+            "source": 22.5
+          },
+          "clusters": 40
+        }
+      }
+    },
+    "1900/hybridqa": {
+      "methods": {
+        "flat64": {
+          "n": 40,
+          "fullProof": 8,
+          "meanSourceTokens": 1899.55
+        },
+        "nearby64": {
+          "n": 40,
+          "fullProof": 8,
+          "meanSourceTokens": 1898.3
+        },
+        "header64": {
+          "n": 40,
+          "fullProof": 8,
+          "meanSourceTokens": 1899.15
+        },
+        "paired64": {
+          "n": 40,
+          "fullProof": 28,
+          "meanSourceTokens": 1898.875
+        },
+        "separate64": {
+          "n": 40,
+          "fullProof": 15,
+          "meanSourceTokens": 1898.875
+        },
+        "physical64": {
+          "n": 40,
+          "fullProof": 10,
+          "meanSourceTokens": 1898.425
+        },
+        "flat": {
+          "n": 40,
+          "fullProof": 8,
+          "meanSourceTokens": 1899.25
+        },
+        "nearby": {
+          "n": 40,
+          "fullProof": 7,
+          "meanSourceTokens": 1898.625
+        },
+        "guarded": {
+          "n": 40,
+          "fullProof": 15,
+          "meanSourceTokens": 1899.6
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 20,
+          "losses": 0,
+          "ties": 20,
+          "gainPP": 50.0,
+          "pairedClusterBootstrap95PP": [
+            35.0,
+            65.0
+          ],
+          "familiesPP": {
+            "hybridqa": 50.0
+          },
+          "familyResample95PP": [
+            50.0,
+            50.0
+          ],
+          "tiersPP": {
+            "source": 50.0
+          },
+          "clusters": 40
+        },
+        "nearby64": {
+          "wins": 21,
+          "losses": 1,
+          "ties": 18,
+          "gainPP": 50.0,
+          "pairedClusterBootstrap95PP": [
+            32.5,
+            67.5
+          ],
+          "familiesPP": {
+            "hybridqa": 50.0
+          },
+          "familyResample95PP": [
+            50.0,
+            50.0
+          ],
+          "tiersPP": {
+            "source": 50.0
+          },
+          "clusters": 40
+        },
+        "header64": {
+          "wins": 20,
+          "losses": 0,
+          "ties": 20,
+          "gainPP": 50.0,
+          "pairedClusterBootstrap95PP": [
+            35.0,
+            65.0
+          ],
+          "familiesPP": {
+            "hybridqa": 50.0
+          },
+          "familyResample95PP": [
+            50.0,
+            50.0
+          ],
+          "tiersPP": {
+            "source": 50.0
+          },
+          "clusters": 40
+        },
+        "separate64": {
+          "wins": 13,
+          "losses": 0,
+          "ties": 27,
+          "gainPP": 32.5,
+          "pairedClusterBootstrap95PP": [
+            17.5,
+            47.5
+          ],
+          "familiesPP": {
+            "hybridqa": 32.5
+          },
+          "familyResample95PP": [
+            32.5,
+            32.5
+          ],
+          "tiersPP": {
+            "source": 32.5
+          },
+          "clusters": 40
+        },
+        "physical64": {
+          "wins": 18,
+          "losses": 0,
+          "ties": 22,
+          "gainPP": 45.0,
+          "pairedClusterBootstrap95PP": [
+            30.0,
+            60.0
+          ],
+          "familiesPP": {
+            "hybridqa": 45.0
+          },
+          "familyResample95PP": [
+            45.0,
+            45.0
+          ],
+          "tiersPP": {
+            "source": 45.0
+          },
+          "clusters": 40
+        },
+        "flat": {
+          "wins": 20,
+          "losses": 0,
+          "ties": 20,
+          "gainPP": 50.0,
+          "pairedClusterBootstrap95PP": [
+            35.0,
+            65.0
+          ],
+          "familiesPP": {
+            "hybridqa": 50.0
+          },
+          "familyResample95PP": [
+            50.0,
+            50.0
+          ],
+          "tiersPP": {
+            "source": 50.0
+          },
+          "clusters": 40
+        },
+        "nearby": {
+          "wins": 21,
+          "losses": 0,
+          "ties": 19,
+          "gainPP": 52.5,
+          "pairedClusterBootstrap95PP": [
+            37.5,
+            67.5
+          ],
+          "familiesPP": {
+            "hybridqa": 52.5
+          },
+          "familyResample95PP": [
+            52.5,
+            52.5
+          ],
+          "tiersPP": {
+            "source": 52.5
+          },
+          "clusters": 40
+        },
+        "guarded": {
+          "wins": 13,
+          "losses": 0,
+          "ties": 27,
+          "gainPP": 32.5,
+          "pairedClusterBootstrap95PP": [
+            17.5,
+            47.5
+          ],
+          "familiesPP": {
+            "hybridqa": 32.5
+          },
+          "familyResample95PP": [
+            32.5,
+            32.5
+          ],
+          "tiersPP": {
+            "source": 32.5
+          },
+          "clusters": 40
+        }
+      }
+    },
+    "1900/qualified": {
+      "methods": {
+        "flat64": {
+          "n": 56,
+          "fullProof": 20,
+          "meanSourceTokens": 1899.1964285714287
+        },
+        "nearby64": {
+          "n": 56,
+          "fullProof": 22,
+          "meanSourceTokens": 1898.375
+        },
+        "header64": {
+          "n": 56,
+          "fullProof": 20,
+          "meanSourceTokens": 1899.3035714285713
+        },
+        "paired64": {
+          "n": 56,
+          "fullProof": 40,
+          "meanSourceTokens": 1898.9107142857142
+        },
+        "separate64": {
+          "n": 56,
+          "fullProof": 27,
+          "meanSourceTokens": 1898.9107142857142
+        },
+        "physical64": {
+          "n": 56,
+          "fullProof": 22,
+          "meanSourceTokens": 1898.5892857142858
+        },
+        "flat": {
+          "n": 56,
+          "fullProof": 20,
+          "meanSourceTokens": 1899.4107142857142
+        },
+        "nearby": {
+          "n": 56,
+          "fullProof": 18,
+          "meanSourceTokens": 1898.875
+        },
+        "guarded": {
+          "n": 56,
+          "fullProof": 27,
+          "meanSourceTokens": 1899.6607142857142
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 20,
+          "losses": 0,
+          "ties": 36,
+          "gainPP": 35.71,
+          "pairedClusterBootstrap95PP": [
+            25.0,
+            46.43
+          ],
+          "familiesPP": {
+            "hybridqa": 50.0,
+            "finance": 0,
+            "research": 0,
+            "nq-revision": 0,
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            48.39
+          ],
+          "leaveOneFamilyOutPP": {
+            "hybridqa": 0,
+            "finance": 44.44,
+            "research": 36.36,
+            "nq-revision": 37.74,
+            "government": 36.36
+          },
+          "tiersPP": {
+            "source": 35.71
+          },
+          "clusters": 56
+        },
+        "nearby64": {
+          "wins": 21,
+          "losses": 3,
+          "ties": 32,
+          "gainPP": 32.14,
+          "pairedClusterBootstrap95PP": [
+            17.86,
+            44.64
+          ],
+          "familiesPP": {
+            "hybridqa": 50.0,
+            "finance": -9.09,
+            "research": 0,
+            "nq-revision": -33.33,
+            "government": 0
+          },
+          "familyResample95PP": [
+            -22.22,
+            48.19
+          ],
+          "leaveOneFamilyOutPP": {
+            "hybridqa": -12.5,
+            "finance": 42.22,
+            "research": 32.73,
+            "nq-revision": 35.85,
+            "government": 32.73
+          },
+          "tiersPP": {
+            "source": 32.14
+          },
+          "clusters": 56
+        },
+        "header64": {
+          "wins": 20,
+          "losses": 0,
+          "ties": 36,
+          "gainPP": 35.71,
+          "pairedClusterBootstrap95PP": [
+            25.0,
+            46.43
+          ],
+          "familiesPP": {
+            "hybridqa": 50.0,
+            "finance": 0,
+            "research": 0,
+            "nq-revision": 0,
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            48.39
+          ],
+          "leaveOneFamilyOutPP": {
+            "hybridqa": 0,
+            "finance": 44.44,
+            "research": 36.36,
+            "nq-revision": 37.74,
+            "government": 36.36
+          },
+          "tiersPP": {
+            "source": 35.71
+          },
+          "clusters": 56
+        },
+        "separate64": {
+          "wins": 13,
+          "losses": 0,
+          "ties": 43,
+          "gainPP": 23.21,
+          "pairedClusterBootstrap95PP": [
+            12.5,
+            33.93
+          ],
+          "familiesPP": {
+            "hybridqa": 32.5,
+            "finance": 0,
+            "research": 0,
+            "nq-revision": 0,
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            31.45
+          ],
+          "leaveOneFamilyOutPP": {
+            "hybridqa": 0,
+            "finance": 28.89,
+            "research": 23.64,
+            "nq-revision": 24.53,
+            "government": 23.64
+          },
+          "tiersPP": {
+            "source": 23.21
+          },
+          "clusters": 56
+        },
+        "physical64": {
+          "wins": 18,
+          "losses": 0,
+          "ties": 38,
+          "gainPP": 32.14,
+          "pairedClusterBootstrap95PP": [
+            21.43,
+            42.86
+          ],
+          "familiesPP": {
+            "hybridqa": 45.0,
+            "finance": 0,
+            "research": 0,
+            "nq-revision": 0,
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            43.55
+          ],
+          "leaveOneFamilyOutPP": {
+            "hybridqa": 0,
+            "finance": 40.0,
+            "research": 32.73,
+            "nq-revision": 33.96,
+            "government": 32.73
+          },
+          "tiersPP": {
+            "source": 32.14
+          },
+          "clusters": 56
+        },
+        "flat": {
+          "wins": 20,
+          "losses": 0,
+          "ties": 36,
+          "gainPP": 35.71,
+          "pairedClusterBootstrap95PP": [
+            25.0,
+            46.43
+          ],
+          "familiesPP": {
+            "hybridqa": 50.0,
+            "finance": 0,
+            "research": 0,
+            "nq-revision": 0,
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            48.39
+          ],
+          "leaveOneFamilyOutPP": {
+            "hybridqa": 0,
+            "finance": 44.44,
+            "research": 36.36,
+            "nq-revision": 37.74,
+            "government": 36.36
+          },
+          "tiersPP": {
+            "source": 35.71
+          },
+          "clusters": 56
+        },
+        "nearby": {
+          "wins": 23,
+          "losses": 1,
+          "ties": 32,
+          "gainPP": 39.29,
+          "pairedClusterBootstrap95PP": [
+            26.79,
+            51.79
+          ],
+          "familiesPP": {
+            "hybridqa": 52.5,
+            "finance": 0,
+            "research": 0,
+            "nq-revision": 33.33,
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            51.61
+          ],
+          "leaveOneFamilyOutPP": {
+            "hybridqa": 6.25,
+            "finance": 48.89,
+            "research": 40.0,
+            "nq-revision": 39.62,
+            "government": 40.0
+          },
+          "tiersPP": {
+            "source": 39.29
+          },
+          "clusters": 56
+        },
+        "guarded": {
+          "wins": 13,
+          "losses": 0,
+          "ties": 43,
+          "gainPP": 23.21,
+          "pairedClusterBootstrap95PP": [
+            12.5,
+            33.93
+          ],
+          "familiesPP": {
+            "hybridqa": 32.5,
+            "finance": 0,
+            "research": 0,
+            "nq-revision": 0,
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            31.45
+          ],
+          "leaveOneFamilyOutPP": {
+            "hybridqa": 0,
+            "finance": 28.89,
+            "research": 23.64,
+            "nq-revision": 24.53,
+            "government": 23.64
+          },
+          "tiersPP": {
+            "source": 23.21
+          },
+          "clusters": 56
+        }
+      }
+    },
+    "1900/link-enriched": {
+      "methods": {
+        "flat64": {
+          "n": 40,
+          "fullProof": 8,
+          "meanSourceTokens": 1899.55
+        },
+        "nearby64": {
+          "n": 40,
+          "fullProof": 8,
+          "meanSourceTokens": 1898.3
+        },
+        "header64": {
+          "n": 40,
+          "fullProof": 8,
+          "meanSourceTokens": 1899.15
+        },
+        "paired64": {
+          "n": 40,
+          "fullProof": 28,
+          "meanSourceTokens": 1898.875
+        },
+        "separate64": {
+          "n": 40,
+          "fullProof": 15,
+          "meanSourceTokens": 1898.875
+        },
+        "physical64": {
+          "n": 40,
+          "fullProof": 10,
+          "meanSourceTokens": 1898.425
+        },
+        "flat": {
+          "n": 40,
+          "fullProof": 8,
+          "meanSourceTokens": 1899.25
+        },
+        "nearby": {
+          "n": 40,
+          "fullProof": 7,
+          "meanSourceTokens": 1898.625
+        },
+        "guarded": {
+          "n": 40,
+          "fullProof": 15,
+          "meanSourceTokens": 1899.6
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 20,
+          "losses": 0,
+          "ties": 20,
+          "gainPP": 50.0,
+          "pairedClusterBootstrap95PP": [
+            35.0,
+            65.0
+          ],
+          "familiesPP": {
+            "hybridqa": 50.0
+          },
+          "familyResample95PP": [
+            50.0,
+            50.0
+          ],
+          "tiersPP": {
+            "source": 50.0
+          },
+          "clusters": 40
+        },
+        "nearby64": {
+          "wins": 21,
+          "losses": 1,
+          "ties": 18,
+          "gainPP": 50.0,
+          "pairedClusterBootstrap95PP": [
+            32.5,
+            67.5
+          ],
+          "familiesPP": {
+            "hybridqa": 50.0
+          },
+          "familyResample95PP": [
+            50.0,
+            50.0
+          ],
+          "tiersPP": {
+            "source": 50.0
+          },
+          "clusters": 40
+        },
+        "header64": {
+          "wins": 20,
+          "losses": 0,
+          "ties": 20,
+          "gainPP": 50.0,
+          "pairedClusterBootstrap95PP": [
+            35.0,
+            65.0
+          ],
+          "familiesPP": {
+            "hybridqa": 50.0
+          },
+          "familyResample95PP": [
+            50.0,
+            50.0
+          ],
+          "tiersPP": {
+            "source": 50.0
+          },
+          "clusters": 40
+        },
+        "separate64": {
+          "wins": 13,
+          "losses": 0,
+          "ties": 27,
+          "gainPP": 32.5,
+          "pairedClusterBootstrap95PP": [
+            17.5,
+            47.5
+          ],
+          "familiesPP": {
+            "hybridqa": 32.5
+          },
+          "familyResample95PP": [
+            32.5,
+            32.5
+          ],
+          "tiersPP": {
+            "source": 32.5
+          },
+          "clusters": 40
+        },
+        "physical64": {
+          "wins": 18,
+          "losses": 0,
+          "ties": 22,
+          "gainPP": 45.0,
+          "pairedClusterBootstrap95PP": [
+            30.0,
+            60.0
+          ],
+          "familiesPP": {
+            "hybridqa": 45.0
+          },
+          "familyResample95PP": [
+            45.0,
+            45.0
+          ],
+          "tiersPP": {
+            "source": 45.0
+          },
+          "clusters": 40
+        },
+        "flat": {
+          "wins": 20,
+          "losses": 0,
+          "ties": 20,
+          "gainPP": 50.0,
+          "pairedClusterBootstrap95PP": [
+            35.0,
+            65.0
+          ],
+          "familiesPP": {
+            "hybridqa": 50.0
+          },
+          "familyResample95PP": [
+            50.0,
+            50.0
+          ],
+          "tiersPP": {
+            "source": 50.0
+          },
+          "clusters": 40
+        },
+        "nearby": {
+          "wins": 21,
+          "losses": 0,
+          "ties": 19,
+          "gainPP": 52.5,
+          "pairedClusterBootstrap95PP": [
+            37.5,
+            67.5
+          ],
+          "familiesPP": {
+            "hybridqa": 52.5
+          },
+          "familyResample95PP": [
+            52.5,
+            52.5
+          ],
+          "tiersPP": {
+            "source": 52.5
+          },
+          "clusters": 40
+        },
+        "guarded": {
+          "wins": 13,
+          "losses": 0,
+          "ties": 27,
+          "gainPP": 32.5,
+          "pairedClusterBootstrap95PP": [
+            17.5,
+            47.5
+          ],
+          "familiesPP": {
+            "hybridqa": 32.5
+          },
+          "familyResample95PP": [
+            32.5,
+            32.5
+          ],
+          "tiersPP": {
+            "source": 32.5
+          },
+          "clusters": 40
+        }
+      }
+    },
+    "900/government": {
+      "methods": {
+        "flat64": {
+          "n": 12,
+          "fullProof": 12,
+          "meanSourceTokens": 900
+        },
+        "nearby64": {
+          "n": 12,
+          "fullProof": 12,
+          "meanSourceTokens": 900
+        },
+        "header64": {
+          "n": 12,
+          "fullProof": 12,
+          "meanSourceTokens": 896.3333333333334
+        },
+        "paired64": {
+          "n": 12,
+          "fullProof": 12,
+          "meanSourceTokens": 896.3333333333334
+        },
+        "separate64": {
+          "n": 12,
+          "fullProof": 12,
+          "meanSourceTokens": 896.3333333333334
+        },
+        "physical64": {
+          "n": 12,
+          "fullProof": 12,
+          "meanSourceTokens": 896.3333333333334
+        },
+        "flat": {
+          "n": 12,
+          "fullProof": 11,
+          "meanSourceTokens": 900
+        },
+        "nearby": {
+          "n": 12,
+          "fullProof": 11,
+          "meanSourceTokens": 900
+        },
+        "guarded": {
+          "n": 12,
+          "fullProof": 11,
+          "meanSourceTokens": 900
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "nearby64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "header64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "separate64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "physical64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "flat": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 11,
+          "gainPP": 8.33,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            25.0
+          ],
+          "familiesPP": {
+            "government": 8.33
+          },
+          "familyResample95PP": [
+            8.33,
+            8.33
+          ],
+          "tiersPP": {
+            "source": 8.33
+          },
+          "clusters": 12
+        },
+        "nearby": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 11,
+          "gainPP": 8.33,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            25.0
+          ],
+          "familiesPP": {
+            "government": 8.33
+          },
+          "familyResample95PP": [
+            8.33,
+            8.33
+          ],
+          "tiersPP": {
+            "source": 8.33
+          },
+          "clusters": 12
+        },
+        "guarded": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 11,
+          "gainPP": 8.33,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            25.0
+          ],
+          "familiesPP": {
+            "government": 8.33
+          },
+          "familyResample95PP": [
+            8.33,
+            8.33
+          ],
+          "tiersPP": {
+            "source": 8.33
+          },
+          "clusters": 12
+        }
+      }
+    },
+    "1900/government": {
+      "methods": {
+        "flat64": {
+          "n": 12,
+          "fullProof": 12,
+          "meanSourceTokens": 1897.6666666666667
+        },
+        "nearby64": {
+          "n": 12,
+          "fullProof": 12,
+          "meanSourceTokens": 1898.8333333333333
+        },
+        "header64": {
+          "n": 12,
+          "fullProof": 12,
+          "meanSourceTokens": 1899.5
+        },
+        "paired64": {
+          "n": 12,
+          "fullProof": 12,
+          "meanSourceTokens": 1899.5
+        },
+        "separate64": {
+          "n": 12,
+          "fullProof": 12,
+          "meanSourceTokens": 1899.5
+        },
+        "physical64": {
+          "n": 12,
+          "fullProof": 12,
+          "meanSourceTokens": 1899.5
+        },
+        "flat": {
+          "n": 12,
+          "fullProof": 12,
+          "meanSourceTokens": 1899.0833333333333
+        },
+        "nearby": {
+          "n": 12,
+          "fullProof": 11,
+          "meanSourceTokens": 1900
+        },
+        "guarded": {
+          "n": 12,
+          "fullProof": 12,
+          "meanSourceTokens": 1899.0833333333333
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "nearby64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "header64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "separate64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "physical64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "nearby": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 11,
+          "gainPP": 8.33,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            25.0
+          ],
+          "familiesPP": {
+            "government": 8.33
+          },
+          "familyResample95PP": [
+            8.33,
+            8.33
+          ],
+          "tiersPP": {
+            "source": 8.33
+          },
+          "clusters": 12
+        },
+        "guarded": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "government": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        }
+      }
+    },
+    "900/finance": {
+      "methods": {
+        "flat64": {
+          "n": 12,
+          "fullProof": 9,
+          "meanSourceTokens": 899.4166666666666
+        },
+        "nearby64": {
+          "n": 12,
+          "fullProof": 10,
+          "meanSourceTokens": 899.1666666666666
+        },
+        "header64": {
+          "n": 12,
+          "fullProof": 9,
+          "meanSourceTokens": 900
+        },
+        "paired64": {
+          "n": 12,
+          "fullProof": 9,
+          "meanSourceTokens": 900
+        },
+        "separate64": {
+          "n": 12,
+          "fullProof": 9,
+          "meanSourceTokens": 900
+        },
+        "physical64": {
+          "n": 12,
+          "fullProof": 9,
+          "meanSourceTokens": 900
+        },
+        "flat": {
+          "n": 12,
+          "fullProof": 8,
+          "meanSourceTokens": 900
+        },
+        "nearby": {
+          "n": 12,
+          "fullProof": 9,
+          "meanSourceTokens": 899.9166666666666
+        },
+        "guarded": {
+          "n": 12,
+          "fullProof": 8,
+          "meanSourceTokens": 900
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "nearby64": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 11,
+          "gainPP": -8.33,
+          "pairedClusterBootstrap95PP": [
+            -25.0,
+            0.0
+          ],
+          "familiesPP": {
+            "finance": -8.33
+          },
+          "familyResample95PP": [
+            -8.33,
+            -8.33
+          ],
+          "tiersPP": {
+            "source": -8.33
+          },
+          "clusters": 12
+        },
+        "header64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "separate64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "physical64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "flat": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 11,
+          "gainPP": 8.33,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            25.0
+          ],
+          "familiesPP": {
+            "finance": 8.33
+          },
+          "familyResample95PP": [
+            8.33,
+            8.33
+          ],
+          "tiersPP": {
+            "source": 8.33
+          },
+          "clusters": 12
+        },
+        "nearby": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 10,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -25.0,
+            25.0
+          ],
+          "familiesPP": {
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "guarded": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 11,
+          "gainPP": 8.33,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            25.0
+          ],
+          "familiesPP": {
+            "finance": 8.33
+          },
+          "familyResample95PP": [
+            8.33,
+            8.33
+          ],
+          "tiersPP": {
+            "source": 8.33
+          },
+          "clusters": 12
+        }
+      }
+    },
+    "1900/finance": {
+      "methods": {
+        "flat64": {
+          "n": 12,
+          "fullProof": 9,
+          "meanSourceTokens": 1898.5
+        },
+        "nearby64": {
+          "n": 12,
+          "fullProof": 10,
+          "meanSourceTokens": 1899.25
+        },
+        "header64": {
+          "n": 12,
+          "fullProof": 9,
+          "meanSourceTokens": 1898.3333333333333
+        },
+        "paired64": {
+          "n": 12,
+          "fullProof": 9,
+          "meanSourceTokens": 1897.4166666666667
+        },
+        "separate64": {
+          "n": 12,
+          "fullProof": 9,
+          "meanSourceTokens": 1897.4166666666667
+        },
+        "physical64": {
+          "n": 12,
+          "fullProof": 9,
+          "meanSourceTokens": 1897.4166666666667
+        },
+        "flat": {
+          "n": 12,
+          "fullProof": 9,
+          "meanSourceTokens": 1899.75
+        },
+        "nearby": {
+          "n": 12,
+          "fullProof": 9,
+          "meanSourceTokens": 1900
+        },
+        "guarded": {
+          "n": 12,
+          "fullProof": 9,
+          "meanSourceTokens": 1899.75
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "nearby64": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 11,
+          "gainPP": -8.33,
+          "pairedClusterBootstrap95PP": [
+            -25.0,
+            0.0
+          ],
+          "familiesPP": {
+            "finance": -8.33
+          },
+          "familyResample95PP": [
+            -8.33,
+            -8.33
+          ],
+          "tiersPP": {
+            "source": -8.33
+          },
+          "clusters": 12
+        },
+        "header64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "separate64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "physical64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "nearby": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 10,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            -25.0,
+            25.0
+          ],
+          "familiesPP": {
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        },
+        "guarded": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 12,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 12
+        }
+      }
+    },
+    "900/nq-revision": {
+      "methods": {
+        "flat64": {
+          "n": 3,
+          "fullProof": 2,
+          "meanSourceTokens": 900
+        },
+        "nearby64": {
+          "n": 3,
+          "fullProof": 3,
+          "meanSourceTokens": 900
+        },
+        "header64": {
+          "n": 3,
+          "fullProof": 2,
+          "meanSourceTokens": 898.6666666666666
+        },
+        "paired64": {
+          "n": 3,
+          "fullProof": 2,
+          "meanSourceTokens": 898.6666666666666
+        },
+        "separate64": {
+          "n": 3,
+          "fullProof": 2,
+          "meanSourceTokens": 898.6666666666666
+        },
+        "physical64": {
+          "n": 3,
+          "fullProof": 2,
+          "meanSourceTokens": 898.6666666666666
+        },
+        "flat": {
+          "n": 3,
+          "fullProof": 1,
+          "meanSourceTokens": 900
+        },
+        "nearby": {
+          "n": 3,
+          "fullProof": 1,
+          "meanSourceTokens": 900
+        },
+        "guarded": {
+          "n": 3,
+          "fullProof": 1,
+          "meanSourceTokens": 900
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 3,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 3
+        },
+        "nearby64": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 2,
+          "gainPP": -33.33,
+          "pairedClusterBootstrap95PP": [
+            -100.0,
+            0.0
+          ],
+          "familiesPP": {
+            "nq-revision": -33.33
+          },
+          "familyResample95PP": [
+            -33.33,
+            -33.33
+          ],
+          "tiersPP": {
+            "source": -33.33
+          },
+          "clusters": 3
+        },
+        "header64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 3,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 3
+        },
+        "separate64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 3,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 3
+        },
+        "physical64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 3,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 3
+        },
+        "flat": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 2,
+          "gainPP": 33.33,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            100.0
+          ],
+          "familiesPP": {
+            "nq-revision": 33.33
+          },
+          "familyResample95PP": [
+            33.33,
+            33.33
+          ],
+          "tiersPP": {
+            "source": 33.33
+          },
+          "clusters": 3
+        },
+        "nearby": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 2,
+          "gainPP": 33.33,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            100.0
+          ],
+          "familiesPP": {
+            "nq-revision": 33.33
+          },
+          "familyResample95PP": [
+            33.33,
+            33.33
+          ],
+          "tiersPP": {
+            "source": 33.33
+          },
+          "clusters": 3
+        },
+        "guarded": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 2,
+          "gainPP": 33.33,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            100.0
+          ],
+          "familiesPP": {
+            "nq-revision": 33.33
+          },
+          "familyResample95PP": [
+            33.33,
+            33.33
+          ],
+          "tiersPP": {
+            "source": 33.33
+          },
+          "clusters": 3
+        }
+      }
+    },
+    "1900/nq-revision": {
+      "methods": {
+        "flat64": {
+          "n": 3,
+          "fullProof": 2,
+          "meanSourceTokens": 1900
+        },
+        "nearby64": {
+          "n": 3,
+          "fullProof": 3,
+          "meanSourceTokens": 1900
+        },
+        "header64": {
+          "n": 3,
+          "fullProof": 2,
+          "meanSourceTokens": 1900
+        },
+        "paired64": {
+          "n": 3,
+          "fullProof": 2,
+          "meanSourceTokens": 1900
+        },
+        "separate64": {
+          "n": 3,
+          "fullProof": 2,
+          "meanSourceTokens": 1900
+        },
+        "physical64": {
+          "n": 3,
+          "fullProof": 2,
+          "meanSourceTokens": 1900
+        },
+        "flat": {
+          "n": 3,
+          "fullProof": 2,
+          "meanSourceTokens": 1900
+        },
+        "nearby": {
+          "n": 3,
+          "fullProof": 1,
+          "meanSourceTokens": 1900
+        },
+        "guarded": {
+          "n": 3,
+          "fullProof": 2,
+          "meanSourceTokens": 1900
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 3,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 3
+        },
+        "nearby64": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 2,
+          "gainPP": -33.33,
+          "pairedClusterBootstrap95PP": [
+            -100.0,
+            0.0
+          ],
+          "familiesPP": {
+            "nq-revision": -33.33
+          },
+          "familyResample95PP": [
+            -33.33,
+            -33.33
+          ],
+          "tiersPP": {
+            "source": -33.33
+          },
+          "clusters": 3
+        },
+        "header64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 3,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 3
+        },
+        "separate64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 3,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 3
+        },
+        "physical64": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 3,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 3
+        },
+        "flat": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 3,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 3
+        },
+        "nearby": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 2,
+          "gainPP": 33.33,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            100.0
+          ],
+          "familiesPP": {
+            "nq-revision": 33.33
+          },
+          "familyResample95PP": [
+            33.33,
+            33.33
+          ],
+          "tiersPP": {
+            "source": 33.33
+          },
+          "clusters": 3
+        },
+        "guarded": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 3,
+          "gainPP": 0.0,
+          "pairedClusterBootstrap95PP": [
+            0.0,
+            0.0
+          ],
+          "familiesPP": {
+            "nq-revision": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            0.0
+          ],
+          "tiersPP": {
+            "source": 0
+          },
+          "clusters": 3
+        }
+      }
+    },
+    "900/B": {
+      "methods": {
+        "flat64": {
+          "n": 41,
+          "fullProof": 11,
+          "meanSourceTokens": 897.5121951219512
+        },
+        "nearby64": {
+          "n": 41,
+          "fullProof": 12,
+          "meanSourceTokens": 898.2682926829268
+        },
+        "header64": {
+          "n": 41,
+          "fullProof": 12,
+          "meanSourceTokens": 898.4146341463414
+        },
+        "paired64": {
+          "n": 41,
+          "fullProof": 23,
+          "meanSourceTokens": 898.3658536585366
+        },
+        "separate64": {
+          "n": 41,
+          "fullProof": 13,
+          "meanSourceTokens": 898.1951219512196
+        },
+        "physical64": {
+          "n": 41,
+          "fullProof": 13,
+          "meanSourceTokens": 898.390243902439
+        },
+        "flat": {
+          "n": 41,
+          "fullProof": 12,
+          "meanSourceTokens": 898.6585365853658
+        },
+        "nearby": {
+          "n": 41,
+          "fullProof": 14,
+          "meanSourceTokens": 898.7560975609756
+        },
+        "guarded": {
+          "n": 41,
+          "fullProof": 18,
+          "meanSourceTokens": 898.5853658536586
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 12,
+          "losses": 0,
+          "ties": 29,
+          "gainPP": 29.27,
+          "pairedClusterBootstrap95PP": [
+            17.07,
+            41.46
+          ],
+          "familiesPP": {
+            "government": 0,
+            "hybridqa": 55.0,
+            "nq-revision": 0,
+            "research": 12.5,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            49.25
+          ],
+          "leaveOneFamilyOutPP": {
+            "government": 34.29,
+            "hybridqa": 4.76,
+            "nq-revision": 30.0,
+            "research": 33.33,
+            "finance": 34.29
+          },
+          "tiersPP": {
+            "source": 29.27
+          },
+          "clusters": 41
+        },
+        "nearby64": {
+          "wins": 12,
+          "losses": 1,
+          "ties": 28,
+          "gainPP": 26.83,
+          "pairedClusterBootstrap95PP": [
+            14.63,
+            39.02
+          ],
+          "familiesPP": {
+            "government": 0,
+            "hybridqa": 55.0,
+            "nq-revision": -100,
+            "research": 12.5,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            -11.76,
+            47.76
+          ],
+          "leaveOneFamilyOutPP": {
+            "government": 31.43,
+            "hybridqa": 0,
+            "nq-revision": 30.0,
+            "research": 30.3,
+            "finance": 31.43
+          },
+          "tiersPP": {
+            "source": 26.83
+          },
+          "clusters": 41
+        },
+        "header64": {
+          "wins": 11,
+          "losses": 0,
+          "ties": 30,
+          "gainPP": 26.83,
+          "pairedClusterBootstrap95PP": [
+            17.07,
+            36.59
+          ],
+          "familiesPP": {
+            "government": 0,
+            "hybridqa": 55.0,
+            "nq-revision": 0,
+            "research": 0,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            49.25
+          ],
+          "leaveOneFamilyOutPP": {
+            "government": 31.43,
+            "hybridqa": 0,
+            "nq-revision": 27.5,
+            "research": 33.33,
+            "finance": 31.43
+          },
+          "tiersPP": {
+            "source": 26.83
+          },
+          "clusters": 41
+        },
+        "separate64": {
+          "wins": 10,
+          "losses": 0,
+          "ties": 31,
+          "gainPP": 24.39,
+          "pairedClusterBootstrap95PP": [
+            14.63,
+            34.15
+          ],
+          "familiesPP": {
+            "government": 0,
+            "hybridqa": 50.0,
+            "nq-revision": 0,
+            "research": 0,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            44.78
+          ],
+          "leaveOneFamilyOutPP": {
+            "government": 28.57,
+            "hybridqa": 0,
+            "nq-revision": 25.0,
+            "research": 30.3,
+            "finance": 28.57
+          },
+          "tiersPP": {
+            "source": 24.39
+          },
+          "clusters": 41
+        },
+        "physical64": {
+          "wins": 10,
+          "losses": 0,
+          "ties": 31,
+          "gainPP": 24.39,
+          "pairedClusterBootstrap95PP": [
+            14.63,
+            34.15
+          ],
+          "familiesPP": {
+            "government": 0,
+            "hybridqa": 50.0,
+            "nq-revision": 0,
+            "research": 0,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            44.78
+          ],
+          "leaveOneFamilyOutPP": {
+            "government": 28.57,
+            "hybridqa": 0,
+            "nq-revision": 25.0,
+            "research": 30.3,
+            "finance": 28.57
+          },
+          "tiersPP": {
+            "source": 24.39
+          },
+          "clusters": 41
+        },
+        "flat": {
+          "wins": 11,
+          "losses": 0,
+          "ties": 30,
+          "gainPP": 26.83,
+          "pairedClusterBootstrap95PP": [
+            14.63,
+            39.02
+          ],
+          "familiesPP": {
+            "government": 0,
+            "hybridqa": 50.0,
+            "nq-revision": 0,
+            "research": 12.5,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            44.78
+          ],
+          "leaveOneFamilyOutPP": {
+            "government": 31.43,
+            "hybridqa": 4.76,
+            "nq-revision": 27.5,
+            "research": 30.3,
+            "finance": 31.43
+          },
+          "tiersPP": {
+            "source": 26.83
+          },
+          "clusters": 41
+        },
+        "nearby": {
+          "wins": 10,
+          "losses": 1,
+          "ties": 30,
+          "gainPP": 21.95,
+          "pairedClusterBootstrap95PP": [
+            9.76,
+            34.15
+          ],
+          "familiesPP": {
+            "government": 0,
+            "hybridqa": 50.0,
+            "nq-revision": 0,
+            "research": -12.5,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            -8.33,
+            44.78
+          ],
+          "leaveOneFamilyOutPP": {
+            "government": 25.71,
+            "hybridqa": -4.76,
+            "nq-revision": 22.5,
+            "research": 30.3,
+            "finance": 25.71
+          },
+          "tiersPP": {
+            "source": 21.95
+          },
+          "clusters": 41
+        },
+        "guarded": {
+          "wins": 5,
+          "losses": 0,
+          "ties": 36,
+          "gainPP": 12.2,
+          "pairedClusterBootstrap95PP": [
+            2.44,
+            21.95
+          ],
+          "familiesPP": {
+            "government": 0,
+            "hybridqa": 20.0,
+            "nq-revision": 0,
+            "research": 12.5,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            18.0
+          ],
+          "leaveOneFamilyOutPP": {
+            "government": 14.29,
+            "hybridqa": 4.76,
+            "nq-revision": 12.5,
+            "research": 12.12,
+            "finance": 14.29
+          },
+          "tiersPP": {
+            "source": 12.2
+          },
+          "clusters": 41
+        }
+      }
+    },
+    "1900/B": {
+      "methods": {
+        "flat64": {
+          "n": 41,
+          "fullProof": 15,
+          "meanSourceTokens": 1899.658536585366
+        },
+        "nearby64": {
+          "n": 41,
+          "fullProof": 17,
+          "meanSourceTokens": 1899.7073170731708
+        },
+        "header64": {
+          "n": 41,
+          "fullProof": 15,
+          "meanSourceTokens": 1899.219512195122
+        },
+        "paired64": {
+          "n": 41,
+          "fullProof": 25,
+          "meanSourceTokens": 1898.9512195121952
+        },
+        "separate64": {
+          "n": 41,
+          "fullProof": 18,
+          "meanSourceTokens": 1898.9512195121952
+        },
+        "physical64": {
+          "n": 41,
+          "fullProof": 16,
+          "meanSourceTokens": 1899.0731707317073
+        },
+        "flat": {
+          "n": 41,
+          "fullProof": 16,
+          "meanSourceTokens": 1899.8292682926829
+        },
+        "nearby": {
+          "n": 41,
+          "fullProof": 15,
+          "meanSourceTokens": 1899
+        },
+        "guarded": {
+          "n": 41,
+          "fullProof": 21,
+          "meanSourceTokens": 1899.658536585366
+        }
+      },
+      "pairedVs": {
+        "flat64": {
+          "wins": 11,
+          "losses": 1,
+          "ties": 29,
+          "gainPP": 24.39,
+          "pairedClusterBootstrap95PP": [
+            12.2,
+            36.59
+          ],
+          "familiesPP": {
+            "government": 0,
+            "hybridqa": 50.0,
+            "nq-revision": 0,
+            "research": 0,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            44.78
+          ],
+          "leaveOneFamilyOutPP": {
+            "government": 28.57,
+            "hybridqa": 0,
+            "nq-revision": 25.0,
+            "research": 30.3,
+            "finance": 28.57
+          },
+          "tiersPP": {
+            "source": 24.39
+          },
+          "clusters": 41
+        },
+        "nearby64": {
+          "wins": 12,
+          "losses": 4,
+          "ties": 25,
+          "gainPP": 19.51,
+          "pairedClusterBootstrap95PP": [
+            4.88,
+            34.15
+          ],
+          "familiesPP": {
+            "government": 0,
+            "hybridqa": 50.0,
+            "nq-revision": -100,
+            "research": -12.5,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            -20.0,
+            41.67
+          ],
+          "leaveOneFamilyOutPP": {
+            "government": 22.86,
+            "hybridqa": -9.52,
+            "nq-revision": 22.5,
+            "research": 27.27,
+            "finance": 22.86
+          },
+          "tiersPP": {
+            "source": 19.51
+          },
+          "clusters": 41
+        },
+        "header64": {
+          "wins": 10,
+          "losses": 0,
+          "ties": 31,
+          "gainPP": 24.39,
+          "pairedClusterBootstrap95PP": [
+            14.63,
+            34.15
+          ],
+          "familiesPP": {
+            "government": 0,
+            "hybridqa": 50.0,
+            "nq-revision": 0,
+            "research": 0,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            44.78
+          ],
+          "leaveOneFamilyOutPP": {
+            "government": 28.57,
+            "hybridqa": 0,
+            "nq-revision": 25.0,
+            "research": 30.3,
+            "finance": 28.57
+          },
+          "tiersPP": {
+            "source": 24.39
+          },
+          "clusters": 41
+        },
+        "separate64": {
+          "wins": 7,
+          "losses": 0,
+          "ties": 34,
+          "gainPP": 17.07,
+          "pairedClusterBootstrap95PP": [
+            7.32,
+            26.83
+          ],
+          "familiesPP": {
+            "government": 0,
+            "hybridqa": 35.0,
+            "nq-revision": 0,
+            "research": 0,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            31.34
+          ],
+          "leaveOneFamilyOutPP": {
+            "government": 20.0,
+            "hybridqa": 0,
+            "nq-revision": 17.5,
+            "research": 21.21,
+            "finance": 20.0
+          },
+          "tiersPP": {
+            "source": 17.07
+          },
+          "clusters": 41
+        },
+        "physical64": {
+          "wins": 9,
+          "losses": 0,
+          "ties": 32,
+          "gainPP": 21.95,
+          "pairedClusterBootstrap95PP": [
+            12.2,
+            31.71
+          ],
+          "familiesPP": {
+            "government": 0,
+            "hybridqa": 45.0,
+            "nq-revision": 0,
+            "research": 0,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            0.0,
+            40.3
+          ],
+          "leaveOneFamilyOutPP": {
+            "government": 25.71,
+            "hybridqa": 0,
+            "nq-revision": 22.5,
+            "research": 27.27,
+            "finance": 25.71
+          },
+          "tiersPP": {
+            "source": 21.95
+          },
+          "clusters": 41
+        },
+        "flat": {
+          "wins": 11,
+          "losses": 2,
+          "ties": 28,
+          "gainPP": 21.95,
+          "pairedClusterBootstrap95PP": [
+            9.76,
+            36.59
+          ],
+          "familiesPP": {
+            "government": 0,
+            "hybridqa": 50.0,
+            "nq-revision": 0,
+            "research": -12.5,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            -8.33,
+            44.78
+          ],
+          "leaveOneFamilyOutPP": {
+            "government": 25.71,
+            "hybridqa": -4.76,
+            "nq-revision": 22.5,
+            "research": 30.3,
+            "finance": 25.71
+          },
+          "tiersPP": {
+            "source": 21.95
+          },
+          "clusters": 41
+        },
+        "nearby": {
+          "wins": 12,
+          "losses": 2,
+          "ties": 27,
+          "gainPP": 24.39,
+          "pairedClusterBootstrap95PP": [
+            9.76,
+            36.59
+          ],
+          "familiesPP": {
+            "government": 0,
+            "hybridqa": 55.0,
+            "nq-revision": 0,
+            "research": -12.5,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            -8.33,
+            49.25
+          ],
+          "leaveOneFamilyOutPP": {
+            "government": 28.57,
+            "hybridqa": -4.76,
+            "nq-revision": 25.0,
+            "research": 33.33,
+            "finance": 28.57
+          },
+          "tiersPP": {
+            "source": 24.39
+          },
+          "clusters": 41
+        },
+        "guarded": {
+          "wins": 6,
+          "losses": 2,
+          "ties": 33,
+          "gainPP": 9.76,
+          "pairedClusterBootstrap95PP": [
+            -2.44,
+            21.95
+          ],
+          "familiesPP": {
+            "government": 0,
+            "hybridqa": 25.0,
+            "nq-revision": 0,
+            "research": -12.5,
+            "finance": 0
+          },
+          "familyResample95PP": [
+            -8.33,
+            22.39
+          ],
+          "leaveOneFamilyOutPP": {
+            "government": 11.43,
+            "hybridqa": -4.76,
+            "nq-revision": 10.0,
+            "research": 15.15,
+            "finance": 11.43
+          },
+          "tiersPP": {
+            "source": 9.76
+          },
+          "clusters": 41
+        }
+      }
+    }
+  },
+  "costs": {
+    "A": {
+      "queries": 49,
+      "qualified": 32,
+      "meanDistinctPairsAcrossArms": 102.75510204081633,
+      "previouslyUncachedScores": 5035,
+      "totalUncachedScoreSeconds": 951.1749365078285,
+      "headingMapSeconds": 1.336159959435463
+    },
+    "B": {
+      "queries": 47,
+      "qualified": 28,
+      "meanDistinctPairsAcrossArms": 92.74468085106383,
+      "previouslyUncachedScores": 4359,
+      "totalUncachedScoreSeconds": 274.5078581622802,
+      "headingMapSeconds": 1.1634317920543253
+    }
+  },
+  "promotion": {
+    "eachPanel": {
+      "A": true,
+      "B": true
+    },
+    "extraOutsideLinks": -1,
+    "qualifies": false
+  }
+}

@@ -1,0 +1,824 @@
+{
+  "groups": {
+    "Software": {
+      "flat": {
+        "n": 48,
+        "supported": 32,
+        "correct": 33,
+        "failed": 0,
+        "sourceTokens": 1899.5,
+        "input": 14343.416666666666,
+        "cached": 11045.333333333334,
+        "output": 134.58333333333334,
+        "medianSeconds": 7.509980583
+      },
+      "near": {
+        "n": 48,
+        "supported": 34,
+        "correct": 34,
+        "failed": 0,
+        "sourceTokens": 1897.9166666666667,
+        "input": 14345.875,
+        "cached": 10456,
+        "output": 136.20833333333334,
+        "medianSeconds": 7.6060148335
+      },
+      "compact": {
+        "n": 48,
+        "supported": 32,
+        "correct": 32,
+        "failed": 0,
+        "sourceTokens": 1521.4166666666667,
+        "input": 13978,
+        "cached": 10440,
+        "output": 136.27083333333334,
+        "medianSeconds": 7.614653792
+      },
+      "withoutPointers": {
+        "n": 48,
+        "supported": 31,
+        "correct": 32,
+        "failed": 0,
+        "sourceTokens": 1459.375,
+        "input": 13900.291666666666,
+        "cached": 11064,
+        "output": 133.625,
+        "medianSeconds": 7.5634520835
+      },
+      "reinvest": {
+        "n": 48,
+        "supported": 31,
+        "correct": 32,
+        "failed": 0,
+        "sourceTokens": 1887.4583333333333,
+        "input": 14354.25,
+        "cached": 10282.666666666666,
+        "output": 139.14583333333334,
+        "medianSeconds": 7.98569925
+      }
+    },
+    "changed": {
+      "flat": {
+        "n": 82,
+        "supported": 47,
+        "correct": 48,
+        "failed": 0,
+        "sourceTokens": 1900,
+        "input": 14354.146341463415,
+        "cached": 11095.414634146342,
+        "output": 179.76829268292684,
+        "medianSeconds": 8.8016187705
+      },
+      "near": {
+        "n": 82,
+        "supported": 47,
+        "correct": 49,
+        "failed": 0,
+        "sourceTokens": 1899.560975609756,
+        "input": 14355.170731707318,
+        "cached": 10658.341463414634,
+        "output": 177.8780487804878,
+        "medianSeconds": 8.478116124499998
+      },
+      "compact": {
+        "n": 82,
+        "supported": 46,
+        "correct": 48,
+        "failed": 0,
+        "sourceTokens": 1433.8292682926829,
+        "input": 13903.243902439024,
+        "cached": 10488.19512195122,
+        "output": 192.6829268292683,
+        "medianSeconds": 8.602857875
+      },
+      "withoutPointers": {
+        "n": 82,
+        "supported": 41,
+        "correct": 43,
+        "failed": 0,
+        "sourceTokens": 1358.8536585365853,
+        "input": 13809.756097560976,
+        "cached": 10591.219512195123,
+        "output": 183.34146341463415,
+        "medianSeconds": 8.672674708499999
+      },
+      "reinvest": {
+        "n": 82,
+        "supported": 45,
+        "correct": 47,
+        "failed": 0,
+        "sourceTokens": 1892.780487804878,
+        "input": 14371.536585365853,
+        "cached": 10524.09756097561,
+        "output": 185.5487804878049,
+        "medianSeconds": 8.93837125
+      }
+    },
+    "all": {
+      "flat": {
+        "n": 96,
+        "supported": 55,
+        "correct": 56,
+        "failed": 0,
+        "sourceTokens": 1899.75,
+        "input": 14353.3125,
+        "cached": 11133.333333333334,
+        "output": 169.875,
+        "medianSeconds": 8.463320249999999
+      },
+      "near": {
+        "n": 96,
+        "supported": 57,
+        "correct": 59,
+        "failed": 0,
+        "sourceTokens": 1898.9583333333333,
+        "input": 14353.6875,
+        "cached": 10622.666666666666,
+        "output": 170.01041666666666,
+        "medianSeconds": 8.402553875
+      },
+      "compact": {
+        "n": 96,
+        "supported": 54,
+        "correct": 56,
+        "failed": 0,
+        "sourceTokens": 1501.5625,
+        "input": 13968.166666666666,
+        "cached": 10614.666666666666,
+        "output": 180.90625,
+        "medianSeconds": 8.186271334
+      },
+      "withoutPointers": {
+        "n": 96,
+        "supported": 49,
+        "correct": 51,
+        "failed": 0,
+        "sourceTokens": 1437.5208333333333,
+        "input": 13888.3125,
+        "cached": 10702.666666666666,
+        "output": 172.92708333333334,
+        "medianSeconds": 8.315900249999999
+      },
+      "reinvest": {
+        "n": 96,
+        "supported": 53,
+        "correct": 55,
+        "failed": 0,
+        "sourceTokens": 1893.5833333333333,
+        "input": 14368.166666666666,
+        "cached": 10645.333333333334,
+        "output": 174.8125,
+        "medianSeconds": 8.560089417
+      }
+    },
+    "category-Content Retrieval": {
+      "flat": {
+        "n": 16,
+        "supported": 15,
+        "correct": 15,
+        "failed": 0,
+        "sourceTokens": 1900,
+        "input": 14348.875,
+        "cached": 11280,
+        "output": 179.8125,
+        "medianSeconds": 8.2587032705
+      },
+      "near": {
+        "n": 16,
+        "supported": 12,
+        "correct": 13,
+        "failed": 0,
+        "sourceTokens": 1900,
+        "input": 14341.375,
+        "cached": 10456,
+        "output": 173.9375,
+        "medianSeconds": 7.345012688
+      },
+      "compact": {
+        "n": 16,
+        "supported": 15,
+        "correct": 16,
+        "failed": 0,
+        "sourceTokens": 1379.375,
+        "input": 13843.5,
+        "cached": 11280,
+        "output": 188.5625,
+        "medianSeconds": 7.358663958499999
+      },
+      "withoutPointers": {
+        "n": 16,
+        "supported": 13,
+        "correct": 14,
+        "failed": 0,
+        "sourceTokens": 1303.375,
+        "input": 13748.375,
+        "cached": 10456,
+        "output": 165,
+        "medianSeconds": 8.1801186255
+      },
+      "reinvest": {
+        "n": 16,
+        "supported": 13,
+        "correct": 14,
+        "failed": 0,
+        "sourceTokens": 1898.625,
+        "input": 14370,
+        "cached": 11280,
+        "output": 170,
+        "medianSeconds": 8.539263250000001
+      }
+    },
+    "luna": {
+      "flat": {
+        "n": 48,
+        "supported": 27,
+        "correct": 28,
+        "failed": 0,
+        "sourceTokens": 1899.75,
+        "input": 13328.3125,
+        "cached": 10080,
+        "output": 171.10416666666666,
+        "medianSeconds": 7.730209229
+      },
+      "near": {
+        "n": 48,
+        "supported": 28,
+        "correct": 30,
+        "failed": 0,
+        "sourceTokens": 1898.9583333333333,
+        "input": 13328.6875,
+        "cached": 10608,
+        "output": 172.08333333333334,
+        "medianSeconds": 8.378556915999999
+      },
+      "compact": {
+        "n": 48,
+        "supported": 27,
+        "correct": 28,
+        "failed": 0,
+        "sourceTokens": 1501.5625,
+        "input": 12943.166666666666,
+        "cached": 10141.333333333334,
+        "output": 184.20833333333334,
+        "medianSeconds": 7.856142521000001
+      },
+      "withoutPointers": {
+        "n": 48,
+        "supported": 22,
+        "correct": 23,
+        "failed": 0,
+        "sourceTokens": 1437.5208333333333,
+        "input": 12863.3125,
+        "cached": 10317.333333333334,
+        "output": 179.77083333333334,
+        "medianSeconds": 8.2013770625
+      },
+      "reinvest": {
+        "n": 48,
+        "supported": 22,
+        "correct": 23,
+        "failed": 0,
+        "sourceTokens": 1893.5833333333333,
+        "input": 13343.166666666666,
+        "cached": 10144,
+        "output": 171.375,
+        "medianSeconds": 8.0216863335
+      }
+    },
+    "A": {
+      "flat": {
+        "n": 48,
+        "supported": 27,
+        "correct": 28,
+        "failed": 0,
+        "sourceTokens": 1899.5,
+        "input": 14354.666666666666,
+        "cached": 11221.333333333334,
+        "output": 169.20833333333334,
+        "medianSeconds": 8.605566166500001
+      },
+      "near": {
+        "n": 48,
+        "supported": 31,
+        "correct": 32,
+        "failed": 0,
+        "sourceTokens": 1899.25,
+        "input": 14356.333333333334,
+        "cached": 11298.666666666666,
+        "output": 176.14583333333334,
+        "medianSeconds": 8.450583146
+      },
+      "compact": {
+        "n": 48,
+        "supported": 27,
+        "correct": 29,
+        "failed": 0,
+        "sourceTokens": 1486,
+        "input": 13953.375,
+        "cached": 10906.666666666666,
+        "output": 189.89583333333334,
+        "medianSeconds": 8.463097083000001
+      },
+      "withoutPointers": {
+        "n": 48,
+        "supported": 25,
+        "correct": 26,
+        "failed": 0,
+        "sourceTokens": 1423.875,
+        "input": 13876.416666666666,
+        "cached": 10789.333333333334,
+        "output": 168.72916666666666,
+        "medianSeconds": 8.315900249999999
+      },
+      "reinvest": {
+        "n": 48,
+        "supported": 29,
+        "correct": 30,
+        "failed": 0,
+        "sourceTokens": 1896.8333333333333,
+        "input": 14371.666666666666,
+        "cached": 10834.666666666666,
+        "output": 175.9375,
+        "medianSeconds": 8.41006175
+      }
+    },
+    "category-Content Retrieval Complex": {
+      "flat": {
+        "n": 16,
+        "supported": 6,
+        "correct": 7,
+        "failed": 0,
+        "sourceTokens": 1900,
+        "input": 14361.875,
+        "cached": 11280,
+        "output": 298.125,
+        "medianSeconds": 12.2374349375
+      },
+      "near": {
+        "n": 16,
+        "supported": 11,
+        "correct": 11,
+        "failed": 0,
+        "sourceTokens": 1900,
+        "input": 14360.5,
+        "cached": 10632,
+        "output": 306,
+        "medianSeconds": 11.616233374500002
+      },
+      "compact": {
+        "n": 16,
+        "supported": 5,
+        "correct": 5,
+        "failed": 0,
+        "sourceTokens": 1329.75,
+        "input": 13806.125,
+        "cached": 9632,
+        "output": 326.1875,
+        "medianSeconds": 11.156933313
+      },
+      "withoutPointers": {
+        "n": 16,
+        "supported": 6,
+        "correct": 6,
+        "failed": 0,
+        "sourceTokens": 1263.75,
+        "input": 13724.875,
+        "cached": 9984,
+        "output": 306,
+        "medianSeconds": 11.3562218125
+      },
+      "reinvest": {
+        "n": 16,
+        "supported": 8,
+        "correct": 8,
+        "failed": 0,
+        "sourceTokens": 1878.25,
+        "input": 14365.375,
+        "cached": 10984,
+        "output": 316.0625,
+        "medianSeconds": 11.666169457999999
+      }
+    },
+    "B": {
+      "flat": {
+        "n": 48,
+        "supported": 28,
+        "correct": 28,
+        "failed": 0,
+        "sourceTokens": 1900,
+        "input": 14351.958333333334,
+        "cached": 11045.333333333334,
+        "output": 170.54166666666666,
+        "medianSeconds": 8.383979625
+      },
+      "near": {
+        "n": 48,
+        "supported": 26,
+        "correct": 27,
+        "failed": 0,
+        "sourceTokens": 1898.6666666666667,
+        "input": 14351.041666666666,
+        "cached": 9946.666666666666,
+        "output": 163.875,
+        "medianSeconds": 8.265043416500001
+      },
+      "compact": {
+        "n": 48,
+        "supported": 27,
+        "correct": 27,
+        "failed": 0,
+        "sourceTokens": 1517.125,
+        "input": 13982.958333333334,
+        "cached": 10322.666666666666,
+        "output": 171.91666666666666,
+        "medianSeconds": 8.037656021
+      },
+      "withoutPointers": {
+        "n": 48,
+        "supported": 24,
+        "correct": 25,
+        "failed": 0,
+        "sourceTokens": 1451.1666666666667,
+        "input": 13900.208333333334,
+        "cached": 10616,
+        "output": 177.125,
+        "medianSeconds": 8.343423104500001
+      },
+      "reinvest": {
+        "n": 48,
+        "supported": 24,
+        "correct": 25,
+        "failed": 0,
+        "sourceTokens": 1890.3333333333333,
+        "input": 14364.666666666666,
+        "cached": 10456,
+        "output": 173.6875,
+        "medianSeconds": 8.907125729
+      }
+    },
+    "sol": {
+      "flat": {
+        "n": 48,
+        "supported": 28,
+        "correct": 28,
+        "failed": 0,
+        "sourceTokens": 1899.75,
+        "input": 15378.3125,
+        "cached": 12186.666666666666,
+        "output": 168.64583333333334,
+        "medianSeconds": 8.8784205205
+      },
+      "near": {
+        "n": 48,
+        "supported": 29,
+        "correct": 29,
+        "failed": 0,
+        "sourceTokens": 1898.9583333333333,
+        "input": 15378.6875,
+        "cached": 10637.333333333334,
+        "output": 167.9375,
+        "medianSeconds": 8.402553875
+      },
+      "compact": {
+        "n": 48,
+        "supported": 27,
+        "correct": 28,
+        "failed": 0,
+        "sourceTokens": 1501.5625,
+        "input": 14993.166666666666,
+        "cached": 11088,
+        "output": 177.60416666666666,
+        "medianSeconds": 8.980172270999999
+      },
+      "withoutPointers": {
+        "n": 48,
+        "supported": 27,
+        "correct": 28,
+        "failed": 0,
+        "sourceTokens": 1437.5208333333333,
+        "input": 14913.3125,
+        "cached": 11088,
+        "output": 166.08333333333334,
+        "medianSeconds": 8.45687675
+      },
+      "reinvest": {
+        "n": 48,
+        "supported": 31,
+        "correct": 32,
+        "failed": 0,
+        "sourceTokens": 1893.5833333333333,
+        "input": 15393.166666666666,
+        "cached": 11146.666666666666,
+        "output": 178.25,
+        "medianSeconds": 9.018522208
+      }
+    },
+    "category-Version-Specific Content Retrieval": {
+      "flat": {
+        "n": 16,
+        "supported": 12,
+        "correct": 12,
+        "failed": 0,
+        "sourceTokens": 1900,
+        "input": 14364.75,
+        "cached": 11456,
+        "output": 154.625,
+        "medianSeconds": 7.820829166499999
+      },
+      "near": {
+        "n": 16,
+        "supported": 12,
+        "correct": 13,
+        "failed": 0,
+        "sourceTokens": 1900,
+        "input": 14374.25,
+        "cached": 11632,
+        "output": 147.875,
+        "medianSeconds": 7.696766021
+      },
+      "compact": {
+        "n": 16,
+        "supported": 11,
+        "correct": 12,
+        "failed": 0,
+        "sourceTokens": 1432.25,
+        "input": 13915.25,
+        "cached": 10632,
+        "output": 166.25,
+        "medianSeconds": 8.602857875
+      },
+      "withoutPointers": {
+        "n": 16,
+        "supported": 12,
+        "correct": 12,
+        "failed": 0,
+        "sourceTokens": 1344.5,
+        "input": 13804.125,
+        "cached": 10936,
+        "output": 164.3125,
+        "medianSeconds": 7.98731125
+      },
+      "reinvest": {
+        "n": 16,
+        "supported": 11,
+        "correct": 12,
+        "failed": 0,
+        "sourceTokens": 1892.875,
+        "input": 14388,
+        "cached": 9064,
+        "output": 163.375,
+        "medianSeconds": 7.6796308955
+      }
+    },
+    "category-Change Retrieval (i)": {
+      "flat": {
+        "n": 16,
+        "supported": 6,
+        "correct": 6,
+        "failed": 0,
+        "sourceTokens": 1900,
+        "input": 14342,
+        "cached": 10752,
+        "output": 146.75,
+        "medianSeconds": 8.463095000000001
+      },
+      "near": {
+        "n": 16,
+        "supported": 2,
+        "correct": 2,
+        "failed": 0,
+        "sourceTokens": 1897.75,
+        "input": 14348.125,
+        "cached": 9928,
+        "output": 121.875,
+        "medianSeconds": 8.295634312499999
+      },
+      "compact": {
+        "n": 16,
+        "supported": 7,
+        "correct": 7,
+        "failed": 0,
+        "sourceTokens": 1547.5,
+        "input": 14004,
+        "cached": 9584,
+        "output": 146.125,
+        "medianSeconds": 7.8424095835
+      },
+      "withoutPointers": {
+        "n": 16,
+        "supported": 5,
+        "correct": 5,
+        "failed": 0,
+        "sourceTokens": 1486.875,
+        "input": 13929.25,
+        "cached": 11280,
+        "output": 147.625,
+        "medianSeconds": 8.379813437500001
+      },
+      "reinvest": {
+        "n": 16,
+        "supported": 5,
+        "correct": 5,
+        "failed": 0,
+        "sourceTokens": 1893.625,
+        "input": 14359.5,
+        "cached": 10984,
+        "output": 155.9375,
+        "medianSeconds": 8.5348749375
+      }
+    },
+    "Legal": {
+      "flat": {
+        "n": 48,
+        "supported": 23,
+        "correct": 23,
+        "failed": 0,
+        "sourceTokens": 1900,
+        "input": 14363.208333333334,
+        "cached": 11221.333333333334,
+        "output": 205.16666666666666,
+        "medianSeconds": 9.149478729
+      },
+      "near": {
+        "n": 48,
+        "supported": 23,
+        "correct": 25,
+        "failed": 0,
+        "sourceTokens": 1900,
+        "input": 14361.5,
+        "cached": 10789.333333333334,
+        "output": 203.8125,
+        "medianSeconds": 9.0040983745
+      },
+      "compact": {
+        "n": 48,
+        "supported": 22,
+        "correct": 24,
+        "failed": 0,
+        "sourceTokens": 1481.7083333333333,
+        "input": 13958.333333333334,
+        "cached": 10789.333333333334,
+        "output": 225.54166666666666,
+        "medianSeconds": 8.945689812000001
+      },
+      "withoutPointers": {
+        "n": 48,
+        "supported": 18,
+        "correct": 19,
+        "failed": 0,
+        "sourceTokens": 1415.6666666666667,
+        "input": 13876.333333333334,
+        "cached": 10341.333333333334,
+        "output": 212.22916666666666,
+        "medianSeconds": 8.990670561999998
+      },
+      "reinvest": {
+        "n": 48,
+        "supported": 22,
+        "correct": 23,
+        "failed": 0,
+        "sourceTokens": 1899.7083333333333,
+        "input": 14382.083333333334,
+        "cached": 11008,
+        "output": 210.47916666666666,
+        "medianSeconds": 9.038113833
+      }
+    },
+    "category-Change Retrieval (e)": {
+      "flat": {
+        "n": 16,
+        "supported": 10,
+        "correct": 10,
+        "failed": 0,
+        "sourceTokens": 1900,
+        "input": 14357.25,
+        "cached": 11104,
+        "output": 117.0625,
+        "medianSeconds": 7.5540680415
+      },
+      "near": {
+        "n": 16,
+        "supported": 14,
+        "correct": 14,
+        "failed": 0,
+        "sourceTokens": 1896,
+        "input": 14352.5,
+        "cached": 10456,
+        "output": 141.125,
+        "medianSeconds": 8.186527687000002
+      },
+      "compact": {
+        "n": 16,
+        "supported": 10,
+        "correct": 10,
+        "failed": 0,
+        "sourceTokens": 1810.125,
+        "input": 14272.375,
+        "cached": 11104,
+        "output": 127.1875,
+        "medianSeconds": 7.658231020500001
+      },
+      "withoutPointers": {
+        "n": 16,
+        "supported": 7,
+        "correct": 8,
+        "failed": 0,
+        "sourceTokens": 1781.25,
+        "input": 14236.75,
+        "cached": 11104,
+        "output": 121.9375,
+        "medianSeconds": 7.658231020500001
+      },
+      "reinvest": {
+        "n": 16,
+        "supported": 9,
+        "correct": 9,
+        "failed": 0,
+        "sourceTokens": 1900,
+        "input": 14363.75,
+        "cached": 11104,
+        "output": 119.0625,
+        "medianSeconds": 7.470136978999999
+      }
+    },
+    "unchanged": {
+      "flat": {
+        "n": 14,
+        "supported": 8,
+        "correct": 8,
+        "failed": 0,
+        "sourceTokens": 1898.2857142857142,
+        "input": 14348.42857142857,
+        "cached": 11355.42857142857,
+        "output": 111.92857142857143,
+        "medianSeconds": 7.353720229
+      },
+      "near": {
+        "n": 14,
+        "supported": 10,
+        "correct": 10,
+        "failed": 0,
+        "sourceTokens": 1895.4285714285713,
+        "input": 14345,
+        "cached": 10413.714285714286,
+        "output": 123.92857142857143,
+        "medianSeconds": 7.369309125
+      },
+      "compact": {
+        "n": 14,
+        "supported": 8,
+        "correct": 8,
+        "failed": 0,
+        "sourceTokens": 1898.2857142857142,
+        "input": 14348.42857142857,
+        "cached": 11355.42857142857,
+        "output": 111.92857142857143,
+        "medianSeconds": 7.353720229
+      },
+      "withoutPointers": {
+        "n": 14,
+        "supported": 8,
+        "correct": 8,
+        "failed": 0,
+        "sourceTokens": 1898.2857142857142,
+        "input": 14348.42857142857,
+        "cached": 11355.42857142857,
+        "output": 111.92857142857143,
+        "medianSeconds": 7.353720229
+      },
+      "reinvest": {
+        "n": 14,
+        "supported": 8,
+        "correct": 8,
+        "failed": 0,
+        "sourceTokens": 1898.2857142857142,
+        "input": 14348.42857142857,
+        "cached": 11355.42857142857,
+        "output": 111.92857142857143,
+        "medianSeconds": 7.353720229
+      }
+    }
+  },
+  "intervalPP": {
+    "reinvestVsBestOrdinary": [
+      -15.625,
+      3.125
+    ],
+    "compactVsFlat": [
+      -4.166666666666667,
+      2.0833333333333335
+    ]
+  },
+  "topRetrievedDocumentSensitivityPP": {
+    "reinvestVsBestOrdinary": [
+      -16.666666666666668,
+      3.061224489795918
+    ],
+    "compactVsFlat": [
+      -4.901960784313726,
+      2.127659574468085
+    ]
+  },
+  "accuracyGate": false,
+  "compactPreservationGate": true
+}

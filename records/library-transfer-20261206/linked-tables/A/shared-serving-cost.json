@@ -1,0 +1,82 @@
+{
+  "evidenceComparisons": 384,
+  "storage": {
+    "separate": {
+      "vectorAndMapBytes": 4930560,
+      "lexicalBytes": 2019328,
+      "edgeBytes": 33136,
+      "totalBytes": 6983024,
+      "parts": {
+        "flat": {
+          "seconds": 0.0454730000346899,
+          "records": 1421,
+          "vectorBytes": 2182656,
+          "lexicalBytes": 995328
+        },
+        "parts": {
+          "seconds": 0.039449000265449286,
+          "records": 1789,
+          "vectorBytes": 2747904,
+          "lexicalBytes": 1024000
+        }
+      }
+    },
+    "shared": {
+      "vectorAndMapBytes": 2972712,
+      "lexicalBytes": 2019328,
+      "edgeBytes": 33136,
+      "totalBytes": 5025176,
+      "parts": {
+        "flat": {
+          "seconds": 0.02374600013718009,
+          "records": 1421,
+          "vectorBytes": 5684,
+          "lexicalBytes": 995328
+        },
+        "parts": {
+          "seconds": 0.0223514586687088,
+          "records": 1789,
+          "vectorBytes": 7156,
+          "lexicalBytes": 1024000
+        },
+        "sharedVectors": {
+          "seconds": 0.014505415689200163,
+          "records": 1927,
+          "vectorBytes": 2959872
+        }
+      }
+    }
+  },
+  "timing": {
+    "separate/guarded": {
+      "n": 96,
+      "medianMs": 5.59631222859025,
+      "p95Ms": 14.793218695558608
+    },
+    "separate/flat": {
+      "n": 96,
+      "medianMs": 4.404104547575116,
+      "p95Ms": 14.097791980020702
+    },
+    "separate/linked": {
+      "n": 96,
+      "medianMs": 4.665437387302518,
+      "p95Ms": 12.659802800044417
+    },
+    "shared/guarded": {
+      "n": 96,
+      "medianMs": 5.77712501399219,
+      "p95Ms": 14.577167108654976
+    },
+    "shared/linked": {
+      "n": 96,
+      "medianMs": 4.803437041118741,
+      "p95Ms": 11.782468878664076
+    },
+    "shared/flat": {
+      "n": 96,
+      "medianMs": 4.305958515033126,
+      "p95Ms": 12.624396476894617
+    }
+  }
+}

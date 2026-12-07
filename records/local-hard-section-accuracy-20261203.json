@@ -1,0 +1,327 @@
+{
+  "followupBudget": 3,
+  "azureSpendUSD": 0,
+  "manifest": {
+    "categoryCounts": {
+      "revision_cutover": 6,
+      "cross_document": 6,
+      "scope_exception": 6,
+      "detail_control": 3,
+      "missing_answer": 3
+    },
+    "requiredFacts": 49
+  },
+  "byArm": {
+    "passages": {
+      "trials": 48,
+      "strictPasses": 44,
+      "families": {
+        "cross_document": {
+          "passes": 11,
+          "trials": 12
+        },
+        "detail_control": {
+          "passes": 6,
+          "trials": 6
+        },
+        "missing_answer": {
+          "passes": 5,
+          "trials": 6
+        },
+        "revision_cutover": {
+          "passes": 12,
+          "trials": 12
+        },
+        "scope_exception": {
+          "passes": 10,
+          "trials": 12
+        }
+      },
+      "passesBothRepeats": 20,
+      "passesOneRepeat": 4,
+      "passesNeitherRepeat": 0,
+      "supportedFacts": 96,
+      "requiredFacts": 98,
+      "positiveLabeledFacts": 92,
+      "initialLabeledRegionsDelivered": 52,
+      "finalLabeledRegionsDelivered": 89,
+      "inInitialSectionCandidates": 0,
+      "toolCalls": {
+        "search_passages": 99,
+        "read_source": 63
+      },
+      "answeredAtOpening": 0,
+      "medianSeconds": 32.74,
+      "p95Seconds": 43.58,
+      "totalSourceTokens": 58973,
+      "answeringUsage": {
+        "input_tokens": 2436806,
+        "cached_input_tokens": 1561728,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 20023,
+        "reasoning_output_tokens": 4684
+      },
+      "answeringDecisions": 162,
+      "adjudications": 2,
+      "materialExtras": 2,
+      "invalidCitationTrials": 0,
+      "readingDecisions": {
+        "searchedFurtherWithoutSectionRead": {
+          "trials": 11,
+          "strictPasses": 10
+        },
+        "openedWholeSection": {
+          "trials": 34,
+          "strictPasses": 31
+        },
+        "unsuccessfulSectionRead": {
+          "trials": 1,
+          "strictPasses": 1
+        },
+        "readPartOfSection": {
+          "trials": 2,
+          "strictPasses": 2
+        }
+      },
+      "transportSensitivity": {
+        "trialsWithoutHTTPSFallbackOrRetry": 19,
+        "medianSecondsOnThoseTrials": 19.02,
+        "p95SecondsOnThoseTrials": 31.3,
+        "trialsWithReconstructedActiveTime": 0
+      }
+    },
+    "headings": {
+      "trials": 48,
+      "strictPasses": 43,
+      "families": {
+        "cross_document": {
+          "passes": 11,
+          "trials": 12
+        },
+        "detail_control": {
+          "passes": 5,
+          "trials": 6
+        },
+        "missing_answer": {
+          "passes": 6,
+          "trials": 6
+        },
+        "revision_cutover": {
+          "passes": 11,
+          "trials": 12
+        },
+        "scope_exception": {
+          "passes": 10,
+          "trials": 12
+        }
+      },
+      "passesBothRepeats": 19,
+      "passesOneRepeat": 5,
+      "passesNeitherRepeat": 0,
+      "supportedFacts": 96,
+      "requiredFacts": 98,
+      "positiveLabeledFacts": 92,
+      "initialLabeledRegionsDelivered": 52,
+      "finalLabeledRegionsDelivered": 89,
+      "inInitialSectionCandidates": 24,
+      "toolCalls": {
+        "search_passages": 97,
+        "find_sections": 48,
+        "read_source": 28
+      },
+      "answeredAtOpening": 11,
+      "medianSeconds": 20.25,
+      "p95Seconds": 43.42,
+      "totalSourceTokens": 52693,
+      "answeringUsage": {
+        "input_tokens": 1937939,
+        "cached_input_tokens": 1313664,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 16233,
+        "reasoning_output_tokens": 3342
+      },
+      "answeringDecisions": 125,
+      "adjudications": 8,
+      "materialExtras": 4,
+      "invalidCitationTrials": 0,
+      "readingDecisions": {
+        "openedWholeSection": {
+          "trials": 14,
+          "strictPasses": 14
+        },
+        "searchedFurtherWithoutSectionRead": {
+          "trials": 23,
+          "strictPasses": 18
+        },
+        "answeredFromOpening": {
+          "trials": 11,
+          "strictPasses": 11
+        }
+      },
+      "transportSensitivity": {
+        "trialsWithoutHTTPSFallbackOrRetry": 29,
+        "medianSecondsOnThoseTrials": 12.65,
+        "p95SecondsOnThoseTrials": 28.15,
+        "trialsWithReconstructedActiveTime": 0
+      }
+    },
+    "descriptions": {
+      "trials": 48,
+      "strictPasses": 45,
+      "families": {
+        "cross_document": {
+          "passes": 12,
+          "trials": 12
+        },
+        "detail_control": {
+          "passes": 6,
+          "trials": 6
+        },
+        "missing_answer": {
+          "passes": 6,
+          "trials": 6
+        },
+        "revision_cutover": {
+          "passes": 10,
+          "trials": 12
+        },
+        "scope_exception": {
+          "passes": 11,
+          "trials": 12
+        }
+      },
+      "passesBothRepeats": 21,
+      "passesOneRepeat": 3,
+      "passesNeitherRepeat": 0,
+      "supportedFacts": 97,
+      "requiredFacts": 98,
+      "positiveLabeledFacts": 92,
+      "initialLabeledRegionsDelivered": 52,
+      "finalLabeledRegionsDelivered": 89,
+      "inInitialSectionCandidates": 24,
+      "toolCalls": {
+        "search_passages": 94,
+        "find_sections": 49,
+        "read_source": 30
+      },
+      "answeredAtOpening": 13,
+      "medianSeconds": 20.82,
+      "p95Seconds": 44.19,
+      "totalSourceTokens": 51055,
+      "answeringUsage": {
+        "input_tokens": 1951821,
+        "cached_input_tokens": 1350016,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 15609,
+        "reasoning_output_tokens": 2512
+      },
+      "answeringDecisions": 125,
+      "adjudications": 0,
+      "materialExtras": 2,
+      "invalidCitationTrials": 0,
+      "readingDecisions": {
+        "searchedFurtherWithoutSectionRead": {
+          "trials": 18,
+          "strictPasses": 17
+        },
+        "openedWholeSection": {
+          "trials": 17,
+          "strictPasses": 15
+        },
+        "answeredFromOpening": {
+          "trials": 13,
+          "strictPasses": 13
+        }
+      },
+      "transportSensitivity": {
+        "trialsWithoutHTTPSFallbackOrRetry": 26,
+        "medianSecondsOnThoseTrials": 15.69,
+        "p95SecondsOnThoseTrials": 25.54,
+        "trialsWithReconstructedActiveTime": 0
+      }
+    }
+  },
+  "allOpeningPassageRanksIdentical": true,
+  "allOpeningPassagePayloadsIdentical": true,
+  "quotaGuard": {
+    "stopAtWindowPercent": 80,
+    "polls": 33,
+    "initial": {
+      "primary": {
+        "usedPercent": 14,
+        "windowDurationMins": 10080,
+        "resetsAt": 1796887643
+      },
+      "spendControlReached": false
+    },
+    "final": {
+      "primary": {
+        "usedPercent": 17,
+        "windowDurationMins": 10080,
+        "resetsAt": 1796887643
+      },
+      "spendControlReached": false
+    }
+  },
+  "providerReceipts": {
+    "decisions": {
+      "successfulCalls": 412,
+      "uniqueEphemeralSessions": 412,
+      "attemptedCalls": 412,
+      "transportFailures": 0,
+      "usage": {
+        "input_tokens": 6326566,
+        "cached_input_tokens": 4225408,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 51865,
+        "reasoning_output_tokens": 10538
+      },
+      "cumulativeModelSeconds": 3636.843
+    },
+    "reviews": {
+      "successfulCalls": 298,
+      "uniqueEphemeralSessions": 298,
+      "attemptedCalls": 298,
+      "transportFailures": 0,
+      "usage": {
+        "input_tokens": 4216086,
+        "cached_input_tokens": 3396096,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 83285,
+        "reasoning_output_tokens": 15125
+      },
+      "cumulativeModelSeconds": 4389.922
+    },
+    "oracle-decisions": {
+      "successfulCalls": 16,
+      "uniqueEphemeralSessions": 16,
+      "attemptedCalls": 16,
+      "transportFailures": 0,
+      "usage": {
+        "input_tokens": 215212,
+        "cached_input_tokens": 163328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3450,
+        "reasoning_output_tokens": 583
+      },
+      "cumulativeModelSeconds": 298.702
+    },
+    "oracle-reviews": {
+      "successfulCalls": 34,
+      "uniqueEphemeralSessions": 34,
+      "attemptedCalls": 34,
+      "transportFailures": 0,
+      "usage": {
+        "input_tokens": 462041,
+        "cached_input_tokens": 429056,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11781,
+        "reasoning_output_tokens": 4138
+      },
+      "cumulativeModelSeconds": 554.665
+    }
+  },
+  "descriptionSetup": {
+    "incrementalAzureSpendUSD": 0
+  }
+}

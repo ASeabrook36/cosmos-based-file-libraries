@@ -1,0 +1,14 @@
+# National GSA complete-file question holdout
+
+Use all four unfiltered GSA FY2026 and FY2027 ZIP and master workbooks, as imported in the existing 54-document mixed library. The separate meal-breakdown Word file remains present in the reader library. Rank state/destination and ZIP candidates directly from the original native cells using ascending SHA-256 of "gsa-national-fresh-20261203|SLOT|KEY". Use the following eight fixed question roles. Allocate the restrictive cross-file case first, then the two locality cases, then the remaining slots in their listed order. Each slot uses new destinations and ZIPs. Exclude the 159 distinct ZIPs used anywhere in either earlier sampled native cohort, plus named nonstandard destinations already present in their ZIP samples or asked about in the previous GSA studies. The generic Standard Rate may accompany a fresh named destination on a duplicate ZIP. The full master files have appeared as source material, so geographic novelty is relative to the earlier sampled rows and question targets.
+
+1. Look up one FY2026 September lodging amount at a leading-zero, single-row ZIP with a named destination.
+2. Look up one FY2027 master lodging rate on February 15 for a named destination and state with one applicable season.
+3. On a FY2027 ZIP with multiple locality rows and different July amounts, return all distinct printed lodging amounts without inventing a county.
+4. On another FY2026 ZIP with conflicting Meals fields, use one exact printed county that resolves the requested amount.
+5. For one FY2026 single-row ZIP, use its printed DestinationID and the matching state, destination and ID in the FY2026 master. Ask for the ID and the master’s printed beginning and ending dates for the season containing June 15. Require a genuine multi-season destination and agreement between the master’s rate and the June ZIP column.
+6. Compare one ZIP’s June lodging amount across the two fiscal editions. Require a single identically named destination in each and different values.
+7. Give a five-digit voucher number that coincides with a genuine ZIP, explicitly omit geographic identity, and ask whether one FY2027 lodging amount is established for the voucher.
+8. Ask whether the FY2027 master provides a hotel occupancy tax percentage for another printed named destination. Verify the absence of such a field across the complete source header and check the area exists.
+
+Freeze the prompts, gold, source hashes, full-file line spans and native worksheet addresses before any retrieval or model answer on this set. A conditional list and a justified abstention are appropriate where requested. Do not require optional narrative, unrelated rates or unasked locality names. Check each value against raw original OOXML and the corresponding full-library snapshot line. Public-agency originals and local deterministic checks only.

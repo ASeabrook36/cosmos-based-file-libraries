@@ -102,6 +102,30 @@ def test_union_preserves_exact_nodes_and_does_not_claim_container_scope():
     assert resolve(registry, {"reference": refs[0], "details": True}) == {**selector(), "details": True}
 
 
+def test_union_preserves_each_evidence_sections_scope_and_rejects_mixing_with_atom_reads():
+    registry = session()
+    ids = ["first", "second"]
+    refs = [
+        registry.register(
+            "read",
+            "library",
+            {"mode": "selected", "documents": [{**PIN, "evidenceIds": [item], "evidenceScope": "containing_section"}]},
+        )
+        for item in ids
+    ]
+    section_read = resolve(registry, {"references": refs, "maxTokens": 500})
+    assert section_read == {
+        "mode": "selected",
+        "documents": [{**PIN, "evidenceIds": ids, "evidenceScope": "containing_section"}],
+        "maxTokens": 500,
+    }
+    exact_atom = registry.register(
+        "read", "library", {"mode": "selected", "documents": [{**PIN, "evidenceIds": ["first"]}]}
+    )
+    with pytest.raises(ReferenceError):
+        resolve(registry, {"references": [exact_atom, refs[1]]})
+
+
 @pytest.mark.parametrize("change", ["snapshot", "scope", "mode", "field", "paging", "transport"])
 def test_incompatible_union_refuses_instead_of_broadening(change):
     left, right = selector(), selector("p2")

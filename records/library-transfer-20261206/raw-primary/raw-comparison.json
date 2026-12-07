@@ -1,0 +1,436 @@
+{
+  "sourceExposure": {
+    "flat": {
+      "meanTokens": 888.4,
+      "allKeyedEvidence": 24,
+      "byFamily": {
+        "application": {
+          "n": 6,
+          "allKeyedEvidence": 5
+        },
+        "economics": {
+          "n": 6,
+          "allKeyedEvidence": 3
+        },
+        "fiction": {
+          "n": 6,
+          "allKeyedEvidence": 2
+        },
+        "guide": {
+          "n": 6,
+          "allKeyedEvidence": 6
+        },
+        "incident": {
+          "n": 6,
+          "allKeyedEvidence": 2
+        },
+        "policy": {
+          "n": 6,
+          "allKeyedEvidence": 6
+        }
+      }
+    },
+    "nearby": {
+      "meanTokens": 888,
+      "allKeyedEvidence": 24,
+      "byFamily": {
+        "application": {
+          "n": 6,
+          "allKeyedEvidence": 5
+        },
+        "economics": {
+          "n": 6,
+          "allKeyedEvidence": 3
+        },
+        "fiction": {
+          "n": 6,
+          "allKeyedEvidence": 2
+        },
+        "guide": {
+          "n": 6,
+          "allKeyedEvidence": 6
+        },
+        "incident": {
+          "n": 6,
+          "allKeyedEvidence": 2
+        },
+        "policy": {
+          "n": 6,
+          "allKeyedEvidence": 6
+        }
+      }
+    },
+    "structure": {
+      "meanTokens": 888.8,
+      "allKeyedEvidence": 27,
+      "byFamily": {
+        "application": {
+          "n": 6,
+          "allKeyedEvidence": 5
+        },
+        "economics": {
+          "n": 6,
+          "allKeyedEvidence": 5
+        },
+        "fiction": {
+          "n": 6,
+          "allKeyedEvidence": 1
+        },
+        "guide": {
+          "n": 6,
+          "allKeyedEvidence": 6
+        },
+        "incident": {
+          "n": 6,
+          "allKeyedEvidence": 4
+        },
+        "policy": {
+          "n": 6,
+          "allKeyedEvidence": 6
+        }
+      }
+    }
+  },
+  "metrics": {
+    "luna/flat": {
+      "n": 36,
+      "correct": 23,
+      "fullySupported": 23,
+      "materialWrongExtras": 0,
+      "materialUnsupportedExtras": 2,
+      "correctWithoutFullSupport": 0,
+      "meanEvidenceTokens": 888.44,
+      "meanInputTokens": 12257.97,
+      "medianInputTokens": 12260.0,
+      "medianProviderTotalTokens": 12369.5,
+      "maxProviderInputTokens": 12287,
+      "meanCachedInputTokens": 10432,
+      "meanOutputTokens": 110.28,
+      "meanProviderTotalTokens": 12368.25,
+      "medianNativeSeconds": 7.38,
+      "meanNativeSeconds": 9.2,
+      "medianLookupMs": 3.13
+    },
+    "luna/nearby": {
+      "n": 36,
+      "correct": 24,
+      "fullySupported": 22,
+      "materialWrongExtras": 2,
+      "materialUnsupportedExtras": 3,
+      "correctWithoutFullSupport": 2,
+      "meanEvidenceTokens": 888,
+      "meanInputTokens": 12258.22,
+      "medianInputTokens": 12255.0,
+      "medianProviderTotalTokens": 12357.5,
+      "maxProviderInputTokens": 12285,
+      "meanCachedInputTokens": 9653.33,
+      "meanOutputTokens": 105.81,
+      "meanProviderTotalTokens": 12364.03,
+      "medianNativeSeconds": 6.69,
+      "meanNativeSeconds": 8.65,
+      "medianLookupMs": 3.03
+    },
+    "luna/structure": {
+      "n": 36,
+      "correct": 31,
+      "fullySupported": 30,
+      "materialWrongExtras": 0,
+      "materialUnsupportedExtras": 1,
+      "correctWithoutFullSupport": 1,
+      "meanEvidenceTokens": 888.81,
+      "meanInputTokens": 12258.69,
+      "medianInputTokens": 12261.5,
+      "medianProviderTotalTokens": 12348.0,
+      "maxProviderInputTokens": 12294,
+      "meanCachedInputTokens": 10275.56,
+      "meanOutputTokens": 96.94,
+      "meanProviderTotalTokens": 12355.64,
+      "medianNativeSeconds": 7.32,
+      "meanNativeSeconds": 8.89,
+      "medianLookupMs": 13.94
+    },
+    "sol/flat": {
+      "n": 36,
+      "correct": 25,
+      "fullySupported": 25,
+      "materialWrongExtras": 0,
+      "materialUnsupportedExtras": 1,
+      "correctWithoutFullSupport": 0,
+      "meanEvidenceTokens": 888.44,
+      "meanInputTokens": 14307.97,
+      "medianInputTokens": 14310.0,
+      "medianProviderTotalTokens": 14435.5,
+      "maxProviderInputTokens": 14337,
+      "meanCachedInputTokens": 8792.89,
+      "meanOutputTokens": 141.64,
+      "meanProviderTotalTokens": 14449.61,
+      "medianNativeSeconds": 8.4,
+      "meanNativeSeconds": 10.1,
+      "medianLookupMs": 3.13
+    },
+    "sol/nearby": {
+      "n": 36,
+      "correct": 25,
+      "fullySupported": 25,
+      "materialWrongExtras": 0,
+      "materialUnsupportedExtras": 0,
+      "correctWithoutFullSupport": 0,
+      "meanEvidenceTokens": 888,
+      "meanInputTokens": 14308.22,
+      "medianInputTokens": 14305.0,
+      "medianProviderTotalTokens": 14463.5,
+      "maxProviderInputTokens": 14335,
+      "meanCachedInputTokens": 9944.89,
+      "meanOutputTokens": 144.78,
+      "meanProviderTotalTokens": 14453,
+      "medianNativeSeconds": 8.15,
+      "meanNativeSeconds": 9.59,
+      "medianLookupMs": 3.03
+    },
+    "sol/structure": {
+      "n": 36,
+      "correct": 31,
+      "fullySupported": 31,
+      "materialWrongExtras": 0,
+      "materialUnsupportedExtras": 0,
+      "correctWithoutFullSupport": 0,
+      "meanEvidenceTokens": 888.81,
+      "meanInputTokens": 14308.69,
+      "medianInputTokens": 14311.5,
+      "medianProviderTotalTokens": 14433.0,
+      "maxProviderInputTokens": 14344,
+      "meanCachedInputTokens": 10702.22,
+      "meanOutputTokens": 131.97,
+      "meanProviderTotalTokens": 14440.67,
+      "medianNativeSeconds": 7.88,
+      "meanNativeSeconds": 9.47,
+      "medianLookupMs": 13.94
+    }
+  },
+  "byFamily": {
+    "luna/flat/application": {
+      "n": 6,
+      "supported": 5
+    },
+    "luna/flat/economics": {
+      "n": 6,
+      "supported": 3
+    },
+    "luna/flat/fiction": {
+      "n": 6,
+      "supported": 2
+    },
+    "luna/flat/guide": {
+      "n": 6,
+      "supported": 6
+    },
+    "luna/flat/incident": {
+      "n": 6,
+      "supported": 3
+    },
+    "luna/flat/policy": {
+      "n": 6,
+      "supported": 4
+    },
+    "luna/nearby/application": {
+      "n": 6,
+      "supported": 4
+    },
+    "luna/nearby/economics": {
+      "n": 6,
+      "supported": 3
+    },
+    "luna/nearby/fiction": {
+      "n": 6,
+      "supported": 2
+    },
+    "luna/nearby/guide": {
+      "n": 6,
+      "supported": 6
+    },
+    "luna/nearby/incident": {
+      "n": 6,
+      "supported": 2
+    },
+    "luna/nearby/policy": {
+      "n": 6,
+      "supported": 5
+    },
+    "luna/structure/application": {
+      "n": 6,
+      "supported": 5
+    },
+    "luna/structure/economics": {
+      "n": 6,
+      "supported": 4
+    },
+    "luna/structure/fiction": {
+      "n": 6,
+      "supported": 3
+    },
+    "luna/structure/guide": {
+      "n": 6,
+      "supported": 6
+    },
+    "luna/structure/incident": {
+      "n": 6,
+      "supported": 6
+    },
+    "luna/structure/policy": {
+      "n": 6,
+      "supported": 6
+    },
+    "sol/flat/application": {
+      "n": 6,
+      "supported": 5
+    },
+    "sol/flat/economics": {
+      "n": 6,
+      "supported": 3
+    },
+    "sol/flat/fiction": {
+      "n": 6,
+      "supported": 2
+    },
+    "sol/flat/guide": {
+      "n": 6,
+      "supported": 6
+    },
+    "sol/flat/incident": {
+      "n": 6,
+      "supported": 3
+    },
+    "sol/flat/policy": {
+      "n": 6,
+      "supported": 6
+    },
+    "sol/nearby/application": {
+      "n": 6,
+      "supported": 5
+    },
+    "sol/nearby/economics": {
+      "n": 6,
+      "supported": 3
+    },
+    "sol/nearby/fiction": {
+      "n": 6,
+      "supported": 3
+    },
+    "sol/nearby/guide": {
+      "n": 6,
+      "supported": 6
+    },
+    "sol/nearby/incident": {
+      "n": 6,
+      "supported": 2
+    },
+    "sol/nearby/policy": {
+      "n": 6,
+      "supported": 6
+    },
+    "sol/structure/application": {
+      "n": 6,
+      "supported": 5
+    },
+    "sol/structure/economics": {
+      "n": 6,
+      "supported": 4
+    },
+    "sol/structure/fiction": {
+      "n": 6,
+      "supported": 4
+    },
+    "sol/structure/guide": {
+      "n": 6,
+      "supported": 6
+    },
+    "sol/structure/incident": {
+      "n": 6,
+      "supported": 6
+    },
+    "sol/structure/policy": {
+      "n": 6,
+      "supported": 6
+    }
+  },
+  "paired": {
+    "structure vs flat": {
+      "wins": 14,
+      "losses": 1,
+      "ties": 57,
+      "gainPP": 18.06,
+      "pairedClusterBootstrap95PP": [
+        6.94,
+        30.56
+      ],
+      "familiesPP": {
+        "application": 0,
+        "economics": 16.67,
+        "fiction": 25.0,
+        "guide": 0,
+        "incident": 50.0,
+        "policy": 16.67
+      },
+      "familyResample95PP": [
+        5.56,
+        31.94
+      ],
+      "leaveOneFamilyOutPP": {
+        "application": 21.67,
+        "economics": 18.33,
+        "fiction": 16.67,
+        "guide": 21.67,
+        "incident": 11.67,
+        "policy": 18.33
+      },
+      "tiersPP": {
+        "luna": 19.44,
+        "sol": 16.67
+      },
+      "clusters": 36,
+      "referenceSetClusterSensitivity95PP": [
+        12.16,
+        23.68
+      ]
+    },
+    "structure vs nearby": {
+      "wins": 14,
+      "losses": 0,
+      "ties": 58,
+      "gainPP": 19.44,
+      "pairedClusterBootstrap95PP": [
+        9.72,
+        29.2
+      ],
+      "familiesPP": {
+        "application": 8.33,
+        "economics": 16.67,
+        "fiction": 16.67,
+        "guide": 0,
+        "incident": 66.67,
+        "policy": 8.33
+      },
+      "familyResample95PP": [
+        5.56,
+        38.89
+      ],
+      "leaveOneFamilyOutPP": {
+        "application": 21.67,
+        "economics": 20.0,
+        "fiction": 20.0,
+        "guide": 23.33,
+        "incident": 10.0,
+        "policy": 21.67
+      },
+      "tiersPP": {
+        "luna": 22.22,
+        "sol": 16.67
+      },
+      "clusters": 36,
+      "referenceSetClusterSensitivity95PP": [
+        12.5,
+        26.39
+      ]
+    }
+  }
+}

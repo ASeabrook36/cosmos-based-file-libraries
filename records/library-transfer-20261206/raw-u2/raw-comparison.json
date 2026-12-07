@@ -1,0 +1,162 @@
+{
+  "results": {
+    "luna/flat": {
+      "correct": 29,
+      "supported": 26,
+      "meanSourceTokens": 888.4,
+      "meanProviderTokens": 12362.3
+    },
+    "luna/nearby": {
+      "correct": 27,
+      "supported": 23,
+      "meanSourceTokens": 887.8,
+      "meanProviderTokens": 12355.0
+    },
+    "luna/structure": {
+      "correct": 28,
+      "supported": 26,
+      "meanSourceTokens": 890.9,
+      "meanProviderTokens": 12359.9
+    },
+    "sol/flat": {
+      "correct": 32,
+      "supported": 31,
+      "meanSourceTokens": 888.4,
+      "meanProviderTokens": 14452.9
+    },
+    "sol/nearby": {
+      "correct": 31,
+      "supported": 28,
+      "meanSourceTokens": 887.8,
+      "meanProviderTokens": 14445.4
+    },
+    "sol/structure": {
+      "correct": 32,
+      "supported": 31,
+      "meanSourceTokens": 890.9,
+      "meanProviderTokens": 14439.5
+    }
+  },
+  "allEvidence": {
+    "flat": {
+      "keyed": 20,
+      "complete": 15
+    },
+    "nearby": {
+      "keyed": 20,
+      "complete": 18
+    },
+    "structure": {
+      "keyed": 20,
+      "complete": 10
+    }
+  },
+  "versusMultiscale": {
+    "flat": {
+      "wins": 7,
+      "losses": 3,
+      "ties": 60,
+      "gainPP": 5.71,
+      "pairedClusterBootstrap95PP": [
+        -1.43,
+        12.86
+      ],
+      "familiesPP": {
+        "dmv": -50.0,
+        "encyclopedia": 3.85,
+        "fiction": 15.38,
+        "finance": 25.0,
+        "research": -25.0,
+        "studentaid": 16.67
+      },
+      "familyResample95PP": [
+        -14.29,
+        14.29
+      ],
+      "leaveOneFamilyOutPP": {
+        "dmv": 9.09,
+        "encyclopedia": 6.82,
+        "fiction": 0,
+        "finance": 4.55,
+        "research": 7.58,
+        "studentaid": 4.69
+      },
+      "tiersPP": {
+        "luna": 11.43,
+        "sol": 0
+      },
+      "clusters": 35
+    },
+    "nearby": {
+      "wins": 3,
+      "losses": 5,
+      "ties": 62,
+      "gainPP": -2.86,
+      "pairedClusterBootstrap95PP": [
+        -10.0,
+        4.29
+      ],
+      "familiesPP": {
+        "dmv": -50.0,
+        "encyclopedia": 0,
+        "fiction": -3.85,
+        "finance": 25.0,
+        "research": -25.0,
+        "studentaid": 16.67
+      },
+      "familyResample95PP": [
+        -16.67,
+        6.25
+      ],
+      "leaveOneFamilyOutPP": {
+        "dmv": 0,
+        "encyclopedia": -4.55,
+        "fiction": -2.27,
+        "finance": -4.55,
+        "research": -1.52,
+        "studentaid": -4.69
+      },
+      "tiersPP": {
+        "luna": 2.86,
+        "sol": -8.57
+      },
+      "clusters": 35
+    },
+    "structure": {
+      "wins": 5,
+      "losses": 1,
+      "ties": 64,
+      "gainPP": 5.71,
+      "pairedClusterBootstrap95PP": [
+        1.43,
+        11.43
+      ],
+      "familiesPP": {
+        "dmv": -25.0,
+        "encyclopedia": 0,
+        "fiction": 7.69,
+        "finance": 25.0,
+        "research": 0,
+        "studentaid": 33.33
+      },
+      "familyResample95PP": [
+        -2.22,
+        17.86
+      ],
+      "leaveOneFamilyOutPP": {
+        "dmv": 7.58,
+        "encyclopedia": 9.09,
+        "fiction": 4.55,
+        "finance": 4.55,
+        "research": 6.06,
+        "studentaid": 3.12
+      },
+      "tiersPP": {
+        "luna": 11.43,
+        "sol": 0
+      },
+      "clusters": 35
+    }
+  },
+  "newPhysicalAnswers": 70
+}

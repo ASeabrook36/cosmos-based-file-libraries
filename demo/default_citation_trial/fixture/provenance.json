@@ -1,0 +1,99 @@
+{
+  "specification": {
+    "url": "https://raw.githubusercontent.com/google/transit/9e5344c220525ede6815d941ce0f14d64810fb7d/gtfs/spec/en/reference.md",
+    "publisherPage": "https://gtfs.org/documentation/schedule/reference/",
+    "revision": "2026-04-27",
+    "document": "gtfs-reference.md",
+    "sourceSHA256": "a678839bcf0b34f529831024450a7934a09e980c5c89d4511da98d75d31ceec0"
+  },
+  "example": {
+    "url": "https://developers.google.com/transit/gtfs/examples/sample-feed.zip",
+    "publisherPage": "https://developers.google.com/transit/gtfs/examples/gtfs-feed",
+    "sourceSHA256": "46404f91b8f852bf1037f7901abc215d91d1bbe2a4362c5b02a3f9ced53c8d65",
+    "files": {
+      "agency.txt": {
+        "sourceSHA256": "23779c65190e747896cbf5d0597de1196927444406b4dff9cf82ec3aa787894a",
+        "document": "sample-agency.md",
+        "fields": 4,
+        "records": 1,
+        "shortRowsPadded": 0
+      },
+      "calendar.txt": {
+        "sourceSHA256": "deac3cc17f464471e43a0b1cded534be2e90eb14c0e9606371db4d7ed976d048",
+        "document": "sample-calendar.md",
+        "fields": 10,
+        "records": 2,
+        "shortRowsPadded": 0
+      },
+      "calendar_dates.txt": {
+        "sourceSHA256": "ef35c0b6c4d39e8b585f50f0541bbc13ba091aeb44c12ae92c3df11b9240ada6",
+        "document": "sample-calendar-dates.md",
+        "fields": 3,
+        "records": 1,
+        "shortRowsPadded": 0
+      },
+      "fare_attributes.txt": {
+        "sourceSHA256": "3ad0c3fc97a3264fdb79ae041e818f64930f4b9c3f8f7f5ba910832e42e7dbc4",
+        "document": "sample-fare-attributes.md",
+        "fields": 6,
+        "records": 2,
+        "shortRowsPadded": 0
+      },
+      "fare_rules.txt": {
+        "sourceSHA256": "8cadf3cc816a4fc2e296f52b791fcc8a0410bd650a4b560061483f2d9161fd2f",
+        "document": "sample-fare-rules.md",
+        "fields": 5,
+        "records": 4,
+        "shortRowsPadded": 0
+      },
+      "frequencies.txt": {
+        "sourceSHA256": "a0af696470f92bec32bdf1c5dacb7206916b0ba3afbe9c948ac5b1e891e46dc0",
+        "document": "sample-frequencies.md",
+        "fields": 4,
+        "records": 11,
+        "shortRowsPadded": 0
+      },
+      "routes.txt": {
+        "sourceSHA256": "6140af8a7728e9e5f57dccc19ab4b08349f530fb0ae8745abd8df7abadc1831e",
+        "document": "sample-routes.md",
+        "fields": 9,
+        "records": 5,
+        "shortRowsPadded": 0
+      },
+      "shapes.txt": {
+        "sourceSHA256": "9dae7e24153a2dea3601750380b3cdb1968a8ad88defa9ffd229bf84ef38c475",
+        "document": "sample-shapes.md",
+        "fields": 5,
+        "records": 0,
+        "shortRowsPadded": 0
+      },
+      "stop_times.txt": {
+        "sourceSHA256": "7286f8207aa2e27b711c658ebc59a654447aeb4610c5b95f8e6e27e8207f23f7",
+        "document": "sample-stop-times.md",
+        "fields": 9,
+        "records": 28,
+        "shortRowsPadded": 13
+      },
+      "stops.txt": {
+        "sourceSHA256": "6a0fe67ba1ebe9ff3f7e6eb5ea451bca87c82759d00e62bfe2b8dde45521e660",
+        "document": "sample-stops.md",
+        "fields": 7,
+        "records": 9,
+        "shortRowsPadded": 0
+      },
+      "trips.txt": {
+        "sourceSHA256": "426755e489bad830883cf2bf837cb0462832a14c71ca15d4e2240299a36bf331",
+        "document": "sample-trips.md",
+        "fields": 7,
+        "records": 11,
+        "shortRowsPadded": 0
+      }
+    }
+  },
+  "projection": "Complete unmodified reference and all CSV members of the publisher's demo feed. Each CSV becomes one Markdown table with exact header names and cell values in original order. Ragged trailing absent cells become empty cells. Filenames and a file-title heading identify the sample. No other labels, summaries, prose or numbers were added. The historical publisher example is illustrative, not an operational schedule. Its original spellings and discrepancies remain.",
+  "questions": {
+    "table": 7,
+    "prose": 7,
+    "mixed": 6
+  }
+}

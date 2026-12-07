@@ -1,0 +1,3 @@
+# Second-model replication
+
+During the primary Luna run, before any comparative answer grades were available, we added a separately reported GPT-6.2-Sol replication to check whether effects depended on the answering model. At that point the evidence packets had been audited, and the primary run was under way. The original protocol, questions, source budgets, evidence, prompt, model settings other than model identity, and scoring criteria remain fixed. All twenty questions and all three conditions are included. Primary and replication sessions run sequentially without concurrent model grading. Report results separately by model. The second tier repeats the questions and does not enlarge the sample of distinct documents or questions.

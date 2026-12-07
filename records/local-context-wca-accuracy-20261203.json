@@ -1,0 +1,516 @@
+{
+  "frozenStudy": {
+    "manifest": {
+      "categoryCounts": {
+        "revision": 6,
+        "scope_exception": 4,
+        "cross_document": 4,
+        "routine": 4,
+        "missing_answer": 3
+      },
+      "requiredFacts": 36
+    },
+    "repeats": 2,
+    "followupBudget": 3
+  },
+  "providerReceiptVerification": {
+    "gpt-6.2-sol": {
+      "plain": {
+        "decisions": {
+          "successfulCalls": 112,
+          "uniqueEphemeralSessions": 112,
+          "attemptedCalls": 112,
+          "transportFailures": 0,
+          "usage": {
+            "input_tokens": 1723344,
+            "cached_input_tokens": 1168768,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 14152,
+            "reasoning_output_tokens": 2000
+          },
+          "cumulativeModelSeconds": 3366.22
+        },
+        "reviews": {
+          "successfulCalls": 85,
+          "uniqueEphemeralSessions": 85,
+          "attemptedCalls": 85,
+          "transportFailures": 0,
+          "usage": {
+            "input_tokens": 1280949,
+            "cached_input_tokens": 974336,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 22679,
+            "reasoning_output_tokens": 5890
+          },
+          "cumulativeModelSeconds": 2873.853
+        }
+      },
+      "context": {
+        "decisions": {
+          "successfulCalls": 108,
+          "uniqueEphemeralSessions": 108,
+          "attemptedCalls": 108,
+          "transportFailures": 0,
+          "usage": {
+            "input_tokens": 1814339,
+            "cached_input_tokens": 1122048,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 13988,
+            "reasoning_output_tokens": 1712
+          },
+          "cumulativeModelSeconds": 3254.518
+        },
+        "reviews": {
+          "successfulCalls": 88,
+          "uniqueEphemeralSessions": 88,
+          "attemptedCalls": 88,
+          "transportFailures": 0,
+          "usage": {
+            "input_tokens": 1352237,
+            "cached_input_tokens": 1030400,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 23382,
+            "reasoning_output_tokens": 5720
+          },
+          "cumulativeModelSeconds": 2928.795
+        }
+      },
+      "governing_context": {
+        "decisions": {
+          "successfulCalls": 104,
+          "uniqueEphemeralSessions": 104,
+          "attemptedCalls": 104,
+          "transportFailures": 0,
+          "usage": {
+            "input_tokens": 1751020,
+            "cached_input_tokens": 1130880,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 13277,
+            "reasoning_output_tokens": 1884
+          },
+          "cumulativeModelSeconds": 3070.067
+        },
+        "reviews": {
+          "successfulCalls": 90,
+          "uniqueEphemeralSessions": 90,
+          "attemptedCalls": 90,
+          "transportFailures": 0,
+          "usage": {
+            "input_tokens": 1388780,
+            "cached_input_tokens": 1052032,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 24481,
+            "reasoning_output_tokens": 6405
+          },
+          "cumulativeModelSeconds": 3100.525
+        }
+      }
+    },
+    "gpt-6-luna": {
+      "plain": {
+        "decisions": {
+          "successfulCalls": 73,
+          "uniqueEphemeralSessions": 73,
+          "attemptedCalls": 73,
+          "transportFailures": 0,
+          "usage": {
+            "input_tokens": 1205798,
+            "cached_input_tokens": 876544,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 9166,
+            "reasoning_output_tokens": 1577
+          },
+          "cumulativeModelSeconds": 2169.613
+        },
+        "reviews": {
+          "successfulCalls": 92,
+          "uniqueEphemeralSessions": 92,
+          "attemptedCalls": 92,
+          "transportFailures": 0,
+          "usage": {
+            "input_tokens": 1336814,
+            "cached_input_tokens": 1071232,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 27615,
+            "reasoning_output_tokens": 10161
+          },
+          "cumulativeModelSeconds": 3118.53
+        }
+      },
+      "context": {
+        "decisions": {
+          "successfulCalls": 67,
+          "uniqueEphemeralSessions": 67,
+          "attemptedCalls": 67,
+          "transportFailures": 0,
+          "usage": {
+            "input_tokens": 1174808,
+            "cached_input_tokens": 815104,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 8535,
+            "reasoning_output_tokens": 1590
+          },
+          "cumulativeModelSeconds": 1859.992
+        },
+        "reviews": {
+          "successfulCalls": 90,
+          "uniqueEphemeralSessions": 90,
+          "attemptedCalls": 90,
+          "transportFailures": 0,
+          "usage": {
+            "input_tokens": 1334125,
+            "cached_input_tokens": 1056128,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 25306,
+            "reasoning_output_tokens": 8180
+          },
+          "cumulativeModelSeconds": 2993.268
+        }
+      },
+      "governing_context": {
+        "decisions": {
+          "successfulCalls": 67,
+          "uniqueEphemeralSessions": 67,
+          "attemptedCalls": 67,
+          "transportFailures": 0,
+          "usage": {
+            "input_tokens": 1204371,
+            "cached_input_tokens": 813440,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 9063,
+            "reasoning_output_tokens": 1718
+          },
+          "cumulativeModelSeconds": 1735.075
+        },
+        "reviews": {
+          "successfulCalls": 92,
+          "uniqueEphemeralSessions": 92,
+          "attemptedCalls": 92,
+          "transportFailures": 0,
+          "usage": {
+            "input_tokens": 1357487,
+            "cached_input_tokens": 1043456,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 26444,
+            "reasoning_output_tokens": 8726
+          },
+          "cumulativeModelSeconds": 3187.76
+        }
+      }
+    }
+  },
+  "originalCoordinateReplay": {
+    "actions": 531,
+    "trials": 252,
+    "decisions": 531,
+    "citations": 543,
+    "undeliveredCitations": 6,
+    "originalRows": 3240
+  },
+  "sharedQuota": {
+    "accountWideMeterByTierAndArm": {
+      "gpt-6.2-sol": {
+        "plain": {
+          "first": {
+            "primary": {
+              "usedPercent": 31,
+              "windowDurationMins": 10080,
+              "resetsAt": 1796887643
+            },
+            "spendControlReached": false
+          },
+          "last": {
+            "primary": {
+              "usedPercent": 39,
+              "windowDurationMins": 10080,
+              "resetsAt": 1796887643
+            },
+            "spendControlReached": false
+          }
+        },
+        "context": {
+          "first": {
+            "primary": {
+              "usedPercent": 31,
+              "windowDurationMins": 10080,
+              "resetsAt": 1796887643
+            },
+            "spendControlReached": false
+          },
+          "last": {
+            "primary": {
+              "usedPercent": 39,
+              "windowDurationMins": 10080,
+              "resetsAt": 1796887643
+            },
+            "spendControlReached": false
+          }
+        },
+        "governing_context": {
+          "first": {
+            "primary": {
+              "usedPercent": 31,
+              "windowDurationMins": 10080,
+              "resetsAt": 1796887643
+            },
+            "spendControlReached": false
+          },
+          "last": {
+            "primary": {
+              "usedPercent": 39,
+              "windowDurationMins": 10080,
+              "resetsAt": 1796887643
+            },
+            "spendControlReached": false
+          }
+        }
+      },
+      "gpt-6-luna": {
+        "plain": {
+          "first": {
+            "primary": {
+              "usedPercent": 31,
+              "windowDurationMins": 10080,
+              "resetsAt": 1796887643
+            },
+            "spendControlReached": false
+          },
+          "last": {
+            "primary": {
+              "usedPercent": 45,
+              "windowDurationMins": 10080,
+              "resetsAt": 1796887643
+            },
+            "spendControlReached": false
+          }
+        },
+        "context": {
+          "first": {
+            "primary": {
+              "usedPercent": 31,
+              "windowDurationMins": 10080,
+              "resetsAt": 1796887643
+            },
+            "spendControlReached": false
+          },
+          "last": {
+            "primary": {
+              "usedPercent": 45,
+              "windowDurationMins": 10080,
+              "resetsAt": 1796887643
+            },
+            "spendControlReached": false
+          }
+        },
+        "governing_context": {
+          "first": {
+            "primary": {
+              "usedPercent": 31,
+              "windowDurationMins": 10080,
+              "resetsAt": 1796887643
+            },
+            "spendControlReached": false
+          },
+          "last": {
+            "primary": {
+              "usedPercent": 45,
+              "windowDurationMins": 10080,
+              "resetsAt": 1796887643
+            },
+            "spendControlReached": false
+          }
+        }
+      }
+    },
+    "stopThresholdPercent": 80
+  },
+  "summary": {
+    "gpt-6-luna": {
+      "context": {
+        "trials": 42,
+        "strictPass": 19,
+        "allRequestedFactsCorrect": 20,
+        "allRequestedFactsCorrectAndSupported": 19,
+        "positiveClaims": 66,
+        "positiveClaimsCorrect": 35,
+        "positiveClaimsCorrectAndSupported": 32,
+        "claimsWithRequiredEditionStamp": 30,
+        "requiredEditionStampsVisible": 12,
+        "claimsCitingListedRuleInEachRequiredEdition": 8,
+        "correctEditionCitedButStampUnseen": 3,
+        "unionReconstructedPass": 19,
+        "unionMissingAdjudicator": 0,
+        "trialsWithSingleRangeInvalidCitations": 0,
+        "trialsWithUnionInvalidCitations": 0,
+        "citationsRecoveredByUnion": 0,
+        "medianAnswerSeconds": 36.78,
+        "meanProviderInputTokens": 27972,
+        "searchCalls": 67
+      },
+      "governing_context": {
+        "trials": 42,
+        "strictPass": 17,
+        "allRequestedFactsCorrect": 21,
+        "allRequestedFactsCorrectAndSupported": 18,
+        "positiveClaims": 66,
+        "positiveClaimsCorrect": 34,
+        "positiveClaimsCorrectAndSupported": 30,
+        "claimsWithRequiredEditionStamp": 30,
+        "requiredEditionStampsVisible": 12,
+        "claimsCitingListedRuleInEachRequiredEdition": 9,
+        "correctEditionCitedButStampUnseen": 3,
+        "unionReconstructedPass": 17,
+        "unionMissingAdjudicator": 0,
+        "trialsWithSingleRangeInvalidCitations": 0,
+        "trialsWithUnionInvalidCitations": 0,
+        "citationsRecoveredByUnion": 0,
+        "medianAnswerSeconds": 33.33,
+        "meanProviderInputTokens": 28676,
+        "searchCalls": 67
+      },
+      "plain": {
+        "trials": 42,
+        "strictPass": 21,
+        "allRequestedFactsCorrect": 25,
+        "allRequestedFactsCorrectAndSupported": 22,
+        "positiveClaims": 66,
+        "positiveClaimsCorrect": 42,
+        "positiveClaimsCorrectAndSupported": 36,
+        "claimsWithRequiredEditionStamp": 30,
+        "requiredEditionStampsVisible": 12,
+        "claimsCitingListedRuleInEachRequiredEdition": 11,
+        "correctEditionCitedButStampUnseen": 2,
+        "unionReconstructedPass": 21,
+        "unionMissingAdjudicator": 0,
+        "trialsWithSingleRangeInvalidCitations": 0,
+        "trialsWithUnionInvalidCitations": 0,
+        "citationsRecoveredByUnion": 0,
+        "medianAnswerSeconds": 38.24,
+        "meanProviderInputTokens": 28709,
+        "searchCalls": 73
+      }
+    },
+    "gpt-6.2-sol": {
+      "context": {
+        "trials": 42,
+        "strictPass": 34,
+        "allRequestedFactsCorrect": 36,
+        "allRequestedFactsCorrectAndSupported": 34,
+        "positiveClaims": 66,
+        "positiveClaimsCorrect": 60,
+        "positiveClaimsCorrectAndSupported": 58,
+        "claimsWithRequiredEditionStamp": 30,
+        "requiredEditionStampsVisible": 28,
+        "claimsCitingListedRuleInEachRequiredEdition": 26,
+        "correctEditionCitedButStampUnseen": 0,
+        "unionReconstructedPass": 36,
+        "unionMissingAdjudicator": 0,
+        "trialsWithSingleRangeInvalidCitations": 3,
+        "trialsWithUnionInvalidCitations": 0,
+        "citationsRecoveredByUnion": 3,
+        "medianAnswerSeconds": 73.73,
+        "meanProviderInputTokens": 43199,
+        "searchCalls": 108
+      },
+      "governing_context": {
+        "trials": 42,
+        "strictPass": 35,
+        "allRequestedFactsCorrect": 37,
+        "allRequestedFactsCorrectAndSupported": 35,
+        "positiveClaims": 66,
+        "positiveClaimsCorrect": 60,
+        "positiveClaimsCorrectAndSupported": 58,
+        "claimsWithRequiredEditionStamp": 30,
+        "requiredEditionStampsVisible": 28,
+        "claimsCitingListedRuleInEachRequiredEdition": 27,
+        "correctEditionCitedButStampUnseen": 0,
+        "unionReconstructedPass": 37,
+        "unionMissingAdjudicator": 0,
+        "trialsWithSingleRangeInvalidCitations": 3,
+        "trialsWithUnionInvalidCitations": 0,
+        "citationsRecoveredByUnion": 3,
+        "medianAnswerSeconds": 71.04,
+        "meanProviderInputTokens": 41691,
+        "searchCalls": 104
+      },
+      "plain": {
+        "trials": 42,
+        "strictPass": 36,
+        "allRequestedFactsCorrect": 36,
+        "allRequestedFactsCorrectAndSupported": 36,
+        "positiveClaims": 66,
+        "positiveClaimsCorrect": 59,
+        "positiveClaimsCorrectAndSupported": 59,
+        "claimsWithRequiredEditionStamp": 30,
+        "requiredEditionStampsVisible": 27,
+        "claimsCitingListedRuleInEachRequiredEdition": 23,
+        "correctEditionCitedButStampUnseen": 0,
+        "unionReconstructedPass": 36,
+        "unionMissingAdjudicator": 0,
+        "trialsWithSingleRangeInvalidCitations": 0,
+        "trialsWithUnionInvalidCitations": 0,
+        "citationsRecoveredByUnion": 0,
+        "medianAnswerSeconds": 81.31,
+        "meanProviderInputTokens": 41032,
+        "searchCalls": 112
+      }
+    }
+  },
+  "targetedBlindedRereviews": {
+    "gpt-6-luna/context/W15/1": {
+      "verifiedEditionPass": true,
+      "agentVisibleEditionPass": false,
+      "factsCorrect": true,
+      "adjudicated": false
+    },
+    "gpt-6-luna/governing_context/W15/2": {
+      "verifiedEditionPass": false,
+      "agentVisibleEditionPass": false,
+      "factsCorrect": false,
+      "adjudicated": true
+    },
+    "gpt-6-luna/plain/W15/2": {
+      "verifiedEditionPass": true,
+      "agentVisibleEditionPass": false,
+      "factsCorrect": true,
+      "adjudicated": false
+    },
+    "gpt-6.2-sol/context/W11/1": {
+      "verifiedEditionPass": false,
+      "agentVisibleEditionPass": false,
+      "factsCorrect": false,
+      "adjudicated": false
+    },
+    "gpt-6.2-sol/context/W20/1": {
+      "verifiedEditionPass": true,
+      "agentVisibleEditionPass": true,
+      "factsCorrect": true,
+      "adjudicated": false
+    },
+    "gpt-6.2-sol/context/W20/2": {
+      "verifiedEditionPass": true,
+      "agentVisibleEditionPass": true,
+      "factsCorrect": true,
+      "adjudicated": false
+    },
+    "gpt-6.2-sol/governing_context/W11/2": {
+      "verifiedEditionPass": false,
+      "agentVisibleEditionPass": false,
+      "factsCorrect": false,
+      "adjudicated": true
+    },
+    "gpt-6.2-sol/governing_context/W20/1": {
+      "verifiedEditionPass": true,
+      "agentVisibleEditionPass": true,
+      "factsCorrect": true,
+      "adjudicated": false
+    },
+    "gpt-6.2-sol/governing_context/W20/2": {
+      "verifiedEditionPass": true,
+      "agentVisibleEditionPass": true,
+      "factsCorrect": true,
+      "adjudicated": false
+    }
+  },
+  "azureRequests": 0
+}

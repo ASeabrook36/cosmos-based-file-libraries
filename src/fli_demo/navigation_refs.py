@@ -19,7 +19,16 @@ from fli.selector_hints import GUIDANCE
 CONTRACT = "fli.navigation.v1"
 PIN = ("documentId", "generation", "contentRevision")
 READ_KEYS = {"mode", "documents", "includeText", "maxTokens", "afterSection", "sectionLimit"}
-SELECTOR_KEYS = {*PIN, "nodeIds", "nodeScope", "outlineNodeId", "sectionIds", "evidenceIds", "paragraphs"}
+SELECTOR_KEYS = {
+    *PIN,
+    "nodeIds",
+    "nodeScope",
+    "outlineNodeId",
+    "sectionIds",
+    "evidenceIds",
+    "evidenceScope",
+    "paragraphs",
+}
 TRANSPORT = {"includeText", "maxTokens", "details"}
 REFERENCE_PATTERN = r"^nav[A-Za-z0-9]+-[1-9][0-9]*$"
 SOURCE_IDS = {"nodeIds", "sectionIds", "evidenceIds", "outlineNodeId"}
@@ -101,6 +110,13 @@ def validate_reference(kind, value):
             _pin(doc)
             if set(doc) - SELECTOR_KEYS:
                 raise ReferenceError("Unsupported source selection")
+        if any("evidenceScope" in doc for doc in docs):
+            from fli.api.reading import ReadBody
+
+            try:
+                ReadBody.model_validate(value)
+            except ValueError:
+                raise ReferenceError("Invalid passage scope for authored section read") from None
     else:
         raise ReferenceError("Unsupported navigation reference kind")
     canonical(value)  # no executable/custom objects in the registry
@@ -123,7 +139,7 @@ def combine(selectors):
         for source in selection["documents"]:
             doc = copy.deepcopy(source)
             extra = set(doc) - set(PIN)
-            fields = extra - {"nodeScope"}
+            fields = extra - {"nodeScope", "evidenceScope"}
             if mode == "full" and extra:
                 raise ReferenceError("Invalid full scope")
             if mode == "selected" and (len(fields) != 1 or not fields <= {"nodeIds", "sectionIds", "evidenceIds"}):
@@ -133,7 +149,8 @@ def combine(selectors):
                 documents.append(doc)
                 by_id[doc["documentId"]] = doc
             else:
-                if any(previous.get(k) != doc.get(k) for k in (*PIN, "nodeScope")) or set(previous) != set(doc):
+                scope_keys = (*PIN, "nodeScope", "evidenceScope")
+                if set(previous) != set(doc) or any(previous.get(k) != doc.get(k) for k in scope_keys):
                     raise ReferenceError("Conflicting snapshot or scope")
                 for field in fields:
                     previous[field] = list(dict.fromkeys([*previous[field], *doc[field]]))
@@ -533,10 +550,10 @@ class NavigationSession:
             if "outlineNodeId" in props.get("documents", {}).get("items", {}).get("properties", {}):
                 self.granular_libraries.add(owners[f["name"]])
                 f["description"] = (
-                    "Read source or authored outlines. Two separate call shapes: bootstrap with "
+                    "Read source or authored outlines. Two separate call shapes: request an outline with "
                     '{"mode":"outline","documents":[{"documentId":"<returned ID>","generation":1,'
-                    '"contentRevision":2}]} (copy actual returned pins); then copy an actions value with '
-                    '{"reference":"<returned actions.outline or actions.read value>"}. Replace placeholders. '
+                    '"contentRevision":2}]} (copy actual returned pins), or use a returned action directly with '
+                    '{"reference":"<returned actions value>"}. Replace placeholders. '
                     "The action already fixes mode, snapshot and scope: omit mode, documents and paging when using "
                     "reference/references. Never put an action value in nodeIds/outlineNodeId. documentRef is for "
                     "search only. Compatible selected-read actions may use references. Explicit pinned canonical "
@@ -609,7 +626,9 @@ class NavigationSession:
                     }
                     f["description"] += (
                         ' Scope search with {"query":"...","documentRef":"<returned documentRef>"}, '
-                        "or a pinned document object; never both."
+                        "or a pinned document object; never both. When a hit offers actions.readSection, "
+                        "send its value as a read reference to open the containing authored section's own "
+                        "content, excluding nested authored subsections."
                     )
                     properties["document"]["required"] = list(PIN)
                     f["parameters"]["anyOf"] = [

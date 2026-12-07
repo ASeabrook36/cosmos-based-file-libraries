@@ -1,0 +1,17 @@
+{
+  "title": "CUPS standard media size definitions",
+  "input": "/usr/share/cups/ppdc/media.defs",
+  "inputSHA256": "369c74c54d6bb952844ffa8ce877649e6cd44aa6fae9c17a81e662611cdb0052",
+  "publisher": "Apple CUPS",
+  "upstream": "https://github.com/apple/cups/blob/master/ppdc/media.defs",
+  "formatReference": "https://www.cups.org/doc/ref-ppdcfile.html#_media",
+  "rights": "Copyright © 2007–2016 by Apple Inc.; Copyright © 1997–2005 by Easy Software Products. Licensed under Apache License 2.0, see LICENSE.",
+  "projection": "All #media directives in the installed source file, in source order, projected to a four-column Markdown table. Split the media name and display text at the first slash and retain both numeric fields without alteration. Headers come from the CUPS PPD compiler format, which defines the two dimensions as width and length and specifies points as the default. Repeated media names are preserved. The Markdown table is a local transformation.",
+  "files": [
+    {
+      "path": "originals/media-sizes.md",
+      "sha256": "7c9f114e6607e08912746f52657c236d79837e54b557e629681095355e8c5d06",
+      "dataRows": 183
+    }
+  ]
+}

@@ -61,7 +61,7 @@ def test_the_exit_script_runs_and_writes_metrics_only(tmp_path, monkeypatch, cap
     assert all(q["allHaveFileName"] for q in record["searches"])  # TXT, MD, EML chunks have no location (spec 4.3)
     for secret in ("private-name", "Darcy", "Gross margin", "How is gross margin", str(tmp_path)):
         assert secret not in text
-    assert "private-name.txt" in capsys.readouterr().out  # names go to the operator's terminal only
+    assert "private-name.txt" in capsys.readouterr().out  # names go to the administrator's terminal only
 
 
 def test_resume_reuses_the_library_without_uploading_to_it(tmp_path, monkeypatch):

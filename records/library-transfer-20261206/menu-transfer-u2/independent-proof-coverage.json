@@ -1,0 +1,206 @@
+{
+  "source": {
+    "ranked_with_notes": {
+      "complete": 24,
+      "keyed": 35,
+      "missingKeys": 0
+    },
+    "same_ranges_source_index": {
+      "complete": 20,
+      "keyed": 35,
+      "missingKeys": 0
+    },
+    "multiscale_at_ranked_tokens": {
+      "complete": 23,
+      "keyed": 35,
+      "missingKeys": 0
+    },
+    "flat_at_ranked_tokens": {
+      "complete": 21,
+      "keyed": 35,
+      "missingKeys": 0
+    },
+    "nearby_at_ranked_tokens": {
+      "complete": 21,
+      "keyed": 35,
+      "missingKeys": 0
+    },
+    "wide_at_ranked_tokens": {
+      "complete": 20,
+      "keyed": 35,
+      "missingKeys": 0
+    }
+  },
+  "paired": {
+    "same_ranges_source_index": {
+      "wins": 4,
+      "losses": 0,
+      "ties": 31,
+      "gainPP": 11.43,
+      "pairedClusterBootstrap95PP": [
+        2.86,
+        22.86
+      ],
+      "familiesPP": {
+        "studentaid": 0,
+        "dmv": 0,
+        "encyclopedia": 15.38,
+        "fiction": 7.69,
+        "finance": 0,
+        "research": 50.0
+      },
+      "familyResample95PP": [
+        4.0,
+        20.83
+      ],
+      "leaveOneFamilyOutPP": {
+        "studentaid": 12.5,
+        "dmv": 12.12,
+        "encyclopedia": 9.09,
+        "fiction": 13.64,
+        "finance": 12.12,
+        "research": 9.09
+      },
+      "tiersPP": {
+        "source": 11.43
+      },
+      "clusters": 35
+    },
+    "multiscale_at_ranked_tokens": {
+      "wins": 3,
+      "losses": 2,
+      "ties": 30,
+      "gainPP": 2.86,
+      "pairedClusterBootstrap95PP": [
+        -8.57,
+        14.29
+      ],
+      "familiesPP": {
+        "studentaid": -33.33,
+        "dmv": 50.0,
+        "encyclopedia": 7.69,
+        "fiction": 0,
+        "finance": 0,
+        "research": 0
+      },
+      "familyResample95PP": [
+        -11.11,
+        14.71
+      ],
+      "leaveOneFamilyOutPP": {
+        "studentaid": 6.25,
+        "dmv": 0,
+        "encyclopedia": 0,
+        "fiction": 4.55,
+        "finance": 3.03,
+        "research": 3.03
+      },
+      "tiersPP": {
+        "source": 2.86
+      },
+      "clusters": 35
+    },
+    "flat_at_ranked_tokens": {
+      "wins": 4,
+      "losses": 1,
+      "ties": 30,
+      "gainPP": 8.57,
+      "pairedClusterBootstrap95PP": [
+        -2.86,
+        20.0
+      ],
+      "familiesPP": {
+        "studentaid": -33.33,
+        "dmv": 0,
+        "encyclopedia": 7.69,
+        "fiction": 15.38,
+        "finance": 0,
+        "research": 50.0
+      },
+      "familyResample95PP": [
+        -7.69,
+        17.65
+      ],
+      "leaveOneFamilyOutPP": {
+        "studentaid": 12.5,
+        "dmv": 9.09,
+        "encyclopedia": 9.09,
+        "fiction": 4.55,
+        "finance": 9.09,
+        "research": 6.06
+      },
+      "tiersPP": {
+        "source": 8.57
+      },
+      "clusters": 35
+    },
+    "nearby_at_ranked_tokens": {
+      "wins": 4,
+      "losses": 1,
+      "ties": 30,
+      "gainPP": 8.57,
+      "pairedClusterBootstrap95PP": [
+        0.0,
+        20.0
+      ],
+      "familiesPP": {
+        "studentaid": -33.33,
+        "dmv": 50.0,
+        "encyclopedia": 0,
+        "fiction": 15.38,
+        "finance": 0,
+        "research": 50.0
+      },
+      "familyResample95PP": [
+        -6.67,
+        26.09
+      ],
+      "leaveOneFamilyOutPP": {
+        "studentaid": 12.5,
+        "dmv": 6.06,
+        "encyclopedia": 13.64,
+        "fiction": 4.55,
+        "finance": 9.09,
+        "research": 6.06
+      },
+      "tiersPP": {
+        "source": 8.57
+      },
+      "clusters": 35
+    },
+    "wide_at_ranked_tokens": {
+      "wins": 6,
+      "losses": 2,
+      "ties": 27,
+      "gainPP": 11.43,
+      "pairedClusterBootstrap95PP": [
+        -2.86,
+        25.71
+      ],
+      "familiesPP": {
+        "studentaid": -33.33,
+        "dmv": 50.0,
+        "encyclopedia": 23.08,
+        "fiction": 7.69,
+        "finance": 0,
+        "research": 0
+      },
+      "familyResample95PP": [
+        -7.69,
+        23.53
+      ],
+      "leaveOneFamilyOutPP": {
+        "studentaid": 15.62,
+        "dmv": 9.09,
+        "encyclopedia": 4.55,
+        "fiction": 13.64,
+        "finance": 12.12,
+        "research": 12.12
+      },
+      "tiersPP": {
+        "source": 11.43
+      },
+      "clusters": 35
+    }
+  }
+}
