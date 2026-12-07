@@ -4,6 +4,8 @@
 
 This is the strongest case for preserving relationships when files enter a library. **Within a file**, structure tells the reader what a value means. **Between files**, a reference can tell the reader where to find another fact. Across two libraries deliberately tested on linked questions, following the original links produced **15 more fully supported answers in 64 attempts** than ordinary passage search. Across a general mix of workplace questions, selective structured retrieval **tied nearby text**.
 
+[Run the local demonstration](#run-the-local-demonstration) · [See where it helped or hurt](#where-did-it-help-tie-or-hurt) · [Test it against an existing library](#test-it-against-an-existing-library)
+
 ## What it means to traverse a relationship
 
 The diagram follows the park question. The boxes are things the library can reopen in the source. The arrows are relationships it can follow. Together they form a small graph.
@@ -31,6 +33,8 @@ At ingestion, the system can assign addresses to rows, cells, headers, passages 
 
 ## Where did it help, tie or hurt?
 
+“Ordinary passages” means ranked text chunks. “Nearby text” means a separate experimental control that also returns adjacent text. An existing file library may use either, both, or a different policy. Its own current configuration is the baseline for an integration decision.
+
 A **fully supported answer** gives the requested result and cites evidence for its material claims. Higher is better. Each comparison uses the same questions for both methods and counts one attempt per question per model.
 
 | Situation | Effect on fully supported answers | Speed and token trade-off |
@@ -49,5 +53,23 @@ The mixed-workspace tests covered logistics, operations and research. Two sizes 
 Keep short passages searchable across the whole library. Preserve the addresses and relationships that files already supply, and let the retrieval service follow a connection when it supplies evidence the initial hit lacks. A single file may need several ways of reading it: 32 distinct files in the fresh workspaces contained both ordinary text and table cells. [Source inventory](../records/library-transfer-20261206/workspace-transfer/source-shapes.json)
 
 This is graph traversal over **verified source relationships**. A formal knowledge graph could also propose that two names in unrelated files refer to the same project, customer or incident. That would create a new connection requiring its own evidence and update rules. The measured gains above support preserving and following relationships the library can verify. Whether inferred connections pay for their construction and upkeep remains an open research question.
+
+## Run the local demonstration
+
+From a clean clone of this repository, run the following command in the repository root with Python 3.12 or newer. It uses the Python standard library and two temporary HTML files. It needs no model, credentials, cloud account or installation step.
+
+```sh
+python3 -m demo.library_transfer.replay_relationships
+```
+
+The demo starts at a known matching row. It reopens the row with its two original column headers, follows the host cell’s authored link to the relevant section of the second file, and prints the sentence with its source coordinates. Changing the destination file then causes the old citation to be rejected. The script also reads the published numerical records for the financial-table, linked-source, edition and mixed-library comparisons. Those counts are recorded experimental results. The command demonstrates evidence assembly and citation integrity; it does not rerun search ranking, model answering or grading. [Runnable example](../demo/library_transfer/replay_relationships.py)
+
+**How much can be reproduced from the public repository?** The example above can run from the checkout alone. The source, protocols and aggregate measurements are available for inspection. Recreating every historical answer and grade from the checkout alone is not possible: the public measurement export omits raw model responses and source texts. An independent benchmark run also requires the relevant corpus snapshots, local search dependencies, and access to answer and grading models. The linked-source protocol identifies the public table and article datasets. [Linked-source protocol and datasets](../demo/library_transfer/linked_tables/protocol.md) · [Financial-table evaluation code](../demo/library_transfer/eval/native_financial_rows.py) · [Publication contents and limits](../records/published-measurements/README.md)
+
+## Test it against an existing library
+
+1. **Record what the current service returns.** Keep its actual ranking and context settings. If it already supplies a column header or resolves a reference, count that capability in the baseline.
+2. **Change one thing at a time on the same hits.** Within a file, add the original row label, year and units to a matched value. For a cross-file question, try returning the linked source excerpt with the originating row. Keep the same model, questions and evidence budget. The local MCP implementation exposes passage, nearby and structured modes for a supplied directory. [MCP setup and comparison commands](../demo/library_transfer/linked_tables/html_demo.md)
+3. **Measure benefit and reach.** Include ordinary lookups as well as questions that need headers or links. Grade each answer against the originals using only the evidence it cites. Report wins and losses, how often a usable relationship existed, elapsed time, tokens and ingestion cost. A method that wins on link questions can still have little effect across the whole library.
 
 [Detailed engineering findings](library-capability-decision.md) · [Experiment survey](library-transfer-20261206.md) · [Published measurements](../records/published-measurements/README.md) · [Research implementation](../demo/library_transfer/)
