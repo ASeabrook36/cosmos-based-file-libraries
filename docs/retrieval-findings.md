@@ -1,26 +1,53 @@
 # When document structure improves file-library search
 
-A file library can save work at ingestion by recording relationships that readers would otherwise have to reconstruct. A table cell can point to its year, units and footnote. A manual can point to the preceding edition. A table row can point to an article. Keeping these addresses makes it possible to find a small passage with ordinary search and then return the particular evidence needed to answer the question.
+**A passage can find the right place and still leave out the fact needed to answer.** In one test, search found the table row naming the park that hosted an event in 2013. The question asked when that park was founded. The host cell linked to an article containing the missing year. Returning the row and the linked sentence gave the reader evidence for both parts of its answer.
 
-**The clearest gains came when answering required crossing one of those relationships.** Across two software and legal version-history collections, supplying the relevant changes produced 72 fully supported answers in 96 attempts. Ordinary passages produced 42, and nearby text produced 48. Across three mixed workplace libraries, automatic structured evidence tied nearby text at 25 supported answers in 180 attempts. Whether a library benefits depends on what people ask and how often its files contain a usable relationship.
+This is the strongest case for preserving relationships when files enter a library. **Within a file**, structure tells the reader what a value means. **Between files**, a reference can tell the reader where to find another fact. Across two libraries deliberately tested on linked questions, following the original links produced **15 more fully supported answers in 64 attempts** than ordinary passage search. Across a general mix of workplace questions, selective structured retrieval **tied nearby text**.
 
-## What changed in the experiments
+## What it means to traverse a relationship
 
-| Question and search scope | Fully supported answers | Time and tokens |
+The diagram follows the park question. The boxes are things the library can reopen in the source. The arrows are relationships it can follow. Together they form a small graph.
+
+```mermaid
+flowchart TD
+    accTitle: From a search hit to a cited answer
+    accDescr: Search finds an event row. Inside the table, the host column identifies the park. Across sources, the host cell links to an article giving the founding year. The answer cites both.
+    Q["When was the park that hosted the 2013 event founded?"]
+    subgraph T["Within one source · event table"]
+      R["Matching row · 2013 event"]
+      H["Host cell · Santa Cruz Beach Boardwalk"]
+      R -->|"read the field labeled Host"| H
+    end
+    subgraph A["Second source · park article"]
+      F["Article passage · founding year 1907"]
+    end
+    Q -->|"passage search finds"| R
+    H -->|"follow the cell's original link"| F
+    R -->|"evidence for which park"| E["Answer · 1907, citing the row and the article"]
+    F -->|"evidence for the year"| E
+```
+
+At ingestion, the system can assign addresses to rows, cells, headers, passages and link destinations. The author supplies the layout or hyperlink; the system records where it leads. At question time, the same search interface can return the original hit on its own or follow a recorded connection and return the supporting material together. In an ordinary spreadsheet, the entire trip might stay inside one file: from a number to its row label, year and units. A missing link or ambiguous destination calls for ordinary search or an explicit uncertainty. [Park example and worked comparisons](library-transfer-20261206.md)
+
+## Where did it help, tie or hurt?
+
+A **fully supported answer** gives the requested result and cites evidence for its material claims. Higher is better. Each comparison uses the same questions for both methods and counts one attempt per question per model.
+
+| Situation | Effect on fully supported answers | Speed and token trade-off |
 |---|---|---|
-| Which fact is in the source linked from a table row? Two libraries, 32 questions, two readers. | Returning the row with evidence from its linked destination scored **42/64**. Ordinary passages scored **27/64** and passages with neighbors **22/64**. | All used about 900 source tokens. Median answer time was 15.5 seconds with the linked evidence and 11.7 seconds with neighbors. [Paired measurements](../records/library-transfer-20261206/linked-tables/library-supported.json) |
-| What changed between editions? Two libraries, 48 questions, two readers. | Showing the change scored **72/96**. Listing available editions alone scored **70/96**. Version filtering scored **59/96**, neighbors **48/96** and ordinary passages **42/96**. | The change reader used 14,480 mean total model tokens and ordinary passages used 14,501. Median time was modestly lower in both collections. [Version-history experiment](../records/library-transfer-20261206/versioned-library/native-readout.md) |
-| What helps on an unfamiliar workplace library? Logistics, operations and research, 90 questions, two readers. | Automatically supplying a verified operation when applicable scored **25/180**, nearby text **25/180**, and ordinary passages **24/180**. The operation applied on three questions. | Mean model answering time was about nine seconds for all three. Mean total model tokens ranged from about 2,280 to 2,290. [Mixed-library answers](../records/library-transfer-20261206/workspace-offline/strict/all-readout.md) |
-| Does offering more reading tools help? Same initial hits, 45 workplace questions, two readers. | Adding context and calculations to the menu scored **9/90**, compared with **11/90** for the ordinary menu. | Mean input plus output tokens rose from 1,770 to 2,078. Median time rose from 8.6 to 11.5 seconds. [Agent-choice experiment](../records/library-transfer-20261206/workspace-chooser/strict/readout.md) |
+| **Within one file.** The correct financial table was already known. With a tight 160-token evidence budget, return the relevant rows with their headers. | **Helped. 10 more in 48 attempts** (40 vs. 30 for the ordinary reader at the same budget). With 900 source tokens, the ordinary reader reached 38/48. The advantage was largest when space was tight. | No reliable reduction in end-to-end time or total model tokens. [Financial-table results](../records/library-transfer-20261206/native-financial-rows/paired-financial-results.json) |
+| **Between sources.** Search the library for the right table, then follow an authored link from a row to a supporting article. | **Helped. 15 more in 64 attempts** than ordinary passages (42 vs. 27) and **20 more** than nearby text (42 vs. 22). The test comprised 32 questions across two libraries, answered by two models. | About 900 source tokens for each method. Following links was **slower** than nearby text, 15.5 vs. 11.7 seconds median. [Linked-source results](../records/library-transfer-20261206/linked-tables/library-supported.json) |
+| **Mixed workplace files.** Automatically add verified evidence when the service recognizes an applicable operation. | **Tied nearby text** (25 vs. 25 in 180 attempts) and gave **one more** supported answer than ordinary passages (25 vs. 24). The operation applied on only 3 of 90 questions. | All three averaged about nine seconds of model answering time and about 2,280–2,290 total model tokens. [Mixed-library results](../records/library-transfer-20261206/workspace-offline/strict/all-readout.md) |
+| **Mixed workplace files, agent chooses.** Give both agents the same search hits. Offer one agent extra ways to open context or calculate from a table. | **Scored worse in this test. Two fewer in 90 attempts** (9 vs. 11 with the ordinary menu). This small difference is weak evidence about accuracy. | The richer menu also used **308 more model tokens** on average (2,078 vs. 1,770) and took **2.9 seconds longer** at the median (11.5 vs. 8.6). [Tool-choice results](../records/library-transfer-20261206/workspace-chooser/strict/readout.md) |
 
-A fully supported answer gives the requested result and cites evidence for its material claims. Counts pair methods on the same questions and models. The targeted studies deliberately included questions requiring links or versions. They establish a gain on those tasks. Their question mix cannot estimate how often those tasks arise in another library. The fresh mixed-workspace study used two sizes of one local model family and an automated source grader. Independent checks found that the grader could credit an answer that omitted the requested value. Small differences in those rows warrant particular caution. [Answer-side checks](../records/library-transfer-20261206/workspace-transfer/answer-audit.md)
+The mixed-workspace tests covered logistics, operations and research. Two sizes of one local model family answered the questions. A separate automated grader evaluated their cited evidence; an audit found it could credit an answer that omitted a requested value. The near-ties provide little basis for claiming a library-wide improvement. [Answer audit](../records/library-transfer-20261206/workspace-transfer/answer-audit.md)
 
-## Implications for a library implementation
+**A special case for libraries that already hold multiple editions.** In software and legal collections, showing changes between available editions yielded 72/96 supported answers, compared with 42/96 for passages and 48/96 for nearby text. Listing the relevant editions alone scored 70/96. This finding applies when the library has identifiable editions and people ask what changed. The table-header and authored-link methods above work without version history. [Edition comparison](../records/library-transfer-20261206/versioned-library/native-readout.md)
 
-Keep short, searchable passages for discovery. At ingestion, add addresses for relationships the source establishes. A single file may contain several kinds of content. Among 543 distinct file revisions in the fresh workspaces, 126 produced multiple recognized content types, including 32 with both ordinary text and table cells. Store the source revision with each address so the reader can reopen the cited evidence after an update. [Source inventory](../records/library-transfer-20261206/workspace-transfer/source-shapes.json)
+## What to build first
 
-Use those addresses selectively. For a version-history question, exposing the edition inventory delivered nearly all the gain of showing the full change. For an ordinary lookup, expanding every plausible hit can use up the reading budget before search reaches the right file. Measure all three steps separately: finding the right files, returning enough evidence, and giving a complete answer supported by the citations actually used.
+Keep short passages searchable across the whole library. Preserve the addresses and relationships that files already supply, and let the retrieval service follow a connection when it supplies evidence the initial hit lacks. A single file may need several ways of reading it: 32 distinct files in the fresh workspaces contained both ordinary text and table cells. [Source inventory](../records/library-transfer-20261206/workspace-transfer/source-shapes.json)
 
-A graph that proposes new associations between entities across files is a further research direction. The gains above came from relationships the system could verify in the sources. A product-wide accuracy gain, a general speedup, and lower amortized cost across arbitrary libraries remain open questions.
+This is graph traversal over **verified source relationships**. A formal knowledge graph could also propose that two names in unrelated files refer to the same project, customer or incident. That would create a new connection requiring its own evidence and update rules. The measured gains above support preserving and following relationships the library can verify. Whether inferred connections pay for their construction and upkeep remains an open research question.
 
-[Detailed engineering findings](library-capability-decision.md) · [Experiment survey](library-transfer-20261206.md) · [Published numerical measurements](../records/published-measurements/README.md) · [Research implementation](../demo/library_transfer/)
+[Detailed engineering findings](library-capability-decision.md) · [Experiment survey](library-transfer-20261206.md) · [Published measurements](../records/published-measurements/README.md) · [Research implementation](../demo/library_transfer/)
